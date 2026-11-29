@@ -1,11 +1,11 @@
 {
- "leido": "2026-11-28T20:10:06Z",
+ "leido": "2026-11-29T02:07:54Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 11,
   "suscriptores_ocultos": false,
   "vistas": 5877,
-  "videos": 47
+  "videos": 49
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -43,7 +43,7 @@
   "krFQV6QQGV4": {
    "titulo": "El corzo UNICORNIO de Estonia 🦄 Nadie sabe qué tiene en la frente",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 11,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -227,7 +227,7 @@
   "be1oe1AEwQE": {
    "titulo": "La final de hace 58 AÑOS vuelve al mismo estadio… ⚽😳 #shorts",
    "visible": "public",
-   "vistas": 48,
+   "vistas": 47,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -243,7 +243,7 @@
   "jgn9vE9OUXo": {
    "titulo": "Cayó el Chapo Isidro… y esta no era su primera captura 🚨 #shorts",
    "visible": "public",
-   "vistas": 693,
+   "vistas": 696,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -307,6 +307,22 @@
   "jE0kytbZNWc": {
    "titulo": "El chip PROHIBIDO que apareció en Shanghái 🚨 #shorts",
    "visible": "public",
+   "vistas": 327,
+   "likes": 5,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "KsrXz-buqIM": {
+   "titulo": "Un barco volcado con 7.000 toneladas de gasóleo… y una pregunta sin respuesta 🚢",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "CbN1C0-eQbo": {
+   "titulo": "El barco que flota BOCA ABAJO con 7.000 toneladas de gasóleo 🚢 #shorts",
+   "visible": "public",
    "vistas": 3,
    "likes": 0,
    "comentarios": 0,
@@ -323,7 +339,7 @@
   "YgEbGVZrUyc": {
    "titulo": "El oro de Argentina cruzó el océano… sin papeles 🥇 #shorts",
    "visible": "public",
-   "vistas": 26,
+   "vistas": 29,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
