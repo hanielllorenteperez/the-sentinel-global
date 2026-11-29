@@ -94,3 +94,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-28 16:46 UTC · 2026-11-28-nvidia-blackwell-shanghai · ✅ subido a YouTube · run 46163300097
 - 2026-11-29 00:49 UTC · 2026-11-29-med-emre-barco-volcado · ✅ subido a YouTube · run 46204678408
 - 2026-11-29 08:45 UTC · 2026-11-29-el-cuerpo-netflix-peticion · ✅ subido a YouTube · run 46240921098
+- 2026-11-29 16:44 UTC · 2026-11-29-palmeiras-campeon-libertadores · ✅ subido a YouTube · run 46282013605
