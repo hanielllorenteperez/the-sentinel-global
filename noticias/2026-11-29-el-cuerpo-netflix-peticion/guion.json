@@ -1,0 +1,522 @@
+{
+ "id": "2026-11-29-el-cuerpo-netflix-peticion",
+ "cinta": "The Sentinel Global · Última hora · El cuerpo · Netflix",
+ "titulo": "Piden CANCELAR esta serie de Netflix… y arrasa en todo el mundo 📺",
+ "descripcion": "«El cuerpo» (The Body), la serie de Netflix creada por Quinn Shephard, se estrenó el 11 de noviembre de 2026 y entró en el Top 10 en unos 80 países. A la vez, una petición de CitizenGO para que la retiren superó las 100.000 firmas. Te contamos qué se sabe: las cifras, lo que dice la creadora, lo que Netflix no ha dicho y la cifra que pone todo en perspectiva. Las cifras varían según el medio y están atribuidas.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#ElCuerpo #Netflix #TheBody #series #noticias #ultimahora",
+ "etiquetas": [
+  "El cuerpo",
+  "The Body",
+  "Netflix",
+  "Quinn Shephard",
+  "petición Netflix",
+  "CitizenGO",
+  "serie polémica",
+  "series Netflix",
+  "noticias de hoy",
+  "última hora"
+ ],
+ "fuentes": [
+  "https://www.elcomercio.com/afull/cine-y-series/netflix-firmas-religion-cancelacion/",
+  "https://es.kotaku.com/mas-de-100-000-personas-piden-cancelar-el-cuerpo-la-nueva-serie-de-netflix-que-lidera-las-listas-de-popularidad-2000057506",
+  "https://www.excelsior.com.mx/espectaculos/por-que-piden-cancelar-serie-cuerpo-netflix-esto-desato-polemica",
+  "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2026/11/19/el-cuerpo-de-que-trata-la-controvertida-serie-de-netflix-que-mas-de-100-mil-personas-piden-cancelar.shtml",
+  "https://www.whats-on-netflix.com/news/the-body-just-got-its-first-official-netflix-numbers-heres-what-they-mean-for-season-2/",
+  "https://www.whats-on-netflix.com/news/the-body-netflix-top-10-cancellation-petition/",
+  "https://www.ibtimes.co.uk/netflix-body-tops-global-charts-cancellation-petition-1832466",
+  "https://thetab.com/filmshrine/2026/11/16/why-have-more-than-90k-people-signed-a-petition-to-cancel-netflixs-the-body-before-season-2/",
+  "https://www.espinof.com/criticas/cuerpo-se-ha-convertido-mi-nuevo-vicio-serie-netflix-juega-terror-deseo-recupera-espiritu-thrillers-adolescentes-2000",
+  "https://www.sensacine.com.mx/noticias/noticia-1000233276/",
+  "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "EN DIRECTO",
+  "NOTICIA EN DESARROLLO",
+  "SERIE POLÉMICA",
+  "LO QUE NO TE CUENTAN",
+  "INVESTIGACIÓN"
+ ],
+ "miniatura": {
+  "texto": "LA QUIEREN RETIRAR",
+  "rojo": "100.000 FIRMAS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Más de cien mil personas han firmado para que Netflix retire una serie. Y esa serie, mientras tanto, arrasa en medio mundo.",
+   "clips": [
+    "buscar:tv screen glowing dark room close up",
+    "buscar:crowd of people typing on phones @han firmado",
+    "buscar:globe world map lights spinning @en medio mundo"
+   ],
+   "texto": "MÁS DE CIEN MIL",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "misterio",
+   "fuente": "El Comercio"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se llama El cuerpo. Y te voy a contar quién quiere borrarla, quién no puede dejar de verla y qué dice por fin su creadora.",
+   "clips": [
+    "buscar:streaming app interface television remote",
+    "buscar:woman watching tv dark room @no puede dejar de verla",
+    "buscar:hand holding remote control close up @su creadora"
+   ],
+   "texto": "QUIÉN QUIERE BORRARLA",
+   "resalta": "BORRARLA",
+   "lugar": "NETFLIX · NOV 2026"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero antes, una pregunta. ¿Puede una polémica convertir una serie en un fenómeno? Guarda esa pregunta, porque al final te doy una cifra que lo cambia todo.",
+   "clips": [
+    "buscar:question mark neon sign dark",
+    "buscar:social media notifications flooding phone screen @una polémica",
+    "buscar:crowd watching big screen @un fenómeno"
+   ],
+   "texto": "¿PUEDE UNA POLÉMICA?"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Empecemos por los hechos. Es una serie de Netflix. Tiene ocho episodios. Y se estrenó el once de noviembre de dos mil veintiséis.",
+   "clips": [
+    "buscar:netflix style red curtain cinema",
+    "buscar:calendar page november close up @el once de noviembre",
+    "buscar:film clapperboard close up @ocho episodios"
+   ],
+   "titulo": "LOS HECHOS",
+   "items": [
+    "SERIE DE NETFLIX",
+    "OCHO EPISODIOS",
+    "EL ONCE DE NOVIEMBRE"
+   ],
+   "efecto": "suave",
+   "lugar": "NETFLIX · 11 NOV 2026"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La creó Quinn Shephard, que debuta en Netflix después de Under the Bridge, su serie de Hulu de dos mil veinticuatro.",
+   "clips": [
+    "buscar:woman screenwriter typing laptop cafe",
+    "buscar:script pages desk pen close up @Quinn Shephard",
+    "buscar:film set director chair @debuta en Netflix"
+   ],
+   "texto": "QUINN SHEPHARD",
+   "resalta": "SHEPHARD",
+   "fuente": "Netflix Tudum"
+  },
+  {
+   "tipo": "titular",
+   "voz": "La historia: un equipo de baile de un colegio católico, en Halloween de dos mil cuatro. Y una iniciación que sale terriblemente mal.",
+   "clips": [
+    "buscar:school hallway lockers empty dark",
+    "buscar:girls dance team practice gym silhouette @un equipo de baile",
+    "buscar:halloween pumpkin candles night @Halloween",
+    "buscar:church candles dark close up @un colegio católico"
+   ],
+   "texto": "UN COLEGIO CATÓLICO",
+   "etiqueta": "HALLOWEEN 2004",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Después de lo que llaman un sacrificio, llegan las visiones y las convulsiones. Y nada vuelve a ser igual para ellas.",
+   "clips": [
+    "buscar:flickering light dark corridor horror",
+    "buscar:girl trembling shadow wall @las convulsiones",
+    "buscar:candle flame going out @un sacrificio"
+   ],
+   "texto": "VISIONES Y CONVULSIONES",
+   "resalta": "CONVULSIONES",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y la gente la está viendo. Cinco coma uno millones de visualizaciones en su primera semana, según las cifras oficiales de Netflix.",
+   "clips": [
+    "buscar:audience watching tv living room night",
+    "buscar:numbers counter increasing digital screen @cinco coma uno millones",
+    "buscar:laptop streaming close up @visualizaciones"
+   ],
+   "texto": "MILLONES DE VISUALIZACIONES",
+   "numero": "5,1",
+   "arriba": "MILLONES DE VISUALIZACIONES",
+   "fuente": "Netflix Top 10"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Son treinta y siete millones de horas de reproducción. Y eso en una ventana de solo cinco días, porque se estrenó a mitad de semana.",
+   "clips": [
+    "buscar:clock face fast time lapse",
+    "buscar:people binge watching sofa blanket @horas de reproducción",
+    "buscar:calendar days flipping @cinco días"
+   ],
+   "texto": "MILLONES DE HORAS",
+   "resalta": "MILLONES"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero aquí la historia da un giro. Porque mientras millones de personas la veían, otras pedían exactamente lo contrario. ¿Qué querían?",
+   "clips": [
+    "buscar:protest crowd silhouette dusk",
+    "buscar:two sides crowd opposing @exactamente lo contrario",
+    "buscar:person thinking close up face @qué querían"
+   ],
+   "texto": "¿QUÉ QUERÍAN?",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Una petición en internet. La impulsa CitizenGO, una organización conservadora con sede en Madrid. Su objetivo: que Netflix retire la serie.",
+   "clips": [
+    "buscar:madrid skyline gran via aerial @con sede en Madrid",
+    "buscar:online petition signature website laptop @una petición en internet",
+    "buscar:streaming service logo screen glowing"
+   ],
+   "texto": "QUE NETFLIX RETIRE LA SERIE",
+   "etiqueta": "LA PETICIÓN",
+   "lugar": "MADRID · NOV 2026",
+   "fuente": "El Comercio"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La petición la califica de blasfema y anticristiana. Dice que ofende a la fe cristiana por cómo trata los rituales, los símbolos católicos y la sexualidad adolescente.",
+   "clips": [
+    "buscar:cross church interior stained glass",
+    "buscar:rosary beads close up @los símbolos católicos",
+    "buscar:angry typing keyboard close up @blasfema y anticristiana"
+   ],
+   "texto": "BLASFEMA Y ANTICRISTIANA",
+   "resalta": "BLASFEMA",
+   "fuente": "Excélsior"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Va dirigida a Peter Rice, el director de contenidos de Netflix. Y, según algunos medios, se creó el cinco de noviembre, antes incluso del estreno.",
+   "clips": [
+    "buscar:executive office glass building city",
+    "buscar:calendar november date circled @el cinco de noviembre",
+    "buscar:premiere red carpet empty @del estreno"
+   ],
+   "texto": "PETER RICE",
+   "etiqueta": "DESTINATARIO",
+   "musica": "misterio",
+   "fuente": "Kotaku"
+  },
+  {
+   "tipo": "grafico",
+   "voz": "Y las firmas fueron subiendo. Unos noventa mil el dieciséis de noviembre, cien mil al día siguiente y más de ciento diez mil el dieciocho.",
+   "clips": [
+    "buscar:counter numbers rising digital dark",
+    "buscar:crowd hands raised signing @las firmas"
+   ],
+   "titulo": "FIRMAS DE LA PETICIÓN",
+   "valor": "110",
+   "unidad": "MIL FIRMAS",
+   "barras": [
+    {
+     "l": "16 NOV",
+     "v": 90
+    },
+    {
+     "l": "17 NOV",
+     "v": 100
+    },
+    {
+     "l": "18 NOV",
+     "v": 110
+    }
+   ],
+   "fuente": "The Tab / El Comercio"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ojo: las cifras cambian según el medio. Unos hablan de noventa mil, otros de cien mil y otros de más de ciento veinte mil.",
+   "clips": [
+    "buscar:newspapers stack headlines close up",
+    "buscar:calculator numbers close up @las cifras",
+    "buscar:magnifying glass document @según el medio"
+   ],
+   "texto": "SEGÚN EL MEDIO",
+   "resalta": "MEDIO",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Mientras tanto, la serie entra en el Top 10 de Netflix en ochenta países, según los datos de la propia plataforma.",
+   "clips": [
+    "buscar:world map highlighted countries glowing",
+    "buscar:top ten ranking list screen @el Top 10",
+    "buscar:airplane over earth night @ochenta países"
+   ],
+   "texto": "OCHENTA PAÍSES",
+   "numero": "80",
+   "arriba": "PAÍSES EN EL TOP 10",
+   "fuente": "Netflix"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los puestos varían según el recuento. FlixPatrol la puso número uno del mundo el dieciséis de noviembre. En la lista semanal en inglés de Netflix, fue la número tres.",
+   "clips": [
+    "buscar:podium first place trophy gold",
+    "buscar:ranking chart screen glowing @FlixPatrol",
+    "buscar:numbers three bronze close up @la número tres"
+   ],
+   "texto": "NÚMERO UNO DEL MUNDO",
+   "resalta": "NÚMERO UNO",
+   "fuente": "FlixPatrol"
+  },
+  {
+   "tipo": "numero",
+   "voz": "¿Y la crítica? En Rotten Tomatoes, un noventa por ciento de aprobación entre críticos y un noventa y siete por ciento entre el público.",
+   "clips": [
+    "buscar:movie critic watching cinema notebook",
+    "buscar:thumbs up audience applause @entre el público",
+    "buscar:rating stars close up @aprobación"
+   ],
+   "texto": "APROBACIÓN DEL PÚBLICO",
+   "numero": "97%",
+   "arriba": "APROBACIÓN DEL PÚBLICO",
+   "fuente": "Rotten Tomatoes"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero no todo son aplausos. Una crítica de Espinof la define como envolvente, aunque advierte que el ritmo se resiente con ocho episodios.",
+   "clips": [
+    "buscar:person reading review newspaper",
+    "buscar:slow clock ticking close up @el ritmo se resiente",
+    "buscar:tv series episodes list screen @ocho episodios"
+   ],
+   "texto": "EL RITMO SE RESIENTE",
+   "resalta": "RITMO",
+   "fuente": "Espinof"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Y ahora, lo que ha dicho la creadora. Quinn Shephard responde a las acusaciones asegurando que su visión de la fe es muy positiva.",
+   "clips": [
+    "buscar:woman interview microphone close up @la creadora",
+    "buscar:press conference cameras flashes @responde a las acusaciones",
+    "buscar:hands praying soft light @de la fe"
+   ],
+   "texto": "MUY POSITIVA",
+   "etiqueta": "RESPONDE LA CREADORA",
+   "efecto": "flash",
+   "musica": "drama"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según ella, la serie examina la fe, sus contradicciones y los sistemas que pueden manipularla. No ataca la creencia, cuestiona la estructura.",
+   "clips": [
+    "buscar:church building exterior fog",
+    "buscar:chess pieces manipulated hands @pueden manipularla",
+    "buscar:puzzle pieces close up @sus contradicciones"
+   ],
+   "texto": "SISTEMAS QUE PUEDEN MANIPULARLA",
+   "resalta": "MANIPULARLA"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y cuenta algo personal: escribir esta historia la ayudó a sanar su propia relación con la fe y a hablar de ello con familiares religiosos.",
+   "clips": [
+    "buscar:woman writing notebook window light",
+    "buscar:family dinner table talking @con familiares religiosos",
+    "buscar:sunrise window quiet room @a sanar"
+   ],
+   "texto": "SANAR SU RELACIÓN CON LA FE",
+   "resalta": "SANAR",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿quién tiene razón? ¿Es un ataque a la fe o una historia sobre la fe? Y hay un dato que lo complica todavía más.",
+   "clips": [
+    "buscar:scales balance two sides",
+    "buscar:crossroads signs two directions @quién tiene razón",
+    "buscar:man puzzled face close up @un dato"
+   ],
+   "texto": "¿QUIÉN TIENE RAZÓN?",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Aquí no vamos a decidir por ti. Una serie de ficción puede gustar o molestar. Y quien la critica tiene derecho a decirlo, igual que quien la defiende.",
+   "clips": [
+    "buscar:open book blank pages desk",
+    "buscar:two people debating table @quien la defiende",
+    "buscar:microphone stand empty stage @a decirlo"
+   ],
+   "texto": "NO VAMOS A DECIDIR",
+   "resalta": "DECIDIR",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Algunos medios la comparan con el pánico satánico de los años ochenta. Otros dicen que es simplemente una buena serie de terror adolescente.",
+   "clips": [
+    "buscar:vintage 1980s television static retro",
+    "buscar:horror movie teen dark theater @de terror adolescente",
+    "buscar:old newspaper clippings eighties @los años ochenta"
+   ],
+   "texto": "EL PÁNICO SATÁNICO",
+   "resalta": "SATÁNICO",
+   "fuente": "Comic Basics"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y un aviso importante para las familias. Es una serie para adultos, con calificación TV-MA. Trata de religión, sexualidad adolescente y terror sobrenatural.",
+   "clips": [
+    "buscar:parent remote control tv parental @para las familias",
+    "buscar:warning sign mature content screen @para adultos",
+    "buscar:dark horror forest fog @terror sobrenatural"
+   ],
+   "titulo": "CALIFICACIÓN TV-MA",
+   "items": [
+    "SERIE PARA ADULTOS",
+    "RELIGIÓN",
+    "TERROR SOBRENATURAL"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y no la confundas con El cuerpo en llamas, la serie española sobre el caso de Rosa Peral. Es otra producción, sin ninguna relación.",
+   "clips": [
+    "buscar:two tv screens different shows",
+    "buscar:confused person looking two options @no la confundas",
+    "buscar:spanish city street night @la serie española"
+   ],
+   "texto": "NO LA CONFUNDAS",
+   "resalta": "CONFUNDAS"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto es lo que sabemos con seguridad. La serie es un éxito de audiencia. La petición supera las cien mil firmas. Y hasta ahora, Netflix no la ha retirado.",
+   "clips": [
+    "buscar:checklist paper pen close up",
+    "buscar:tv ratings graph rising @un éxito de audiencia",
+    "buscar:streaming homepage scrolling @no la ha retirado"
+   ],
+   "titulo": "LO QUE SABEMOS",
+   "items": [
+    "ÉXITO DE AUDIENCIA",
+    "MÁS DE CIEN MIL FIRMAS",
+    "NETFLIX NO LA HA RETIRADO"
+   ],
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cuál es el dato que lo complica todo? Que un medio señala que no hay pruebas de que la polémica explique el éxito de la serie.",
+   "clips": [
+    "buscar:detective board strings clues dark",
+    "buscar:question mark chalkboard @que no hay pruebas",
+    "buscar:cause and effect arrows diagram @explique el éxito"
+   ],
+   "texto": "¿POLÉMICA O ÉXITO?",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es decir: nadie puede demostrar que la gente la vea por la polémica. Quizá la vería igual. O quizá no. No lo sabemos.",
+   "clips": [
+    "buscar:person undecided looking screen",
+    "buscar:empty cinema seats one person @nadie puede demostrar",
+    "buscar:coin flip slow motion @o quizá no"
+   ],
+   "texto": "NO LO SABEMOS",
+   "resalta": "SABEMOS",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Netflix tampoco ha renovado la serie ni la ha cancelado. Por ahora no hay ningún anuncio oficial sobre una segunda temporada.",
+   "clips": [
+    "buscar:netflix office building exterior",
+    "buscar:calendar blank page season @una segunda temporada",
+    "buscar:waiting room clock close up @por ahora"
+   ],
+   "texto": "SEGUNDA TEMPORADA",
+   "etiqueta": "SIN ANUNCIO OFICIAL",
+   "fuente": "What's on Netflix"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Shephard dice que tiene algunas ideas para continuar la historia. Pero una idea no es una renovación.",
+   "clips": [
+    "buscar:lightbulb idea sketch notebook",
+    "buscar:contract signing pen close up @una renovación",
+    "buscar:woman thinking window writing @algunas ideas"
+   ],
+   "texto": "UNA IDEA NO ES UNA RENOVACIÓN",
+   "resalta": "IDEA"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Ahora sí, la cifra prometida. Cinco coma uno millones de visualizaciones frente a unas cien mil firmas. Es decir, unas cincuenta visualizaciones por cada firma.",
+   "clips": [
+    "buscar:huge crowd stadium aerial",
+    "buscar:small group people protest sign @unas cien mil firmas",
+    "buscar:scale balance heavy side @por cada firma"
+   ],
+   "texto": "POR CADA FIRMA",
+   "numero": "50",
+   "arriba": "VISUALIZACIONES POR CADA FIRMA",
+   "efecto": "flash",
+   "musica": "epica"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero ojo: una firma no es un espectador. Algunas personas firmaron sin verla, y muchas la vieron sin firmar nada. Es solo una forma de ponerlo en perspectiva.",
+   "clips": [
+    "buscar:person signing paper close up @una firma",
+    "buscar:tv remote hand couch @la vieron",
+    "buscar:perspective lines city road vanishing"
+   ],
+   "texto": "EN PERSPECTIVA",
+   "resalta": "PERSPECTIVA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿te parece que una serie debería retirarse porque lo pidan cien mil personas? ¿O que cada uno decida qué ver?",
+   "clips": [
+    "buscar:person holding remote deciding",
+    "buscar:open door light dark room @que cada uno decida",
+    "buscar:crowd faces thinking @cien mil personas"
+   ],
+   "texto": "¿QUIÉN DECIDE QUÉ VER?",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La polémica sigue abierta, la serie sigue sumando espectadores y Netflix, por ahora, guarda silencio. Esta historia todavía no ha terminado.",
+   "clips": [
+    "buscar:empty stage spotlight dark curtain",
+    "buscar:tv screen static night @guarda silencio",
+    "buscar:road ahead fog horizon @todavía no ha terminado"
+   ],
+   "texto": "LA HISTORIA SIGUE ABIERTA",
+   "resalta": "ABIERTA",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cuéntame en los comentarios si la verías y qué opinas. Y suscríbete para enterarte de las noticias virales antes que nadie.",
+   "clips": [
+    "buscar:typing comment keyboard close up @en los comentarios",
+    "buscar:subscribe button click screen @suscríbete"
+   ],
+   "texto": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave"
+  }
+ ]
+}

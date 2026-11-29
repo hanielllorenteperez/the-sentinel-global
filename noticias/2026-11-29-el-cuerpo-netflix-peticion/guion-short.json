@@ -1,0 +1,75 @@
+{
+ "id": "2026-11-29-el-cuerpo-netflix-peticion",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · El cuerpo",
+ "titulo": "100.000 firmas contra una serie de Netflix… que arrasa 📺",
+ "descripcion": "Piden retirar «El cuerpo» de Netflix, pero la serie arrasa. Mira el vídeo completo en el canal.\n\n#Netflix #ElCuerpo #series #noticias #shorts",
+ "etiquetas": [
+  "El cuerpo",
+  "Netflix",
+  "serie polémica",
+  "noticias"
+ ],
+ "fuentes": [
+  "https://www.elcomercio.com/afull/cine-y-series/netflix-firmas-religion-cancelacion/",
+  "https://es.kotaku.com/mas-de-100-000-personas-piden-cancelar-el-cuerpo-la-nueva-serie-de-netflix-que-lidera-las-listas-de-popularidad-2000057506",
+  "https://www.excelsior.com.mx/espectaculos/por-que-piden-cancelar-serie-cuerpo-netflix-esto-desato-polemica",
+  "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2026/11/19/el-cuerpo-de-que-trata-la-controvertida-serie-de-netflix-que-mas-de-100-mil-personas-piden-cancelar.shtml",
+  "https://www.whats-on-netflix.com/news/the-body-just-got-its-first-official-netflix-numbers-heres-what-they-mean-for-season-2/"
+ ],
+ "musica": "tension",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Más de cien mil personas han firmado para que Netflix retire una serie.",
+   "clips": [
+    "buscar:crowd of people typing on phones @han firmado",
+    "buscar:tv screen glowing dark room close up"
+   ],
+   "texto": "MÁS DE CIEN MIL",
+   "resalta": "CIEN MIL",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y esa misma serie está arrasando: cinco millones de visualizaciones en su primera semana.",
+   "clips": [
+    "buscar:audience watching tv living room night",
+    "buscar:numbers counter increasing digital screen @cinco millones"
+   ],
+   "texto": "MILLONES DE VISUALIZACIONES",
+   "resalta": "MILLONES"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se llama El cuerpo. Un equipo de baile de un colegio católico y un ritual de Halloween que sale mal.",
+   "clips": [
+    "buscar:girls dance team practice gym silhouette @un equipo de baile",
+    "buscar:halloween pumpkin candles night @un ritual de Halloween"
+   ],
+   "texto": "UN RITUAL DE HALLOWEEN",
+   "resalta": "RITUAL",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Los que firman dicen que es blasfema. Su creadora dice que habla de la fe y de quien la manipula. ¿Quién tiene razón?",
+   "clips": [
+    "buscar:church interior stained glass",
+    "buscar:chess pieces manipulated hands @quien la manipula"
+   ],
+   "texto": "¿QUIÉN TIENE RAZÓN?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hay una cifra que lo pone todo en perspectiva. La cuento en el vídeo completo, en el canal.",
+   "clips": [
+    "buscar:numbers glowing dark screen",
+    "buscar:subscribe button click screen @en el canal"
+   ],
+   "texto": "EN EL VÍDEO COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "resalta": "COMPLETO"
+  }
+ ]
+}
