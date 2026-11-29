@@ -1,0 +1,70 @@
+{
+ "id": "2026-11-29-med-emre-barco-volcado",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · Med Emre",
+ "titulo": "El barco que flota BOCA ABAJO con 7.000 toneladas de gasóleo 🚢",
+ "descripcion": "El buque Med Emre volcó cerca de Ibiza (25 nov 2026). Historia completa en el vídeo largo del canal.\n\n#MedEmre #Ibiza #noticias #shorts",
+ "etiquetas": [
+  "Med Emre",
+  "Ibiza",
+  "buque volcado",
+  "noticias",
+  "shorts"
+ ],
+ "musica": "tension",
+ "tono": "sobrio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Un barco con siete mil toneladas de gasóleo flota boca abajo cerca de Ibiza.",
+   "clips": [
+    "buscar:aerial capsized ship sea rough",
+    "buscar:oil tanker ship at sea close up @siete mil toneladas"
+   ],
+   "texto": "BOCA ABAJO EN EL MAR",
+   "resalta": "BOCA ABAJO",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Diecisiete personas iban a bordo. Todas fueron rescatadas. Pero una murió después.",
+   "clips": [
+    "buscar:rescue helicopter night searchlight",
+    "buscar:hospital corridor empty night @una murió"
+   ],
+   "texto": "DIECISIETE A BORDO",
+   "numero": "17",
+   "arriba": "PERSONAS A BORDO"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Por qué volcó? Las autoridades hablan de una hipótesis, pero nadie ha dado una respuesta.",
+   "clips": [
+    "buscar:ship ballast tank hatch close up",
+    "buscar:question mark neon dark @una respuesta"
+   ],
+   "texto": "¿POR QUÉ VOLCÓ?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y ahora, remolcado boca abajo, viaja hacia Cartagena, donde Murcia intenta frenarlo.",
+   "clips": [
+    "buscar:tugboat towing large ship sea",
+    "buscar:court building columns @intenta frenarlo"
+   ],
+   "texto": "MURCIA INTENTA FRENARLO",
+   "resalta": "FRENARLO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La historia completa del Med Emre, en el vídeo del canal.",
+   "clips": [
+    "buscar:magnifying glass documents desk",
+    "buscar:subscribe button click screen @el vídeo del canal"
+   ],
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "resalta": "COMPLETO"
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "id": "2026-11-29-med-emre-barco-volcado",
+ "cinta": "The Sentinel Global · Última hora · Med Emre · Ibiza",
+ "titulo": "Un barco volcado con 7.000 toneladas de gasóleo… y una pregunta sin respuesta 🚢",
+ "descripcion": "El 25 de noviembre de 2026 el buque Med Emre volcó cerca de Ibiza con unas 7.000 toneladas de gasóleo. Hubo 17 tripulantes rescatados y una víctima mortal. Ahora viaja remolcado boca abajo hacia Cartagena, mientras el Gobierno de Murcia intenta frenarlo en los tribunales. Te contamos qué se sabe, qué dicen las autoridades y qué sigue sin aclararse: por qué volcó. La causa es solo una hipótesis.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#MedEmre #Ibiza #Cartagena #noticias #ultimahora #Mediterráneo",
+ "etiquetas": [
+  "Med Emre",
+  "naufragio Ibiza",
+  "buque volcado",
+  "gasóleo",
+  "Cartagena",
+  "Escombreras",
+  "Salvamento Marítimo",
+  "Murcia",
+  "noticias de hoy",
+  "última hora"
+ ],
+ "fuentes": [
+  "https://www.infobae.com/espana/2026/11/28/el-buque-med-emre-naufragado-en-ibiza-ya-viaja-hacia-cartagena-pese-al-rechazo-del-gobierno-de-murcia-esta-siendo-remolcado-boca-abajo/",
+  "https://www.menorca.info/balears/noticias/2026/11/28/2759543/med-emre-navega-remolcado-boca-abajo-hacia-cartagena-7000-toneladas-gasoleo.html",
+  "https://www.eldiario.es/illes-balears/sociedad/muerto-7-000-toneladas-gasoil-naufragio-inesperado-claves-vuelco-barco-med-emre-frente-ibiza_1_13696344.html",
+  "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2757889/asi-rescato-salvamento-maritimo-tripulantes-del-buque-hundido-frente-ibiza.html",
+  "https://forbes.es/nautik/1076026/el-buque-med-emre-sera-remolcado-boca-abajo-hasta-cartagena-tras-naufragar-frente-a-ibiza-con-7-000-toneladas-de-gasoleo/",
+  "https://murciaplaza.com/murciaplaza/region/murcia-recurre-de-urgencia-ante-el-tsj-de-madrid-para-paralizar-la-llegada-del-buque-med-emre-a-cartagena",
+  "https://www.libertaddigital.com/espana/murcia/2026-11-28/el-gobierno-de-murcia-intenta-frenar-en-los-tribunales-la-llegada-del-buque-med-emre-ante-el-riesgo-mediomabiental-7498942/",
+  "https://www.que.es/2026/11/28/med-emre-ibiza-remolcado-cartagena/",
+  "https://cope.es/emisoras/comunidad-valenciana/valencia-provincia/valencia/noticias/trasladan-finalmente-cartagena-carguero-volcado-ibiza-valencia-7-000-toneladas-gasoleo-20261127_3484087.html"
+ ],
+ "musica": "misterio",
+ "tono": "sobrio",
+ "rotulos": [
+  "EN DIRECTO",
+  "NOTICIA EN DESARROLLO",
+  "BARCO VOLCADO",
+  "LO QUE NO TE CUENTAN",
+  "INVESTIGACIÓN"
+ ],
+ "miniatura": {
+  "texto": "BARCO BOCA ABAJO",
+  "rojo": "7.000 TONELADAS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un barco con siete mil toneladas de gasóleo flota boca abajo en el Mediterráneo. Y ahora viaja hacia un puerto cuyo gobierno regional intenta impedir que llegue.",
+   "clips": [
+    "buscar:aerial capsized ship sea rough",
+    "buscar:oil tanker ship at sea close up @siete mil toneladas de gasóleo",
+    "buscar:mediterranean sea waves grey sky @en el Mediterráneo"
+   ],
+   "texto": "FLOTA BOCA ABAJO",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Infobae",
+   "musica": "misterio"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento qué pasó esa noche, quién murió, y la pregunta que todavía nadie ha respondido.",
+   "clips": [
+    "buscar:dark sea night waves storm",
+    "buscar:question mark neon dark @nadie ha respondido"
+   ],
+   "texto": "NADIE HA RESPONDIDO",
+   "resalta": "NADIE",
+   "lugar": "MAR MEDITERRÁNEO · IBIZA · NOV 2026"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Siete mil. Son las toneladas de gasóleo que llevaba el barco. Unos ocho millones de litros, según varios medios de comunicación españoles.",
+   "clips": [
+    "buscar:fuel tanker deck pipes close up",
+    "buscar:diesel fuel pouring barrel close up @gasóleo",
+    "buscar:spanish newspaper headline close up @varios medios"
+   ],
+   "texto": "SIETE MIL TONELADAS",
+   "numero": "7.000",
+   "arriba": "TONELADAS DE GASÓLEO",
+   "fuente": "Murcia Actualidad"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Se llama Med Emre. Tiene bandera de Malta. Su naviera es turca. Y cubría la ruta entre Algeciras y Barcelona.",
+   "clips": [
+    "buscar:cargo ship sailing blue sea aerial @Med Emre",
+    "buscar:maltese flag waving close up @bandera de Malta",
+    "buscar:mediterranean coast port map @Algeciras y Barcelona"
+   ],
+   "titulo": "EL BARCO",
+   "items": [
+    "SE LLAMA MED EMRE",
+    "BANDERA DE MALTA",
+    "NAVIERA TURCA"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Parecía una travesía más. Un miércoles cualquiera de noviembre. ¿Qué pudo salir tan mal para que un barco así acabara completamente volcado?",
+   "clips": [
+    "buscar:ship sailing calm sea evening",
+    "buscar:ship hull rusty close up waves @un barco así"
+   ],
+   "texto": "¿QUÉ SALIÓ MAL?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Aviso antes de seguir: esta historia incluye una muerte. La contamos con respeto y solo con datos de fuentes oficiales y medios contrastados.",
+   "clips": [
+    "buscar:candle flame dark close up",
+    "buscar:newspaper pages reading hands @medios contrastados"
+   ],
+   "texto": "MEDIOS CONTRASTADOS",
+   "resalta": "CONTRASTADOS",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Miércoles veinticinco de noviembre. Sobre las diez y media de la noche, el centro de Salvamento Marítimo de Valencia recibe una llamada de socorro.",
+   "clips": [
+    "buscar:emergency phone call night operator",
+    "buscar:maritime rescue control room screens radar @centro de Salvamento",
+    "buscar:radio microphone close up @una llamada de socorro"
+   ],
+   "texto": "LLAMADA DE SOCORRO",
+   "etiqueta": "22:30 · 25 NOV",
+   "lugar": "CENTRO DE SALVAMENTO · VALENCIA · 25 NOV 2026",
+   "fuente": "Infobae",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "El barco estaba a unas diecinueve millas al noroeste de Ibiza. Otras fuentes hablan de veinticinco. La distancia exacta cambia según el medio.",
+   "clips": [
+    "buscar:ibiza island aerial coast sea",
+    "buscar:nautical chart compass close up @diecinueve millas",
+    "buscar:night sea horizon dark @Ibiza"
+   ],
+   "texto": "AL NOROESTE DE IBIZA"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Diecisiete. Diecisiete personas iban a bordo. Y una vía de agua empezó a inclinar el barco sin que nadie pudiera detenerla.",
+   "clips": [
+    "buscar:ship crew silhouette deck night",
+    "buscar:water leaking hull close up dark @una vía de agua",
+    "buscar:ship tilting waves night @inclinar el barco"
+   ],
+   "texto": "DIECISIETE PERSONAS",
+   "numero": "17",
+   "arriba": "PERSONAS A BORDO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La escora llegó a unos noventa grados. Es decir, el barco quedó prácticamente tumbado sobre un costado, en plena noche.",
+   "clips": [
+    "buscar:ship tilted sinking waves",
+    "buscar:spirit level tilt angle close up @noventa grados",
+    "buscar:dark ocean night rain"
+   ],
+   "texto": "NOVENTA GRADOS",
+   "resalta": "NOVENTA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Cuando un barco se tumba así, cada minuto cuenta. Y ahí fuera, en la oscuridad, ¿quién llegó primero a ayudarles?",
+   "clips": [
+    "buscar:clock ticking close up dark",
+    "buscar:rescue helicopter night searchlight @quién llegó primero"
+   ],
+   "texto": "¿QUIÉN LLEGÓ PRIMERO?"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Salvamento Marítimo movilizó dos helicópteros. Y un buque mercante que navegaba cerca también acudió a socorrerles.",
+   "clips": [
+    "buscar:rescue helicopter flying over sea",
+    "buscar:helicopter hovering rescue winch @dos helicópteros",
+    "buscar:cargo ship merchant at sea @un buque mercante"
+   ],
+   "titulo": "EL RESCATE",
+   "items": [
+    "SALVAMENTO MARÍTIMO",
+    "DOS HELICÓPTEROS",
+    "UN BUQUE MERCANTE"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Once personas fueron rescatadas por aire: cinco subieron a un helicóptero y seis a otro, según los datos que difundió Salvamento Marítimo.",
+   "clips": [
+    "buscar:helicopter winch rescue sea close up",
+    "buscar:paramedic helicopter cabin interior @cinco subieron",
+    "buscar:helicopter takeoff night lights @a otro"
+   ],
+   "texto": "ONCE RESCATADOS",
+   "numero": "11",
+   "arriba": "RESCATADOS POR AIRE",
+   "fuente": "Última Hora"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las otras seis fueron evacuadas por el buque mercante. Diecisiete personas sacadas del barco. Todas vivas. O eso parecía.",
+   "clips": [
+    "buscar:merchant ship deck night lights",
+    "buscar:lifeboat orange sea waves @las otras seis"
+   ],
+   "texto": "TODAS VIVAS",
+   "resalta": "VIVAS",
+   "lugar": "IBIZA · 25-26 NOV 2026"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero aquí la historia da un giro que nadie quería. Porque la noche todavía no había terminado.",
+   "clips": [
+    "buscar:dark corridor shadow lights flicker",
+    "buscar:ambulance lights night rain @un giro"
+   ],
+   "texto": "UN GIRO QUE NADIE QUERÍA",
+   "resalta": "GIRO",
+   "musica": "triste"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Uno de los diecisiete murió. Era el jefe de máquinas, un marinero turco de cuarenta y seis años, según informó Infobae.",
+   "clips": [
+    "buscar:hospital corridor empty night",
+    "buscar:hospital exterior ibiza sign @cuarenta y seis años",
+    "buscar:ship engine room machinery dark @jefe de máquinas"
+   ],
+   "texto": "MURIÓ EL JEFE DE MÁQUINAS",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "suave",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Falleció en el hospital Can Misses, en Ibiza. Detrás de cada cifra de esta historia hay una persona.",
+   "clips": [
+    "buscar:white candle memorial dark",
+    "buscar:empty ship cabin window light @Detrás de cada cifra"
+   ],
+   "texto": "DETRÁS DE CADA CIFRA",
+   "resalta": "PERSONA",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y el barco? Algunas fuentes lo dieron por hundido. Otras lo describen volcado, pero todavía a flote. Los últimos informes dicen que flota.",
+   "clips": [
+    "buscar:ship floating upside down hull aerial",
+    "buscar:sea surface waves close up gray @a flote",
+    "buscar:newspaper conflicting headlines desk @algunas fuentes"
+   ],
+   "texto": "¿SE HUNDIÓ?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Flotaba boca abajo. Con el casco al aire y los tanques de gasóleo todavía dentro. Una bomba flotante, dicen los más preocupados.",
+   "clips": [
+    "buscar:ship hull upside down sea",
+    "buscar:fuel tank cylinders industrial close up @tanques de gasóleo"
+   ],
+   "texto": "FLOTABA BOCA ABAJO",
+   "resalta": "BOCA ABAJO",
+   "musica": "tension"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Entonces surgieron tres preguntas urgentes. ¿Hay vertido? ¿Por qué volcó? ¿Y adónde llevan un barco así?",
+   "clips": [
+    "buscar:worried officials meeting table",
+    "buscar:map pins red string @tres preguntas",
+    "buscar:coast guard boat sea @un barco así"
+   ],
+   "titulo": "TRES PREGUNTAS",
+   "items": [
+    "¿HAY VERTIDO?",
+    "¿POR QUÉ VOLCÓ?",
+    "¿ADÓNDE LO LLEVAN?"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Primero, el vertido. Se detectó una mancha de fuel de baja intensidad cerca del lugar donde ocurrió el naufragio.",
+   "clips": [
+    "buscar:oil slick sea surface aerial",
+    "buscar:oil drop water close up dark @una mancha de fuel"
+   ],
+   "texto": "MANCHA DE BAJA INTENSIDAD",
+   "resalta": "BAJA",
+   "fuente": "Que.es",
+   "lugar": "AGUAS DE IBIZA · NOV 2026"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según las simulaciones del Socib, un hipotético vertido no alcanzaría el litoral de Ibiza en el periodo analizado. Es una simulación, no una garantía.",
+   "clips": [
+    "buscar:ocean current map simulation screen",
+    "buscar:scientist computer screen waves data @las simulaciones",
+    "buscar:ibiza beach turquoise water @el litoral de Ibiza"
+   ],
+   "texto": "NO UNA GARANTÍA",
+   "resalta": "GARANTÍA",
+   "fuente": "Socib"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Segunda pregunta: ¿por qué volcó? Y aquí empieza el verdadero misterio de esta noticia.",
+   "clips": [
+    "buscar:detective board photos red string",
+    "buscar:empty ship bridge dark @por qué volcó"
+   ],
+   "texto": "¿POR QUÉ VOLCÓ?",
+   "musica": "misterio"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La Capitanía Marítima de Valencia apunta a una posibilidad: que las tapas de los tanques de lastre estuvieran abiertas.",
+   "clips": [
+    "buscar:ship ballast tank hatch close up",
+    "buscar:ship deck hatch cover steel @tapas de los tanques",
+    "buscar:port authority office window @Capitanía Marítima"
+   ],
+   "texto": "TAPAS DE LOS TANQUES",
+   "resalta": "TANQUES",
+   "fuente": "Capitanía Marítima"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Un solo detalle. Si esas tapas estaban abiertas, habría entrado muchísima agua de golpe. Pero ojo: es una hipótesis, no una conclusión cerrada.",
+   "clips": [
+    "buscar:water flooding pipe rushing close up",
+    "buscar:ship hatch open water splashing @entrado muchísima agua",
+    "buscar:magnifying glass paper question @una hipótesis"
+   ],
+   "texto": "ES UNA HIPÓTESIS",
+   "numero": "1",
+   "arriba": "HIPÓTESIS, NO CONCLUSIÓN"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Qué no se sabe todavía. La causa exacta. Si hubo un fallo. Y qué pasó realmente a bordo antes de la llamada de socorro.",
+   "clips": [
+    "buscar:investigator notebook desk lamp",
+    "buscar:maritime investigators ship inspection @qué pasó realmente",
+    "buscar:blank folder files dark @la causa exacta"
+   ],
+   "titulo": "LO QUE NO SE SABE",
+   "items": [
+    "LA CAUSA EXACTA",
+    "SI HUBO UN FALLO",
+    "QUÉ PASÓ A BORDO"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Ahora, la tercera pregunta, la que ha encendido la polémica. ¿Adónde llevas un barco volcado con ocho millones de litros de gasóleo?",
+   "clips": [
+    "buscar:tugboat towing large ship sea",
+    "buscar:map spain coast mediterranean red @adónde llevas",
+    "buscar:fuel tanker port night lights @ocho millones de litros"
+   ],
+   "texto": "¿ADÓNDE LO LLEVAS?",
+   "musica": "epica"
+  },
+  {
+   "tipo": "titular",
+   "voz": "La respuesta oficial: Cartagena. Concretamente, la dársena de Escombreras, en el puerto murciano.",
+   "clips": [
+    "buscar:cartagena port aerial industrial",
+    "buscar:port cranes dusk container terminal @la dársena de Escombreras"
+   ],
+   "texto": "CARTAGENA, ESCOMBRERAS",
+   "etiqueta": "DESTINO",
+   "lugar": "CARTAGENA · ESCOMBRERAS · NOV 2026",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "El Ministerio de Transportes defiende que Escombreras es la única dársena con calado suficiente para recibir el barco.",
+   "clips": [
+    "buscar:deep water port dock aerial",
+    "buscar:government ministry building spain flag @El Ministerio de Transportes",
+    "buscar:ship dock depth sounding @calado suficiente"
+   ],
+   "texto": "LA ÚNICA DÁRSENA",
+   "resalta": "ÚNICA",
+   "fuente": "Libertad Digital"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Allí extraerán el gasóleo de los tanques y después reflotarán el barco a su posición normal. La operación podría prolongarse varias semanas.",
+   "clips": [
+    "buscar:pipes pumping fuel transfer port",
+    "buscar:crane lifting ship salvage @reflotarán el barco",
+    "buscar:calendar pages flipping @varias semanas"
+   ],
+   "texto": "VARIAS SEMANAS",
+   "resalta": "SEMANAS"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero no todos están de acuerdo con ese plan. ¿Quién quiere frenar la llegada del barco?",
+   "clips": [
+    "buscar:protest signs people street",
+    "buscar:court building columns @la llegada del barco"
+   ],
+   "texto": "¿QUIÉN LO QUIERE FRENAR?"
+  },
+  {
+   "tipo": "titular",
+   "voz": "El Gobierno de la Región de Murcia, que preside Fernando López Miras, anunció un recurso urgente ante el Tribunal Superior de Justicia de Madrid.",
+   "clips": [
+    "buscar:court building spain facade",
+    "buscar:legal documents stamp close up @un recurso urgente",
+    "buscar:madrid skyline buildings aerial @de Madrid"
+   ],
+   "texto": "RECURSO URGENTE",
+   "etiqueta": "ÚLTIMA HORA",
+   "lugar": "MURCIA · 28 NOV 2026",
+   "fuente": "Murcia Plaza"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pide medidas cautelares para suspender el traslado. Alega riesgo medioambiental y posibles efectos sobre la actividad industrial de Escombreras.",
+   "clips": [
+    "buscar:industrial plant coast smokestack dusk",
+    "buscar:judge gavel close up @medidas cautelares",
+    "buscar:environmental sea coast fishing boats @riesgo medioambiental"
+   ],
+   "texto": "RIESGO MEDIOAMBIENTAL",
+   "resalta": "RIESGO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es un choque entre administraciones. Cada una defiende lo suyo. Y aquí no vamos a tomar partido: solo a contar lo que dicen.",
+   "clips": [
+    "buscar:two chairs empty meeting room",
+    "buscar:scales justice balance close up @no vamos a tomar partido"
+   ],
+   "texto": "NO VAMOS A TOMAR PARTIDO",
+   "resalta": "PARTIDO",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Treinta de noviembre. Ese es el día en que se espera que el barco llegue a Cartagena, remolcado por el buque Clara Campoamor.",
+   "clips": [
+    "buscar:rescue tug ship towing night",
+    "buscar:calendar date circle red close up @Treinta de noviembre",
+    "buscar:tugboat rope tension waves @remolcado"
+   ],
+   "texto": "TREINTA DE NOVIEMBRE",
+   "numero": "30",
+   "arriba": "NOV · LLEGADA PREVISTA",
+   "fuente": "Menorca.info"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hasta entonces, el casco seguirá boca abajo, remolcado, mientras una mancha de fuel de baja intensidad sigue bajo vigilancia.",
+   "clips": [
+    "buscar:ship towed slowly open sea",
+    "buscar:aerial patrol plane sea surface @bajo vigilancia"
+   ],
+   "texto": "SIGUE BAJO VIGILANCIA",
+   "resalta": "VIGILANCIA",
+   "musica": "tension"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿hay motivo para alarmarse? Las fuentes dicen que el riesgo existe, pero que hoy el vertido es de baja intensidad.",
+   "clips": [
+    "buscar:coast beach waves quiet gray",
+    "buscar:warning sign red close up @hay motivo para alarmarse"
+   ],
+   "texto": "¿HAY MOTIVO DE ALARMA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que sí es un hecho: un hombre murió, dieciséis personas se salvaron, y una operación delicada empieza ahora.",
+   "clips": [
+    "buscar:lighthouse sea night beam",
+    "buscar:sea rescue boat orange @dieciséis personas se salvaron",
+    "buscar:port workers hard hats @una operación delicada"
+   ],
+   "texto": "UN HOMBRE MURIÓ",
+   "resalta": "MURIÓ",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Guarda este dato. Lo que pase en Escombreras en los próximos días dirá cómo termina esta historia.",
+   "clips": [
+    "buscar:cartagena harbor sunset calm",
+    "buscar:night port lights reflection water @Escombreras"
+   ],
+   "texto": "¿CÓMO TERMINA?",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si quieres enterarte de lo que pase con el Med Emre antes que nadie, suscríbete. Y cuéntame en los comentarios qué opinas tú.",
+   "clips": [
+    "buscar:subscribe button click screen",
+    "buscar:comments typing keyboard close up @en los comentarios"
+   ],
+   "texto": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "resalta": "SUSCRÍBETE",
+   "musica": "reflexion"
+  }
+ ]
+}
