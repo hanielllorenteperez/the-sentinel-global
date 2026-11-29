@@ -40,6 +40,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-28 · Chips Nvidia Blackwell prohibidos hallados en centro de datos de Shanghái (Bloomberg 27 nov, Megaspeed/Alice Huang, préstamo con garantía) · [tecnología/geopolítica]
 - 2026-11-29 · Naufragio del Med Emre (7.000 t de gasóleo, Ibiza→Cartagena, recurso de Murcia) · [accidentes/medio ambiente]
 - 2026-11-29 · «El cuerpo» (The Body) de Netflix: petición de CitizenGO (+100.000 firmas) vs éxito mundial (5,1 M visualizaciones) · [cine/series]
+- 2026-11-29 · Palmeiras campeón de la Libertadores (1-0 a Estudiantes, gol de Ramón Sosa, Centenario; eco de la final de 1968) · [deportes]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -67,6 +68,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-29 · Med Emre (barco volcado frente a Ibiza) · «noticias más vistas hoy <fecha>» dio la agenda de EFE/Infobae con el tema; luego «<tema> Cartagena Murcia recurso» confirmó con 8+ medios. Distancia (19/25 millas/40 km), hundido vs a flote y 7.000 t vs 8 M litros difieren → se dicen como tal; causa (tapas de lastre abiertas) solo hipótesis de Capitanía; disputa Murcia–Gobierno atribuida sin tomar partido; tono sobrio por el fallecido. WebFetch sigue sin resolver dominios. Sin wiki:.
 
 - 2026-11-29 · «El cuerpo» Netflix · «noticias más vistas hoy» dio portadas políticas; «famosos cine series polémica viral esta semana» (extended) dio el tema con 10+ medios. Firmas (90k/100k/110k/120k) y puesto en el ranking (nº1 FlixPatrol vs nº3 semanal) difieren → atribuidos y mostrados como evolución; «petición creada el 5 nov» es de un medio → «según algunos medios»; no se confirma reparto (Riley Keough descartada). Tono neutral, sin tomar partido en religión. Sin wiki:.
+
+- 2026-11-29 · Final Libertadores (resultado) · «noticias más vistas hoy» dio solo política (elecciones España 29N, evitada) y AFA/Toviggino (causa judicial, descartada por política); la secuela de un tema previo (final del 28) dio buena noticia nueva. Minuto del gol (52 vs 7' del 2.º T.) = mismo gol; Vitor Roque/Gimnasia/Muslera post-partido no confirmados → omitidos o atribuidos a prensa brasileña; Intercontinental (9 dic, Catar, 25 M$) de un reporte → atribuido. Sin wiki:.
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

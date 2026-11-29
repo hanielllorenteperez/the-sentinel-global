@@ -1,0 +1,73 @@
+{
+ "id": "2026-11-29-palmeiras-campeon-libertadores",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · Libertadores",
+ "titulo": "Una final, un solo gol… y el MISMO estadio de hace 58 años ⚽😳",
+ "descripcion": "Palmeiras ganó la final de la Libertadores con un solo gol, en el mismo estadio de 1968. La historia completa, en el vídeo largo del canal.\n\n#Libertadores #Palmeiras #Estudiantes #noticias #shorts",
+ "etiquetas": [
+  "Libertadores",
+  "Palmeiras",
+  "Estudiantes",
+  "final",
+  "1968",
+  "fútbol",
+  "noticias",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Esta final de la Libertadores se decidió con un solo gol.",
+   "clips": [
+    "buscar:soccer striker shooting goal close up net ripple",
+    "buscar:packed stadium crowd flares night"
+   ],
+   "texto": "UN SOLO GOL",
+   "resalta": "SOLO GOL",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "numero",
+   "voz": "En el mismo estadio donde hace cincuenta y ocho años ganó otro equipo.",
+   "clips": [
+    "buscar:old black and white football match crowd",
+    "buscar:clock ticking close up @cincuenta y ocho años"
+   ],
+   "texto": "CINCUENTA Y OCHO AÑOS",
+   "numero": "58",
+   "arriba": "HACE"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Quién rompió el empate a los cincuenta y dos minutos? ¿Y por qué nadie lo esperaba?",
+   "clips": [
+    "buscar:coach tactical board close up hands",
+    "buscar:soccer ball flying into penalty box slow motion @cincuenta y dos minutos"
+   ],
+   "texto": "¿QUIÉN LO ROMPIÓ?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una decisión del entrenador cambió la historia de la noche.",
+   "clips": [
+    "buscar:coach silhouette touchline night",
+    "buscar:substitution board player number close up @del entrenador"
+   ],
+   "texto": "UNA DECISIÓN",
+   "resalta": "DECISIÓN"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y todavía hay un dato que las fuentes no aclaran. Mira el vídeo completo en el canal.",
+   "clips": [
+    "buscar:question mark neon dark wall",
+    "buscar:stadium aerial night lights @el vídeo completo"
+   ],
+   "texto": "VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+  }
+ ]
+}

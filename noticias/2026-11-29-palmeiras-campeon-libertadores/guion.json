@@ -1,0 +1,491 @@
+{
+ "id": "2026-11-29-palmeiras-campeon-libertadores",
+ "cinta": "The Sentinel Global · Última hora · Libertadores · Palmeiras campeón",
+ "titulo": "Pasaron 58 AÑOS… y el mismo estadio volvió a decidir una final ⚽",
+ "descripcion": "Palmeiras venció 1-0 a Estudiantes de La Plata en la final de la Copa Libertadores 2026, en el estadio Centenario de Montevideo, el mismo escenario de la final de 1968. Repasamos cómo se decidió el partido, qué cambio de Abel Ferreira marcó la diferencia y qué datos todavía no se han aclarado.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#Libertadores #Palmeiras #Estudiantes #futbol #noticias #ultimahora",
+ "etiquetas": [
+  "Copa Libertadores",
+  "Palmeiras",
+  "Estudiantes de La Plata",
+  "final Libertadores 2026",
+  "Ramón Sosa",
+  "Abel Ferreira",
+  "Estadio Centenario",
+  "1968",
+  "fútbol",
+  "noticias de hoy",
+  "última hora",
+  "deportes"
+ ],
+ "fuentes": [
+  "https://espndeportes.espn.com/futbol/copa-libertadores/nota/_/id/17574285/estudiantes-de-la-plata-vs-palmeiras-final-copa-libertadores-tv-en-vivo",
+  "https://www.infobae.com/deportes/2026/11/28/estudiantes-de-la-plata-quiere-hacer-historia-ante-palmeiras-en-la-final-de-la-copa-libertadores-hora-tv-y-posibles-formaciones/",
+  "https://gol.conmebol.com/libertadores/pt-br/news/palmeiras-venceu-o-estudiantes-em-montevideu-e-se-sagrou-campeao-da-conmebol-libertadores-2026",
+  "https://www.gazetaesportiva.com/campeonatos/libertadores-da-america/palmeiras-x-estudiantes-final-libertadores-2026-2/",
+  "https://www.foxsports.com/articles/soccer/palmeiras-beats-estudiantes-10-to-extend-brazils-reign-in-the-copa-libertadores-final",
+  "https://abcnews.com/amp/Sports/wireStory/palmeiras-beats-estudiantes-1-0-extend-brazils-reign-138505160",
+  "https://www.latintimes.com/palmeiras-win-fourth-copa-libertadores-title-601970",
+  "https://elecos.com.ar/palmeiras-le-gano-1-a-0-a-estudiantes-en-el-centenario-y-es-otra-vez-campeon-de-america",
+  "https://en.wikipedia.org/wiki/1968_Copa_Libertadores_finals",
+  "https://rsssf.org/sacups/copa68.html"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "EN DIRECTO",
+  "LA FINAL DE LA LIBERTADORES",
+  "NOTICIA EN DESARROLLO",
+  "58 AÑOS DESPUÉS",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "OTRA VEZ EL CENTENARIO",
+  "rojo": "58 AÑOS",
+  "escena": 3
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Palmeiras es campeón de la Libertadores, pero en el estadio Centenario pasó algo que casi nadie vio venir antes del partido.",
+   "clips": [
+    "buscar:aerial soccer stadium night lights",
+    "buscar:fireworks over stadium celebration @campeón de la Libertadores"
+   ],
+   "texto": "CAMPEÓN DE LA LIBERTADORES",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "misterio",
+   "fuente": "CONMEBOL"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento la decisión que cambió la final y por qué esta noche se compara con otra de mil novecientos sesenta y ocho.",
+   "clips": [
+    "buscar:old black and white football match crowd",
+    "buscar:coach silhouette touchline night @la decisión"
+   ],
+   "texto": "OTRA DE MIL NOVECIENTOS SESENTA Y OCHO",
+   "resalta": "SESENTA Y OCHO",
+   "lugar": "MONTEVIDEO · SÁBADO 28 NOV 2026"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Uno a cero. Ese fue el marcador final de una final a partido único, sin partido de vuelta y sin segunda oportunidad para nadie. Todo se decidía en una sola noche.",
+   "clips": [
+    "buscar:scoreboard stadium close up night",
+    "buscar:soccer players hugging pitch @sin segunda oportunidad"
+   ],
+   "texto": "UNO A CERO",
+   "numero": "1-0",
+   "arriba": "MARCADOR FINAL"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo se decide una final cuando hay más de sesenta mil personas mirando y los dos equipos llegan con la misma ambición?",
+   "clips": [
+    "buscar:packed stadium crowd flares night",
+    "buscar:tense soccer players close up faces @los dos equipos"
+   ],
+   "texto": "¿CÓMO SE DECIDE UNA FINAL?"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que se jugaban: la copa más importante de Sudamérica, veinticinco millones de dólares y un lugar en la Copa Intercontinental.",
+   "clips": [
+    "buscar:golden trophy shining dark @la copa",
+    "buscar:hundred dollar bills falling @veinticinco millones de dólares",
+    "buscar:qatar skyline night @Copa Intercontinental"
+   ],
+   "titulo": "EN JUEGO",
+   "items": [
+    "LA COPA MÁS IMPORTANTE",
+    "VEINTICINCO MILLONES DE DÓLARES",
+    "LA COPA INTERCONTINENTAL"
+   ],
+   "fuente": "ABC News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Del lado argentino, Estudiantes de La Plata. Había llegado a la final eliminando al campeón vigente, Flamengo, en el mismísimo Maracaná.",
+   "clips": [
+    "buscar:argentina fans red white flags stadium",
+    "buscar:maracana stadium aerial @en el mismísimo Maracaná"
+   ],
+   "texto": "AL CAMPEÓN VIGENTE",
+   "resalta": "CAMPEÓN",
+   "fuente": "Inside World Football"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Esa semifinal se resolvió en los penales, y el arquero Muslera atajó tres. Tres penales detenidos con un equipo de diez hombres.",
+   "clips": [
+    "buscar:goalkeeper diving save penalty slow motion",
+    "buscar:soccer ball penalty spot close up @los penales",
+    "buscar:lonely goalkeeper gloves close up @Muslera"
+   ],
+   "texto": "TRES PENALES DETENIDOS",
+   "numero": "3",
+   "arriba": "PENALES ATAJADOS",
+   "efecto": "temblor",
+   "fuente": "La Nación"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Del lado brasileño, Palmeiras. Ocho finales de Libertadores en su historia y una sola ambición: ganar la cuarta.",
+   "clips": [
+    "buscar:brazil fans green flags stadium night",
+    "buscar:soccer trophy case museum @ocho finales"
+   ],
+   "texto": "GANAR LA CUARTA",
+   "resalta": "CUARTA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y entre los dos equipos, un fantasma. Una final jugada hace cincuenta y ocho años. ¿Se repetiría la historia?",
+   "clips": [
+    "buscar:old film projector dark room",
+    "buscar:ghostly silhouette empty stadium fog @un fantasma"
+   ],
+   "texto": "¿SE REPETIRÍA LA HISTORIA?",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "En mil novecientos sesenta y ocho, Estudiantes ganó su primera Libertadores justo contra Palmeiras, y la definición fue en este mismo estadio.",
+   "clips": [
+    "buscar:vintage newspaper headline black and white",
+    "buscar:old stadium black and white crowd @este mismo estadio"
+   ],
+   "texto": "EN ESTE MISMO ESTADIO",
+   "resalta": "MISMO",
+   "fuente": "Estadio Centenario"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Aquella noche el marcador fue dos a cero, con goles de Juan Ramón Ribaudo y de Juan Ramón Verón.",
+   "clips": [
+    "buscar:vintage football goal net black and white",
+    "buscar:old black and white soccer players celebrating @Juan Ramón Verón"
+   ],
+   "texto": "DOS A CERO",
+   "numero": "2-0",
+   "arriba": "1968",
+   "fuente": "RSSSF"
+  },
+  {
+   "tipo": "lista",
+   "voz": "La serie había sido una locura. Estudiantes ganó dos a uno en casa, Palmeiras ganó tres a uno en Brasil, y hizo falta un tercer partido.",
+   "clips": [
+    "buscar:old map south america vintage",
+    "buscar:referee whistle close up @hizo falta un tercer partido"
+   ],
+   "titulo": "LA SERIE DE 1968",
+   "items": [
+    "DOS A UNO EN CASA",
+    "TRES A UNO EN BRASIL",
+    "UN TERCER PARTIDO"
+   ],
+   "fuente": "RSSSF"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Cincuenta y ocho años después, mismos finalistas, mismo estadio. Pero aquí la historia da un giro que nadie estaba esperando. ¿Cuál?",
+   "clips": [
+    "buscar:stadium tunnel players walking out dark",
+    "buscar:clock ticking close up @cincuenta y ocho años"
+   ],
+   "texto": "UN GIRO",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Sábado veintiocho de noviembre. Montevideo. Más de sesenta mil personas llenan el estadio Centenario antes del pitazo inicial, entre banderas, bengalas y cánticos de las dos hinchadas.",
+   "clips": [
+    "buscar:aerial montevideo city sunset",
+    "buscar:fans entering stadium night crowd @llenan el estadio"
+   ],
+   "texto": "SESENTA MIL PERSONAS",
+   "numero": "60.000",
+   "arriba": "MÁS DE",
+   "lugar": "ESTADIO CENTENARIO · MONTEVIDEO",
+   "fuente": "ABC News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Primer tiempo: sin goles. Según las crónicas, Estudiantes tuvo la más clara a los veintidós minutos, con un remate de Ezequiel Piovi tras un córner.",
+   "clips": [
+    "buscar:corner kick soccer ball flying box night",
+    "buscar:header shot goalkeeper near miss @un remate"
+   ],
+   "texto": "SIN GOLES",
+   "resalta": "SIN GOLES"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Cuarenta y cinco minutos de empate. ¿Quién iba a romper esa tensión? ¿Y con qué jugada?",
+   "clips": [
+    "buscar:halftime tunnel players walking dark",
+    "buscar:coach pacing sideline anxious @esa tensión"
+   ],
+   "texto": "ROMPER ESA TENSIÓN"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y entonces aparece la decisión del entrenador. Según la prensa brasileña, Abel Ferreira puso de titular al paraguayo Ramón Sosa, en lugar de Vitor Roque.",
+   "clips": [
+    "buscar:coach tactical board close up hands",
+    "buscar:soccer lineup board names @de titular"
+   ],
+   "texto": "ABEL FERREIRA PUSO",
+   "resalta": "ABEL FERREIRA",
+   "efecto": "golpe",
+   "fuente": "Gazeta Esportiva"
+  },
+  {
+   "tipo": "frase",
+   "voz": "En el descanso, además, Abel Ferreira metió al delantero Arthur. Un cambio que, según las crónicas, tuvo mucho que ver con lo que vino después.",
+   "clips": [
+    "buscar:substitution board player number close up @en el descanso",
+    "buscar:player warming up sideline night"
+   ],
+   "texto": "UN CAMBIO",
+   "resalta": "CAMBIO"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Minuto cincuenta y dos. Arthur levanta el balón hacia el área, y Jhon Arias se lo cruza de cabeza hacia el centro.",
+   "clips": [
+    "buscar:soccer ball flying into penalty box slow motion",
+    "buscar:header jump player midair @de cabeza"
+   ],
+   "texto": "MINUTO CINCUENTA Y DOS",
+   "numero": "52'",
+   "arriba": "MINUTO",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y allí está Ramón Sosa, completamente solo. Define dentro del área. Uno a cero para Palmeiras.",
+   "clips": [
+    "buscar:soccer striker shooting goal close up net ripple",
+    "buscar:fans celebrating goal explosion joy @uno a cero"
+   ],
+   "texto": "UNO A CERO PARA PALMEIRAS",
+   "resalta": "UNO A CERO",
+   "efecto": "flash",
+   "musica": "epica",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y Estudiantes? Cuatro minutos después estuvo muy cerca de empatar. ¿Podría el equipo argentino volver a repetir su epopeya?",
+   "clips": [
+    "buscar:bicycle kick soccer slow motion",
+    "buscar:goalkeeper stretching save diving @estuvo muy cerca"
+   ],
+   "texto": "MUY CERCA DE EMPATAR"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Guido Carrillo remató de chilena y el arquero Carlos Miguel la atajó. Según CONMEBOL, también fue decisivo ante un remate de Edwuin Cetré.",
+   "clips": [
+    "buscar:goalkeeper catching ball dramatic night",
+    "buscar:soccer goalkeeper celebrates fist @Carlos Miguel"
+   ],
+   "texto": "LA ATAJÓ",
+   "resalta": "ATAJÓ",
+   "fuente": "CONMEBOL"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Después del gol, Palmeiras se replegó. Estudiantes lo intentó hasta el último minuto, empujó, centró, pero ya no consiguió el empate.",
+   "clips": [
+    "buscar:soccer team defending box crowded players",
+    "buscar:desperate attackers crossing ball stadium night @lo intentó"
+   ],
+   "texto": "EL EMPATE",
+   "resalta": "EMPATE",
+   "musica": "drama"
+  },
+  {
+   "tipo": "numero",
+   "voz": "El árbitro pita el final. Palmeiras es campeón de América por cuarta vez en su historia.",
+   "clips": [
+    "buscar:referee whistle final stadium night",
+    "buscar:players kneeling on pitch emotion @el final",
+    "buscar:champagne confetti trophy lift celebration @campeón de América"
+   ],
+   "texto": "CAMPEÓN DE AMÉRICA",
+   "numero": "4",
+   "arriba": "CUARTA LIBERTADORES",
+   "efecto": "flash",
+   "fuente": "CONMEBOL"
+  },
+  {
+   "tipo": "grafico",
+   "voz": "Mira cómo queda la tabla de los grandes ganadores. Estudiantes tiene cuatro títulos, Palmeiras ya llega a cuatro, igual que Flamengo, el campeón que Estudiantes había eliminado.",
+   "clips": [
+    "buscar:bar chart growing screen dark @la tabla",
+    "buscar:trophy shelf golden cups"
+   ],
+   "titulo": "TÍTULOS DE LIBERTADORES",
+   "valor": "4",
+   "unidad": "TÍTULOS PALMEIRAS",
+   "barras": [
+    {
+     "l": "ESTUDIANTES",
+     "v": 4
+    },
+    {
+     "l": "FLAMENGO",
+     "v": 4
+    },
+    {
+     "l": "PALMEIRAS",
+     "v": 4
+    }
+   ],
+   "fuente": "CONMEBOL"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Para Abel Ferreira es su tercera Libertadores y la victoria cincuenta en el torneo. El capitán Gustavo Gómez levantó la copa en su cuarta final con el club.",
+   "clips": [
+    "buscar:coach hugging players pitch emotional night",
+    "buscar:captain lifting trophy confetti @levantó la copa"
+   ],
+   "texto": "SU TERCERA LIBERTADORES",
+   "resalta": "TERCERA",
+   "fuente": "Gazeta Esportiva"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero la noche tiene otra lectura, la de los que perdieron. ¿Qué siente un equipo que estuvo tan cerca?",
+   "clips": [
+    "buscar:sad soccer players sitting pitch night",
+    "buscar:fans crying stadium stands @los que perdieron"
+   ],
+   "texto": "¿QUÉ SIENTE UN EQUIPO?",
+   "efecto": "suave",
+   "musica": "triste"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Estudiantes no levanta la Libertadores desde dos mil nueve. Han pasado diecisiete años desde su última copa.",
+   "clips": [
+    "buscar:old trophy dusty shelf close up",
+    "buscar:calendar pages flipping years @diecisiete años"
+   ],
+   "texto": "DIECISIETE AÑOS",
+   "numero": "17",
+   "arriba": "AÑOS SIN LIBERTADORES",
+   "efecto": "suave",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Habían eliminado a Flamengo con tres penales atajados y con un jugador menos. Esta vez no hubo tanda de penales: hubo un solo gol, y bastó.",
+   "clips": [
+    "buscar:goalkeeper save penalty crowd roaring @tres penales atajados",
+    "buscar:single light stadium empty night @un solo gol"
+   ],
+   "texto": "UN SOLO GOL",
+   "resalta": "SOLO GOL",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Fue la revancha de mil novecientos sesenta y ocho? Los números lo dicen mejor que la nostalgia.",
+   "clips": [
+    "buscar:time lapse clouds over stadium",
+    "buscar:two flags brazil argentina waving @la revancha"
+   ],
+   "texto": "¿FUE LA REVANCHA?"
+  },
+  {
+   "tipo": "lista",
+   "voz": "En mil novecientos sesenta y ocho ganó Estudiantes dos a cero. Cincuenta y ocho años después, en el mismo estadio, ganó Palmeiras uno a cero.",
+   "clips": [
+    "buscar:stadium aerial dusk golden light",
+    "buscar:vintage photograph stadium crowd @mil novecientos sesenta y ocho"
+   ],
+   "titulo": "MISMO ESTADIO",
+   "items": [
+    "MIL NOVECIENTOS SESENTA Y OCHO: ESTUDIANTES DOS A CERO",
+    "HOY: PALMEIRAS UNO A CERO"
+   ],
+   "fuente": "RSSSF"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un detalle curioso: algunas crónicas ponen el gol en el minuto cincuenta y dos y otras en el siete del segundo tiempo. Es el mismo gol, contado de dos maneras.",
+   "clips": [
+    "buscar:stopwatch close up ticking",
+    "buscar:newspaper pile reading headlines @algunas crónicas"
+   ],
+   "texto": "EL MISMO GOL",
+   "resalta": "MISMO GOL",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que viene: el premio de veinticinco millones de dólares y la Copa Intercontinental, que según un reporte arranca el nueve de diciembre en Catar.",
+   "clips": [
+    "buscar:doha qatar skyline night",
+    "buscar:world map flight route @en Catar",
+    "buscar:stack of cash bills table @veinticinco millones"
+   ],
+   "titulo": "LO QUE VIENE",
+   "items": [
+    "VEINTICINCO MILLONES DE DÓLARES",
+    "LA COPA INTERCONTINENTAL",
+    "EL NUEVE DE DICIEMBRE EN CATAR"
+   ],
+   "fuente": "ABC News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que todavía no sabemos: contra quién jugará Palmeiras ni en qué fecha exacta. Las fuentes consultadas no lo aclaran, y no vamos a inventarlo.",
+   "clips": [
+    "buscar:question mark neon dark wall",
+    "buscar:blank calendar page close up @en qué fecha exacta"
+   ],
+   "texto": "TODAVÍA NO SABEMOS",
+   "resalta": "NO SABEMOS",
+   "fuente": "ABC News"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Una final de noventa minutos que se decidió con un cambio, un cabezazo y un remate. ¿Fue el entrenador, o fue la suerte?",
+   "clips": [
+    "buscar:soccer coach face close up night stadium",
+    "buscar:dice rolling table slow motion @la suerte"
+   ],
+   "texto": "UN CAMBIO, UN CABEZAZO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dos equipos, un estadio, cincuenta y ocho años de distancia. Y una final que ya forma parte de la historia de la Libertadores.",
+   "clips": [
+    "buscar:trophy on pitch night spotlight",
+    "buscar:stadium lights turning off one by one @cincuenta y ocho años"
+   ],
+   "texto": "CINCUENTA Y OCHO AÑOS",
+   "resalta": "CINCUENTA Y OCHO",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si te gustó esta historia, suscríbete para enterarte antes que nadie de las noticias que lo cambian todo.",
+   "clips": [
+    "buscar:neon subscribe button dark",
+    "buscar:city night timelapse lights @las noticias"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "musica": "reflexion"
+  }
+ ]
+}
