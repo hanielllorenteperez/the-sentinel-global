@@ -1,0 +1,71 @@
+{
+  "id": "2026-11-30-rumor-ia-rompe-cifrado",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Última hora · El rumor del cifrado",
+  "titulo": "¿Una IA rompió el cifrado de internet? 21 expertos en alerta 🔐😳",
+  "descripcion": "Un rumor sin pruebas dice que una IA habría roto RSA. Veintiún criptógrafos forman un grupo de revisión. La historia completa, en el vídeo largo del canal.\n\n#cifrado #RSA #IA #noticias #shorts",
+  "etiquetas": [
+    "RSA",
+    "cifrado",
+    "inteligencia artificial",
+    "ciberseguridad",
+    "noticias",
+    "shorts"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Dicen que una inteligencia artificial rompió el cifrado de internet.",
+      "clips": [
+        "buscar:padlock cracking digital lock close up dark",
+        "buscar:server room blue lights @el cifrado de internet"
+      ],
+      "texto": "¿IA ROMPIÓ EL CIFRADO?",
+      "resalta": "ROMPIÓ",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Veintiún criptógrafos acaban de crear un grupo de emergencia para revisarlo.",
+      "clips": [
+        "buscar:conference room professors discussing whiteboard",
+        "buscar:group of people meeting laptop table @veintiún criptógrafos"
+      ],
+      "texto": "21 CRIPTÓGRAFOS",
+      "numero": "21",
+      "arriba": "EXPERTOS EN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién empezó el rumor, y qué dijo Elon Musk?",
+      "clips": [
+        "buscar:blog comment typing laptop night",
+        "buscar:tesla rocket launch dark night @Elon Musk"
+      ],
+      "texto": "¿QUIÉN LO EMPEZÓ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hoy no hay ninguna prueba pública. Pero el grupo guarda silencio, y eso inquieta.",
+      "clips": [
+        "buscar:empty website loading screen dark",
+        "buscar:locked door hallway dark mystery @guarda silencio"
+      ],
+      "texto": "CERO PRUEBAS",
+      "resalta": "CERO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mira el vídeo completo en el canal.",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:neon subscribe button dark @el vídeo completo"
+      ],
+      "texto": "VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+    }
+  ]
+}

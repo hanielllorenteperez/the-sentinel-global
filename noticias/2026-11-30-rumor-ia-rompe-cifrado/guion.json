@@ -1,0 +1,502 @@
+{
+  "id": "2026-11-30-rumor-ia-rompe-cifrado",
+  "cinta": "The Sentinel Global · Última hora · El rumor que sacude el cifrado",
+  "titulo": "¿Una IA rompió el cifrado de internet? El rumor que alarmó a 21 expertos 🔐",
+  "descripcion": "Desde el 24 de noviembre circula un rumor sin pruebas: que un laboratorio de inteligencia artificial habría logrado romper RSA, el cifrado que protege pagos y mensajes. Veintiún criptógrafos han creado un grupo de revisión, Coinbase dice que no ve amenaza inmediata y Bitcoin no usa RSA. Te contamos qué se sabe, qué no, y por qué un rumor no es una prueba.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#cifrado #RSA #inteligenciaartificial #ciberseguridad #Bitcoin #noticias #ultimahora",
+  "etiquetas": [
+    "RSA",
+    "cifrado",
+    "inteligencia artificial",
+    "criptografía",
+    "Scott Aaronson",
+    "Coinbase",
+    "Bitcoin",
+    "ciberseguridad",
+    "rumor",
+    "CIRG",
+    "noticias de hoy",
+    "última hora"
+  ],
+  "fuentes": [
+    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+    "https://www.techzine.eu/news/security/146134/cryptography-incident-review-group-counters-ability-to-break-encryption/",
+    "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/",
+    "https://quantumstate.news/news/2026/11/25/scott-aaronson-unconfirmed-rumors-of-ai-factoring",
+    "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
+    "https://tecnologiageek.com/criptografos-del-cirg-cifrado-rsa/",
+    "https://en.coinotag.com/bitcoin-cirg-rsa-2048-ai-rumor-21-cryptographers",
+    "https://www.nacionale.com/en/articles/has-ai-cracked-encryption-rsa-rumour-aaronson-bombshell-what-we-know"
+  ],
+  "musica": "misterio",
+  "rotulos": [
+    "EN DIRECTO",
+    "EL RUMOR DEL CIFRADO",
+    "NOTICIA EN DESARROLLO",
+    "DETRÁS DE LA VERDAD",
+    "SIN PRUEBAS TODAVÍA"
+  ],
+  "miniatura": {
+    "texto": "¿SE ROMPIÓ INTERNET?",
+    "rojo": "SIN PRUEBAS",
+    "escena": 1
+  },
+  "aviso_financiero": true,
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Última hora. Un rumor sin pruebas ha puesto en alerta a los mejores criptógrafos del mundo: que una inteligencia artificial ha roto el cifrado que protege internet.",
+      "clips": [
+        "buscar:padlock cracking digital lock close up dark",
+        "buscar:server room blue lights @el cifrado"
+      ],
+      "texto": "EL CIFRADO, EN ALERTA",
+      "etiqueta": "ÚLTIMA HORA",
+      "efecto": "flash",
+      "musica": "misterio",
+      "fuente": "CoinDesk"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Quédate hasta el final. Te cuento de dónde salió el rumor, quién lo alimentó y la parte que casi nadie está contando.",
+      "clips": [
+        "buscar:hooded figure typing code dark room",
+        "buscar:detective evidence board red string @de dónde salió el rumor"
+      ],
+      "texto": "DE DÓNDE SALIÓ EL RUMOR",
+      "resalta": "RUMOR",
+      "lugar": "INTERNET · 24-29 NOV 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si el candado de los bancos, de las tiendas y de tus mensajes ya estuviera abierto, y nadie lo supiera?",
+      "clips": [
+        "buscar:padlock open on laptop keyboard dark",
+        "buscar:bank credit card online payment close up @de los bancos",
+        "buscar:smartphone messages notification night @tus mensajes"
+      ],
+      "texto": "¿YA ESTÁ ABIERTO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Primero, lo básico. Cada vez que entras en una web segura, tus datos viajan cifrados. Es una especie de código secreto matemático.",
+      "clips": [
+        "buscar:browser padlock https address bar close up",
+        "buscar:binary code falling green dark @código secreto"
+      ],
+      "texto": "UN CÓDIGO SECRETO",
+      "resalta": "SECRETO"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Ese código protege tres cosas que usas a diario: tus pagos, tus mensajes privados y las claves de tus cuentas.",
+      "clips": [
+        "buscar:person paying contactless phone store",
+        "buscar:typing password login screen close up @las claves de tus cuentas"
+      ],
+      "titulo": "LO QUE PROTEGE",
+      "items": [
+        "TUS PAGOS",
+        "TUS MENSAJES",
+        "LAS CLAVES DE TUS CUENTAS"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Uno de los candados más usados se llama RSA, y su versión fuerte usa una llave de dos mil cuarenta y ocho bits.",
+      "clips": [
+        "buscar:digital key glowing numbers dark",
+        "buscar:microchip circuit board macro @una llave"
+      ],
+      "texto": "RSA-2048",
+      "numero": "2048",
+      "arriba": "LLAVE DE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su secreto es sencillo de decir y brutal de hacer: multiplicar dos números enormes es fácil, pero separarlos otra vez es casi imposible.",
+      "clips": [
+        "buscar:math equations chalkboard close up",
+        "buscar:calculator numbers screen close up @multiplicar dos números enormes"
+      ],
+      "texto": "FÁCIL IR, IMPOSIBLE VOLVER",
+      "resalta": "IMPOSIBLE"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cuánto tardaría un ordenador normal en romperlo? Según los expertos, más que la edad del universo. Por eso nadie lo había logrado.",
+      "clips": [
+        "buscar:galaxy stars time lapse universe",
+        "buscar:old clock ticking close up @la edad del universo"
+      ],
+      "texto": "¿CUÁNTO TARDARÍA?"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Entonces, el veinticuatro de noviembre, apareció un comentario. Un comentario de blog, escrito en una sola noche.",
+      "clips": [
+        "buscar:blog comment typing laptop night",
+        "buscar:calendar november pages @el veinticuatro de noviembre"
+      ],
+      "texto": "UN COMENTARIO DE BLOG",
+      "etiqueta": "24 DE NOVIEMBRE",
+      "lugar": "BLOG SHTETL-OPTIMIZED · 24 NOV 2026",
+      "fuente": "Shtetl-Optimized"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su autor es Scott Aaronson, un científico de la computación muy respetado. Dijo que había oído muchos rumores sobre los laboratorios de inteligencia artificial.",
+      "clips": [
+        "buscar:professor lecture computer science university",
+        "buscar:man reading laptop thoughtful office @muchos rumores"
+      ],
+      "texto": "HABÍA OÍDO MUCHOS RUMORES",
+      "resalta": "RUMORES",
+      "fuente": "Shtetl-Optimized"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El rumor decía que uno de esos laboratorios, o quizá los dos, guardaba un resultado secreto: factorizar números enormes en tiempo corto.",
+      "clips": [
+        "buscar:secret laboratory dark computers glowing",
+        "buscar:locked safe vault door close up @un resultado secreto"
+      ],
+      "texto": "UN RESULTADO SECRETO",
+      "resalta": "SECRETO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué laboratorios? Los medios citan a OpenAI y a Anthropic, la empresa que crea a Claude. Ninguna de las dos ha confirmado nada.",
+      "clips": [
+        "buscar:server data center rows lights",
+        "buscar:man shaking head no close up @ha confirmado nada"
+      ],
+      "texto": "¿QUÉ LABORATORIOS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Guarda este dato, porque luego importa: Aaronson añadió que no sabía cuánto creer ese rumor. Lo contó como lo que era, un rumor.",
+      "clips": [
+        "buscar:whisper secret two people dark",
+        "buscar:question mark neon dark wall @un rumor"
+      ],
+      "texto": "UN RUMOR ES UN RUMOR",
+      "resalta": "RUMOR"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Al día siguiente, el veinticinco, volvió a escribir. Y esa segunda nota lo cambió todo.",
+      "clips": [
+        "buscar:laptop screen night typing news article",
+        "buscar:alarm clock morning glow @el veinticinco"
+      ],
+      "texto": "EL GIRO",
+      "etiqueta": "25 DE NOVIEMBRE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dijo estar casi seguro, por varias fuentes fiables, de que los laboratorios guardan bombas en criptografía. Pero no sabía cuáles.",
+      "clips": [
+        "buscar:explosion slow motion dark smoke",
+        "buscar:question mark neon dark wall @no sabía cuáles"
+      ],
+      "texto": "BOMBAS EN CRIPTOGRAFÍA",
+      "resalta": "BOMBAS",
+      "fuente": "Scott Aaronson"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y fíjate en el matiz, porque es clave. Lo que él daba por casi seguro, escribió, queda muy lejos de romper RSA.",
+      "clips": [
+        "buscar:magnifying glass reading fine print close up",
+        "buscar:hand pointing at text document @el matiz"
+      ],
+      "texto": "MUY LEJOS DE ROMPER RSA",
+      "resalta": "LEJOS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Entonces por qué se volvió viral? Porque las redes borran los matices y se quedan solo con el titular más aterrador.",
+      "clips": [
+        "buscar:social media feed scrolling phone fast",
+        "buscar:crowd of people looking at phones dark @las redes"
+      ],
+      "texto": "¿POR QUÉ SE VOLVIÓ VIRAL?"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Cuando el rumor ya corría, Elon Musk respondió que él también lo había oído, de unas cuantas personas. Sin prueba alguna.",
+      "clips": [
+        "buscar:tesla rocket launch dark night",
+        "buscar:person whispering ear secret close up @de unas cuantas personas"
+      ],
+      "texto": "DE UNAS CUANTAS PERSONAS",
+      "numero": "0",
+      "arriba": "PRUEBAS PÚBLICAS",
+      "fuente": "Analytics India Mag"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No dijo qué laboratorio. No dijo qué algoritmo. Solo dijo que lo había oído, y con eso el pánico creció.",
+      "clips": [
+        "buscar:stock market red screen falling numbers",
+        "buscar:worried man phone dark @el pánico"
+      ],
+      "texto": "SOLO LO HABÍA OÍDO",
+      "resalta": "OÍDO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero, ¿qué hacen los expertos cuando hay humo y no se ve el fuego? Aquí viene la parte que casi nadie cuenta.",
+      "clips": [
+        "buscar:smoke rising dark mystery",
+        "buscar:meeting table experts serious faces @los expertos"
+      ],
+      "texto": "¿Y EL FUEGO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El domingo veintinueve de noviembre, veintiún criptógrafos anunciaron un grupo para revisar posibles rupturas del cifrado.",
+      "clips": [
+        "buscar:conference room professors discussing whiteboard",
+        "buscar:group of people meeting laptop table @veintiún criptógrafos"
+      ],
+      "texto": "VEINTIÚN CRIPTÓGRAFOS",
+      "resalta": "VEINTIÚN",
+      "lugar": "REVISIÓN INDEPENDIENTE · 29 NOV 2026",
+      "fuente": "CoinDesk"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según la prensa, hay expertos de Stanford, MIT y Johns Hopkins. Es un grupo independiente, que no pertenece a ninguna empresa.",
+      "clips": [
+        "buscar:university campus aerial autumn",
+        "buscar:graduation hall columns old library @Stanford"
+      ],
+      "texto": "21 CRIPTÓGRAFOS",
+      "numero": "21",
+      "arriba": "EXPERTOS EN",
+      "fuente": "Techzine"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Su misión es triple: revisar los avances, asesorar a quien encuentre un fallo y coordinar cómo avisar a los afectados.",
+      "clips": [
+        "buscar:researchers analyzing code monitors dark room",
+        "buscar:warning alert red screen close up @a los afectados"
+      ],
+      "titulo": "SU MISIÓN",
+      "items": [
+        "REVISAR LOS AVANCES",
+        "ASESORAR",
+        "AVISAR A LOS AFECTADOS"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y qué dijo el grupo sobre el rumor? Aquí está el misterio: de momento, casi nada.",
+      "clips": [
+        "buscar:empty website loading screen dark",
+        "buscar:locked door hallway dark mystery @casi nada"
+      ],
+      "texto": "¿QUÉ DIJO EL GRUPO?",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su web solo muestra un aviso de declaración próxima. No da fecha, no nombra ningún sistema afectado y no menciona RSA-2048.",
+      "clips": [
+        "buscar:website under construction screen close up",
+        "buscar:blank paper typewriter dark @declaración próxima"
+      ],
+      "texto": "DECLARACIÓN PRÓXIMA",
+      "resalta": "PRÓXIMA",
+      "fuente": "CoinDesk"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Mientras tanto, el dinero ya miraba con lupa. El sábado veintiocho de noviembre, Coinbase publicó su respuesta en su blog.",
+      "clips": [
+        "buscar:cryptocurrency coins gold bitcoin close up dark",
+        "buscar:trading screen charts glowing @Coinbase"
+      ],
+      "texto": "LA RESPUESTA DE COINBASE",
+      "etiqueta": "28 DE NOVIEMBRE",
+      "fuente": "Coinbase"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dijo que hoy no cree que exista un avance de inteligencia artificial que sea una amenaza inmediata y práctica para la criptografía actual.",
+      "clips": [
+        "buscar:calm businessman reading tablet office",
+        "buscar:shield security digital blue glow @una amenaza inmediata"
+      ],
+      "texto": "SIN AMENAZA INMEDIATA",
+      "resalta": "INMEDIATA",
+      "fuente": "Coinbase"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y Bitcoin? Muchos se lo preguntaron en cuanto el rumor se hizo viral. Y la respuesta es más simple de lo que parece.",
+      "clips": [
+        "buscar:bitcoin coin spinning close up dark",
+        "buscar:worried investor looking at screen @y Bitcoin"
+      ],
+      "texto": "¿Y BITCOIN?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según los medios del sector, Bitcoin no usa RSA. Usa otras firmas y otras funciones, así que un avance en factorización no lo rompería.",
+      "clips": [
+        "buscar:blockchain network nodes glowing lines",
+        "buscar:digital signature pen tablet close up @otras firmas"
+      ],
+      "texto": "BITCOIN NO USA RSA",
+      "resalta": "NO",
+      "fuente": "Coinotag"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y el precio de Bitcoin no se inmutó ese día. El mercado, de momento, tomó el rumor como lo que es: algo sin confirmar.",
+      "clips": [
+        "buscar:trading chart steady line monitor",
+        "buscar:calm sea horizon sunrise @el mercado"
+      ],
+      "texto": "EL MERCADO, EN CALMA",
+      "resalta": "CALMA",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Hubo también un experimento. Un desarrollador atacó con ayuda de IA un número de prueba mucho más pequeño, llamado RSA-260, y no halló avances significativos.",
+      "clips": [
+        "buscar:programmer coding multiple monitors night",
+        "buscar:graph chart declining line screen @un número de prueba"
+      ],
+      "texto": "RSA-260",
+      "numero": "0",
+      "arriba": "AVANCES",
+      "fuente": "Techzine"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y según una fuente, el reto real, RSA-2048, es todavía unas mil millones de veces más difícil. Es solo una estimación, pero da la escala.",
+      "clips": [
+        "buscar:mountain climbing summit impossible steep",
+        "buscar:ruler measuring huge scale abstract @mil millones de veces"
+      ],
+      "texto": "MIL MILLONES DE VECES MÁS DIFÍCIL",
+      "resalta": "MIL MILLONES"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿podemos respirar tranquilos? Todavía no. Porque hay una fecha que ya está escrita en el calendario.",
+      "clips": [
+        "buscar:calendar year page flipping close up",
+        "buscar:man exhaling relief closed eyes @respirar tranquilos"
+      ],
+      "texto": "¿RESPIRAR TRANQUILOS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según una fuente, el instituto de estándares de Estados Unidos fijó el dos mil treinta y cinco como límite para los cifrados vulnerables a computadoras cuánticas.",
+      "clips": [
+        "buscar:quantum computer chandelier gold close up",
+        "buscar:futuristic city night lights timelapse @computadoras cuánticas"
+      ],
+      "texto": "2035",
+      "numero": "2035",
+      "arriba": "LÍMITE PARA RSA",
+      "fuente": "NIST"
+    },
+    {
+      "tipo": "frase",
+      "voz": "O sea que el mundo ya sabía que RSA tiene fecha de caducidad. Lo nuevo es la pregunta: ¿puede la inteligencia artificial adelantarla?",
+      "clips": [
+        "buscar:expired sand hourglass close up dark",
+        "buscar:artificial intelligence robot hand brain blue @la inteligencia artificial"
+      ],
+      "texto": "¿PUEDE ADELANTARLA LA IA?",
+      "resalta": "ADELANTARLA",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por eso uno de los criptógrafos pidió usar los modelos de IA más avanzados para probar los sistemas antes que lo hagan los atacantes.",
+      "clips": [
+        "buscar:security researcher testing system laptop dark",
+        "buscar:hacker silhouette hoodie neon @los atacantes"
+      ],
+      "texto": "PROBARLO ANTES QUE LOS ATACANTES",
+      "resalta": "ANTES",
+      "fuente": "Implicator"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿ha roto alguien el cifrado de internet? Hasta hoy, la respuesta honesta es no. No hay ninguna prueba pública.",
+      "clips": [
+        "buscar:red stop sign dark rain close up",
+        "buscar:padlock closed locked steel macro @el cifrado de internet"
+      ],
+      "texto": "¿LO HAN ROTO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ni una demostración. Ni un artículo revisado por otros expertos. Ni una clave de dos mil cuarenta y ocho bits abierta ante testigos.",
+      "clips": [
+        "buscar:empty scientific lab quiet dark",
+        "buscar:paper stack documents desk lamp @un artículo revisado"
+      ],
+      "texto": "NI UNA SOLA PRUEBA",
+      "resalta": "NI UNA",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero también sería ingenuo ignorar el mensaje: veintiún expertos no se juntan por un chisme. Se juntan porque ven que algo podría venir.",
+      "clips": [
+        "buscar:storm clouds horizon dark sea",
+        "buscar:group experts serious talking dark room @veintiún expertos"
+      ],
+      "texto": "ALGO PODRÍA VENIR",
+      "resalta": "VENIR"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Ahora te pregunto a ti. ¿Crees que los laboratorios deberían avisar antes de que existiera una ruptura, o solo cuando ya esté arreglada?",
+      "clips": [
+        "buscar:person thinking looking at camera dark",
+        "buscar:comment section typing phone close up @te pregunto a ti"
+      ],
+      "texto": "¿AVISAR ANTES O DESPUÉS?",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Resumen: un rumor viral, un científico que no lo confirma, un grupo de expertos que aún no habla y ninguna prueba. Habrá noticias pronto.",
+      "clips": [
+        "buscar:breaking news studio screens glowing dark",
+        "buscar:clock fast time lapse city night @habrá noticias"
+      ],
+      "texto": "RUMOR VIRAL · CERO PRUEBAS",
+      "resalta": "CERO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El candado de internet sigue cerrado. Pero esta semana, por primera vez, medio mundo se preguntó quién tiene la llave. Suscríbete para enterarte antes que nadie.",
+      "clips": [
+        "buscar:padlock closed night rain close up",
+        "buscar:subscribe button red click close up @Suscríbete para enterarte"
+      ],
+      "texto": "QUIÉN TIENE LA LLAVE",
+      "resalta": "LLAVE",
+      "chapa": "SUSCRÍBETE"
+    }
+  ]
+}

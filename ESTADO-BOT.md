@@ -42,6 +42,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-29 · «El cuerpo» (The Body) de Netflix: petición de CitizenGO (+100.000 firmas) vs éxito mundial (5,1 M visualizaciones) · [cine/series]
 - 2026-11-29 · Palmeiras campeón de la Libertadores (1-0 a Estudiantes, gol de Ramón Sosa, Centenario; eco de la final de 1968) · [deportes]
 - 2026-11-30 · «¿Cómo robo una Hilux?»: consulta a Meta AI (WhatsApp) que delató una banda de robo de camionetas en Buenos Aires (6 procesados) · [crimen/tecnología]
+- 2026-11-30 · Rumor de que una IA rompió el cifrado RSA (Aaronson, Musk, 21 criptógrafos forman el CIRG, Coinbase, Bitcoin no usa RSA) · [hackeos/ciberseguridad]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -72,6 +73,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 
 - 2026-11-29 · Final Libertadores (resultado) · «noticias más vistas hoy» dio solo política (elecciones España 29N, evitada) y AFA/Toviggino (causa judicial, descartada por política); la secuela de un tema previo (final del 28) dio buena noticia nueva. Minuto del gol (52 vs 7' del 2.º T.) = mismo gol; Vitor Roque/Gimnasia/Muslera post-partido no confirmados → omitidos o atribuidos a prensa brasileña; Intercontinental (9 dic, Catar, 25 M$) de un reporte → atribuido. Sin wiki:.
 - 2026-11-30 · Caso «¿Cómo robo una Hilux?» (Meta AI) · «noticias más vistas hoy» y «hackeo» dieron política/agenda y un caso viejo (feb 2026, SAT/INE, descartado); «última hora tecnología inteligencia artificial <fecha>» dio el tema vía Infobae y 6 medios argentinos confirmaron. «Seis detenidos» (titulares) vs «seis procesados, 3 con preventiva» (más preciso) → se usa procesados; qué respondió la IA no consta → se dice. WebFetch sigue sin resolver dominios (ellitoral.com).
+
+- 2026-11-30 · Rumor IA vs cifrado RSA · «noticias más vistas hoy» dio portadas políticas; «última hora inteligencia artificial OR hackeo OR cripto <fecha>» (extended) dio el tema; el hackeo de Binance salió pero es de octubre (descartado por no ser reciente). Todo es rumor sin pruebas → se cuenta atribuido y se repite «no hay prueba pública»; no se confirma la relación de ningún individuo con el grupo CIRG salvo lo que dicen 2+ fuentes; datos de una sola fuente (papers de Google en GitHub, 25 nov) omitidos; NIST 2035 y «mil millones de veces más difícil» marcados como «según una fuente». Tema toca a Anthropic: neutral. WebFetch sigue sin resolver dominios.
 
 
 ## Diario de la fábrica
