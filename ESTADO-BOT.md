@@ -41,6 +41,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-29 · Naufragio del Med Emre (7.000 t de gasóleo, Ibiza→Cartagena, recurso de Murcia) · [accidentes/medio ambiente]
 - 2026-11-29 · «El cuerpo» (The Body) de Netflix: petición de CitizenGO (+100.000 firmas) vs éxito mundial (5,1 M visualizaciones) · [cine/series]
 - 2026-11-29 · Palmeiras campeón de la Libertadores (1-0 a Estudiantes, gol de Ramón Sosa, Centenario; eco de la final de 1968) · [deportes]
+- 2026-11-30 · «¿Cómo robo una Hilux?»: consulta a Meta AI (WhatsApp) que delató una banda de robo de camionetas en Buenos Aires (6 procesados) · [crimen/tecnología]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -70,6 +71,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-29 · «El cuerpo» Netflix · «noticias más vistas hoy» dio portadas políticas; «famosos cine series polémica viral esta semana» (extended) dio el tema con 10+ medios. Firmas (90k/100k/110k/120k) y puesto en el ranking (nº1 FlixPatrol vs nº3 semanal) difieren → atribuidos y mostrados como evolución; «petición creada el 5 nov» es de un medio → «según algunos medios»; no se confirma reparto (Riley Keough descartada). Tono neutral, sin tomar partido en religión. Sin wiki:.
 
 - 2026-11-29 · Final Libertadores (resultado) · «noticias más vistas hoy» dio solo política (elecciones España 29N, evitada) y AFA/Toviggino (causa judicial, descartada por política); la secuela de un tema previo (final del 28) dio buena noticia nueva. Minuto del gol (52 vs 7' del 2.º T.) = mismo gol; Vitor Roque/Gimnasia/Muslera post-partido no confirmados → omitidos o atribuidos a prensa brasileña; Intercontinental (9 dic, Catar, 25 M$) de un reporte → atribuido. Sin wiki:.
+- 2026-11-30 · Caso «¿Cómo robo una Hilux?» (Meta AI) · «noticias más vistas hoy» y «hackeo» dieron política/agenda y un caso viejo (feb 2026, SAT/INE, descartado); «última hora tecnología inteligencia artificial <fecha>» dio el tema vía Infobae y 6 medios argentinos confirmaron. «Seis detenidos» (titulares) vs «seis procesados, 3 con preventiva» (más preciso) → se usa procesados; qué respondió la IA no consta → se dice. WebFetch sigue sin resolver dominios (ellitoral.com).
+
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

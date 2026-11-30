@@ -1,0 +1,495 @@
+{
+ "id": "2026-11-30-hilux-pregunta-meta-ai",
+ "cinta": "The Sentinel Global · Última hora · Buenos Aires · La pregunta a la IA",
+ "titulo": "Le preguntó a la IA cómo robar una camioneta… y DELATÓ a toda su banda 📱🚨",
+ "descripcion": "Un hombre de 33 años consultó a Meta AI, el asistente de WhatsApp, cómo robar una Toyota Hilux. Según la prensa argentina, los peritos hallaron esas consultas en su celular y la causa llevó a seis procesados por integrar una presunta banda de robo de camionetas en Buenos Aires. Contamos lo que se sabe, lo que no, y por qué procesado no es condenado.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#MetaAI #WhatsApp #BuenosAires #inteligenciaartificial #noticias #ultimahora",
+ "etiquetas": [
+  "Meta AI",
+  "WhatsApp",
+  "Hilux",
+  "robo de camionetas",
+  "Buenos Aires",
+  "inteligencia artificial",
+  "Villa Urquiza",
+  "banda",
+  "causa judicial",
+  "noticias de hoy",
+  "última hora",
+  "crimen"
+ ],
+ "fuentes": [
+  "https://www.infobae.com/sociedad/policiales/2026/11/29/como-robo-una-hilux-las-consultas-a-la-inteligencia-artificial-que-delataron-a-una-banda-de-ladrones-de-camionetas/",
+  "http://www.eldestapeweb.com/sociedad/le-pregunto-ia-robar-hilux-juro-no-era-broma-termino-exponiendo-toda-banda-hay-seis-detenidos-20261129155936",
+  "https://www.ellitoral.com/sucesos/robodecamionetas-whatsapp-metaai-toyotahilux-buenosaires-villaurquiza-autopartes-prisionpreventiva_0_5v1eFvdKEx.html",
+  "https://www.a24.com/policiales/como-robo-una-hilux-la-consulta-la-ia-que-delato-una-banda-ladrones-camionetas-n1620711",
+  "https://www.cronica.com.ar/policiales/escribio-como-robo-una-hilux-en-la-ia-de-whatsapp-y-expuso-a-toda-la-banda-6-detenidos/",
+  "https://www.diariolavozdelchaco.com/2026/11/29/como-robo-una-hilux-una-consulta-a-meta-ai-ayudo-a-descubrir-una-banda-de-ladrones-de-camionetas/"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "EN DIRECTO",
+  "LA PREGUNTA A LA IA",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DE LA VERDAD",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "LE PREGUNTÓ A LA IA",
+  "rojo": "CÓMO ROBAR",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un hombre le preguntó a la inteligencia artificial de WhatsApp cómo robar una camioneta. Y esa pregunta terminó delatando a toda una banda.",
+   "clips": [
+    "buscar:smartphone screen glowing dark night close up",
+    "buscar:pickup truck parked street night @una camioneta"
+   ],
+   "texto": "LA INTELIGENCIA ARTIFICIAL",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "misterio",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento qué escribió exactamente, cómo lo atraparon y el detalle que ni la fiscalía sabe todavía.",
+   "clips": [
+    "buscar:detective desk evidence board red string",
+    "buscar:hands typing on phone dark room @qué escribió"
+   ],
+   "texto": "QUÉ ESCRIBIÓ",
+   "resalta": "ESCRIBIÓ",
+   "lugar": "BUENOS AIRES · 29 NOV 2026"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué se le pasa por la cabeza a alguien para pedirle a un chatbot cómo robar un coche? ¿Y por qué lo hizo desde su propio móvil?",
+   "clips": [
+    "buscar:man looking at phone worried dark",
+    "buscar:chat bubbles typing indicator close up @un chatbot"
+   ],
+   "texto": "¿POR QUÉ LO HIZO?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por el principio. Es una historia de Buenos Aires, de camionetas Toyota estacionadas en la calle y de un teléfono que habló de más.",
+   "clips": [
+    "buscar:buenos aires aerial city street",
+    "buscar:toyota pickup truck parked street @camionetas Toyota"
+   ],
+   "texto": "UN TELÉFONO QUE HABLÓ",
+   "resalta": "HABLÓ",
+   "fuente": "El Litoral"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Treinta y tres años. Es la edad del hombre que, según los medios argentinos, protagonizó la escena que lo cambió todo.",
+   "clips": [
+    "buscar:man silhouette walking street night",
+    "buscar:calendar pages flipping close up @treinta y tres años"
+   ],
+   "texto": "TREINTA Y TRES AÑOS",
+   "numero": "33",
+   "arriba": "EDAD DEL SOSPECHOSO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo detuvieron cuando intentaba sacar una pieza de una Toyota SW4. Pero ese coche no estaba en la calle: estaba bajo custodia de la policía.",
+   "clips": [
+    "buscar:police car lights night rain",
+    "buscar:car mechanic hands removing car part @una pieza"
+   ],
+   "texto": "BAJO CUSTODIA DE LA POLICÍA",
+   "resalta": "CUSTODIA",
+   "efecto": "temblor",
+   "fuente": "El Destape"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Piénsalo un momento. ¿Quién va a intentar desmontar piezas de un vehículo que la policía tiene guardado? ¿Sabía lo que hacía?",
+   "clips": [
+    "buscar:police impound lot cars fence",
+    "buscar:question mark neon dark wall @sabía lo que hacía"
+   ],
+   "texto": "¿SABÍA LO QUE HACÍA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según las crónicas, ahí empezó la cadena. Lo detuvieron, los peritos abrieron su celular y encontraron algo que nadie esperaba ver en la pantalla.",
+   "clips": [
+    "buscar:forensic expert examining smartphone lab",
+    "buscar:magnifying glass over phone screen @su celular"
+   ],
+   "texto": "ABRIERON SU CELULAR",
+   "resalta": "CELULAR",
+   "lugar": "VILLA URQUIZA · BUENOS AIRES",
+   "fuente": "A24"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Guarda este dato, porque luego importa: lo que encontraron no eran mensajes a un cómplice. Era una conversación con una inteligencia artificial.",
+   "clips": [
+    "buscar:person talking to ai assistant on phone",
+    "buscar:digital brain neural network blue @una inteligencia artificial"
+   ],
+   "texto": "UNA CONVERSACIÓN CON UNA INTELIGENCIA ARTIFICIAL",
+   "resalta": "CONVERSACIÓN"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Se llama Meta AI. Es el asistente de inteligencia artificial que viene integrado en WhatsApp, la aplicación que millones de personas abren cada día.",
+   "clips": [
+    "buscar:whatsapp style messaging app phone close up green",
+    "buscar:crowd people using phones street @millones de personas"
+   ],
+   "texto": "SE LLAMA META AI",
+   "etiqueta": "LA PISTA",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Su pregunta, según la prensa argentina, fue tan directa como suena: cómo robo una Hilux. Y no la hizo una vez, sino varias veces.",
+   "clips": [
+    "buscar:typing on smartphone keyboard close up fingers",
+    "buscar:repeating text screen scrolling @varias veces"
+   ],
+   "texto": "VARIAS VECES",
+   "numero": "x VARIAS",
+   "arriba": "LA REPITIÓ"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los peritos también hallaron consultas sobre cómo abrir otros modelos de Toyota. No era una duda suelta: era una búsqueda de método.",
+   "clips": [
+    "buscar:toyota car door handle close up",
+    "buscar:locksmith opening car door hands @otros modelos"
+   ],
+   "texto": "OTROS MODELOS DE TOYOTA",
+   "resalta": "TOYOTA",
+   "efecto": "golpe"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y aquí viene lo más extraño de todo. ¿Qué excusa le dio el hombre a la inteligencia artificial para que le contestara?",
+   "clips": [
+    "buscar:person whispering secret dark",
+    "buscar:chatbot reply glowing screen @a la inteligencia artificial"
+   ],
+   "texto": "¿QUÉ EXCUSA LE DIO?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según una de las notas, dijo que estaba en medio de la ruta y que se le había partido la llave. Una coartada perfecta para pedir ayuda.",
+   "clips": [
+    "buscar:broken car key close up hand",
+    "buscar:empty highway night car hazard lights @en medio de la ruta"
+   ],
+   "texto": "SE LE HABÍA PARTIDO LA LLAVE",
+   "resalta": "LLAVE",
+   "fuente": "El Litoral"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dicho de otro modo: intentó disfrazar la petición con una historia creíble. Pero el historial de su teléfono quedó guardado igual.",
+   "clips": [
+    "buscar:disguise mask on table dark",
+    "buscar:phone chat history scrolling close up @el historial"
+   ],
+   "texto": "EL HISTORIAL DE SU TELÉFONO",
+   "resalta": "HISTORIAL",
+   "musica": "tension"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto es lo que sabemos hasta ahora, según la prensa que cubre la causa. Cuatro datos que conviene tener claros antes de seguir.",
+   "clips": [
+    "buscar:notebook list pen desk close up",
+    "buscar:court documents stack folder @la causa"
+   ],
+   "titulo": "LO QUE SABEMOS",
+   "items": [
+    "UN HOMBRE DE 33 AÑOS",
+    "UN CELULAR PERITADO",
+    "CONSULTAS A META AI",
+    "UNA BANDA INVESTIGADA"
+   ],
+   "fuente": "Crónica"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero un teléfono no se delata solo. ¿Cómo pasaron los investigadores de una pregunta a una banda entera?",
+   "clips": [
+    "buscar:detective connecting photos wall strings",
+    "buscar:police officers briefing room @los investigadores"
+   ],
+   "texto": "¿DE UNA PREGUNTA A UNA BANDA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Primero, la hipótesis. La fiscalía sostiene que no se trataba de un delincuente aislado, sino de una organización que robaba camionetas Toyota cuatro por cuatro.",
+   "clips": [
+    "buscar:prosecutor office desk documents",
+    "buscar:pickup trucks lined up parking lot @camionetas Toyota"
+   ],
+   "texto": "UNA ORGANIZACIÓN",
+   "resalta": "ORGANIZACIÓN",
+   "fuente": "El Destape"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Septiembre de dos mil veinticinco. Esa es la fecha desde la que, según la fiscalía, habría estado operando la banda.",
+   "clips": [
+    "buscar:calendar september page close up",
+    "buscar:time lapse city street night traffic @septiembre"
+   ],
+   "texto": "SEPTIEMBRE DE DOS MIL VEINTICINCO",
+   "numero": "SEP 2025",
+   "arriba": "DESDE",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Su territorio habrían sido tres barrios porteños: Villa Urquiza, Villa Ortúzar y Chacarita. Calles tranquilas, coches estacionados, noches largas.",
+   "clips": [
+    "buscar:quiet residential street night parked cars",
+    "buscar:aerial neighborhood rooftops night @tres barrios"
+   ],
+   "texto": "TRES BARRIOS PORTEÑOS",
+   "resalta": "TRES BARRIOS",
+   "lugar": "VILLA URQUIZA · VILLA ORTÚZAR · CHACARITA",
+   "fuente": "A24"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cuántos robos se les atribuyen? ¿Decenas? ¿Cientos? La cifra, según las notas, es mucho más modesta de lo que imaginas.",
+   "clips": [
+    "buscar:question mark floating dark smoke",
+    "buscar:counting numbers screen digital @cuántos robos"
+   ],
+   "texto": "¿CUÁNTOS ROBOS?"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Cuatro. La fiscalía les atribuye cuatro robos de camionetas Hilux y SW4. Por ahora, esa es la cifra que aparece en las crónicas.",
+   "clips": [
+    "buscar:number four neon sign dark",
+    "buscar:toyota suv rear lights night @camionetas Hilux"
+   ],
+   "texto": "CUATRO ROBOS",
+   "numero": "4",
+   "arriba": "SE LES ATRIBUYEN",
+   "fuente": "El Destape"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero aquí la historia da un giro. Porque el hombre de la pregunta no era el único que acabó delante de una jueza.",
+   "clips": [
+    "buscar:courtroom door closing dramatic",
+    "buscar:judge gavel slow motion @una jueza"
+   ],
+   "texto": "LA HISTORIA DA UN GIRO",
+   "resalta": "GIRO",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Seis personas. Seis fueron procesadas por pertenecer, presuntamente, a esa organización dedicada a robar camionetas estacionadas en la vía pública.",
+   "clips": [
+    "buscar:six people silhouettes lineup dark",
+    "buscar:courthouse building columns @procesadas"
+   ],
+   "texto": "SEIS PERSONAS",
+   "numero": "6",
+   "arriba": "PROCESADAS",
+   "fuente": "El Litoral"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Atención a este matiz. Varios titulares hablan de seis detenidos, pero lo que dicen las fuentes más precisas es que son seis procesados.",
+   "clips": [
+    "buscar:newspaper headlines close up hands",
+    "buscar:magnifying glass reading text @seis procesados"
+   ],
+   "texto": "SEIS PROCESADOS",
+   "resalta": "PROCESADOS"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y la jueza no decidió igual para todos. La decisión fue distinta según cada acusado, y eso cambia la lectura de toda la historia.",
+   "clips": [
+    "buscar:judge writing documents desk",
+    "buscar:handcuffs on table close up @cada acusado"
+   ],
+   "titulo": "LA DECISIÓN DE LA JUEZA",
+   "items": [
+    "TRES, PRISIÓN PREVENTIVA",
+    "TRES, EN LIBERTAD",
+    "TODOS, PROCESO ABIERTO"
+   ],
+   "fuente": "Crónica"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿es culpable el hombre de la pregunta? ¿Lo son los otros cinco? La respuesta honesta es que todavía no lo sabemos.",
+   "clips": [
+    "buscar:scales of justice close up dark",
+    "buscar:empty courtroom benches @los otros cinco"
+   ],
+   "texto": "¿ES CULPABLE?",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Procesar a alguien no es condenarlo. Significa que la jueza ve indicios suficientes para seguir adelante, y que la defensa todavía tiene mucho que decir.",
+   "clips": [
+    "buscar:lawyer reading file desk lamp",
+    "buscar:law books shelf close up @la defensa"
+   ],
+   "texto": "PROCESAR A ALGUIEN NO ES CONDENARLO",
+   "resalta": "NO ES",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ahora viene la parte que ha hecho viral esta historia. ¿Qué le respondió realmente la inteligencia artificial? Las notas no lo dicen.",
+   "clips": [
+    "buscar:ai chatbot interface blank reply dark",
+    "buscar:redacted document black bars close up @qué le respondió"
+   ],
+   "texto": "QUÉ LE RESPONDIÓ",
+   "resalta": "RESPONDIÓ",
+   "musica": "misterio"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Le dio instrucciones? ¿Se negó? ¿Le soltó un sermón? No hay base para afirmar nada, y por eso no te lo vamos a inventar.",
+   "clips": [
+    "buscar:locked padlock on phone screen",
+    "buscar:shrugging person unknown shadow @no te lo vamos a inventar"
+   ],
+   "texto": "NO TE LO VAMOS A INVENTAR"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo único comprobado es otra cosa: que esas consultas quedaron registradas en el teléfono y que los peritos las leyeron como una pista.",
+   "clips": [
+    "buscar:digital forensics laptop screen code",
+    "buscar:data stream binary dark blue @quedaron registradas"
+   ],
+   "texto": "UNA PISTA",
+   "resalta": "PISTA",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Piensa en la ironía. Una herramienta pensada para ayudarte a resolver dudas cotidianas acaba convertida en un testigo silencioso de una investigación criminal.",
+   "clips": [
+    "buscar:security camera lens close up night",
+    "buscar:smartphone on table glowing alone @un testigo"
+   ],
+   "texto": "UN TESTIGO SILENCIOSO",
+   "numero": "1 CELULAR",
+   "arriba": "LA PRUEBA"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y no es la primera vez que pasa. Cada búsqueda, cada mensaje y cada pregunta a un asistente puede dejar huella en un dispositivo.",
+   "clips": [
+    "buscar:fingerprint scan glowing blue",
+    "buscar:person scrolling phone bed night @cada búsqueda"
+   ],
+   "texto": "PUEDE DEJAR HUELLA",
+   "resalta": "HUELLA",
+   "musica": "drama"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, la pregunta del millón: ¿qué pasa cuando la gente confunde la privacidad de un chat con un lugar donde puede confesar cualquier cosa?",
+   "clips": [
+    "buscar:person whispering to phone dark room",
+    "buscar:privacy lock icon screen glow @la privacidad"
+   ],
+   "texto": "LA PRIVACIDAD DE UN CHAT",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La respuesta de esta causa es clara: un teléfono puede ser revisado por orden judicial, y lo que escribiste puede terminar leído en un expediente.",
+   "clips": [
+    "buscar:judge signing order paper close up",
+    "buscar:evidence bag phone police @orden judicial"
+   ],
+   "texto": "LEÍDO EN UN EXPEDIENTE",
+   "resalta": "EXPEDIENTE",
+   "fuente": "La Voz del Chaco"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Eso sí, hay límites. No se sabe cuántas piezas se vendieron, ni a quién, ni cuánto dinero movió esta banda. Todavía no se ha aclarado.",
+   "clips": [
+    "buscar:auto parts shelves warehouse dark",
+    "buscar:cash money counting hands close up @cuánto dinero"
+   ],
+   "titulo": "TODAVÍA NO SE HA ACLARADO",
+   "items": [
+    "CUÁNTAS PIEZAS SE VENDIERON",
+    "A QUIÉN",
+    "CUÁNTO DINERO MOVIÓ"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Tampoco hay un veredicto. La causa sigue abierta y los acusados mantienen, como cualquier persona, la presunción de inocencia hasta que haya sentencia.",
+   "clips": [
+    "buscar:courthouse steps morning light",
+    "buscar:lawyer briefcase walking hallway @la presunción de inocencia"
+   ],
+   "texto": "PRESUNCIÓN DE INOCENCIA",
+   "resalta": "INOCENCIA",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Lo que queda es una lección incómoda para todos. Lo que escribes en tu móvil no desaparece cuando cierras la aplicación.",
+   "clips": [
+    "buscar:phone screen turning off dark close up",
+    "buscar:person looking out window night reflection @tu móvil"
+   ],
+   "texto": "NO DESAPARECE",
+   "numero": "0",
+   "arriba": "HUELLAS BORRADAS",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Una pregunta de pocas palabras, escrita para pedir ayuda a una máquina, acabó siendo la pista de una investigación entera en Buenos Aires.",
+   "clips": [
+    "buscar:detective board photos strings night",
+    "buscar:buenos aires obelisk night aerial @en Buenos Aires"
+   ],
+   "texto": "UNA PREGUNTA DE POCAS PALABRAS",
+   "numero": "1",
+   "arriba": "PREGUNTA",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si te ha enganchado, suscríbete para enterarte antes que nadie de las noticias que lo cambian todo. Dime en los comentarios: ¿tú qué le habrías preguntado?",
+   "clips": [
+    "buscar:neon subscribe button dark",
+    "buscar:city night timelapse lights @las noticias"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "musica": "reflexion"
+  }
+ ]
+}

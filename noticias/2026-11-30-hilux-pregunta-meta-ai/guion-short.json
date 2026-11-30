@@ -1,0 +1,72 @@
+{
+ "id": "2026-11-30-hilux-pregunta-meta-ai",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · La pregunta a la IA",
+ "titulo": "Le preguntó a la IA cómo robar una Hilux… y cayó la banda 📱😳",
+ "descripcion": "Una consulta a Meta AI en WhatsApp ayudó a descubrir una banda de robo de camionetas en Buenos Aires, según la prensa argentina. La historia completa, en el vídeo largo del canal.\n\n#MetaAI #WhatsApp #Hilux #noticias #shorts",
+ "etiquetas": [
+  "Meta AI",
+  "WhatsApp",
+  "Hilux",
+  "Buenos Aires",
+  "inteligencia artificial",
+  "noticias",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Le preguntó a la inteligencia artificial cómo robar una Hilux.",
+   "clips": [
+    "buscar:smartphone screen glowing dark night close up",
+    "buscar:pickup truck parked street night @una Hilux"
+   ],
+   "texto": "CÓMO ROBAR UNA HILUX",
+   "resalta": "ROBAR",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Treinta y tres años tenía el hombre que escribió esa pregunta, según la prensa argentina.",
+   "clips": [
+    "buscar:man silhouette walking street night",
+    "buscar:calendar pages flipping close up @treinta y tres años"
+   ],
+   "texto": "TREINTA Y TRES AÑOS",
+   "numero": "33",
+   "arriba": "TENÍA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué excusa le dio al asistente de WhatsApp para que le respondiera?",
+   "clips": [
+    "buscar:whatsapp style messaging app phone close up green",
+    "buscar:broken car key close up hand @qué excusa"
+   ],
+   "texto": "¿QUÉ EXCUSA LE DIO?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Su celular lo delató y ahora hay seis procesados. Pero hay algo que nadie sabe todavía.",
+   "clips": [
+    "buscar:forensic expert examining smartphone lab",
+    "buscar:judge gavel slow motion @seis procesados"
+   ],
+   "texto": "SEIS PROCESADOS",
+   "resalta": "SEIS"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mira el vídeo completo en el canal.",
+   "clips": [
+    "buscar:question mark neon dark wall",
+    "buscar:neon subscribe button dark @el vídeo completo"
+   ],
+   "texto": "VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+  }
+ ]
+}
