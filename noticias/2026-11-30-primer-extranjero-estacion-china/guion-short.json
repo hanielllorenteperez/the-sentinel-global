@@ -1,0 +1,81 @@
+{
+  "id": "2026-11-30-primer-extranjero-estacion-china",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Última hora · Tiangong",
+  "titulo": "Nadie extranjero había pisado esta estación… hasta ahora 🚀",
+  "descripcion": "Un piloto paquistaní acaba de volver de la estación espacial china. ¿Por qué ahora? La historia completa, en el vídeo largo del canal.\n\n#espacio #China #Tiangong #noticias #shorts",
+  "etiquetas": [
+    "Tiangong",
+    "China",
+    "Pakistán",
+    "espacio",
+    "noticias",
+    "shorts"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Hasta esta semana, ningún extranjero había pisado la estación espacial china.",
+      "clips": [
+        "buscar:space station orbiting earth cinematic",
+        "buscar:astronaut helmet visor reflection close up @la estación espacial china"
+      ],
+      "texto": "NINGÚN EXTRANJERO",
+      "resalta": "NINGÚN",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un piloto paquistaní de cuarenta años despegó el veinticinco de noviembre. Pasó solo cinco días en órbita.",
+      "clips": [
+        "buscar:rocket launch night flames @despegó el veinticinco de noviembre",
+        "buscar:earth from orbit sunrise @en órbita"
+      ],
+      "texto": "5 DÍAS EN ÓRBITA",
+      "numero": "5",
+      "arriba": "SOLO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué China abrió por fin su puerta? ¿Y por qué justo ahora?",
+      "clips": [
+        "buscar:locked metal door opening slowly light",
+        "buscar:clock ticking close up dark @justo ahora"
+      ],
+      "texto": "¿POR QUÉ JUSTO AHORA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hay un acuerdo anunciado en dos mil veinticinco y un astronauta que se queda un año entero arriba.",
+      "clips": [
+        "buscar:documents signing pen close up dark @un acuerdo",
+        "buscar:astronaut floating window earth lonely @un año entero"
+      ],
+      "texto": "SE QUEDA UN AÑO",
+      "resalta": "AÑO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si el detalle que casi nadie cuenta lo cambia todo?",
+      "clips": [
+        "buscar:detective evidence board red string",
+        "buscar:magnifying glass documents close up @el detalle"
+      ],
+      "texto": "¿EL DETALLE QUE CASI NADIE CUENTA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mira el vídeo completo en el canal.",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:neon subscribe button dark @el vídeo completo"
+      ],
+      "texto": "VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+    }
+  ]
+}

@@ -43,6 +43,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-29 · Palmeiras campeón de la Libertadores (1-0 a Estudiantes, gol de Ramón Sosa, Centenario; eco de la final de 1968) · [deportes]
 - 2026-11-30 · «¿Cómo robo una Hilux?»: consulta a Meta AI (WhatsApp) que delató una banda de robo de camionetas en Buenos Aires (6 procesados) · [crimen/tecnología]
 - 2026-11-30 · Rumor de que una IA rompió el cifrado RSA (Aaronson, Musk, 21 criptógrafos forman el CIRG, Coinbase, Bitcoin no usa RSA) · [hackeos/ciberseguridad]
+- 2026-11-30 · Primer astronauta extranjero (Zeeshan Ali, Pakistán) en la estación china Tiangong: despegue Shenzhou-24 (25 nov) y regreso en Shenzhou-23 (30 nov) · [espacio]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -76,6 +77,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 
 - 2026-11-30 · Rumor IA vs cifrado RSA · «noticias más vistas hoy» dio portadas políticas; «última hora inteligencia artificial OR hackeo OR cripto <fecha>» (extended) dio el tema; el hackeo de Binance salió pero es de octubre (descartado por no ser reciente). Todo es rumor sin pruebas → se cuenta atribuido y se repite «no hay prueba pública»; no se confirma la relación de ningún individuo con el grupo CIRG salvo lo que dicen 2+ fuentes; datos de una sola fuente (papers de Google en GitHub, 25 nov) omitidos; NIST 2035 y «mil millones de veces más difícil» marcados como «según una fuente». Tema toca a Anthropic: neutral. WebFetch sigue sin resolver dominios.
 
+- 2026-11-30 · Primer extranjero en Tiangong (Zeeshan Ali) · «noticias más vistas hoy» dio solo política (elecciones España 29N, evitada); una búsqueda «última hora tecnología OR espacio <fecha>» dio el tema vía Infobae/EFE y varios medios lo confirmaron. Candidata descartada: título de Antonelli (1 nov, no es de hoy) y rumor de muerte de Bronson Reed (sin confirmar). Duración (5 días vs una semana), nombres de la tripulación (Zhang Zhiyuan vs otro) y suplente (Daud) difieren → atribuido o señalado como no claro; experimentos solo según SUPARCO; lectura estratégica atribuida a The Wire/CNN. WebFetch sigue sin resolver dominios. Sin wiki:.
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

@@ -1,0 +1,499 @@
+{
+  "id": "2026-11-30-primer-extranjero-estacion-china",
+  "cinta": "The Sentinel Global · Última hora · Primer extranjero en Tiangong",
+  "titulo": "China dejó entrar a un EXTRANJERO en su estación espacial… y ya volvió 🚀",
+  "descripcion": "Por primera vez, China ha llevado a un astronauta extranjero a su estación espacial Tiangong: el piloto paquistaní Muhammad Zeeshan Ali, que despegó el 25 de noviembre y regresó a la Tierra el 30 de noviembre de 2026. Te contamos quién es, qué hizo, qué se sabe, qué no y por qué muchos analistas lo miran con lupa.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#China #Tiangong #espacio #Pakistán #noticias #ultimahora",
+  "etiquetas": [
+    "Tiangong",
+    "estación espacial china",
+    "Shenzhou-23",
+    "Shenzhou-24",
+    "Zeeshan Ali",
+    "Pakistán",
+    "China",
+    "primer astronauta extranjero",
+    "espacio",
+    "noticias de hoy",
+    "última hora"
+  ],
+  "fuentes": [
+    "https://www.infobae.com/america/agencias/2026/11/30/regresa-a-la-tierra-el-primer-astronauta-extranjero-en-visitar-la-estacion-espacial-china/",
+    "https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission",
+    "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
+    "https://www.elespanol.com/omicrono/defensa-y-espacio/20261130/vuelve-tierra-mision-shenzhou-china-lleva-primera-vez-astronauta-extranjero-estacion-espacial/1003744477649_0.html",
+    "https://krdo.com/news/2026/11/30/mientras-la-estacion-espacial-internacional-se-acerca-a-su-retiro-la-estacion-china-recibe-a-su-primer-astronauta-extranjero/",
+    "https://www.aljazeera.com/features/2026/11/25/from-stargazing-to-space-pakistan-watches-its-first-astronaut-take-flight",
+    "https://www.dawn.com/news/2046753",
+    "https://m.thewire.in/article/space/pakistani-astronaut-at-tiangong-shows-chinas-expanding-strategic-space-reach",
+    "https://tribune.com.pk/story/2641029/pakistan-set-to-send-first-astronaut-to-chinas-tiangong-space-station-through-shenzhou-24-mission"
+  ],
+  "musica": "misterio",
+  "rotulos": [
+    "EN DIRECTO",
+    "PRIMER EXTRANJERO EN TIANGONG",
+    "NOTICIA EN DESARROLLO",
+    "DETRÁS DE LA VERDAD",
+    "ÚLTIMA HORA",
+    "LO QUE NO TE CUENTAN"
+  ],
+  "miniatura": {
+    "texto": "ABRIÓ SU ESTACIÓN",
+    "rojo": "5 DÍAS",
+    "escena": 1
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Última hora. Por primera vez en la historia, China ha dejado entrar a un extranjero en su estación espacial. Y acaba de volver a la Tierra.",
+      "clips": [
+        "buscar:space station orbiting earth cinematic",
+        "buscar:rocket launch night flames @a un extranjero",
+        "buscar:astronaut helmet visor reflection close up @su estación espacial"
+      ],
+      "texto": "POR PRIMERA VEZ",
+      "etiqueta": "ÚLTIMA HORA",
+      "efecto": "flash",
+      "musica": "misterio",
+      "fuente": "Infobae / EFE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Quédate hasta el final. Te cuento quién es, qué hizo allí arriba, qué no sabemos y por qué medio planeta lo mira.",
+      "clips": [
+        "buscar:earth from space blue glow",
+        "buscar:crowd watching sky night @medio planeta"
+      ],
+      "texto": "QUÉ HIZO ALLÍ ARRIBA",
+      "resalta": "ARRIBA",
+      "lugar": "MONGOLIA INTERIOR · 30 NOV 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué China abrió por fin su puerta? ¿Y por qué justo ahora?",
+      "clips": [
+        "buscar:locked metal door opening slowly light",
+        "buscar:clock ticking close up dark @justo ahora"
+      ],
+      "texto": "¿POR QUÉ JUSTO AHORA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Empecemos por el final. En la madrugada del lunes, una cápsula cayó del cielo sobre el norte de China, en la región de Mongolia Interior.",
+      "clips": [
+        "buscar:capsule parachute descending sky dawn",
+        "buscar:desert plains sunrise aerial @el norte de China"
+      ],
+      "texto": "UNA CÁPSULA CAYÓ DEL CIELO",
+      "resalta": "CÁPSULA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Eran las cinco y veintiuna de la mañana en Pekín. A esa hora tocó tierra la nave Shenzhou veintitrés.",
+      "clips": [
+        "buscar:beijing skyline dawn aerial",
+        "buscar:spacecraft landing dust helicopter @la nave Shenzhou"
+      ],
+      "texto": "5:21",
+      "numero": "5:21",
+      "arriba": "EN PEKÍN",
+      "fuente": "Xinhua"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dentro iban tres personas. Dos astronautas chinos, Zhang Zhiyuan y Li Jiaying. Y un tercero que no era chino.",
+      "clips": [
+        "buscar:astronauts in spacesuits walking group",
+        "buscar:astronaut smiling inside capsule close up @Li Jiaying",
+        "buscar:flag waving sky silhouette @un tercero que no era chino"
+      ],
+      "texto": "UN TERCERO QUE NO ERA CHINO",
+      "resalta": "NO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Se llama Muhammad Zeeshan Ali. Tiene cuarenta años, es piloto de la Fuerza Aérea de Pakistán y ahora tiene un título que nadie más tiene.",
+      "clips": [
+        "buscar:fighter jet pilot cockpit close up @piloto de la Fuerza Aérea",
+        "buscar:pakistan flag waving @de Pakistán"
+      ],
+      "titulo": "ZEESHAN ALI",
+      "items": [
+        "CUARENTA AÑOS",
+        "PILOTO DE LA FUERZA AÉREA",
+        "DE PAKISTÁN"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es el primer extranjero que pisa la estación china, Tiangong. Y el primer paquistaní que llega a la órbita.",
+      "clips": [
+        "buscar:chinese space station modules orbit",
+        "buscar:earth orbit sunrise astronaut view @a la órbita"
+      ],
+      "texto": "EL PRIMER PAQUISTANÍ",
+      "resalta": "PRIMER",
+      "fuente": "Space.com"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Todo duró solo cinco días. Despegó el veinticinco de noviembre y hoy ya está de vuelta.",
+      "clips": [
+        "buscar:calendar pages flipping close up",
+        "buscar:rocket liftoff launch pad smoke @Despegó el veinticinco de noviembre"
+      ],
+      "texto": "5 DÍAS",
+      "numero": "5",
+      "arriba": "SOLO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero para entender por qué esto importa, hay que volver al principio. Y el principio es un acuerdo que casi nadie notó.",
+      "clips": [
+        "buscar:documents signing pen close up dark",
+        "buscar:old files archive shelves dusty @un acuerdo"
+      ],
+      "texto": "UN ACUERDO QUE CASI NADIE NOTÓ",
+      "resalta": "ACUERDO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Febrero de dos mil veinticinco. Las agencias espaciales de China y de Pakistán anuncian que un astronauta paquistaní volará a Tiangong.",
+      "clips": [
+        "buscar:handshake officials flags table",
+        "buscar:satellite dish dawn sky @las agencias espaciales",
+        "buscar:astronaut training simulator @un astronauta paquistaní"
+      ],
+      "texto": "UN ASTRONAUTA PAQUISTANÍ",
+      "resalta": "PAQUISTANÍ",
+      "lugar": "CHINA Y PAKISTÁN · FEB 2025"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién iba a ser el elegido? Al principio había dos candidatos, los dos pilotos de la fuerza aérea.",
+      "clips": [
+        "buscar:two men silhouettes walking corridor",
+        "buscar:question mark light dark background @dos candidatos"
+      ],
+      "texto": "¿QUIÉN IBA A SER EL ELEGIDO?"
+    },
+    {
+      "tipo": "lista",
+      "voz": "En febrero de este año se eligieron los candidatos: Zeeshan Ali y Khurram Daud. En abril viajaron a China para entrenar.",
+      "clips": [
+        "buscar:airplane takeoff runway sunset @viajaron a China",
+        "buscar:astronaut training centrifuge @para entrenar"
+      ],
+      "titulo": "LOS CANDIDATOS",
+      "items": [
+        "ZEESHAN ALI",
+        "KHURRAM DAUD",
+        "VIAJARON A CHINA PARA ENTRENAR"
+      ],
+      "fuente": "SUPARCO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Meses de entrenamiento y una sola plaza de especialista. Según algunos medios, Daud quedó como suplente.",
+      "clips": [
+        "buscar:astronaut suit training pool underwater",
+        "buscar:cargo container lab equipment close up @una sola plaza"
+      ],
+      "texto": "UNA SOLA PLAZA",
+      "resalta": "SOLA",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "¿Cuánto tarda un país en pasar de un papel firmado a una nave en órbita? Veintiún meses. De febrero de dos mil veinticinco a noviembre de dos mil veintiséis.",
+      "clips": [
+        "buscar:calendar months passing time lapse",
+        "buscar:rocket on launch pad dawn @una nave en órbita"
+      ],
+      "texto": "21 MESES",
+      "numero": "21"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero ¿qué hace un especialista de carga útil en una estación espacial? ¿Y qué se llevó a bordo?",
+      "clips": [
+        "buscar:science experiment laboratory microgravity floating",
+        "buscar:suitcase packing equipment close up @se llevó a bordo"
+      ],
+      "texto": "¿QUÉ SE LLEVÓ A BORDO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Según la agencia espacial paquistaní, sus experimentos iban sobre dos cosas: producir alimentos en el espacio y proteger las naves de la radiación.",
+      "clips": [
+        "buscar:plants growing hydroponic lab close up @producir alimentos",
+        "buscar:spacecraft radiation shield sun flare @de la radiación"
+      ],
+      "titulo": "SUS EXPERIMENTOS",
+      "items": [
+        "PRODUCIR ALIMENTOS EN EL ESPACIO",
+        "PROTEGER LAS NAVES DE LA RADIACIÓN"
+      ],
+      "fuente": "SUPARCO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El diario paquistaní Dawn añade que esas cargas científicas se iban a trabajar en los laboratorios Wentian y Mengtian de la estación.",
+      "clips": [
+        "buscar:space station laboratory interior astronaut working",
+        "buscar:newspaper headline close up @El diario paquistaní"
+      ],
+      "texto": "WENTIAN Y MENGTIAN",
+      "fuente": "Dawn"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El veinticinco de noviembre, la nave Shenzhou veinticuatro despegó desde la base de Jiuquan, con Ali a bordo.",
+      "clips": [
+        "buscar:rocket launch fire night aerial",
+        "buscar:launch control room screens @la base de Jiuquan"
+      ],
+      "texto": "DESPEGÓ DESDE JIUQUAN",
+      "resalta": "DESPEGÓ",
+      "lugar": "JIUQUAN, CHINA · 25 NOV 2026",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Tardó solo tres horas y treinta y ocho minutos en acoplarse a la estación, según la agencia espacial china.",
+      "clips": [
+        "buscar:spacecraft docking space station orbit @acoplarse a la estación",
+        "buscar:digital countdown timer close up"
+      ],
+      "texto": "3:38",
+      "numero": "3:38",
+      "arriba": "TARDÓ SOLO",
+      "fuente": "CMSA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Así, Ali se convirtió en el primer paquistaní en llegar al espacio. Y según Al Jazeera, en su país muchos miraron al cielo para seguirlo.",
+      "clips": [
+        "buscar:family watching tv excited living room @en su país",
+        "buscar:night sky stars looking up @miraron al cielo"
+      ],
+      "texto": "MIRARON AL CIELO",
+      "resalta": "CIELO",
+      "fuente": "Al Jazeera",
+      "musica": "epica"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y por qué China, donde hasta ahora solo habían subido astronautas chinos, decidió abrir su estación?",
+      "clips": [
+        "buscar:chinese astronaut spacewalk earth background",
+        "buscar:open gate light beam dark @abrir su estación"
+      ],
+      "texto": "¿POR QUÉ ABRIR SU ESTACIÓN?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un análisis de CNN apunta a una razón: poder blando. Ganar amigos en la Tierra gracias a lo que ofreces en el espacio.",
+      "clips": [
+        "buscar:world map glowing connections dark",
+        "buscar:diplomats meeting handshake close up @ganar amigos"
+      ],
+      "texto": "PODER BLANDO",
+      "resalta": "BLANDO",
+      "fuente": "CNN en Español",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mientras tanto, la Estación Espacial Internacional se acerca a su retiro, y Estados Unidos y sus socios preparan su final.",
+      "clips": [
+        "buscar:international space station orbit earth",
+        "buscar:old rusty machinery dusty @se acerca a su retiro"
+      ],
+      "texto": "SE ACERCA A SU RETIRO",
+      "resalta": "RETIRO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "La estación china terminó de construirse en dos mil veintidós. Y cuatro años después recibe a su primer invitado.",
+      "clips": [
+        "buscar:construction crane space structure sky",
+        "buscar:guest welcome door entering @su primer invitado"
+      ],
+      "texto": "2022",
+      "numero": "2022",
+      "arriba": "TERMINADA EN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Es solo ciencia, o también diplomacia? Los dos países dicen una cosa; algunos analistas, otra.",
+      "clips": [
+        "buscar:scientists lab coats meeting",
+        "buscar:chess board pieces close up dark @también diplomacia"
+      ],
+      "texto": "¿SOLO CIENCIA O DIPLOMACIA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pekín e Islamabad hablan de cooperación científica. Un análisis del medio indio The Wire habla de alcance estratégico. Tú decides.",
+      "clips": [
+        "buscar:two flags side by side wind",
+        "buscar:map of asia satellite view @alcance estratégico"
+      ],
+      "texto": "ALCANCE ESTRATÉGICO",
+      "resalta": "ESTRATÉGICO",
+      "fuente": "The Wire"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Lo confirmado por la agencia china: es el primer extranjero, hizo un viaje de ida y vuelta y los tres están en buen estado de salud.",
+      "clips": [
+        "buscar:doctors checking astronaut medical exam @buen estado de salud",
+        "buscar:rescue team helicopter desert landing site"
+      ],
+      "titulo": "LO CONFIRMADO",
+      "items": [
+        "EL PRIMER EXTRANJERO",
+        "IDA Y VUELTA",
+        "BUEN ESTADO DE SALUD"
+      ],
+      "fuente": "Xinhua"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero queda un detalle. Uno de los tripulantes no ha vuelto a casa. ¿Quién se quedó arriba?",
+      "clips": [
+        "buscar:empty seat spacecraft interior dark",
+        "buscar:astronaut floating window earth lonely @se quedó arriba"
+      ],
+      "texto": "¿QUIÉN SE QUEDÓ ARRIBA?",
+      "efecto": "temblor",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se llama Zhu Yangzhu, comandante de la Shenzhou veintitrés. Se queda en Tiangong para completar la primera estancia de un año.",
+      "clips": [
+        "buscar:astronaut portrait helmet off space station",
+        "buscar:calendar year pages dark @un año"
+      ],
+      "texto": "ESTANCIA DE UN AÑO",
+      "resalta": "AÑO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un año entero en órbita. Trescientos sesenta y cinco días lejos de casa.",
+      "clips": [
+        "buscar:earth rotating from orbit night lights",
+        "buscar:sunrise sunset orbit time lapse @trescientos sesenta y cinco días"
+      ],
+      "texto": "365 DÍAS",
+      "numero": "365",
+      "arriba": "EN ÓRBITA",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ojo, que no todo está claro. La mayoría de fuentes habla de cinco días en la estación, pero hay quien dice que fue una semana.",
+      "clips": [
+        "buscar:foggy road uncertain mist",
+        "buscar:magnifying glass documents close up @hay quien dice"
+      ],
+      "texto": "NO TODO ESTÁ CLARO",
+      "resalta": "CLARO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Tampoco coinciden algunos nombres de la tripulación. Por eso aquí solo usamos lo que repiten varias agencias.",
+      "clips": [
+        "buscar:news agency newsroom screens",
+        "buscar:checklist pen ticking close up @solo usamos"
+      ],
+      "texto": "LO QUE REPITEN VARIAS AGENCIAS",
+      "resalta": "VARIAS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y qué falta por saber? Las fuentes no detallan cuántos experimentos hizo en realidad ni qué resultados dieron.",
+      "clips": [
+        "buscar:test tubes laboratory dark blue light",
+        "buscar:data charts screen scrolling close up @qué resultados dieron"
+      ],
+      "texto": "¿QUÉ FALTA POR SABER?"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Todavía no se sabe cuántos experimentos hizo, qué resultados dieron y si habrá más astronautas extranjeros.",
+      "clips": [
+        "buscar:spacesuit empty hanging locker",
+        "buscar:crowd of silhouettes international flags @más astronautas extranjeros"
+      ],
+      "titulo": "LO QUE NO SE SABE",
+      "items": [
+        "CUÁNTOS EXPERIMENTOS",
+        "QUÉ RESULTADOS DIERON",
+        "MÁS ASTRONAUTAS EXTRANJEROS"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y aquí va la respuesta a la pregunta del principio. China no solo mandó a un extranjero al espacio: abrió una puerta que hasta hoy estaba cerrada.",
+      "clips": [
+        "buscar:door opening bright light silhouette dark",
+        "buscar:astronaut stepping into light @abrió una puerta"
+      ],
+      "texto": "ABRIÓ UNA PUERTA",
+      "resalta": "PUERTA",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un solo hombre. Cuarenta años. Cinco días en órbita. Y un lugar en la historia de los viajes espaciales.",
+      "clips": [
+        "buscar:astronaut silhouette sunrise earth horizon",
+        "buscar:history book page turning close up @un lugar en la historia"
+      ],
+      "texto": "UN LUGAR EN LA HISTORIA",
+      "numero": "40",
+      "arriba": "AÑOS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Será el primero de muchos? ¿Habrá un astronauta de otro país en la próxima misión? Hoy nadie lo sabe, pero la pregunta ya está sobre la mesa.",
+      "clips": [
+        "buscar:multiple flags astronauts group photo",
+        "buscar:rocket on launch pad fog dawn @la próxima misión"
+      ],
+      "texto": "¿SERÁ EL PRIMERO DE MUCHOS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hoy, un piloto paquistaní vuelve a casa desde una estación china. Hace menos de dos años, esto era solo un acuerdo anunciado.",
+      "clips": [
+        "buscar:astronaut returning home hug family emotional",
+        "buscar:sunset horizon earth calm slow @vuelve a casa"
+      ],
+      "texto": "VUELVE A CASA",
+      "resalta": "CASA",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Suscríbete para enterarte antes que nadie de lo que pasa ahí arriba.",
+      "clips": [
+        "buscar:stars milky way timelapse night",
+        "buscar:subscribe bell notification neon dark @Suscríbete"
+      ],
+      "texto": "LO QUE PASA AHÍ ARRIBA",
+      "resalta": "ARRIBA",
+      "efecto": "suave"
+    }
+  ]
+}
