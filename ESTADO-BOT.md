@@ -102,3 +102,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-29 08:45 UTC · 2026-11-29-el-cuerpo-netflix-peticion · ✅ subido a YouTube · run 46240921098
 - 2026-11-29 16:44 UTC · 2026-11-29-palmeiras-campeon-libertadores · ✅ subido a YouTube · run 46282013605
 - 2026-11-30 00:43 UTC · 2026-11-30-hilux-pregunta-meta-ai · ✅ subido a YouTube · run 46326771317
+- 2026-11-30 08:43 UTC · 2026-11-30-rumor-ia-rompe-cifrado · ✅ subido a YouTube · run 46378684406
