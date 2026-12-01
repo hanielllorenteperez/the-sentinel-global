@@ -109,3 +109,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-30 00:43 UTC · 2026-11-30-hilux-pregunta-meta-ai · ✅ subido a YouTube · run 46326771317
 - 2026-11-30 08:43 UTC · 2026-11-30-rumor-ia-rompe-cifrado · ✅ subido a YouTube · run 46378684406
 - 2026-11-30 16:44 UTC · 2026-11-30-primer-extranjero-estacion-china · ✅ subido a YouTube · run 46458063048
+- 2026-12-01 00:34 UTC · 2026-12-01-cyber-monday-record-15000-millones · ✅ subido a YouTube · run 46542425375
