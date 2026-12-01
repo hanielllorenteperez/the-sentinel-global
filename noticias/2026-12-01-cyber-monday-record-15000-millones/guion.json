@@ -1,0 +1,533 @@
+{
+  "id": "2026-12-01-cyber-monday-record-15000-millones",
+  "cinta": "The Sentinel Global · Última hora · Cyber Monday",
+  "titulo": "15.000 millones en UN día… ¿récord real o TRUCO de precios? 🛒",
+  "descripcion": "Este Cyber Monday, Estados Unidos podría haber gastado más de 15.000 millones de dólares en internet en solo 24 horas, según las cifras y previsiones de Adobe. Te contamos cuánto se había gastado a las 5 de la tarde, cuánto llegará a plazos, qué papel juega la IA y por qué un récord en dólares no siempre significa comprar más cosas.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#CyberMonday #BlackFriday #Adobe #economía #compras #noticias #ultimahora\n\nContenido informativo: no es asesoría financiera.",
+  "etiquetas": [
+    "Cyber Monday",
+    "Cyber Monday 2026",
+    "Black Friday",
+    "Adobe Analytics",
+    "compras online",
+    "récord de ventas",
+    "comprar ahora pagar después",
+    "inteligencia artificial",
+    "precios",
+    "economía",
+    "noticias de hoy",
+    "última hora"
+  ],
+  "fuentes": [
+    "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/",
+    "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+    "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+    "https://moneywise.com/news/economy/cyber-monday-2026-spending-buy-now-pay-later",
+    "https://rallies.ai/news/consumers-spent-87-billion-online-on-cyber-monday-through-5-pm-et-adobe-analytics-data-show-0acae5a8b37ca4bd",
+    "https://krro.com/2026/11/30/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts/",
+    "https://www.informador.mx/economia/cyber-monday-2026-podria-dejar-record-del-gta-vi-a-los-agentes-de-ia-y-que-estan-comprando-en-estados-unidos-20261130-0067.html",
+    "https://www.proceso.com.mx/economia/2026/11/30/el-cyber-monday-podria-marcar-record-de-compras-online-384590.html",
+    "https://www.telemundoatlanta.com/2026/11/30/el-cyber-monday-podra-marcar-rcord-de-compras-online/",
+    "https://www.univision.com/noticias/estados-unidos/el-cyber-monday-podria-establecer-un-record-diario-de-gasto-en-linea"
+  ],
+  "musica": "curiosidad",
+  "aviso_financiero": true,
+  "rotulos": [
+    "EN DIRECTO",
+    "CYBER MONDAY 2026",
+    "NOTICIA EN DESARROLLO",
+    "DETRÁS DE LA CIFRA",
+    "ÚLTIMA HORA",
+    "LO QUE NO TE CUENTAN"
+  ],
+  "miniatura": {
+    "texto": "RÉCORD EN 24 HORAS",
+    "rojo": "15.000 MILLONES",
+    "escena": 1
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Última hora. Este lunes, Estados Unidos pudo gastar más de quince mil millones de dólares en internet en un solo día. Nunca había pasado.",
+      "clips": [
+        "buscar:online shopping laptop credit card night",
+        "buscar:dollar bills falling slow motion @quince mil millones de dólares",
+        "buscar:person clicking buy button close up @en internet"
+      ],
+      "texto": "QUINCE MIL MILLONES",
+      "etiqueta": "ÚLTIMA HORA",
+      "efecto": "flash",
+      "musica": "misterio",
+      "fuente": "Adobe Analytics"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Quédate hasta el final. Te cuento cuánto se gastó, quién paga a plazos y el detalle de los precios que casi nadie mira.",
+      "clips": [
+        "buscar:price tags store shelves close up @de los precios",
+        "buscar:magnifying glass receipt close up @el detalle"
+      ],
+      "texto": "EL DETALLE DE LOS PRECIOS",
+      "resalta": "PRECIOS",
+      "lugar": "ESTADOS UNIDOS · 30 NOV 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Es un récord de verdad? ¿O estamos pagando más por lo mismo?",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:shopping cart full supermarket close up @pagando más por lo mismo"
+      ],
+      "texto": "¿RÉCORD DE VERDAD?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Empecemos por el principio. Era Cyber Monday, el lunes después del fin de semana de Acción de Gracias, y las tiendas llevaban meses preparándolo.",
+      "clips": [
+        "buscar:thanksgiving dinner table family @Acción de Gracias",
+        "buscar:warehouse workers packing boxes @las tiendas",
+        "buscar:calendar page flipping close up @meses"
+      ],
+      "texto": "ERA CYBER MONDAY",
+      "resalta": "CYBER",
+      "lugar": "ESTADOS UNIDOS · 30 NOV 2026"
+    },
+    {
+      "tipo": "numero",
+      "voz": "A las cinco de la tarde, hora del este, el contador de Adobe Analytics ya marcaba ocho mil setecientos millones de dólares.",
+      "clips": [
+        "buscar:digital counter numbers rolling dark screen @el contador",
+        "buscar:new york city skyline sunset aerial @hora del este",
+        "buscar:analytics dashboard screen close up @Adobe Analytics"
+      ],
+      "numero": "8.700",
+      "arriba": "MILLONES DE DÓLARES A LAS 5 PM",
+      "texto": "ADOBE ANALYTICS",
+      "fuente": "Adobe Analytics"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Eso es un ocho coma siete por ciento más que el año pasado a esa misma hora. Y todavía quedaba toda la noche.",
+      "clips": [
+        "buscar:clock face ticking close up @a esa misma hora",
+        "buscar:night city traffic lights timelapse @toda la noche"
+      ],
+      "texto": "TODAVÍA QUEDABA TODA LA NOCHE",
+      "resalta": "NOCHE"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Para entender la cifra, mira tres cosas: el Viernes Negro, el récord del año pasado y la previsión de Adobe.",
+      "clips": [
+        "buscar:black friday shoppers crowd store @el Viernes Negro",
+        "buscar:trophy gold close up dark @el récord",
+        "buscar:forecast chart presentation office @la previsión"
+      ],
+      "titulo": "TRES CLAVES",
+      "items": [
+        "VIERNES NEGRO",
+        "RÉCORD DEL AÑO PASADO",
+        "PREVISIÓN DE ADOBE"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "El Viernes Negro cerró con trece mil cien millones de dólares en compras online. Un once por ciento más que en dos mil veinticinco, según Adobe.",
+      "clips": [
+        "buscar:black friday sale sign red store",
+        "buscar:smartphone shopping app scrolling close up @compras online",
+        "buscar:calculator percent close up @un once por ciento"
+      ],
+      "numero": "13.100",
+      "arriba": "VIERNES NEGRO · MILLONES DE DÓLARES",
+      "texto": "UN ONCE POR CIENTO MÁS",
+      "fuente": "Adobe / Washington Post"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y la semana entera, desde Acción de Gracias hasta este lunes, apuntaba a unos cuarenta y ocho mil millones de dólares, según las proyecciones de Adobe.",
+      "clips": [
+        "buscar:calendar week days close up @la semana entera",
+        "buscar:shopping bags city street crowd @Acción de Gracias",
+        "buscar:forecast screen numbers analyst @las proyecciones"
+      ],
+      "texto": "LA SEMANA ENTERA",
+      "resalta": "ENTERA",
+      "fuente": "Adobe"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero el Cyber Monday siempre pesa más. El año pasado fue el día récord: catorce mil doscientos cincuenta millones de dólares.",
+      "clips": [
+        "buscar:cyber monday sale banner laptop",
+        "buscar:gold trophy podium spotlight @el día récord",
+        "buscar:stack of cash dollars close up @catorce mil doscientos cincuenta millones"
+      ],
+      "texto": "EL DÍA RÉCORD",
+      "resalta": "RÉCORD",
+      "lugar": "ESTADOS UNIDOS · CYBER MONDAY 2025",
+      "fuente": "Adobe"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y cuánto se esperaba esta vez? Aquí es donde la historia da un giro.",
+      "clips": [
+        "buscar:dark corridor door light opening slowly",
+        "buscar:crystal ball fortune teller dark @se esperaba"
+      ],
+      "texto": "¿CUÁNTO SE ESPERABA?",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "En septiembre, Adobe calculó quince mil cien millones. Sería la primera vez que un solo día de compras online pasa de quince mil millones.",
+      "clips": [
+        "buscar:calendar september page close up @En septiembre",
+        "buscar:data analyst computer charts office @Adobe",
+        "buscar:rocket launch smoke sky @pasa de quince mil millones"
+      ],
+      "texto": "PASA DE QUINCE MIL MILLONES",
+      "resalta": "QUINCE",
+      "fuente": "Adobe"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y con los datos de la tarde, la apuesta subió: entre quince mil doscientos y quince mil setecientos millones de dólares.",
+      "clips": [
+        "buscar:casino chips stack pushed table @la apuesta",
+        "buscar:stock ticker numbers green rising @subió"
+      ],
+      "texto": "LA APUESTA SUBIÓ",
+      "resalta": "APUESTA"
+    },
+    {
+      "tipo": "grafico",
+      "voz": "Míralo en una gráfica. El año pasado, catorce mil doscientos cincuenta. Esta vez, entre quince mil doscientos y quince mil setecientos. Es entre un siete y un diez por ciento más.",
+      "clips": [
+        "buscar:bar chart growing dark background"
+      ],
+      "titulo": "CYBER MONDAY EN EE. UU.",
+      "valor": "15,7",
+      "unidad": "MIL MILLONES $ (TOPE DE LA PREVISIÓN)",
+      "barras": [
+        {
+          "l": "2025",
+          "v": 14.25
+        },
+        {
+          "l": "VIERNES NEGRO 2026",
+          "v": 13.1
+        },
+        {
+          "l": "2026 MÍNIMO",
+          "v": 15.2
+        },
+        {
+          "l": "2026 MÁXIMO",
+          "v": 15.7
+        }
+      ],
+      "fuente": "Adobe",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Si se cumple, son unos diez millones de dólares por minuto. Más de ciento setenta mil dólares cada segundo.",
+      "clips": [
+        "buscar:stopwatch ticking close up dark @cada segundo",
+        "buscar:cash register opening money @diez millones de dólares",
+        "buscar:hourglass sand falling macro @por minuto"
+      ],
+      "numero": "170.000",
+      "arriba": "DÓLARES CADA SEGUNDO",
+      "texto": "CADA SEGUNDO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cada segundo. Mientras ves este vídeo, miles de personas pulsan comprar sin pensarlo demasiado.",
+      "clips": [
+        "buscar:finger pressing button smartphone close up @pulsan comprar",
+        "buscar:crowd of people walking city timelapse @miles de personas"
+      ],
+      "texto": "PULSAN COMPRAR",
+      "resalta": "COMPRAR",
+      "musica": "curiosidad"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién está comprando tanto? ¿Y con qué dinero?",
+      "clips": [
+        "buscar:shopper walking with bags mall @comprando tanto",
+        "buscar:wallet empty close up hand @con qué dinero"
+      ],
+      "texto": "¿CON QUÉ DINERO?"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Primera pista: pagar después. Adobe prevé que el sistema de comprar ahora y pagar más tarde mueva unos mil noventa millones de dólares solo este lunes.",
+      "clips": [
+        "buscar:credit card payment terminal close up @pagar más tarde",
+        "buscar:installment payment app phone @comprar ahora",
+        "buscar:dollar bills counting hands @mil noventa millones"
+      ],
+      "numero": "1.090",
+      "arriba": "MILLONES · COMPRAR AHORA, PAGAR DESPUÉS",
+      "texto": "PAGAR DESPUÉS",
+      "fuente": "Adobe"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es decir, una parte de ese récord todavía no se ha pagado. Se irá pagando en cuotas, durante semanas o meses.",
+      "clips": [
+        "buscar:calendar dates crossing off close up @en cuotas",
+        "buscar:bills envelopes mailbox close up @todavía no se ha pagado"
+      ],
+      "texto": "TODAVÍA NO SE HA PAGADO",
+      "resalta": "NO"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Segunda pista: la inteligencia artificial. Adobe espera que el tráfico hacia las tiendas desde asistentes de IA suba un ochenta y ocho por ciento.",
+      "clips": [
+        "buscar:artificial intelligence chatbot screen typing @asistentes de IA",
+        "buscar:website traffic analytics graph rising @el tráfico",
+        "buscar:futuristic blue neural network glow @la inteligencia artificial"
+      ],
+      "titulo": "LA PISTA DE LA IA",
+      "items": [
+        "ASISTENTES DE IA",
+        "TRÁFICO HACIA LAS TIENDAS",
+        "OCHENTA Y OCHO POR CIENTO"
+      ],
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No hablamos de robots que compran solos. Hablamos de gente que le pregunta a un chatbot qué comprar y hace clic en el enlace que le sale.",
+      "clips": [
+        "buscar:person typing question laptop night @le pregunta a un chatbot",
+        "buscar:mouse click link screen close up @hace clic en el enlace"
+      ],
+      "texto": "LE PREGUNTA A UN CHATBOT",
+      "resalta": "CHATBOT"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y la tercera pista: ¿qué se está llevando la gente a casa?",
+      "clips": [
+        "buscar:delivery boxes doorstep porch @a casa",
+        "buscar:person opening cardboard box curious @qué se está llevando"
+      ],
+      "texto": "¿QUÉ SE ESTÁ LLEVANDO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La prensa económica habla de nuevos aparatos electrónicos y hasta del lanzamiento de GTA seis como imán de compras.",
+      "clips": [
+        "buscar:new electronics gadgets display store @aparatos electrónicos",
+        "buscar:gamer playing console dark room neon @GTA seis",
+        "buscar:magnet attracting metal macro @imán de compras"
+      ],
+      "texto": "NUEVOS APARATOS ELECTRÓNICOS",
+      "resalta": "ELECTRÓNICOS",
+      "fuente": "El Informador"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Todo parece perfecto. Pero ¿y si el récord es, en parte, una ilusión?",
+      "clips": [
+        "buscar:mirror reflection broken glass dark @una ilusión",
+        "buscar:magician hands card trick close up @el récord"
+      ],
+      "texto": "¿UNA ILUSIÓN?",
+      "efecto": "temblor",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Porque hay un detalle que cambia la lectura de todo. Los precios subieron.",
+      "clips": [
+        "buscar:price increase sign gas station numbers @Los precios subieron",
+        "buscar:grocery shelves expensive prices close up @un detalle"
+      ],
+      "texto": "LOS PRECIOS SUBIERON",
+      "resalta": "SUBIERON",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según un análisis citado esta semana en la prensa económica, los precios más altos explicarían aproximadamente la mitad del crecimiento previsto en las ventas navideñas.",
+      "clips": [
+        "buscar:pie chart half highlighted dark @la mitad",
+        "buscar:economist reading newspaper desk @la prensa económica",
+        "buscar:rising arrow chart red @el crecimiento"
+      ],
+      "numero": "≈50%",
+      "arriba": "DEL CRECIMIENTO PREVISTO",
+      "texto": "LA MITAD DEL CRECIMIENTO",
+      "fuente": "Prensa económica",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es una estimación, no un dato oficial. Pero la idea es sencilla: si todo cuesta más, la cifra sube aunque la cesta sea la misma.",
+      "clips": [
+        "buscar:shopping basket same items close up @la cesta",
+        "buscar:coins pile growing macro @la cifra sube"
+      ],
+      "texto": "AUNQUE LA CESTA SEA LA MISMA",
+      "resalta": "MISMA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Entonces el récord es falso? No. Pero tampoco es la historia completa.",
+      "clips": [
+        "buscar:puzzle pieces missing close up @la historia completa",
+        "buscar:question mark neon dark wall @es falso"
+      ],
+      "texto": "¿EL RÉCORD ES FALSO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y aquí está lo que todavía no sabemos. Cuando se grabó este vídeo, Adobe no había publicado la cifra final del día.",
+      "clips": [
+        "buscar:empty chair press conference podium dark @Adobe",
+        "buscar:unfinished report paper desk lamp @la cifra final",
+        "buscar:clock midnight close up @del día"
+      ],
+      "texto": "LA CIFRA FINAL",
+      "resalta": "FINAL",
+      "musica": "tension",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las previsiones, además, ya se habían corregido una vez al alza. Pueden quedarse cortas, o pasarse.",
+      "clips": [
+        "buscar:eraser correcting numbers paper close up @se habían corregido",
+        "buscar:arrow going up down chart @al alza"
+      ],
+      "texto": "YA SE HABÍAN CORREGIDO",
+      "resalta": "CORREGIDO"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Lo que sí sabemos es esto: ocho mil setecientos millones hasta las cinco, un Viernes Negro récord y una temporada de récord prevista.",
+      "clips": [
+        "buscar:detective notes pinboard evidence @lo que sí sabemos",
+        "buscar:clock five oclock wall close up @hasta las cinco",
+        "buscar:holiday lights christmas street night @una temporada"
+      ],
+      "titulo": "LO QUE SÍ SABEMOS",
+      "items": [
+        "HASTA LAS CINCO",
+        "VIERNES NEGRO RÉCORD",
+        "TEMPORADA DE RÉCORD"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "La temporada completa, del uno de noviembre al treinta y uno de diciembre, rondaría los doscientos setenta y cinco mil millones, según Adobe. Un seis coma siete por ciento más.",
+      "clips": [
+        "buscar:christmas shopping bags street lights @la temporada",
+        "buscar:calendar december close up @treinta y uno de diciembre",
+        "buscar:money stacks growing timelapse @doscientos setenta y cinco mil millones"
+      ],
+      "numero": "275.100",
+      "arriba": "MILLONES · PREVISIÓN DE LA TEMPORADA",
+      "texto": "SEGÚN ADOBE",
+      "fuente": "Adobe",
+      "musica": "drama"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Para ponerlo en perspectiva: no es una explosión. Es un crecimiento, y según algunos análisis, ayudado por los precios.",
+      "clips": [
+        "buscar:fireworks explosion night sky @una explosión",
+        "buscar:gentle slope graph line rising @un crecimiento"
+      ],
+      "texto": "NO ES UNA EXPLOSIÓN",
+      "resalta": "EXPLOSIÓN"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y hay otro detalle curioso. Adobe habla de descuentos de hasta el treinta por ciento. Ojo con la palabra hasta: es un tope, no lo que paga cada cliente.",
+      "clips": [
+        "buscar:discount percent sign sale tag close up @descuentos",
+        "buscar:magnifying glass fine print @la palabra hasta",
+        "buscar:cashier scanning products supermarket @cada cliente"
+      ],
+      "texto": "OJO CON LA PALABRA HASTA",
+      "resalta": "HASTA",
+      "fuente": "Adobe"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo saber si una oferta es real? Compara el precio de hoy con el de las semanas anteriores.",
+      "clips": [
+        "buscar:person comparing prices phone store aisle @si una oferta es real",
+        "buscar:price history chart screen @el precio de hoy"
+      ],
+      "texto": "SI UNA OFERTA ES REAL",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y esta es la revelación incómoda. El récord del Cyber Monday puede ser, a la vez, cierto y relativo.",
+      "clips": [
+        "buscar:balance scale gold close up @a la vez",
+        "buscar:dramatic dark stage spotlight @la revelación"
+      ],
+      "texto": "CIERTO Y RELATIVO",
+      "resalta": "RELATIVO",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cierto, porque se gasta más dinero que nunca. Relativo, porque ese dinero puede comprar menos y una parte llegará a plazos.",
+      "clips": [
+        "buscar:hands holding money dollars close up @más dinero que nunca",
+        "buscar:empty shopping cart aisle @comprar menos",
+        "buscar:calendar payments schedule @a plazos"
+      ],
+      "texto": "PUEDE COMPRAR MENOS",
+      "resalta": "MENOS",
+      "musica": "drama"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y queda una pregunta para diciembre: ¿fue este el gran pico de la temporada?",
+      "clips": [
+        "buscar:mountain peak clouds aerial dark @el gran pico",
+        "buscar:christmas lights bokeh night @diciembre"
+      ],
+      "texto": "¿FUE ESTE EL GRAN PICO?",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Quizá lo importante no sea cuánto gastamos, sino qué nos llevamos a casa por cada dólar.",
+      "clips": [
+        "buscar:coins in open palm slow motion @por cada dólar",
+        "buscar:front door home evening light @a casa"
+      ],
+      "texto": "POR CADA DÓLAR",
+      "resalta": "DÓLAR",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cuando Adobe publique la cifra final, la contamos aquí. Suscríbete para enterarte antes que nadie.",
+      "clips": [
+        "buscar:neon subscribe button dark @Suscríbete",
+        "buscar:news studio desk lights dark @la contamos aquí"
+      ],
+      "texto": "SUSCRÍBETE",
+      "resalta": "SUSCRÍBETE",
+      "efecto": "suave"
+    }
+  ]
+}

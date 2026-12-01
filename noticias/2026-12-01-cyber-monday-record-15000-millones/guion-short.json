@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-01-cyber-monday-record-15000-millones",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Última hora · Cyber Monday",
+  "titulo": "15.000 millones en UN día… ¿pero es un récord de verdad? 🛒",
+  "descripcion": "Estados Unidos pudo gastar más de 15.000 millones de dólares online este Cyber Monday. ¿Récord real o efecto de los precios? La historia completa, en el vídeo largo del canal.\n\n#CyberMonday #economía #noticias #shorts",
+  "etiquetas": [
+    "Cyber Monday",
+    "Adobe",
+    "compras online",
+    "economía",
+    "noticias",
+    "shorts"
+  ],
+  "musica": "curiosidad",
+  "aviso_financiero": true,
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este lunes, Estados Unidos pudo gastar quince mil millones de dólares en internet. En un solo día.",
+      "clips": [
+        "buscar:online shopping laptop credit card night",
+        "buscar:dollar bills falling slow motion @quince mil millones"
+      ],
+      "texto": "QUINCE MIL MILLONES",
+      "resalta": "QUINCE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "A las cinco de la tarde ya iban ocho mil setecientos millones. Y quedaba toda la noche.",
+      "clips": [
+        "buscar:digital counter numbers rolling dark screen @ocho mil setecientos millones",
+        "buscar:night city traffic lights timelapse @toda la noche"
+      ],
+      "numero": "8.700",
+      "arriba": "MILLONES A LAS 5 PM",
+      "texto": "TODA LA NOCHE"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Es un récord de verdad? ¿O pagamos más por lo mismo?",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:shopping cart full supermarket close up @pagamos más por lo mismo"
+      ],
+      "texto": "¿RÉCORD DE VERDAD?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una parte se pagará a plazos. Y otra, dicen los análisis, es que todo cuesta más.",
+      "clips": [
+        "buscar:installment payment app phone @a plazos",
+        "buscar:price tags store shelves close up @todo cuesta más"
+      ],
+      "texto": "TODO CUESTA MÁS",
+      "resalta": "MÁS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si el detalle que casi nadie mira lo cambia todo?",
+      "clips": [
+        "buscar:magnifying glass receipt close up @el detalle",
+        "buscar:detective evidence board red string"
+      ],
+      "texto": "¿EL DETALLE QUE NADIE MIRA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Quince mil millones? Mira el vídeo completo en el canal.",
+      "clips": [
+        "buscar:neon subscribe button dark @el vídeo completo",
+        "buscar:dollar bills falling slow motion @Quince mil millones"
+      ],
+      "texto": "VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+    }
+  ]
+}
