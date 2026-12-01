@@ -1,0 +1,516 @@
+{
+ "id": "2026-12-01-reclusa-embarazada-fuga-whataburger",
+ "cinta": "The Sentinel Global · Última hora · Albuquerque · La fuga",
+ "titulo": "Se pasó al asiento del conductor y SE FUE… y tardaron 4 días en hallarla 🚨",
+ "descripcion": "Una presa embarazada que volvía de una cita médica se escapó en un vehículo oficial mientras sus guardias paraban en un Whataburger de Albuquerque. Tras cuatro días de búsqueda, la policía la detuvo. Contamos lo que se sabe, lo que no, y las preguntas que quedan abiertas.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#Albuquerque #NuevoMexico #fuga #noticias #ultimahora #crimen",
+ "etiquetas": [
+  "Rebecca Taylor",
+  "Albuquerque",
+  "Nuevo México",
+  "fuga",
+  "reclusa embarazada",
+  "Whataburger",
+  "Departamento de Correcciones",
+  "Policía Estatal",
+  "noticias de hoy",
+  "última hora",
+  "crimen"
+ ],
+ "fuentes": [
+  "https://www.cbsnews.com/news/pregnant-inmate-captured-escape-corrections-suv-whataburger-stop/",
+  "https://www.nbcnews.com/news/us-news/pregnant-prisoner-escaped-whataburger-stop-caught-4-days-run-rcna611998",
+  "https://www.foxnews.com/us/new-mexico-state-police-nab-pregnant-inmate-run-days-allegedly-hijacking-corrections-vehicle",
+  "https://www.newsnationnow.com/crime/pregnant-inmate-rebecca-taylor-whataburger-arrested/",
+  "https://www.koat.com/article/escaped-inmate-rebecca-taylor-captured-albuquerque-new-mexico/74567338",
+  "https://www.infobae.com/estados-unidos/2026/11/27/reclusa-embarazada-escapo-en-nuevo-mexico-los-guardias-pararon-a-comer-hamburguesas-y-ella-huyo-en-la-camioneta-oficial/",
+  "https://www.santafenewmexican.com/news/local_news/new-mexico-state-police-arrest-pregnant-prisoner-accused-of-fleeing-in-transport-vehicle/article_d92d7dd9-4ae8-4712-a542-dd4176b6926c.html"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "EN DIRECTO",
+  "LA FUGA DE ALBUQUERQUE",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DE LA VERDAD",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "SE FUGÓ EN SU COCHE",
+  "rojo": "4 DÍAS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Una presa embarazada se pasó al asiento del conductor de un vehículo oficial y se fue. Los guardias habían parado a comer.",
+   "clips": [
+    "buscar:police suv driving highway dusk",
+    "buscar:driver seat steering wheel close up @asiento del conductor",
+    "buscar:fast food restaurant exterior night @parado a comer"
+   ],
+   "texto": "SE PASÓ AL ASIENTO",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "misterio",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento cómo lo hizo, cómo la encontraron cuatro días después y la pregunta que sigue sin respuesta.",
+   "clips": [
+    "buscar:detective desk evidence board red string",
+    "buscar:calendar pages flipping close up @cuatro días después"
+   ],
+   "texto": "CUATRO DÍAS DESPUÉS",
+   "resalta": "CUATRO",
+   "lugar": "ALBUQUERQUE, NUEVO MÉXICO · 25 NOV 2026"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo se escapa alguien que va custodiado por tres oficiales? ¿Y por qué nadie la detuvo en los primeros segundos?",
+   "clips": [
+    "buscar:prison guard silhouette walking corridor",
+    "buscar:stopwatch ticking close up dark @los primeros segundos"
+   ],
+   "texto": "¿CÓMO SE ESCAPA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por el principio. Es una historia de Nuevo México, de una camioneta oficial y de una puerta que nadie cerró a tiempo.",
+   "clips": [
+    "buscar:new mexico desert road aerial",
+    "buscar:car door opening close up @una puerta"
+   ],
+   "texto": "UNA PUERTA SIN CERRAR",
+   "resalta": "PUERTA",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Veintiséis años. Es la edad de Rebecca Taylor, la mujer que protagonizó la fuga, según las autoridades y la prensa estadounidense.",
+   "clips": [
+    "buscar:woman silhouette window dark prison",
+    "buscar:birthday candles close up @veintiséis años"
+   ],
+   "texto": "VEINTISÉIS AÑOS",
+   "numero": "26",
+   "arriba": "EDAD DE REBECCA TAYLOR"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cumplía una condena de seis años por una serie de robos de vehículos. Y estaba embarazada, algo que lo cambia todo en esta historia.",
+   "clips": [
+    "buscar:prison cell bars close up dark",
+    "buscar:car theft parking lot night @robos de vehículos",
+    "buscar:pregnant woman silhouette window @estaba embarazada"
+   ],
+   "texto": "ESTABA EMBARAZADA",
+   "resalta": "EMBARAZADA",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Seis años de prisión. Una sentencia que, según los reportes, se la habían dictado apenas en septiembre de este mismo año.",
+   "clips": [
+    "buscar:judge gavel slow motion",
+    "buscar:calendar september page close up @en septiembre"
+   ],
+   "texto": "SEIS AÑOS",
+   "numero": "6",
+   "arriba": "AÑOS DE CONDENA",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué hace una presa embarazada fuera de la cárcel un miércoles cualquiera? La respuesta es mucho más cotidiana de lo que imaginas.",
+   "clips": [
+    "buscar:question mark chalk blackboard",
+    "buscar:hospital corridor empty blurred @un miércoles"
+   ],
+   "texto": "UN MIÉRCOLES CUALQUIERA"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Volvía de una cita médica prenatal. Un traslado rutinario. Tres oficiales, un vehículo oficial y dos mujeres embarazadas en el asiento trasero.",
+   "clips": [
+    "buscar:doctor office waiting room empty",
+    "buscar:suv interior back seat close up @asiento trasero",
+    "buscar:ultrasound screen close up @cita médica prenatal"
+   ],
+   "texto": "UNA CITA MÉDICA",
+   "resalta": "MÉDICA",
+   "lugar": "ALBUQUERQUE · MIÉRCOLES 25 NOV 2026"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto es lo que sabemos del traslado: tres oficiales. Dos presas embarazadas. Un vehículo oficial, un Dodge Journey. Y una parada para comer.",
+   "clips": [
+    "buscar:dodge suv parked street",
+    "buscar:three police officers walking away @tres oficiales"
+   ],
+   "texto": "ESTO ES LO QUE SABEMOS",
+   "items": [
+    "TRES OFICIALES",
+    "DOS PRESAS EMBARAZADAS",
+    "UN DODGE JOURNEY",
+    "UNA PARADA PARA COMER"
+   ],
+   "fuente": "NewsNation"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pararon en un Whataburger, en la calle 98 Noroeste. Dos oficiales entraron al restaurante. Un teniente, según algunos medios, se quedó dentro del vehículo.",
+   "clips": [
+    "buscar:burger restaurant drive thru night",
+    "buscar:two men entering restaurant door @entraron al restaurante",
+    "buscar:man sitting passenger seat car @se quedó dentro"
+   ],
+   "texto": "ENTRARON AL RESTAURANTE",
+   "resalta": "RESTAURANTE",
+   "fuente": "NBC News"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y las esposas? Ninguna de las dos mujeres iba esposada. ¿Por qué? Precisamente porque estaban embarazadas.",
+   "clips": [
+    "buscar:handcuffs on table close up dark",
+    "buscar:pregnant woman hands on belly @estaban embarazadas"
+   ],
+   "texto": "¿Y LAS ESPOSAS?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "En muchos estados de Estados Unidos hay normas que limitan el uso de esposas con las presas embarazadas. Esa regla, aquí, pesó muchísimo.",
+   "clips": [
+    "buscar:law books library close up",
+    "buscar:handcuffs key close up hand @el uso de esposas"
+   ],
+   "texto": "ESA REGLA PESÓ",
+   "resalta": "PESÓ",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y entonces ocurrió. ¿Cuánto tarda alguien en pasar de atrás al asiento del conductor? Según los reportes, apenas unos segundos.",
+   "clips": [
+    "buscar:car interior steering wheel hands close up",
+    "buscar:keys in ignition close up @asiento del conductor"
+   ],
+   "texto": "¿CUÁNTO TARDA?",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Arrancó. La otra mujer embarazada, según los reportes, se bajó del vehículo. Y la camioneta salió del aparcamiento sin mirar atrás.",
+   "clips": [
+    "buscar:suv driving away parking lot night",
+    "buscar:woman stepping out of car @se bajó del vehículo",
+    "buscar:car tail lights night road @sin mirar atrás"
+   ],
+   "texto": "ARRANCÓ",
+   "resalta": "ARRANCÓ",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Guarda este dato, porque luego importa: ¿en qué momento exacto se dieron cuenta los guardias de que la camioneta ya no estaba?",
+   "clips": [
+    "buscar:empty parking space close up night",
+    "buscar:man running parking lot night @los guardias"
+   ],
+   "texto": "¿CUÁNDO SE DIERON CUENTA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las autoridades todavía no han explicado, paso a paso, cuánto tardó la alarma. Ese segundo de silencio es una de las grandes dudas.",
+   "clips": [
+    "buscar:radio dispatcher microphone close up",
+    "buscar:clock ticking close up dark @la alarma"
+   ],
+   "texto": "LAS GRANDES DUDAS",
+   "resalta": "DUDA",
+   "fuente": "KOAT"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero eso no fue lo más raro. Aquí la historia da un giro que nadie vio venir. La camioneta apareció, y ella no estaba dentro.",
+   "clips": [
+    "buscar:empty suv parked street dusk",
+    "buscar:abandoned car door open @la camioneta"
+   ],
+   "texto": "UN GIRO INESPERADO",
+   "resalta": "GIRO",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Una hora después. Eso fue lo que tardó la policía en encontrar el vehículo oficial, a unos cinco kilómetros del restaurante.",
+   "clips": [
+    "buscar:police car lights night rain",
+    "buscar:aerial suburban intersection night @cinco kilómetros"
+   ],
+   "texto": "UNA HORA DESPUÉS",
+   "numero": "1",
+   "arriba": "HORA DESPUÉS",
+   "fuente": "NewsNation"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Estaba cerca de la esquina de Crestview Drive con Churchill Road. Vacío. Sin ella. Y con una pregunta enorme: ¿a dónde se fue?",
+   "clips": [
+    "buscar:street corner sign night",
+    "buscar:empty seat car interior close up @vacío"
+   ],
+   "texto": "SIN ELLA",
+   "resalta": "ELLA",
+   "lugar": "CRESTVIEW DRIVE Y CHURCHILL ROAD · ALBUQUERQUE"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo desaparece una mujer embarazada, sin esposas, sin coche, en una ciudad de más de medio millón de personas?",
+   "clips": [
+    "buscar:city aerial night lights",
+    "buscar:crowd walking blurred street @una ciudad"
+   ],
+   "texto": "UNA CIUDAD DE MÁS",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se activó la búsqueda. La policía del condado de Bernalillo, la policía de Albuquerque y el Servicio de Alguaciles de Estados Unidos.",
+   "clips": [
+    "buscar:police cars convoy night lights",
+    "buscar:sheriff badge close up @la policía del condado",
+    "buscar:us marshals vehicle @Servicio de Alguaciles"
+   ],
+   "texto": "SE ACTIVÓ LA BÚSQUEDA",
+   "resalta": "BÚSQUEDA",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Cinco mil dólares. Esa fue la recompensa que ofrecieron los alguaciles federales por cualquier pista que llevara a Rebecca Taylor.",
+   "clips": [
+    "buscar:cash dollar bills close up dark",
+    "buscar:wanted poster wall close up @cualquier pista"
+   ],
+   "texto": "5.000 DÓLARES",
+   "numero": "5000",
+   "arriba": "DÓLARES DE RECOMPENSA",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pasó el jueves. Pasó el viernes. Pasó el sábado. Cada día que pasaba, la historia se hacía un poco más grande.",
+   "clips": [
+    "buscar:calendar page turning slow close up",
+    "buscar:phone notification night @cada día"
+   ],
+   "texto": "PASÓ EL VIERNES",
+   "resalta": "VIERNES",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Mientras tanto, nadie sabía lo básico. ¿Estaba bien? ¿Necesitaba atención médica? ¿Tenía a alguien ayudándola?",
+   "clips": [
+    "buscar:woman walking alone night street",
+    "buscar:hands holding phone dark @atención médica"
+   ],
+   "texto": "¿ESTABA BIEN?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las autoridades no han detallado cómo estaba su salud durante esos días. Y tampoco han dicho cómo estaba su embarazo. Esa parte sigue siendo un misterio.",
+   "clips": [
+    "buscar:fog empty road night",
+    "buscar:pregnant belly silhouette soft light @su embarazo"
+   ],
+   "texto": "SIGUE SIENDO UN MISTERIO",
+   "resalta": "MISTERIO",
+   "efecto": "suave",
+   "musica": "drama"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cuatro días. Y el domingo 29 de noviembre, justo cuando caía la noche, llegó el final. Había una pista. Una llamada.",
+   "clips": [
+    "buscar:phone ringing dark room close up",
+    "buscar:night sky sunset city @cuando caía la noche"
+   ],
+   "texto": "UNA LLAMADA",
+   "resalta": "LLAMADA",
+   "lugar": "SUROESTE DE ALBUQUERQUE · DOMINGO 29 NOV 2026"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Las siete y treinta y seis de la tarde. Esa es la hora exacta que dieron las autoridades para la detención.",
+   "clips": [
+    "buscar:clock face 7 36 close up dark",
+    "buscar:state police car night lights @la detención"
+   ],
+   "texto": "7:36 DE LA TARDE",
+   "numero": "19:36",
+   "arriba": "HORA DE LA DETENCIÓN",
+   "efecto": "flash",
+   "musica": "epica",
+   "fuente": "Departamento de Correcciones de NM"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La Policía Estatal de Nuevo México la detuvo en el suroeste de Albuquerque. Según algunos medios, la pista llegó de un familiar.",
+   "clips": [
+    "buscar:state trooper car night",
+    "buscar:phone call tip worried person @un familiar",
+    "buscar:suburban house night exterior @el suroeste"
+   ],
+   "texto": "LA POLICÍA ESTATAL",
+   "resalta": "ESTATAL",
+   "fuente": "Fox News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Con ella había otra mujer, de treinta y cinco años, llamada Trisha Peralta. También fue arrestada, acusada de esconder a la fugitiva.",
+   "clips": [
+    "buscar:two women silhouette dark house",
+    "buscar:handcuffs closing close up @fue arrestada"
+   ],
+   "texto": "OTRA MUJER ARRESTADA",
+   "resalta": "ARRESTADA"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Los cargos contra Taylor ahora son tres. Intento de fuga de una penitenciaría. Robo de vehículo de motor. Y alteración de pruebas.",
+   "clips": [
+    "buscar:legal documents stack close up",
+    "buscar:court gavel close up dark @los cargos"
+   ],
+   "texto": "LOS CARGOS CONTRA TAYLOR",
+   "items": [
+    "FUGA DE PENITENCIARÍA",
+    "ROBO DE VEHÍCULO",
+    "ALTERACIÓN DE PRUEBAS"
+   ],
+   "efecto": "golpe"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué significa «alteración de pruebas»? Las autoridades no han dicho cuáles fueron esas pruebas, ni qué intentó ocultar.",
+   "clips": [
+    "buscar:evidence bag close up dark",
+    "buscar:shredded papers close up @pruebas"
+   ],
+   "texto": "¿QUÉ INTENTÓ OCULTAR?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "El Departamento de Correcciones de Nuevo México anunció una investigación interna para identificar los factores que llevaron a la fuga.",
+   "clips": [
+    "buscar:office investigation files desk close up",
+    "buscar:officer writing report close up @una investigación interna"
+   ],
+   "texto": "INVESTIGACIÓN INTERNA",
+   "resalta": "INTERNA",
+   "fuente": "NM Corrections"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Se rompió algún protocolo? ¿Debieron quedarse los tres oficiales dentro del vehículo? Esa pregunta sigue abierta.",
+   "clips": [
+    "buscar:rulebook protocol document close up",
+    "buscar:officers standing guard restaurant @los tres oficiales"
+   ],
+   "texto": "¿SE ROMPIÓ EL PROTOCOLO?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ojo con los detalles, porque los medios no coinciden del todo. Cambian el centro penitenciario y hasta cómo describen el vehículo.",
+   "clips": [
+    "buscar:newspaper stack close up",
+    "buscar:magnifying glass over text @los detalles"
+   ],
+   "texto": "LOS MEDIOS NO COINCIDEN",
+   "resalta": "COINCIDEN",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Por eso solo contamos lo que se repite en varias fuentes. Lo demás, mientras no lo confirme una autoridad, no lo damos por cierto.",
+   "clips": [
+    "buscar:fact checking notebook pen close up",
+    "buscar:official press conference podium @una autoridad"
+   ],
+   "texto": "SOLO CONTAMOS LO QUE SE REPITE",
+   "resalta": "CONFIRMADO"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Cuatro días de huida. Del miércoles 25 al domingo 29. Cuatro días en los que una ciudad entera estuvo buscando a una sola persona.",
+   "clips": [
+    "buscar:calendar days crossed out close up",
+    "buscar:albuquerque city skyline dusk @una ciudad entera"
+   ],
+   "texto": "CUATRO DÍAS DE HUIDA",
+   "numero": "4",
+   "arriba": "DÍAS DE HUIDA"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ahora Rebecca Taylor está de nuevo bajo custodia, con una condena larga y tres cargos nuevos que pueden alargarla todavía más.",
+   "clips": [
+    "buscar:prison corridor empty dark",
+    "buscar:cell door closing slow @bajo custodia"
+   ],
+   "texto": "DE NUEVO BAJO CUSTODIA",
+   "resalta": "CUSTODIA",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "No ha terminado. Un tribunal tendrá que decidir qué ocurre con esos cargos, y la investigación interna todavía no ha dado resultados.",
+   "clips": [
+    "buscar:courthouse exterior steps dusk",
+    "buscar:judge desk papers close up @un tribunal"
+   ],
+   "texto": "NO HA TERMINADO",
+   "resalta": "TERMINADO",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Así que te dejo con esto: ¿falló una persona, falló una regla, o fue simplemente un segundo imposible de prever?",
+   "clips": [
+    "buscar:red question mark light dark room",
+    "buscar:empty police seat car interior @falló una persona"
+   ],
+   "texto": "¿FALLÓ UNA REGLA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un descuido de unos segundos, y una ciudad entera pasó cuatro días buscando a una sola mujer. Ese es el detalle que lo cambia todo.",
+   "clips": [
+    "buscar:parking lot night empty light pole",
+    "buscar:hamburger fast food close up night @un descuido"
+   ],
+   "texto": "UN DESCUIDO DE SEGUNDOS",
+   "resalta": "DESCUIDO",
+   "efecto": "flash",
+   "musica": "epica"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si te ha enganchado, suscríbete para enterarte antes que nadie. Cuéntame en los comentarios qué habrías hecho tú en ese aparcamiento.",
+   "clips": [
+    "buscar:neon subscribe button dark",
+    "buscar:city night timelapse lights @enterarte antes que nadie"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "musica": "reflexion"
+  }
+ ]
+}

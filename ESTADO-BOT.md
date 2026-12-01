@@ -45,6 +45,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-30 · Rumor de que una IA rompió el cifrado RSA (Aaronson, Musk, 21 criptógrafos forman el CIRG, Coinbase, Bitcoin no usa RSA) · [hackeos/ciberseguridad]
 - 2026-11-30 · Primer astronauta extranjero (Zeeshan Ali, Pakistán) en la estación china Tiangong: despegue Shenzhou-24 (25 nov) y regreso en Shenzhou-23 (30 nov) · [espacio]
 - 2026-12-01 · Cyber Monday 2026: 15.000 M$ en un día (Adobe: 8.700 M$ a las 5 pm, Viernes Negro 13.100 M$, previsión 15.200-15.700 M$ vs 14.250 M$ de 2025, pagar después, IA +88 %, precios) · [dinero/consumo]
+- 2026-12-01 · Fuga de Rebecca Taylor (reclusa embarazada, Whataburger de Albuquerque, 25-29 nov; recapturada, 3 cargos nuevos) · [crimen]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -81,6 +82,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-30 · Primer extranjero en Tiangong (Zeeshan Ali) · «noticias más vistas hoy» dio solo política (elecciones España 29N, evitada); una búsqueda «última hora tecnología OR espacio <fecha>» dio el tema vía Infobae/EFE y varios medios lo confirmaron. Candidata descartada: título de Antonelli (1 nov, no es de hoy) y rumor de muerte de Bronson Reed (sin confirmar). Duración (5 días vs una semana), nombres de la tripulación (Zhang Zhiyuan vs otro) y suplente (Daud) difieren → atribuido o señalado como no claro; experimentos solo según SUPARCO; lectura estratégica atribuida a The Wire/CNN. WebFetch sigue sin resolver dominios. Sin wiki:.
 
 - 2026-12-01 · Cyber Monday récord (Adobe) · «noticias más vistas hoy» dio solo política (PSOE/PP, Pujol Ferrusola: una sola fuente → descartado) y la Copa Davis no se pudo confirmar; «Cyber Monday 2026 récord» dio 10+ medios. La cifra final del día aún no estaba publicada → se cuenta como previsión/parcial (8.700 M$ a las 5 pm) y se dice. Cifra «primera vez >1.000 M$ en pagar después» contradice a Adobe 2025 → omitida. WebFetch sigue sin resolver dominios; el buscador a veces devuelve «tus cifras» del prompt: contrastar con titulares.
+
+- 2026-12-01 · Fuga de reclusa embarazada en Albuquerque · «noticias más vistas hoy <fecha>» dio la lista de Telemundo con el tema; «<nombre> Whataburger Albuquerque» en español e inglés confirmó con 8+ medios (CBS, NBC, Fox, NewsNation, KOAT). WebFetch sigue sin resolver dominios (Infobae, Telemundo). Datos que difieren (centro penitenciario Grants/Gallup, si el teniente iba dentro, quién dio la pista) se omiten o se atribuyen; salud del embarazo: «no se ha informado». Tema de Star Wars Starfighter descartado (tráiler de agosto, no es de hoy).
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

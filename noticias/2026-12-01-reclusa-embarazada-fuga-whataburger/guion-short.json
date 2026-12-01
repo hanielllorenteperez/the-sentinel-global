@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-01-reclusa-embarazada-fuga-whataburger",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · La fuga de Albuquerque",
+ "titulo": "Se pasó al asiento del conductor y SE FUE… 🚨😳",
+ "descripcion": "Una presa embarazada se escapó en un vehículo oficial mientras sus guardias paraban a comer. La historia completa, en el vídeo largo del canal.\n\n#fuga #Albuquerque #noticias #shorts",
+ "etiquetas": [
+  "fuga",
+  "Albuquerque",
+  "Nuevo México",
+  "noticias",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Una presa embarazada se pasó al asiento del conductor y se fue.",
+   "clips": [
+    "buscar:driver seat steering wheel close up",
+    "buscar:police suv driving highway dusk @se fue"
+   ],
+   "texto": "SE PASÓ AL ASIENTO",
+   "resalta": "ASIENTO",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Los guardias habían parado a comer. ¿Cómo pudo pasar?",
+   "clips": [
+    "buscar:fast food restaurant exterior night @habían parado a comer",
+    "buscar:question mark neon dark wall"
+   ],
+   "texto": "¿CÓMO PUDO PASAR?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Cuatro días. Eso tardó la policía en encontrarla.",
+   "clips": [
+    "buscar:calendar days crossed out close up",
+    "buscar:police car lights night rain @la policía"
+   ],
+   "texto": "CUATRO DÍAS",
+   "numero": "4",
+   "arriba": "DÍAS DE HUIDA"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero hay un detalle que nadie ha explicado todavía.",
+   "clips": [
+    "buscar:fog empty road night",
+    "buscar:magnifying glass over text @un detalle"
+   ],
+   "texto": "UN DETALLE",
+   "resalta": "DETALLE"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mira el vídeo completo en el canal.",
+   "clips": [
+    "buscar:neon subscribe button dark",
+    "buscar:city night timelapse lights @el vídeo completo"
+   ],
+   "texto": "VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+  }
+ ]
+}
