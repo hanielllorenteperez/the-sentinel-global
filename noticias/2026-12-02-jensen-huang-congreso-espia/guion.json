@@ -1,0 +1,525 @@
+{
+ "id": "2026-12-02-jensen-huang-congreso-espia",
+ "cinta": "The Sentinel Global · Última hora · Jensen Huang",
+ "aviso_financiero": true,
+ "titulo": "Jensen HUANG, 12 horas a puerta cerrada: ¿qué NO recordó? 🔥",
+ "descripcion": "El jefe de Nvidia pasó casi doce horas respondiendo a dos comités del Congreso de EE. UU. sobre Alice Huang, una exejecutiva de Megaspeed sospechosa de vínculos con la inteligencia china, y sobre los chips de IA. Te contamos qué negó, qué dicen los congresistas y qué no se ha probado.\n\nEste vídeo es informativo y no es asesoría financiera. Investigar no es condenar: nadie ha probado públicamente las sospechas.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#JensenHuang #Nvidia #noticias #ultimahora #inteligenciaartificial",
+ "etiquetas": [
+  "Jensen Huang",
+  "Nvidia",
+  "Alice Huang",
+  "Megaspeed",
+  "Congreso de Estados Unidos",
+  "chips de IA",
+  "China",
+  "Brian Mast",
+  "John Moolenaar",
+  "noticias de hoy",
+  "última hora"
+ ],
+ "fuentes": [
+  "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+  "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
+  "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+  "https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing",
+  "https://thehill.com/homenews/house/6250549-jensen-huang-testimony-nvidia/",
+  "https://gestion.pe/mundo/eeuu/jensen-huang-sale-del-congreso-de-eeuu-tras-11-horas-de-interrogatorio-sobre-espia-y-china-noticia/",
+  "https://es-us.noticias.yahoo.com/acusan-jefe-nvidia-ceguera-deliberada-061900117.html",
+  "https://eltiempo.com/mundo/eeuu-y-canada/jensen-huang-ceo-de-nvidia-comparece-ante-el-congreso-de-ee-uu-el-directivo-afirma-que-la-compania-cumplio-las-leyes-de-control-de-exportaciones-3605912",
+  "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-senate-majority-leader-live-updates-rcna612074"
+ ],
+ "musica": "tension",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "HUANG ANTE EL CONGRESO",
+  "NOTICIA EN DESARROLLO",
+  "LO QUE NO RECORDÓ",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "INTERROGADO",
+  "rojo": "12 HORAS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Casi doce horas a puerta cerrada. El jefe de Nvidia, la empresa que mueve la inteligencia artificial, acaba de salir del Congreso de Estados Unidos.",
+   "clips": [
+    "buscar:capitol building washington night aerial",
+    "buscar:microphones press cameras dark hallway @a puerta cerrada"
+   ],
+   "texto": "CASI DOCE HORAS",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "tension",
+   "fuente": "EFE"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Entre once y doce horas, según el medio. Ese fue el tiempo que Jensen Huang pasó respondiendo preguntas de los legisladores, el martes uno de diciembre.",
+   "clips": [
+    "buscar:clock wall time lapse close up",
+    "buscar:empty chair interrogation room dark @respondiendo preguntas"
+   ],
+   "texto": "DOCE HORAS",
+   "numero": "12",
+   "unidad": "HORAS",
+   "arriba": "A PUERTA CERRADA",
+   "lugar": "WASHINGTON · 1 DIC 2026",
+   "fuente": "Euronews"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento qué negó, qué dijo no recordar y la pregunta que los congresistas dicen que sigue sin respuesta.",
+   "clips": [
+    "buscar:question mark shadow wall dark",
+    "buscar:man walking long corridor slow @sin respuesta"
+   ],
+   "texto": "SIN RESPUESTA",
+   "resalta": "RESPUESTA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Sabía el hombre que dirige Nvidia con quién hablaba? ¿Y adónde fueron algunos de los chips más codiciados del planeta?",
+   "clips": [
+    "buscar:businessman silhouette window city night",
+    "buscar:computer chip macro close up circuit @los chips"
+   ],
+   "texto": "¿SABÍA CON QUIÉN HABLABA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por la escena. Washington, el Capitolio, una sala sin cámaras y sin público. Solo legisladores, abogados y un empresario.",
+   "clips": [
+    "buscar:capitol dome washington dc sunrise",
+    "buscar:closed door meeting room table @una sala sin cámaras"
+   ],
+   "texto": "SIN CÁMARAS",
+   "resalta": "CÁMARAS",
+   "lugar": "WASHINGTON · 1 DIC 2026",
+   "fuente": "CNBC"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Allí estaban dos comités de la Cámara de Representantes: Asuntos Exteriores, que preside Brian Mast, y el comité especial sobre China, que lidera John Moolenaar.",
+   "clips": [
+    "buscar:us congress committee room wide",
+    "buscar:gavel on desk close up @el comité especial"
+   ],
+   "titulo": "LOS DOS COMITÉS",
+   "items": [
+    "ASUNTOS EXTERIORES",
+    "BRIAN MAST",
+    "SOBRE CHINA",
+    "JOHN MOOLENAAR"
+   ],
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "No fue una audiencia pública. Fue una entrevista a puerta cerrada. Y Huang no invocó ni la Quinta Enmienda ni el privilegio ejecutivo: respondió.",
+   "clips": [
+    "buscar:door closing slowly dark room",
+    "buscar:signature pen legal documents close up @privilegio ejecutivo"
+   ],
+   "texto": "LA QUINTA ENMIENDA",
+   "resalta": "ENMIENDA",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Todo gira alrededor de una mujer: Alice Huang. Antes ocupó un cargo en Megaspeed, una empresa de centros de datos con sede en Singapur.",
+   "clips": [
+    "buscar:singapore skyline aerial dusk",
+    "buscar:data center server racks blue lights @centros de datos"
+   ],
+   "texto": "ALICE HUANG",
+   "resalta": "HUANG",
+   "lugar": "SINGAPUR",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Según el congresista Mast, las compras de Megaspeed a Nvidia rondan los diez mil millones de dólares en un año y medio.",
+   "clips": [
+    "buscar:stack of cash dollar bills slow motion",
+    "buscar:shipping containers port crane @un año y medio"
+   ],
+   "texto": "10 MIL MILLONES",
+   "numero": "10",
+   "unidad": "MIL MILLONES $",
+   "arriba": "SEGÚN MAST",
+   "fuente": "CBS News",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y aquí aparece lo incómodo. Según las crónicas, Huang tuvo una relación personal con ella. ¿Puede eso convivir con un negocio de diez mil millones?",
+   "clips": [
+    "buscar:two coffee cups table blurred restaurant",
+    "buscar:scales of balance gold close up @un negocio"
+   ],
+   "texto": "¿UNA RELACIÓN PERSONAL?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero para entender cómo llegamos hasta aquí, hay que retroceder tres semanas. Porque en noviembre ya habían pasado cosas muy raras.",
+   "clips": [
+    "buscar:calendar pages flipping close up",
+    "buscar:rewind film reel old @retroceder tres semanas"
+   ],
+   "texto": "TRES SEMANAS",
+   "resalta": "SEMANAS",
+   "efecto": "flash",
+   "musica": "misterio"
+  },
+  {
+   "tipo": "lista",
+   "voz": "El doce de noviembre renunció. El veintitrés volvió. Y la acción subió un treinta y uno por ciento en un solo día, según las crónicas de entonces.",
+   "clips": [
+    "buscar:door leaving office empty desk",
+    "buscar:stock market green numbers rising @la acción subió"
+   ],
+   "titulo": "NOVIEMBRE",
+   "items": [
+    "RENUNCIÓ",
+    "VOLVIÓ",
+    "TREINTA Y UNO POR CIENTO"
+   ],
+   "fuente": "EFE"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y el veintisiete de noviembre, Bloomberg contó otra historia: chips Blackwell, prohibidos para China, aparecían en un centro de datos de Shanghái.",
+   "clips": [
+    "buscar:shanghai skyline night aerial",
+    "buscar:server room corridor dark close up @un centro de datos"
+   ],
+   "texto": "PROHIBIDOS PARA CHINA",
+   "resalta": "PROHIBIDOS",
+   "lugar": "SHANGHÁI · 27 NOV 2026",
+   "fuente": "Bloomberg"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Venían de Megaspeed? Bloomberg no lo demostró. Pero la sospecha ya flotaba en el aire, y el Congreso quiso respuestas directas del propio Huang.",
+   "clips": [
+    "buscar:fog drifting dark street lamp",
+    "buscar:circuit board burning orange glow @la sospecha"
+   ],
+   "texto": "¿VENÍAN DE MEGASPEED?"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto fue lo que Huang dijo, según CNBC: que no creía que fuera espía, que no dio información sensible y que Nvidia cumplió las leyes de exportación.",
+   "clips": [
+    "buscar:man reading statement podium close up",
+    "buscar:signing document stamp approved @cumplió las leyes"
+   ],
+   "titulo": "LO QUE DIJO HUANG",
+   "items": [
+    "NO CREÍA QUE FUERA ESPÍA",
+    "NO DIO INFORMACIÓN SENSIBLE",
+    "CUMPLIÓ LAS LEYES"
+   ],
+   "fuente": "CNBC",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dijo también que su relación y el negocio con Megaspeed eran, según Mast, dos cosas totalmente separadas, que no tenían nada que ver.",
+   "clips": [
+    "buscar:two roads diverging aerial",
+    "buscar:puzzle pieces apart on table @dos cosas"
+   ],
+   "texto": "TOTALMENTE SEPARADAS",
+   "resalta": "SEPARADAS",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y añadió algo que dio mucho que hablar: que en algún momento supo que Megaspeed estaba en una lista interna de empresas a las que no se debe vender.",
+   "clips": [
+    "buscar:red stop sign close up",
+    "buscar:list checklist paper pen close up @una lista interna"
+   ],
+   "texto": "NO SE DEBE VENDER",
+   "resalta": "VENDER",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo encaja una lista de «no vender» con ventas de diez mil millones? Moolenaar dijo que no le parecía creíble, con ese volumen y esa relación.",
+   "clips": [
+    "buscar:maze aerial green hedges",
+    "buscar:magnifying glass documents close up @no le parecía creíble"
+   ],
+   "texto": "¿CÓMO ENCAJA?",
+   "efecto": "temblor",
+   "musica": "drama"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Moolenaar contó otro detalle: Huang no reconoció conocer a Kang Wei, el marido de Alice Huang, que construyó centros de datos estatales en China.",
+   "clips": [
+    "buscar:old photograph couple blurred",
+    "buscar:beijing skyline smog aerial @en China"
+   ],
+   "texto": "EL MARIDO",
+   "resalta": "MARIDO",
+   "lugar": "CHINA",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cuál fue la frase más repetida? Según Mast, fue «no recuerdo» o «no lo sé», una y otra vez, durante todas esas horas.",
+   "clips": [
+    "buscar:man shrugging confused studio",
+    "buscar:empty memory notebook pages @no recuerdo"
+   ],
+   "texto": "¿NO RECUERDO?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mast resumió su impresión con dos palabras: ceguera deliberada. Una ceguera, dijo, en el cruce entre la seguridad nacional y los chips de Huang.",
+   "clips": [
+    "buscar:blindfold dark background close up",
+    "buscar:padlock chain security close up @seguridad nacional"
+   ],
+   "texto": "CEGUERA DELIBERADA",
+   "resalta": "CEGUERA",
+   "efecto": "flash",
+   "fuente": "CBS News",
+   "musica": "epica"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Moolenaar lo llamó muy ingenuo con el Partido Comunista Chino, y dijo que su credibilidad en seguridad nacional ha sufrido un golpe serio.",
+   "clips": [
+    "buscar:chinese flag waving slow",
+    "buscar:broken glass cracking close up @un golpe serio"
+   ],
+   "titulo": "LO QUE DIJERON",
+   "items": [
+    "MUY INGENUO",
+    "SEGURIDAD NACIONAL",
+    "GOLPE SERIO"
+   ],
+   "fuente": "CNBC"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Nvidia respondió que la comparecencia refleja su compromiso con la transparencia, y que la compañía cumplió todas las normas de control de exportaciones.",
+   "clips": [
+    "buscar:glass office building lobby wide",
+    "buscar:paper contract signed close up @las normas"
+   ],
+   "texto": "LA TRANSPARENCIA",
+   "resalta": "TRANSPARENCIA",
+   "fuente": "EFE",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "China, por su parte, rechazó las acusaciones de espionaje y las calificó de especulaciones infundadas, según informó la prensa internacional.",
+   "clips": [
+    "buscar:chinese lanterns night street",
+    "buscar:diplomat podium microphones @las acusaciones"
+   ],
+   "texto": "ESPECULACIONES INFUNDADAS",
+   "resalta": "INFUNDADAS",
+   "fuente": "Euronews",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿qué se sabe de verdad? Hasta donde hemos podido revisar, las fuentes no mencionan cargos contra Huang ni pruebas públicas de espionaje.",
+   "clips": [
+    "buscar:detective board red string photos",
+    "buscar:fingerprint close up dark @pruebas públicas"
+   ],
+   "texto": "¿QUÉ SE SABE DE VERDAD?",
+   "musica": "misterio"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que consta es esto: sospechas de vínculos, la declaración de Huang y las críticas duras de los congresistas. Nada más, por ahora.",
+   "clips": [
+    "buscar:notebook pen close up desk lamp",
+    "buscar:senator speaking microphone close up @las críticas"
+   ],
+   "titulo": "LO CONFIRMADO",
+   "items": [
+    "SOSPECHAS DE VÍNCULOS",
+    "LA DECLARACIÓN DE HUANG",
+    "LAS CRÍTICAS DE LOS CONGRESISTAS"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero la historia no termina aquí. Quedan capítulos pendientes, y el siguiente capítulo podría ser público, con las cámaras encendidas.",
+   "clips": [
+    "buscar:tv camera red light recording",
+    "buscar:stage curtain opening slow @las cámaras"
+   ],
+   "texto": "EL SIGUIENTE CAPÍTULO",
+   "resalta": "CAPÍTULO",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según algunos medios, Huang declarará en público por primera vez ante el Senado. La fecha exacta no aparece confirmada en todas las fuentes.",
+   "clips": [
+    "buscar:us senate chamber wide",
+    "buscar:calendar date circled red @la fecha exacta"
+   ],
+   "texto": "ANTE EL SENADO",
+   "resalta": "SENADO",
+   "fuente": "Yahoo Noticias"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y el asesor jurídico de Nvidia, Tim Teter, tenía previsto declarar este miércoles. ¿Qué contará él que Huang no recordó?",
+   "clips": [
+    "buscar:lawyer briefcase walking courthouse steps",
+    "buscar:scales of justice statue close up @el asesor jurídico"
+   ],
+   "texto": "¿QUÉ CONTARÁ ÉL?",
+   "fuente": "EFE"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Diez mil millones de dólares. Esa es la cifra que ponen sobre la mesa los congresistas. No hemos visto que Nvidia la haya confirmado.",
+   "clips": [
+    "buscar:calculator numbers glowing close up",
+    "buscar:gold bars stacked vault @sobre la mesa"
+   ],
+   "texto": "10 MIL MILLONES",
+   "numero": "10",
+   "unidad": "MIL MILLONES $",
+   "arriba": "LA CIFRA DEL CONGRESO",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los chips de Nvidia son el motor de la inteligencia artificial. Por eso Estados Unidos limita cuáles puede comprar China.",
+   "clips": [
+    "buscar:graphics card close up dark rgb",
+    "buscar:robot arm assembly line sparks @inteligencia artificial"
+   ],
+   "texto": "INTELIGENCIA ARTIFICIAL",
+   "resalta": "ARTIFICIAL"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si esas restricciones se burlaron? Es lo que investiga el Congreso. Y es justo lo que Huang niega haber hecho a sabiendas.",
+   "clips": [
+    "buscar:lock being picked close up",
+    "buscar:cargo ship containers sea aerial @se burlaron"
+   ],
+   "texto": "¿SE BURLARON?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Para Nvidia es mucho más que un escándalo. Es la líder de la carrera de la inteligencia artificial, y su jefe ha vivido un noviembre de película.",
+   "clips": [
+    "buscar:race track lights speed blur",
+    "buscar:film clapperboard close up dark @un noviembre de película"
+   ],
+   "texto": "UN NOVIEMBRE DE PELÍCULA",
+   "resalta": "PELÍCULA"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Repasemos el mes. Renuncia. Regreso. Chips en Shanghái. Y ahora, casi doce horas de declaración ante dos comités del Congreso.",
+   "clips": [
+    "buscar:calendar month november pages close up",
+    "buscar:stopwatch ticking close up @casi doce horas"
+   ],
+   "titulo": "UN MES, CUATRO GOLPES",
+   "items": [
+    "RENUNCIA",
+    "REGRESO",
+    "CHIPS EN SHANGHÁI",
+    "CASI DOCE HORAS"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y esta es la pregunta sin respuesta. Si Huang supo en algún momento que Megaspeed estaba en esa lista, ¿cuándo fue exactamente?",
+   "clips": [
+    "buscar:clock stopping close up dark",
+    "buscar:single spotlight empty stage @la pregunta sin respuesta"
+   ],
+   "texto": "LA PREGUNTA SIN RESPUESTA",
+   "resalta": "SIN RESPUESTA",
+   "efecto": "flash",
+   "musica": "drama"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y ojo con esto. Hasta ahora no hay pruebas públicas de que Alice Huang sea espía, ni de que Nvidia desviara chips a sabiendas. Huang lo niega.",
+   "clips": [
+    "buscar:balance scale justice dark",
+    "buscar:court gavel slow motion @pruebas públicas"
+   ],
+   "titulo": "LO QUE NO SE HA PROBADO",
+   "items": [
+    "QUE ALICE HUANG SEA ESPÍA",
+    "QUE NVIDIA DESVIARA CHIPS",
+    "HUANG LO NIEGA"
+   ],
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que sí es seguro: el martes uno de diciembre, uno de los empresarios más poderosos del planeta pasó casi doce horas respondiendo a un Congreso que no se fía.",
+   "clips": [
+    "buscar:businessman leaving building night rain",
+    "buscar:long exposure city traffic night @uno de los empresarios"
+   ],
+   "texto": "CASI DOCE HORAS",
+   "resalta": "DOCE HORAS",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué dirá Huang cuando le toque hablar en público? ¿Recordará más de lo que recordó a puerta cerrada?",
+   "clips": [
+    "buscar:microphone stand spotlight stage",
+    "buscar:door ajar light beam dark @a puerta cerrada"
+   ],
+   "texto": "¿RECORDARÁ MÁS?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Guarda este vídeo, porque esta historia aún no ha terminado. Y recuerda: investigar no es condenar. Importan los hechos, no los rumores.",
+   "clips": [
+    "buscar:sunrise over city skyline timelapse",
+    "buscar:pages of documents turning slow @los hechos"
+   ],
+   "texto": "NO HA TERMINADO",
+   "resalta": "TERMINADO",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Suscríbete para enterarte antes que nadie de lo que pase con Nvidia. Y dime en los comentarios: ¿tú qué crees?",
+   "clips": [
+    "buscar:smartphone notification bell close up",
+    "buscar:hand typing comment phone dark @en los comentarios"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔 NO TE PIERDAS NADA"
+  }
+ ]
+}

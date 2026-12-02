@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-02-jensen-huang-congreso-espia",
+ "formato": "short",
+ "aviso_financiero": true,
+ "cinta": "The Sentinel Global · Última hora · Jensen Huang",
+ "titulo": "Jensen Huang: 12 horas, y una frase que repitió 🔥",
+ "descripcion": "El jefe de Nvidia, casi doce horas ante el Congreso de EE. UU. ¿Qué dijo no recordar? La historia completa, en el vídeo largo del canal. No es asesoría financiera.\n\n#JensenHuang #Nvidia #noticias #shorts",
+ "etiquetas": [
+  "Jensen Huang",
+  "Nvidia",
+  "Congreso",
+  "noticias",
+  "shorts",
+  "última hora"
+ ],
+ "musica": "tension",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Casi doce horas a puerta cerrada. Y el jefe de Nvidia repitió una frase una y otra vez.",
+   "clips": [
+    "buscar:capitol building washington night aerial",
+    "buscar:closed door dark hallway @a puerta cerrada"
+   ],
+   "texto": "A PUERTA CERRADA",
+   "resalta": "CERRADA",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cuál? «No recuerdo.» Según un congresista, fue lo que más dijo Jensen Huang.",
+   "clips": [
+    "buscar:man shrugging confused studio",
+    "buscar:empty notebook pages close up @no recuerdo"
+   ],
+   "texto": "¿NO RECUERDO?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Su empresa vendió a Megaspeed chips por unos diez mil millones de dólares, según el Congreso.",
+   "clips": [
+    "buscar:stack of cash dollar bills slow motion",
+    "buscar:graphics card close up dark rgb @chips"
+   ],
+   "texto": "10 MIL MILLONES",
+   "numero": "10",
+   "unidad": "MIL MILLONES $",
+   "arriba": "SEGÚN EL CONGRESO",
+   "fuente": "CBS News"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y Megaspeed tuvo una exejecutiva sospechosa de espiar para China. Huang niega que lo creyera.",
+   "clips": [
+    "buscar:shanghai skyline night aerial",
+    "buscar:spy silhouette dark window @sospechosa de espiar"
+   ],
+   "texto": "SOSPECHOSA DE ESPIAR",
+   "resalta": "ESPIAR"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Sabía lo que hacía su cliente? Él dice que no. Los congresistas dicen que no es creíble.",
+   "clips": [
+    "buscar:fog drifting dark street lamp",
+    "buscar:magnifying glass documents close up @no es creíble"
+   ],
+   "texto": "¿NO ES CREÍBLE?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mira el vídeo completo en el canal.",
+   "clips": [
+    "buscar:sunset silhouette man walking field",
+    "buscar:play button screen close up @el vídeo completo"
+   ],
+   "texto": "EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "efecto": "suave"
+  }
+ ]
+}
