@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-01T05:50:11Z",
+ "leido": "2026-12-02T02:42:54Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 12,
   "suscriptores_ocultos": false,
-  "vistas": 7815,
-  "videos": 61
+  "vistas": 7977,
+  "videos": 65
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -219,7 +219,7 @@
   "mvC-RLSJ19c": {
    "titulo": "La final que ya se jugó hace 58 AÑOS… y vuelve al mismo estadio ⚽",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -315,7 +315,7 @@
   "seLEVbFpWqQ": {
    "titulo": "Piden CANCELAR esta serie de Netflix… y arrasa en todo el mundo 📺",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -323,7 +323,7 @@
   "2dE1cs-cuAQ": {
    "titulo": "100.000 firmas contra una serie de Netflix… que arrasa 📺 #shorts",
    "visible": "public",
-   "vistas": 194,
+   "vistas": 198,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -331,7 +331,7 @@
   "KsrXz-buqIM": {
    "titulo": "Un barco volcado con 7.000 toneladas de gasóleo… y una pregunta sin respuesta 🚢",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -339,7 +339,7 @@
   "CbN1C0-eQbo": {
    "titulo": "El barco que flota BOCA ABAJO con 7.000 toneladas de gasóleo 🚢 #shorts",
    "visible": "public",
-   "vistas": 1085,
+   "vistas": 1091,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -387,7 +387,7 @@
   "qdQUadBaLaA": {
    "titulo": "Le preguntó a la IA cómo robar una Hilux… y cayó la banda 📱😳 #shorts",
    "visible": "public",
-   "vistas": 78,
+   "vistas": 82,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -395,7 +395,7 @@
   "ZwoJu0Ts4hs": {
    "titulo": "China dejó entrar a un EXTRANJERO en su estación espacial… y ya volvió 🚀",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -403,7 +403,7 @@
   "_0MQ24uB2tA": {
    "titulo": "Nadie extranjero había pisado esta estación… hasta ahora 🚀 #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 29,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -411,15 +411,15 @@
   "YQiinN8xN9Q": {
    "titulo": "¿Una IA rompió el cifrado de internet? El rumor que alarmó a 21 expertos 🔐",
    "visible": "public",
-   "vistas": 12,
-   "likes": 0,
+   "vistas": 15,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "Ag1kNICDCgI": {
    "titulo": "¿Una IA rompió el cifrado de internet? 21 expertos en alerta 🔐😳 #shorts",
    "visible": "public",
-   "vistas": 51,
+   "vistas": 95,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -427,7 +427,7 @@
   "kENNPBH96UI": {
    "titulo": "15.000 millones en UN día… ¿récord real o TRUCO de precios? 🛒",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -435,8 +435,40 @@
   "mGCwpeLTLj0": {
    "titulo": "15.000 millones en UN día… ¿pero es un récord de verdad? 🛒 #shorts",
    "visible": "public",
-   "vistas": 22,
+   "vistas": 40,
    "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "0eXq79Rcs94": {
+   "titulo": "Se pasó al asiento del conductor y SE FUE… y tardaron 4 días en hallarla 🚨",
+   "visible": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "cC3H6iKy1Nw": {
+   "titulo": "Se pasó al asiento del conductor y SE FUE… 🚨😳 #shorts",
+   "visible": "public",
+   "vistas": 17,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "kzDsDBQfhmw": {
+   "titulo": "Murió Warren BUFFETT: 10.000 $ que se volvieron 697 millones 💔",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "aO6GeDGGm2s": {
+   "titulo": "10.000 $ → 697 millones… y murió Warren Buffett 💔 #shorts",
+   "visible": "public",
+   "vistas": 32,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   }
