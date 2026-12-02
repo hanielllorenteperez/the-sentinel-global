@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-02-muere-warren-buffett",
+ "formato": "short",
+ "tono": "sobrio",
+ "aviso_financiero": true,
+ "cinta": "The Sentinel Global · Última hora · Warren Buffett",
+ "titulo": "10.000 $ → 697 millones… y murió Warren Buffett 💔",
+ "descripcion": "Murió Warren Buffett a los 96 años. ¿Adónde irá su fortuna? La historia completa, en el vídeo largo del canal. No es asesoría financiera.\n\n#WarrenBuffett #Berkshire #noticias #shorts",
+ "etiquetas": [
+  "Warren Buffett",
+  "Berkshire Hathaway",
+  "noticias",
+  "shorts",
+  "última hora"
+ ],
+ "musica": "reflexion",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Diez mil dólares de 1964 se convirtieron en casi setecientos millones.",
+   "clips": [
+    "buscar:stack of hundred dollar bills close up",
+    "buscar:stock market ticker board @casi setecientos millones"
+   ],
+   "texto": "DIEZ MIL DÓLARES",
+   "resalta": "DIEZ MIL",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Murió Warren Buffett. ¿Quién se queda con su fortuna?",
+   "clips": [
+    "buscar:candle flame dark room",
+    "buscar:question mark neon dark wall @quién se queda"
+   ],
+   "texto": "¿QUIÉN SE QUEDA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Tenía noventa y seis años y una fortuna de unos ciento sesenta mil millones.",
+   "clips": [
+    "buscar:omaha nebraska skyline aerial",
+    "buscar:gold coins pouring slow motion @ciento sesenta mil millones"
+   ],
+   "texto": "96 AÑOS",
+   "numero": "160",
+   "unidad": "MIL MILLONES $",
+   "arriba": "SU FORTUNA",
+   "fuente": "CNBC"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Todo empezó con una fábrica textil en ruinas.",
+   "clips": [
+    "buscar:abandoned textile mill interior",
+    "buscar:old sewing machines dusty close up @fábrica textil"
+   ],
+   "texto": "FÁBRICA TEXTIL",
+   "resalta": "TEXTIL"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y su dinero, ¿irá a un yate? ¿A una mansión? Hay un detalle que lo cambia todo.",
+   "clips": [
+    "buscar:yacht harbor sunset @un yate",
+    "buscar:mansion gate night @una mansión"
+   ],
+   "texto": "¿UNA MANSIÓN?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mira el vídeo completo en el canal.",
+   "clips": [
+    "buscar:sunset silhouette man walking field",
+    "buscar:play button screen close up @el vídeo completo"
+   ],
+   "texto": "EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "efecto": "suave"
+  }
+ ]
+}

@@ -46,6 +46,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-30 · Primer astronauta extranjero (Zeeshan Ali, Pakistán) en la estación china Tiangong: despegue Shenzhou-24 (25 nov) y regreso en Shenzhou-23 (30 nov) · [espacio]
 - 2026-12-01 · Cyber Monday 2026: 15.000 M$ en un día (Adobe: 8.700 M$ a las 5 pm, Viernes Negro 13.100 M$, previsión 15.200-15.700 M$ vs 14.250 M$ de 2025, pagar después, IA +88 %, precios) · [dinero/consumo]
 - 2026-12-01 · Fuga de Rebecca Taylor (reclusa embarazada, Whataburger de Albuquerque, 25-29 nov; recapturada, 3 cargos nuevos) · [crimen]
+- 2026-12-02 · Muere Warren Buffett a los 96 años (Berkshire, 10.000 $ de 1964 → 697 M$, fortuna ~160.000 M$, 66.000 M$ donados, cuatro fundaciones) · [dinero/bolsa]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -84,6 +85,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-01 · Cyber Monday récord (Adobe) · «noticias más vistas hoy» dio solo política (PSOE/PP, Pujol Ferrusola: una sola fuente → descartado) y la Copa Davis no se pudo confirmar; «Cyber Monday 2026 récord» dio 10+ medios. La cifra final del día aún no estaba publicada → se cuenta como previsión/parcial (8.700 M$ a las 5 pm) y se dice. Cifra «primera vez >1.000 M$ en pagar después» contradice a Adobe 2025 → omitida. WebFetch sigue sin resolver dominios; el buscador a veces devuelve «tus cifras» del prompt: contrastar con titulares.
 
 - 2026-12-01 · Fuga de reclusa embarazada en Albuquerque · «noticias más vistas hoy <fecha>» dio la lista de Telemundo con el tema; «<nombre> Whataburger Albuquerque» en español e inglés confirmó con 8+ medios (CBS, NBC, Fox, NewsNation, KOAT). WebFetch sigue sin resolver dominios (Infobae, Telemundo). Datos que difieren (centro penitenciario Grants/Gallup, si el teniente iba dentro, quién dio la pista) se omiten o se atribuyen; salud del embarazo: «no se ha informado». Tema de Star Wars Starfighter descartado (tráiler de agosto, no es de hoy).
+- 2026-12-02 · Muerte de Warren Buffett · «noticias más vistas hoy <fecha>» dio la portada con el tema (también dimisión de Sánchez y naufragio en Mauritania: descartados por política/tragedia); «<tema> Berkshire» en español e inglés confirmó con 10+ medios (Business Wire, CNBC, Fortune, Bloomberg). Fortuna (158 vs 160 mil M$), valor de Berkshire (1,1 vs 1,2 billones) y edad (una nota decía 93) difieren → se dicen; reacción en bolsa solo fuera de horario (−1,2 %); acciones restantes (182.140 clase A) y «cuatro fundaciones» son de medios financieros → atribuido. Causa y lugar de la muerte no constan. Tono sobrio. La fábrica usa `items` (no `lista`) en escenas lista. WebFetch sigue sin resolver dominios.
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

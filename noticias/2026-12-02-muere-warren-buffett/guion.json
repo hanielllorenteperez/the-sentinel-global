@@ -1,0 +1,531 @@
+{
+ "id": "2026-12-02-muere-warren-buffett",
+ "cinta": "The Sentinel Global · Última hora · Warren Buffett",
+ "tono": "sobrio",
+ "aviso_financiero": true,
+ "titulo": "Murió Warren BUFFETT: 10.000 $ que se volvieron 697 millones 💔",
+ "descripcion": "Berkshire Hathaway confirmó que Warren Buffett murió a los 96 años. Repasamos cómo convirtió una textil en ruinas en un gigante de 1,2 billones de dólares, lo que se sabe sobre su fortuna y lo que aún no está claro.\n\nEste vídeo es informativo y no es asesoría financiera.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#WarrenBuffett #Berkshire #noticias #ultimahora #inversion",
+ "etiquetas": [
+  "Warren Buffett",
+  "Berkshire Hathaway",
+  "murió Warren Buffett",
+  "Oráculo de Omaha",
+  "Greg Abel",
+  "Howard Buffett",
+  "fortuna",
+  "noticias de hoy",
+  "última hora",
+  "bolsa"
+ ],
+ "fuentes": [
+  "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+  "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+  "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/",
+  "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
+  "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dies-96-10-231908919.html",
+  "https://www.infobae.com/estados-unidos/2026/12/01/murio-warren-buffett-uno-de-los-inversores-mas-exitosos-de-la-historia/",
+  "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/muere-warren-buffett-el-legendario-inversor-y-filantropo-conocido-como-rcna612269",
+  "https://www.stocktitan.net/articles/warren-buffett-dies-at-96-berkshire-hathaway-2026",
+  "https://www.npr.org/2026/01/01/nx-s1-5661491/warren-buffett-officially-retires-as-berkshire-hathaways-ceo"
+ ],
+ "musica": "reflexion",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "MURIÓ WARREN BUFFETT",
+  "NOTICIA EN DESARROLLO",
+  "UN LEGADO",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "ADIÓS AL ORÁCULO",
+  "rojo": "96 AÑOS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Murió Warren Buffett. Tenía 96 años. Y una cifra explica por qué el mundo entero habla de él: diez mil dólares.",
+   "clips": [
+    "buscar:stock market ticker board close up",
+    "buscar:stack of hundred dollar bills @diez mil dólares"
+   ],
+   "texto": "MURIÓ WARREN BUFFETT",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "reflexion",
+   "fuente": "Berkshire Hathaway"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Diez mil dólares invertidos en Berkshire a finales de 1964 se convirtieron en unos seiscientos noventa y siete millones. Casi setenta mil veces más.",
+   "clips": [
+    "buscar:money growing chart golden light",
+    "buscar:calculator and cash close up @seiscientos noventa y siete millones"
+   ],
+   "texto": "697 MILLONES",
+   "numero": "697",
+   "unidad": "MILLONES $",
+   "arriba": "10.000 $ DE 1964",
+   "lugar": "NUEVA YORK · 1 DIC 2026",
+   "fuente": "Yahoo Finance"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento cómo lo anunció su empresa, qué pasará con una fortuna de ciento sesenta mil millones y el último detalle que casi nadie nota.",
+   "clips": [
+    "buscar:envelope sealed on desk close up dark",
+    "buscar:globe of money night @una fortuna"
+   ],
+   "texto": "UNA FORTUNA",
+   "resalta": "FORTUNA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Un hombre que podía comprar casi cualquier cosa, ¿por qué vivió como lo hizo? ¿Y adónde irá ahora todo su dinero?",
+   "clips": [
+    "buscar:question mark neon dark wall",
+    "buscar:luxury mansion gate night @comprar casi cualquier cosa"
+   ],
+   "texto": "¿ADÓNDE IRÁ AHORA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por el anuncio. Fue en la tarde del martes uno de diciembre, con un comunicado muy corto.",
+   "clips": [
+    "buscar:office building evening lights city",
+    "buscar:press release paper laptop close up @un comunicado"
+   ],
+   "texto": "UN COMUNICADO",
+   "resalta": "COMUNICADO",
+   "fuente": "Reuters"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Berkshire Hathaway dijo que Warren Buffett falleció en paz. No dio la causa. No dio el lugar. Y dijo que lo honrará en su próxima junta anual.",
+   "clips": [
+    "buscar:candle flame dark room",
+    "buscar:empty conference hall chairs @junta anual"
+   ],
+   "efecto": "suave",
+   "fuente": "Berkshire Hathaway",
+   "items": [
+    "FALLECIÓ EN PAZ",
+    "NO DIO LA CAUSA",
+    "SU PRÓXIMA JUNTA ANUAL"
+   ],
+   "titulo": "LO QUE SE SABE"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Tenía noventa y seis años. Una nota de un medio habló de noventa y tres, pero el comunicado oficial y casi todas las fuentes dicen noventa y seis.",
+   "clips": [
+    "buscar:old wall clock ticking close up",
+    "buscar:newspaper headlines stack @casi todas las fuentes"
+   ],
+   "texto": "TENÍA NOVENTA Y SEIS",
+   "resalta": "NOVENTA",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Nació el treinta de agosto de mil novecientos treinta, en Omaha, Nebraska. Una ciudad tranquila del centro de Estados Unidos, lejos de Wall Street.",
+   "clips": [
+    "buscar:omaha nebraska skyline aerial",
+    "buscar:quiet suburban street autumn @Wall Street"
+   ],
+   "texto": "EN OMAHA, NEBRASKA",
+   "resalta": "OMAHA",
+   "lugar": "OMAHA, NEBRASKA · 1930"
+  },
+  {
+   "tipo": "numero",
+   "voz": "En mil novecientos cincuenta y seis fundó su propia sociedad de inversión en Omaha. Tenía veinticinco años, y una idea muy simple.",
+   "clips": [
+    "buscar:young man reading papers vintage desk",
+    "buscar:small town office sign close up @sociedad de inversión"
+   ],
+   "texto": "AÑO 1956",
+   "numero": "1956",
+   "arriba": "SU PRIMER FONDO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La idea la aprendió de su maestro, Benjamin Graham: comprar buenas empresas por menos de lo que valen, y esperar.",
+   "clips": [
+    "buscar:university lecture hall old books",
+    "buscar:hourglass sand falling close up @esperar"
+   ],
+   "texto": "Y ESPERAR",
+   "resalta": "ESPERAR"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero aquí viene lo curioso. ¿Cuál fue la empresa que lo hizo famoso? ¿Un banco? ¿Una tecnológica? No. Una fábrica textil en ruinas.",
+   "clips": [
+    "buscar:abandoned textile mill interior",
+    "buscar:old sewing machines dusty close up @una fábrica textil"
+   ],
+   "texto": "¿UNA FÁBRICA TEXTIL?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Berkshire Hathaway era una textil de más de cien años en New Bedford, Massachusetts, y estaba en problemas. Buffett empezó a comprarla en mil novecientos sesenta y dos.",
+   "clips": [
+    "buscar:new england harbor old factory",
+    "buscar:fabric rolls factory vintage @una textil",
+    "buscar:stock certificate old paper close up @empezó a comprarla"
+   ],
+   "texto": "EMPEZÓ A COMPRARLA",
+   "resalta": "COMPRARLA",
+   "lugar": "NEW BEDFORD, MASSACHUSETTS",
+   "fuente": "CNBC"
+  },
+  {
+   "tipo": "lista",
+   "voz": "En mil novecientos setenta ya era su presidente y su mayor accionista. Y dejó el negocio textil atrás para comprar otras empresas.",
+   "clips": [
+    "buscar:boardroom table men suits vintage",
+    "buscar:factory shutting down gates @dejó el negocio textil"
+   ],
+   "fuente": "Wikipedia",
+   "items": [
+    "SU PRESIDENTE",
+    "MAYOR ACCIONISTA",
+    "NEGOCIO TEXTIL"
+   ],
+   "titulo": "LO QUE SE SABE"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Hoy Berkshire vale alrededor de un billón doscientos mil millones de dólares, según el cierre de este martes. Reuters habla de uno coma uno billones: las fuentes difieren.",
+   "clips": [
+    "buscar:skyscrapers financial district aerial",
+    "buscar:trillion dollar numbers screen @un billón doscientos mil millones"
+   ],
+   "texto": "1,2 BILLONES $",
+   "numero": "1,2",
+   "unidad": "BILLONES $",
+   "arriba": "VALOR DE BERKSHIRE",
+   "efecto": "flash",
+   "fuente": "Reuters"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y su fortuna personal? Bloomberg la calculaba en ciento cincuenta y ocho mil millones. CNBC, en unos ciento sesenta mil millones.",
+   "clips": [
+    "buscar:billionaire list screen close up",
+    "buscar:gold coins pouring slow motion @ciento sesenta mil millones"
+   ],
+   "texto": "SU FORTUNA PERSONAL"
+  },
+  {
+   "tipo": "grafico",
+   "voz": "Para ponerlo en perspectiva: la fortuna que dejó, comparada con lo que ya había regalado en vida, según la Associated Press.",
+   "clips": [
+    "buscar:charity donation box hands",
+    "buscar:bar chart on screen office @lo que ya había regalado"
+   ],
+   "titulo": "FORTUNA VS REGALADO",
+   "valor": "66",
+   "unidad": "MIL MILLONES $ DONADOS",
+   "barras": [
+    {
+     "l": "REGALADO",
+     "v": 66
+    },
+    {
+     "l": "FORTUNA (CNBC)",
+     "v": 160
+    }
+   ],
+   "fuente": "Associated Press"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero aquí la historia da un giro que casi nadie vio venir. Porque este hombre no solo se hizo rico. Dejó claro que casi todo no sería para él.",
+   "clips": [
+    "buscar:dark corridor light at the end slow",
+    "buscar:handshake close up @no sería para él"
+   ],
+   "texto": "CASI TODO",
+   "resalta": "TODO",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Desde dos mil seis entregó a la fundación de Bill y Melinda Gates cerca de cuarenta y ocho mil millones de dólares, según Infobae.",
+   "clips": [
+    "buscar:foundation building glass modern",
+    "buscar:children school africa classroom @la fundación de Bill y Melinda Gates"
+   ],
+   "texto": "48.000 MILLONES $",
+   "numero": "48",
+   "unidad": "MIL MILLONES $",
+   "arriba": "A LA FUNDACIÓN GATES",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Otras cifras hablan de treinta y nueve mil trescientos millones hasta dos mil veintitrés. No se contradicen: miden periodos distintos.",
+   "clips": [
+    "buscar:calendar pages flipping close up",
+    "buscar:accountant ledger numbers @miden periodos distintos"
+   ],
+   "texto": "PERIODOS DISTINTOS",
+   "resalta": "DISTINTOS",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y el resto? Esta es la pregunta que el mundo se hacía este martes por la noche. ¿Quién se queda con las acciones de Berkshire?",
+   "clips": [
+    "buscar:question mark light bulb dark",
+    "buscar:shares certificate folder desk @las acciones de Berkshire"
+   ],
+   "texto": "QUIÉN SE QUEDA",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "lista",
+   "voz": "En su mensaje de Acción de Gracias escribió que todas sus acciones irían a cuatro fundaciones. Tres de ellas, dirigidas por sus hijos.",
+   "clips": [
+    "buscar:thanksgiving table family warm light",
+    "buscar:four doors hallway @cuatro fundaciones"
+   ],
+   "musica": "reflexion",
+   "fuente": "Medios financieros",
+   "items": [
+    "CUATRO FUNDACIONES",
+    "DIRIGIDAS POR SUS HIJOS",
+    "TODAS SUS ACCIONES"
+   ],
+   "titulo": "LO QUE SE SABE"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un detalle: el dieciséis de noviembre hizo una última donación. Según medios financieros, aún conservaba ciento ochenta y dos mil ciento cuarenta acciones clase A.",
+   "clips": [
+    "buscar:calendar november date circle close up @el dieciséis de noviembre",
+    "buscar:stock certificates stacked close up @acciones clase A"
+   ],
+   "texto": "ACCIONES CLASE A",
+   "resalta": "CLASE",
+   "fuente": "StockTitan"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ojo: eso lo reportan medios financieros, no el comunicado. Y el comunicado no dice quién votará su paquete ni cuándo será su próximo regalo.",
+   "clips": [
+    "buscar:magnifying glass over documents close up",
+    "buscar:locked safe door close up @quién votará"
+   ],
+   "texto": "MEDIOS FINANCIEROS",
+   "resalta": "FINANCIEROS"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿se acaba hoy Berkshire? ¿Se vende todo? Esa fue la duda inmediata en la bolsa.",
+   "clips": [
+    "buscar:trading floor screens red green",
+    "buscar:worried man looking at monitor @en la bolsa"
+   ],
+   "texto": "SE VENDE TODO"
+  },
+  {
+   "tipo": "grafico",
+   "voz": "La reacción fue discreta. La acción clase B cerró casi plana en la sesión normal y cayó cerca de un uno coma dos por ciento fuera de horario.",
+   "clips": [
+    "buscar:stock chart falling red line",
+    "buscar:night city screens reflection @fuera de horario"
+   ],
+   "titulo": "ACCIÓN B DESPUÉS DEL CIERRE",
+   "valor": "-1,2",
+   "unidad": "%",
+   "barras": [
+    {
+     "l": "SESIÓN",
+     "v": 0.1
+    },
+    {
+     "l": "FUERA DE HORARIO",
+     "v": 1.2
+    }
+   ],
+   "fuente": "StockAnalysis"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y es que el relevo ya estaba hecho. Buffett dejó de ser director ejecutivo a final de dos mil veinticinco, y Greg Abel asumió en enero de este año.",
+   "clips": [
+    "buscar:businessman walking office corridor",
+    "buscar:calendar january new year @en enero"
+   ],
+   "texto": "EL RELEVO YA ESTABA",
+   "resalta": "RELEVO",
+   "fuente": "NPR"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Después pasó a presidente emérito. Su hijo Howard, granjero y excomisario, preside el consejo. Y recordó que su padre quería que la empresa siguiera prosperando.",
+   "clips": [
+    "buscar:farmer field tractor sunset",
+    "buscar:family silhouette sunset @su hijo"
+   ],
+   "texto": "SIGUIERA PROSPERANDO",
+   "resalta": "PROSPERANDO",
+   "efecto": "suave",
+   "fuente": "Berkshire Hathaway"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué dijo Abel? Que Buffett fue el mayor inversor de todos los tiempos, y que todos en Berkshire lo extrañarán.",
+   "clips": [
+    "buscar:microphone podium close up",
+    "buscar:handwritten letter pen @lo extrañarán"
+   ],
+   "texto": "EL MAYOR INVERSOR",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ahora viene la parte más humana. Porque con todo ese dinero, Buffett presumía de vivir sin lujos.",
+   "clips": [
+    "buscar:simple brick house suburb",
+    "buscar:hamburger and soda table @sin lujos"
+   ],
+   "texto": "SIN LUJOS",
+   "resalta": "LUJOS",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según Fortune, evitó las grandes mansiones y siguió en su casa de Omaha. Nunca cambió de ciudad.",
+   "clips": [
+    "buscar:house front porch evening",
+    "buscar:suburban neighborhood dusk aerial @su casa de Omaha"
+   ],
+   "texto": "SU CASA DE OMAHA",
+   "resalta": "OMAHA",
+   "lugar": "OMAHA, NEBRASKA",
+   "fuente": "Fortune",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y su último consejo? Antes de retirarse escribió una carta emotiva con once enseñanzas para las finanzas y la vida. ¿Qué decía?",
+   "clips": [
+    "buscar:handwriting letter close up warm light",
+    "buscar:eleven candles dark @once enseñanzas"
+   ],
+   "texto": "UNA CARTA EMOTIVA",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Te dejo la idea central, con lo que cuentan los medios: paciencia, honestidad y pensar a largo plazo. Eso sí, esto no es un consejo para invertir.",
+   "clips": [
+    "buscar:seedling growing time lapse",
+    "buscar:old oak tree sunlight @a largo plazo"
+   ],
+   "items": [
+    "PACIENCIA",
+    "HONESTIDAD",
+    "A LARGO PLAZO"
+   ],
+   "titulo": "LO QUE SE SABE"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que sí sabemos es su legado en cifras: décadas al frente de una empresa que pasó de una textil moribunda a más de un billón de dólares.",
+   "clips": [
+    "buscar:time lapse city night traffic",
+    "buscar:old factory sunrise @una textil moribunda"
+   ],
+   "texto": "UNA TEXTIL MORIBUNDA",
+   "resalta": "MORIBUNDA",
+   "musica": "triste"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y qué viene ahora? Berkshire honrará su vida en la próxima reunión anual de accionistas, la famosa fiesta de Omaha.",
+   "clips": [
+    "buscar:large arena crowd applause",
+    "buscar:stage lights empty chair @reunión anual"
+   ],
+   "texto": "¿QUÉ VIENE AHORA?",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que todavía no se ha aclarado: la causa de su muerte, el lugar, y los detalles de cómo se completará el reparto de sus acciones.",
+   "clips": [
+    "buscar:foggy road empty night",
+    "buscar:closed door light underneath @los detalles"
+   ],
+   "texto": "NO SE HA ACLARADO",
+   "resalta": "ACLARADO"
+  },
+  {
+   "tipo": "numero",
+   "voz": "En total, al menos sesenta y seis mil millones de dólares en acciones regaló en vida, según la Associated Press.",
+   "clips": [
+    "buscar:hands giving gift close up",
+    "buscar:piggy bank coins falling @sesenta y seis mil millones"
+   ],
+   "texto": "66.000 MILLONES $",
+   "numero": "66",
+   "unidad": "MIL MILLONES $",
+   "arriba": "REGALADOS EN VIDA",
+   "fuente": "Associated Press",
+   "efecto": "flash",
+   "musica": "epica"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Así que esta es la respuesta a la pregunta del principio. Su dinero no será para una mansión ni para un yate, sino, según él mismo anunció, para fundaciones.",
+   "clips": [
+    "buscar:yacht harbor sunset @un yate",
+    "buscar:volunteers helping community @fundaciones"
+   ],
+   "texto": "PARA FUNDACIONES",
+   "resalta": "FUNDACIONES"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y las diez mil dólares del principio? Fueron la prueba de que la paciencia puede ser más poderosa que la prisa.",
+   "clips": [
+    "buscar:slow motion water drop calm",
+    "buscar:sprinter starting line close up @la prisa"
+   ],
+   "texto": "LA PACIENCIA",
+   "efecto": "suave",
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un hombre de Omaha, una textil en ruinas, y noventa y seis años de historia. Con su muerte se cierra una era de Wall Street.",
+   "clips": [
+    "buscar:empty chair sunset window",
+    "buscar:wall street sign sunset @Wall Street"
+   ],
+   "texto": "SE CIERRA UNA ERA",
+   "resalta": "ERA",
+   "efecto": "suave",
+   "musica": "triste"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si quieres seguir esta historia mientras se aclaran los detalles, suscríbete a The Sentinel Global, y cuéntame en los comentarios: ¿qué lección te deja?",
+   "clips": [
+    "buscar:sunset silhouette man walking field",
+    "buscar:subscribe button click phone close up @suscríbete"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE A THE SENTINEL GLOBAL",
+   "efecto": "suave"
+  }
+ ]
+}
