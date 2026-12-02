@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02-spark-azul-esposado-yopal",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · Spark azul",
+ "titulo": "El Spark azul del puente peatonal: ¿quién conducía? 🚨",
+ "descripcion": "El Spark azul que intentó subir a un puente peatonal en Bogotá reapareció en Yopal y su conductor terminó esposado. La historia completa, en el vídeo largo del canal.\n\n#SparkAzul #Bogotá #noticias #shorts",
+ "etiquetas": [
+  "Spark azul",
+  "puente peatonal",
+  "Bogotá",
+  "Yopal",
+  "noticias",
+  "shorts",
+  "última hora"
+ ],
+ "musica": "tension",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Un carro intentó subir a un puente peatonal en Bogotá. Cuatro meses después, su conductor terminó esposado.",
+   "clips": [
+    "buscar:pedestrian bridge stairs people walking @un puente peatonal",
+    "buscar:handcuffs close up police night @esposado"
+   ],
+   "texto": "UN PUENTE PEATONAL",
+   "resalta": "PEATONAL",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿El mismo Spark azul del video viral? Los medios dicen que sí. Reapareció en Yopal, Casanare.",
+   "clips": [
+    "buscar:small blue car driving city street night",
+    "buscar:aerial small city colombia plains @en Yopal"
+   ],
+   "texto": "¿EL MISMO SPARK AZUL?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Había sido inmovilizado el treinta de julio. Y la licencia de su conductor, en riesgo.",
+   "clips": [
+    "buscar:tow truck towing small car",
+    "buscar:driver license card close up hand @la licencia"
+   ],
+   "texto": "TREINTA DE JULIO",
+   "numero": "30",
+   "unidad": "DE JULIO",
+   "arriba": "INMOVILIZADO EL"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero el carro volvió a circular. Y el conductor siempre dijo que él no iba al volante.",
+   "clips": [
+    "buscar:busy street cars driving slow motion @volvió a circular",
+    "buscar:man shaking head denying close up @no iba al volante"
+   ],
+   "texto": "NO IBA AL VOLANTE",
+   "resalta": "VOLANTE"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿quién conducía de verdad? Esa pregunta sigue abierta.",
+   "clips": [
+    "buscar:question mark neon dark wall",
+    "buscar:police interview room table @quién conducía"
+   ],
+   "texto": "¿QUIÉN CONDUCÍA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mira el vídeo completo en el canal y entérate de todo.",
+   "clips": [
+    "buscar:blue car taillights night road slow motion",
+    "buscar:subscribe button click screen @el canal"
+   ],
+   "texto": "VÍDEO COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "resalta": "COMPLETO"
+  }
+ ]
+}

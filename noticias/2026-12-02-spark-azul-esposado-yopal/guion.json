@@ -1,0 +1,520 @@
+{
+ "id": "2026-12-02-spark-azul-esposado-yopal",
+ "cinta": "The Sentinel Global · Última hora · Spark azul",
+ "titulo": "El SPARK AZUL del puente peatonal REAPARECIÓ: conductor esposado 🚨",
+ "descripcion": "El Chevrolet Spark azul que intentó subir a un puente peatonal de Bogotá en julio reapareció en Yopal (Casanare) y su conductor terminó esposado. Te contamos el caso completo: multas, licencia, quién conducía y qué sigue sin aclararse.\n\nLas versiones de las partes aún no están verificadas; nada de lo que se dice aquí es una condena.\n\nSuscríbete para enterarte de las noticias virales antes que nadie.\n\n#SparkAzul #Bogotá #Yopal #noticias #ultimahora",
+ "etiquetas": [
+  "Spark azul",
+  "puente peatonal Bogotá",
+  "Yopal",
+  "Edward Figueredo",
+  "Movilidad Bogotá",
+  "comparendos",
+  "noticias de hoy",
+  "última hora",
+  "Colombia"
+ ],
+ "fuentes": [
+  "https://www.eltiempo.com/amp/colombia/otras-ciudades/reaparece-carro-spark-azul-que-intento-subir-a-un-puente-peatonal-en-bogota-conductor-termino-esposado-y-habria-intentado-evadir-reten-en-yopal-3606159",
+  "https://www.eltiempo.com/colombia/otras-ciudades/la-version-que-dio-el-conductor-del-carro-spark-azul-tras-ser-detenido-por-las-autoridades-y-presuntamente-evadir-reten-en-yopal-sin-evidencia-3606175",
+  "https://www.pulzo.com/nacion/chevrolet-spark-azul-que-intento-subir-puente-peatonal-bogota-fue-detenido-PP5369872",
+  "https://www.minuto30.com/spark-azul-yopal-conductor-esposado/1736999/",
+  "https://redmas.com.co/colombia/rompe-el-silencio-el-conductor-del-spark-azul-al-ser-capturado-en-yopal-da-sorpresiva-version-sobre-lo-ocurrido-con-la-policia-20261202-0006.html",
+  "https://www.elheraldo.co/colombia/2026/12/02/carro-spark-azul-que-intento-subir-a-un-puente-peatonal-en-bogota-reaparecio-en-yopal-esto-paso/",
+  "https://www.noticiascaracol.com/colombia/bogota/estas-son-las-sanciones-que-tendria-el-conductor-del-carro-que-se-subio-a-puente-peatonal-en-bogota-rg10",
+  "https://www.infobae.com/colombia/2026/07/30/inmovilizaron-en-cajica-el-spark-azul-que-intento-subir-a-un-puente-peatonal-en-bogota-y-que-acumulaba-mas-de-45-millones-en-multas/",
+  "https://www.lafm.com.co/actualidad/conductor-spark-desafia-galan-perder-licencia-autoridades-405985",
+  "https://www.minuto60.com/bogota/multas-transito-carro-spark-puente-peatonal-bogota/12510",
+  "https://cambiocolombia.com/pais/articulo/2026/7/inmovilizan-el-spark-azul-que-subio-por-puente-peatonal-bogota-el-conductor-niega-ser-el-responsable-y-dice-que-no-pagara-las-multas"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "EL SPARK AZUL",
+  "NOTICIA EN DESARROLLO",
+  "QUIÉN CONDUCÍA",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "REAPARECIÓ ESPOSADO",
+  "rojo": "SPARK AZUL",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. El Spark azul que intentó subir a un puente peatonal en Bogotá reapareció. Y su conductor terminó esposado, en otra ciudad.",
+   "clips": [
+    "buscar:small blue car driving city street night",
+    "buscar:handcuffs close up police night @esposado"
+   ],
+   "texto": "REAPARECIÓ EL SPARK AZUL",
+   "etiqueta": "ÚLTIMA HORA",
+   "efecto": "flash",
+   "musica": "misterio",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Todo empezó el veinte de julio, con un video de pocos segundos que dio la vuelta a Colombia. Han pasado más de cuatro meses.",
+   "clips": [
+    "buscar:calendar pages flipping close up",
+    "buscar:smartphone recording video street @un video"
+   ],
+   "texto": "CUATRO MESES",
+   "numero": "4",
+   "unidad": "MESES",
+   "arriba": "DESDE EL VIDEO",
+   "lugar": "BOGOTÁ · 20 JUL 2026"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento cómo un carro pequeño se volvió famoso, qué pasó después y la pregunta que sigue abierta.",
+   "clips": [
+    "buscar:question mark neon dark wall",
+    "buscar:small car parked street dusk @un carro pequeño"
+   ],
+   "texto": "LA PREGUNTA",
+   "resalta": "PREGUNTA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Quién iba al volante aquel día? ¿Y por qué un carro con tantas multas seguía circulando?",
+   "clips": [
+    "buscar:driver hands steering wheel close up",
+    "buscar:traffic fines paper tickets close up @tantas multas"
+   ],
+   "texto": "¿QUIÉN IBA AL VOLANTE?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Volvamos a julio. Calle veintiséis con carrera sesenta y ocho, en el occidente de Bogotá. Un puente peatonal, hecho para personas, no para coches.",
+   "clips": [
+    "buscar:aerial bogota city avenue traffic",
+    "buscar:pedestrian bridge stairs people walking @un puente peatonal"
+   ],
+   "texto": "UN PUENTE PEATONAL",
+   "resalta": "PEATONAL",
+   "lugar": "CALLE 26 CON CARRERA 68 · BOGOTÁ",
+   "musica": "tension"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y un Chevrolet Spark azul intentó subirse a él. Un carro, sobre un puente de peatones. El video se viralizó enseguida.",
+   "clips": [
+    "buscar:car on stairs pedestrian bridge",
+    "buscar:people filming with phones street @el video"
+   ],
+   "titulo": "EL VIDEO VIRAL",
+   "items": [
+    "UN CHEVROLET SPARK AZUL",
+    "UN PUENTE DE PEATONES",
+    "SE VIRALIZÓ ENSEGUIDA"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quizá por eso conectó tanto: casi todos hemos visto a alguien que parece creer que las normas no van con él.",
+   "clips": [
+    "buscar:driver ignoring traffic sign road",
+    "buscar:crowded city intersection cars honking @las normas"
+   ],
+   "texto": "LAS NORMAS NO VAN",
+   "resalta": "NO VAN"
+  },
+  {
+   "tipo": "frase",
+   "voz": "El alcalde, Carlos Fernando Galán, lo calificó de «salvaje al volante», según medios locales. Las redes exigían una respuesta.",
+   "clips": [
+    "buscar:city hall building government flag",
+    "buscar:social media angry comments phone screen @las redes"
+   ],
+   "texto": "SALVAJE AL VOLANTE",
+   "resalta": "SALVAJE",
+   "fuente": "HSB Noticias"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero había un problema. ¿Cómo encuentras a un conductor cuando el carro tiene las placas tapadas?",
+   "clips": [
+    "buscar:license plate covered cloth car",
+    "buscar:detective looking at map wall evidence @un conductor"
+   ],
+   "texto": "¿PLACAS TAPADAS?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Aun así, Movilidad lo logró. Identificó el carro y le impuso comparendos por invasión del espacio público y por conductas riesgosas.",
+   "clips": [
+    "buscar:traffic police officer writing ticket",
+    "buscar:computer database search screen dark @identificó el carro"
+   ],
+   "texto": "IDENTIFICÓ EL CARRO",
+   "resalta": "IDENTIFICÓ",
+   "fuente": "Noticias Caracol"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Los comparendos fueron tres: invasión del espacio público, conductas riesgosas y circular por espacios no autorizados.",
+   "clips": [
+    "buscar:pedestrians crowded sidewalk city",
+    "buscar:dangerous driving road close up @conductas riesgosas"
+   ],
+   "titulo": "LOS COMPARENDOS",
+   "items": [
+    "INVASIÓN DEL ESPACIO PÚBLICO",
+    "CONDUCTAS RIESGOSAS",
+    "ESPACIOS NO AUTORIZADOS"
+   ],
+   "fuente": "Noticias Caracol"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero aquí la historia da un giro. ¿Y si el dueño registrado del carro ya no era el dueño?",
+   "clips": [
+    "buscar:car keys handed over hand close up",
+    "buscar:contract signing pen paper @el dueño"
+   ],
+   "texto": "¿YA NO ERA EL DUEÑO?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según El Tiempo, el propietario aseguró que había vendido el carro meses antes, y que no participó en los hechos.",
+   "clips": [
+    "buscar:used car dealership lot",
+    "buscar:man signing documents desk @había vendido el carro"
+   ],
+   "texto": "NO PARTICIPÓ EN LOS HECHOS",
+   "resalta": "NO PARTICIPÓ",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y el comprador, identificado como Edward Figueredo, arrastraba un historial enorme: cuarenta y tres comparendos, según Minuto60.",
+   "clips": [
+    "buscar:stack of papers pile desk close up",
+    "buscar:calculator money debt close up @cuarenta y tres comparendos"
+   ],
+   "texto": "43 COMPARENDOS",
+   "numero": "43",
+   "unidad": "COMPARENDOS",
+   "arriba": "SEGÚN MINUTO60",
+   "fuente": "Minuto60"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Otros medios hablan de treinta y cinco comparendos por veinticuatro millones de pesos. Las cifras cambian, pero el patrón no: muchas multas.",
+   "clips": [
+    "buscar:colombian pesos banknotes close up",
+    "buscar:red stamp unpaid invoice @muchas multas"
+   ],
+   "texto": "MUCHAS MULTAS",
+   "resalta": "MULTAS"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Treinta de julio. Las autoridades de Cajicá y de Bogotá inmovilizaron el carro, de placas ZIX013, en Cajicá, Cundinamarca.",
+   "clips": [
+    "buscar:tow truck towing small car",
+    "buscar:impound lot cars fence dusk @inmovilizaron el carro"
+   ],
+   "texto": "INMOVILIZADO EN CAJICÁ",
+   "resalta": "CAJICÁ",
+   "lugar": "CAJICÁ · 30 JUL 2026"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Al inmovilizarlo, Infobae hablaba de más de cuatro millones y medio de pesos en multas. Otro reporte de El Tiempo, de más de dieciséis millones.",
+   "clips": [
+    "buscar:money counting bills close up dark",
+    "buscar:newspaper headline close up reading @El Tiempo"
+   ],
+   "texto": "CUATRO MILLONES Y MEDIO",
+   "numero": "4,5",
+   "unidad": "MILLONES DE PESOS",
+   "arriba": "SEGÚN INFOBAE",
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "titular",
+   "voz": "Parecía el final. Un carro inmovilizado, un conductor señalado y la licencia en riesgo: Movilidad anunció que la cancelaría de forma definitiva.",
+   "clips": [
+    "buscar:driver license card close up hand",
+    "buscar:padlock chain closed gate @inmovilizado"
+   ],
+   "texto": "LA CANCELARÍA DE FORMA DEFINITIVA",
+   "etiqueta": "MOVILIDAD ANUNCIÓ",
+   "efecto": "suave",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero la historia no terminó ahí. ¿Qué crees que pasó con el carro después?",
+   "clips": [
+    "buscar:empty road dark headlights approaching",
+    "buscar:man thinking dark room close up @qué crees"
+   ],
+   "texto": "¿QUÉ PASÓ CON EL CARRO?",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "El Spark azul salió de patios y volvió a circular. La FM y Semana lo mostraron otra vez en la calle.",
+   "clips": [
+    "buscar:car leaving parking garage exit",
+    "buscar:busy street cars driving slow motion @volvió a circular"
+   ],
+   "texto": "VOLVIÓ A CIRCULAR",
+   "resalta": "CIRCULAR",
+   "fuente": "La FM"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Luego apareció un video en Instagram. Según El Tiempo, mostraba una maniobra para evadir el pago de un peaje.",
+   "clips": [
+    "buscar:toll booth highway cars",
+    "buscar:instagram app phone screen scrolling @un video"
+   ],
+   "texto": "EVADIR UN PEAJE",
+   "resalta": "EVADIR",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Hay más? Minuto60 también publicó otro video con maniobras peligrosas en la vía entre Girardot y Bogotá, atribuido al mismo Spark azul.",
+   "clips": [
+    "buscar:highway curve cars night headlights",
+    "buscar:car overtaking dangerous road @maniobras peligrosas"
+   ],
+   "texto": "¿MANIOBRAS PELIGROSAS?",
+   "fuente": "Minuto60"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y no se quedó callado. Según La FM, el conductor desafió al alcalde Galán en redes sociales.",
+   "clips": [
+    "buscar:angry man shouting phone video",
+    "buscar:mayor speaking podium microphone @al alcalde"
+   ],
+   "titulo": "EN REDES",
+   "items": [
+    "DESAFIÓ AL ALCALDE",
+    "EN REDES SOCIALES"
+   ],
+   "fuente": "La FM"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mientras tanto, él niega ser el responsable. Según Cambio, dijo que no pagaría las multas.",
+   "clips": [
+    "buscar:man arms crossed denying shaking head",
+    "buscar:fines unpaid bills table @las multas"
+   ],
+   "texto": "NIEGA SER EL RESPONSABLE",
+   "resalta": "NIEGA",
+   "fuente": "Cambio"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero el denunciante respondió que lo tiene «plenamente identificado». Entonces, ¿quién conducía?",
+   "clips": [
+    "buscar:witness pointing finger close up",
+    "buscar:police interview room table @quién conducía"
+   ],
+   "texto": "¿QUIÉN CONDUCÍA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Movilidad y la Policía de Tránsito mantienen la investigación abierta para establecer quién iba al volante.",
+   "clips": [
+    "buscar:traffic police car lights dusk",
+    "buscar:investigator files folder desk @la investigación abierta"
+   ],
+   "texto": "INVESTIGACIÓN ABIERTA",
+   "resalta": "ABIERTA",
+   "musica": "drama"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Guarda este dato: ¿sabías que los medios ni siquiera coinciden en la placa? Algunos escriben una distinta. Aquí usamos ZIX013, la que publicó Infobae.",
+   "clips": [
+    "buscar:license plate close up blurred",
+    "buscar:magnifying glass details document @la placa"
+   ],
+   "texto": "¿NI SIQUIERA COINCIDEN?",
+   "musica": "drama"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y llegamos a hoy. Miércoles dos de diciembre. Yopal, en el departamento de Casanare, a cientos de kilómetros de Bogotá.",
+   "clips": [
+    "buscar:aerial small city colombia plains",
+    "buscar:highway road long distance map @cientos de kilómetros"
+   ],
+   "texto": "EL DEPARTAMENTO DE CASANARE",
+   "resalta": "CASANARE",
+   "lugar": "YOPAL · CASANARE · 2 DIC 2026"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué ocurrió? Según El Tiempo, un Spark azul habría evadido un requerimiento de agentes de tránsito. Pidieron apoyo a la Policía.",
+   "clips": [
+    "buscar:traffic agent stopping car road night",
+    "buscar:police radio call close up @apoyo a la Policía"
+   ],
+   "texto": "EVADIDO UN REQUERIMIENTO",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fue ya de noche. Los agentes lo pararon y, según El Tiempo, el conductor habría intentado evadirlos. Eso es lo que reportan, no una sentencia.",
+   "clips": [
+    "buscar:night road checkpoint police lights",
+    "buscar:car tail lights fleeing night @intentado evadirlos"
+   ],
+   "texto": "NO UNA SENTENCIA",
+   "resalta": "SENTENCIA",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Lo ubicaron hacia las ocho de la noche, en la calle veinticuatro, entre las carreras veintitrés y veinticuatro.",
+   "clips": [
+    "buscar:clock showing eight evening close up",
+    "buscar:city street night lights car @en la calle veinticuatro"
+   ],
+   "texto": "LAS OCHO DE LA NOCHE",
+   "numero": "8",
+   "unidad": "DE LA NOCHE",
+   "arriba": "HACIA LAS",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "titular",
+   "voz": "El conductor, identificado como Edward Fabián Figueredo Corredor, terminó esposado. Es el mismo carro, de placa ZIX013, según los medios.",
+   "clips": [
+    "buscar:handcuffs hands behind back night",
+    "buscar:blue small car police lights @el mismo carro"
+   ],
+   "texto": "TERMINÓ ESPOSADO",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Él lo negó. Dijo que no evadió ningún retén, que no trabajaba para una plataforma de transporte y que solo estaba de paso.",
+   "clips": [
+    "buscar:man talking to reporters microphone",
+    "buscar:highway sign road trip traveler @estaba de paso"
+   ],
+   "texto": "SOLO ESTABA DE PASO",
+   "resalta": "PASO",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Aun así, los agentes de tránsito lo multaron. Las versiones sobre lo ocurrido aún no están verificadas, advierte Pulzo.",
+   "clips": [
+    "buscar:traffic ticket pad officer writing close up",
+    "buscar:scales of justice dark @no están verificadas"
+   ],
+   "texto": "NO ESTÁN VERIFICADAS",
+   "resalta": "VERIFICADAS",
+   "fuente": "Pulzo"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Según El Tiempo, el carro registra trece comparendos y dos multas, cuatro de ellos impuestos en Yopal. Otra vez, las cifras difieren de las de julio.",
+   "clips": [
+    "buscar:paper tickets pile close up",
+    "buscar:calculator numbers screen close up @trece comparendos"
+   ],
+   "texto": "TRECE COMPARENDOS",
+   "numero": "13",
+   "unidad": "COMPARENDOS",
+   "arriba": "SEGÚN EL TIEMPO",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Movilidad de Bogotá adelanta el cobro coactivo de los comparendos y el trámite para cancelar su licencia de conducción.",
+   "clips": [
+    "buscar:government office building bogota",
+    "buscar:person signing legal documents close up @cobro coactivo"
+   ],
+   "texto": "COBRO COACTIVO",
+   "resalta": "COACTIVO"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿cómo siguió circulando un carro con tantas sanciones? Según El Tiempo, como el traspaso no se formalizó, el dueño será sancionado.",
+   "clips": [
+    "buscar:old small car driving road",
+    "buscar:legal documents stamp denied close up @el traspaso"
+   ],
+   "texto": "¿CÓMO SIGUIÓ CIRCULANDO?",
+   "efecto": "temblor",
+   "fuente": "El Tiempo"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto es lo confirmado: el video, el carro inmovilizado y el conductor esposado en Yopal.",
+   "clips": [
+    "buscar:checklist pen tick marks close up",
+    "buscar:small blue car impounded @el carro inmovilizado"
+   ],
+   "titulo": "LO CONFIRMADO",
+   "items": [
+    "EL VIDEO",
+    "EL CARRO INMOVILIZADO",
+    "EL CONDUCTOR ESPOSADO"
+   ],
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y lo que falta por aclarar: quién conducía en julio, qué dirán las autoridades y cuánto deberá pagar al final.",
+   "clips": [
+    "buscar:foggy road empty night mystery",
+    "buscar:hourglass sand falling close up @cuánto deberá pagar"
+   ],
+   "texto": "LO QUE FALTA POR ACLARAR",
+   "resalta": "ACLARAR"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y mientras se aclara, quedan una ciudad que vio el video, un dueño que dice que vendió, y un conductor que niega todo.",
+   "clips": [
+    "buscar:aerial city bogota dusk lights",
+    "buscar:man shaking head denying close up @un conductor que niega"
+   ],
+   "texto": "UN CONDUCTOR QUE NIEGA",
+   "resalta": "NIEGA"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Una cosa es una imprudencia viral. ¿Y otra que la ley llegue hasta el final?",
+   "clips": [
+    "buscar:gavel wooden court close up",
+    "buscar:road ahead empty highway sunset @la ley"
+   ],
+   "texto": "¿QUE LA LEY LLEGUE?",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un carro, un puente peatonal y cuatro meses de problemas. Suscríbete para enterarte antes que nadie.",
+   "clips": [
+    "buscar:blue car taillights night road slow motion",
+    "buscar:subscribe button click screen @suscríbete"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave"
+  }
+ ]
+}
