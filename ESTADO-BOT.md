@@ -14,7 +14,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-11-21 · Vídeos de más de 5 minutos, estilo intriga/suspenso; máx. 1 foto por cada 6 clips (reglas de Haniel).
 - 2026-11-21 · No hacer push de nada fuera de `noticias/<id>/` y `ESTADO-BOT.md` (el resto del repo lo toca solo Haniel/Claude local).
 
-- 2026-11-22 · Haniel: los 5 primeros vídeos fueron TODOS de naturaleza/animales/hallazgos → VARIEDAD: tecnología/IA, hackeos, dinero/cripto, videojuegos/famosos, crimen, deportes, espacio. Nunca la misma categoría seguida; naturaleza máx. 1 de cada 6 (ver RECETA-GUION.md §0b). El próximo NO puede ser de naturaleza ni de ciencia.
+- 2026-12-02 · Haniel (cambia la regla de variedad del 22/11): lo que más vistas da es el MISTERIO QUE SE VE. 2 de cada 3 vídeos de misterio visual (rotando grupos); dinero/empresas/tecnología máx. 1 de cada 10 (ver RECETA-GUION.md §0b).
 
 ## Temas ya publicados (no repetir)
 - 2026-11-21 · Fiona, la hipopótama (prueba, no se sube) · [naturaleza]

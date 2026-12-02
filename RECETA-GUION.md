@@ -11,23 +11,25 @@ noticias virales contadas COMPLETAS, **más de 5 minutos**, con **TRAMA, INTRIGA
   fecha, noticia, y cualquier lección nueva (p. ej. "buscar:hippo zoo dio clips malos → usar 'hippopotamus water'").
   Haz commit de ese archivo junto con la carpeta de la noticia.
 
-## 0b. Qué noticia elegir (regla de Haniel, 22/11/2026) — ¡VARIEDAD!
-Los 5 primeros vídeos fueron TODOS de naturaleza/animales/hallazgos científicos. Haniel no quiere eso.
-Esta regla MANDA sobre el "prioriza historias con misterio" de la tarea: el misterio y la intriga van en CÓMO lo cuentas, no en elegir siempre animales raros.
-- **Busca la noticia MÁS comentada de las últimas 24–48 h** en el mundo hispano y en EE. UU., con un nombre
-  conocido o una cifra que impacte. Ejemplos del tipo de tema que quiere Haniel:
-  «El hackeo al FBI» · «GTA 6: $3.790 millones en 24 h» · «La captura del Chapo Isidro» ·
-  «¿Claude resolvió Riemann?» · «Bitcoin cayó a $55.000». (Son ejemplos de ESTILO: usa solo noticias reales y
-  comprobadas con 3+ fuentes; si no encuentras confirmación, no la uses.)
-- **Categorías, rotando:** 1) tecnología e IA · 2) hackeos y ciberseguridad · 3) dinero, cripto, bolsa y empresas ·
-  4) videojuegos, cine y famosos · 5) crimen y casos policiales (capturas, narcos, fraudes, estafas) ·
-  6) deportes con cifras (fichajes, récords) · 7) espacio y ciencia · 8) naturaleza y animales.
-- **Nunca la misma categoría dos veces seguidas.** Naturaleza/animales/hallazgos «insólitos» como mucho
-  **1 de cada 6 vídeos**. Mira la lista "Temas ya publicados" de `ESTADO-BOT.md` antes de elegir.
-- **Cómo buscar:** «noticias más vistas hoy», «tendencias hoy», «trending news today», «último momento»,
-  «noticias tecnología hoy», «bitcoin hoy», «capturado hoy», «hackeo hoy»… NO busques «hallazgo insólito
-  científicos» (por eso salían siempre animales).
-- Crimen: contar los hechos, sin gore, sin glorificar a nadie; nada de política muy partidista.
+## 0b. Qué noticia elegir (regla de Haniel, 02/12/2026) — ¡MISTERIO QUE SE VE!
+Sustituye a la regla de variedad del 22/11. MANDA sobre cualquier otra indicación sobre temas.
+Las cifras del canal (01/12): los Shorts de misterio y curiosidad visual sacaron de 300 a 1.300 vistas
+(corzo «unicornio» 1.327 · «pterodáctilo» 1.206 · barco volcado que flota 1.085 · tres estrellas «imposibles» 830);
+economía, empresas y tecnología se quedaron casi todos por debajo de 50.
+- **La prueba para elegir:** ¿hay ALGO RARO QUE SE PUEDE ENSEÑAR y una pregunta que se entiende en un segundo?
+  («¿Qué tiene en la frente?», «¿Cómo flota boca abajo?»). Si hace falta explicar una empresa o una cifra para que
+  interese, no sirve.
+- **2 de cada 3 vídeos = misterio visual**, rotando entre: a) animales y naturaleza · b) espacio y ciencia ·
+  c) barcos, máquinas, construcciones o accidentes sin víctimas que parecen imposibles ·
+  d) vídeos virales extraños y hallazgos arqueológicos. **Nunca el mismo grupo dos veces seguidas.**
+- **El otro 1 de cada 3:** sucesos y capturas muy conocidos, virales o deporte con un nombre que todos conocen.
+- **Dinero, cripto, bolsa, empresas y tecnología:** como mucho **1 de cada 10**, y solo si es la noticia del día
+  y tiene algo que se pueda ver.
+- Solo noticias reales y comprobadas con 3+ fuentes. El misterio no se inventa: si ya hay explicación, se cuenta
+  al final del largo; si la imagen es dudosa, se dice.
+- **Cómo buscar:** «hallazgo insólito», «vídeo viral misterio», «cámara graba animal raro», «científicos no se
+  explican», «strange sighting caught on camera», «mystery discovery this week». Prioriza las últimas 72 h.
+- Sin gore; nada de política muy partidista.
 - Al apuntar el tema en `ESTADO-BOT.md` ("Temas ya publicados"), añade su categoría al final: `· [categoría]`.
 
 ## 1. La regla de oro: información nueva sin parar
@@ -103,10 +105,12 @@ Fondo: puede llevar 1 clip suave detrás. Uno cada ~8–10 escenas cuando haya c
 - `guion-short.json` con `"formato": "short"`, **menos de 60 s**, 4–7 escenas.
 - **Primer segundo**: la imagen y la frase más fuertes (`"efecto": "flash"`). Nada de contexto al principio.
 - Cuenta solo el misterio, **NO da el final**. Que funcione sin sonido (texto en pantalla claro).
+- Antes de la última escena, **una pregunta concreta para comentar** («¿Tú qué crees que es? Escríbelo»), nunca un «comenta» genérico.
 - Última escena: "Mira el vídeo completo en el canal" (chapa "VÍDEO COMPLETO 👇 EN EL CANAL").
   Si se puede, que la última frase enlace con la primera (bucle) para que se vea dos veces.
 
 ## 6. Título y descripción
+- **Empieza por lo que SE VE** (la cosa rara), no por el nombre de una empresa o una persona poco conocida. Vale para el título del Short y del largo.
 - Título: misterio + emoción + algo concreto, sin mentir. 50–70 caracteres. Mayúsculas solo en 1–2 palabras clave.
   "Se tragó ALGO que nadie vio… y el zoológico no pudo salvarla 💔"
 - Descripción: 2–3 frases que resumen sin destripar, "Suscríbete…", hashtags; las fuentes las añade la fábrica.
@@ -134,7 +138,8 @@ Si hay muertos, heridos graves, víctimas, abusos, enfermedades graves o catást
 
 ## 8. Checklist del director antes de hacer push
 - [ ] Leí `ESTADO-BOT.md` y no repito errores ni temas.
-- [ ] La categoría NO es la misma que la del vídeo anterior (y naturaleza máx. 1 de cada 6).
+- [ ] Tema según §0b: 2 de cada 3 de misterio visual, grupo distinto al anterior; dinero/empresas/tecnología máx. 1 de cada 10.
+- [ ] El título empieza por lo que se ve y el Short hace una pregunta concreta para comentar.
 - [ ] Gancho en los primeros 8 s, sin saludos. Promesa antes de los 30 s.
 - [ ] Re-ganchos hacia 1/3 y 2/3. Bucle abierto cada 30–60 s.
 - [ ] Ninguna escena con más de ~25 palabras. Nunca 3 tipos iguales seguidos.
