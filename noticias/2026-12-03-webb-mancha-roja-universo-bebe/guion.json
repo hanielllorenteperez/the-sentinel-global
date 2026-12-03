@@ -1,0 +1,514 @@
+{
+ "id": "2026-12-03-webb-mancha-roja-universo-bebe",
+ "cinta": "The Sentinel Global · Última hora · El Webb ve una mancha roja del universo bebé · CW-LRD-z10 · 450 millones de años tras el Big Bang",
+ "titulo": "Webb capta una MANCHA ROJA del universo bebé… y nadie sabe qué es 🔴",
+ "descripcion": "El telescopio James Webb ha medido la distancia de CW-LRD-z10, un pequeño punto rojo cuya luz salió unos 450 millones de años después del Big Bang: el más lejano de su tipo medido hasta ahora. ¿Es un agujero negro joven envuelto en gas o una estrella gigante de gas primordial? Ni los autores lo han demostrado, y una prueba clave llegará en 2027.\n\nSuscríbete para enterarte antes que nadie de los misterios del espacio.\n\n#JamesWebb #espacio #agujeronegro #misterio #universo",
+ "etiquetas": [
+  "James Webb",
+  "telescopio Webb",
+  "pequeño punto rojo",
+  "little red dot",
+  "CW-LRD-z10",
+  "agujero negro",
+  "universo primitivo",
+  "Big Bang",
+  "misterio del espacio",
+  "astronomía",
+  "noticias de hoy",
+  "ciencia"
+ ],
+ "fuentes": [
+  "https://www.livescience.com/space/astronomy/james-webb-telescope-discovers-earliest-little-red-dot-candidate-yet-just-450-million-years-after-the-big-bang",
+  "https://cosmicdawn.dk/news/webb-finds-the-most-distant-little-red-dot-yet/",
+  "https://www.eurekalert.org/news-releases/1153376",
+  "https://arxiv.org/pdf/2611.00195",
+  "https://arxiv.org/pdf/2508.00057",
+  "https://theprimary.com/science/2026-11-28/james-webb-baby-black-hole-candidate",
+  "https://www.elheraldo.co/ciencia/2026/12/02/james-webb-detecto-un-misterioso-objeto-rojizo-que-existia-450-millones-de-anos-despues-del-big-bang/",
+  "https://en.wikipedia.org/wiki/CAPERS-LRD-z9"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "EL WEBB LO HA VISTO",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO SABEN"
+ ],
+ "miniatura": {
+  "texto": "MANCHA ROJA",
+  "rojo": "450 MILLONES DE AÑOS",
+  "escena": 2
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. El telescopio James Webb acaba de ver una mancha roja diminuta, tan lejos en el tiempo que nadie esperaba encontrar algo así.",
+   "clips": [
+    "buscar:deep space red glow nebula dark",
+    "buscar:gold hexagon telescope mirror close up @James Webb"
+   ],
+   "etiqueta": "ÚLTIMA HORA",
+   "texto": "UNA MANCHA ROJA DIMINUTA",
+   "efecto": "flash",
+   "musica": "misterio",
+   "fuente": "Live Science"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Su luz salió hace más de trece mil millones de años, cuando el universo tenía solo unos cuatrocientos cincuenta millones de años de edad.",
+   "clips": [
+    "buscar:galaxy stars universe zoom slow",
+    "buscar:old clock face dust close up @cuatrocientos cincuenta millones de años"
+   ],
+   "numero": "450",
+   "unidad": "MILLONES DE AÑOS",
+   "arriba": "EL UNIVERSO TENÍA SOLO",
+   "lugar": "ESPACIO PROFUNDO · NOV 2026",
+   "fuente": "Cosmic Dawn Center"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y lo más inquietante no es lo lejos que está. Es que los astrónomos todavía no saben con certeza qué es.",
+   "clips": [
+    "buscar:astronomer silhouette looking at screen dark",
+    "buscar:question mark shadow wall dark @no saben con certeza"
+   ],
+   "texto": "NO SABEN QUÉ ES",
+   "resalta": "QUÉ"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué puede brillar en rojo, tan pronto, en un universo que acababa de empezar?",
+   "clips": [
+    "buscar:red light glowing darkness slow",
+    "buscar:big bang explosion abstract particles @un universo que acababa de empezar"
+   ],
+   "texto": "¿QUÉ ES ESA MANCHA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te explico las dos teorías que compiten por explicarlo, y el dato que podría cambiar cómo entendemos los agujeros negros.",
+   "clips": [
+    "buscar:telescope observatory night stars",
+    "buscar:black hole space animation @agujeros negros"
+   ],
+   "texto": "LAS DOS TEORÍAS",
+   "resalta": "DOS"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por el telescopio. El James Webb vive a un millón y medio de kilómetros de la Tierra y mira el universo con luz infrarroja.",
+   "clips": [
+    "buscar:earth from space blue planet",
+    "buscar:infrared camera heat vision thermal @luz infrarroja"
+   ],
+   "texto": "LUZ INFRARROJA",
+   "resalta": "INFRARROJA",
+   "lugar": "ESPACIO · A 1,5 MILLONES DE KM"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esa luz le permite ver lo que otros telescopios no ven: galaxias antiquísimas, polvo escondido y objetos muy rojos.",
+   "clips": [
+    "buscar:spiral galaxy rotating deep field",
+    "buscar:dust cloud nebula close up @polvo escondido",
+    "buscar:red nebula glowing @objetos muy rojos"
+   ],
+   "titulo": "QUÉ VE EL WEBB",
+   "items": [
+    "GALAXIAS ANTIQUÍSIMAS",
+    "POLVO ESCONDIDO",
+    "OBJETOS MUY ROJOS"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Por qué se ve rojo? Porque la luz viaja tanto tiempo que se estira por el camino, a medida que el universo se expande.",
+   "clips": [
+    "buscar:red light wave stretching abstract",
+    "buscar:balloon inflating slow motion @el universo se expande"
+   ],
+   "texto": "¿POR QUÉ ROJO?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los astrónomos tienen un nombre para estos objetos: pequeños puntos rojos. El Webb los detecta desde dos mil veintidós, y el misterio no deja de crecer.",
+   "clips": [
+    "buscar:tiny red dot dark background close up",
+    "buscar:astronomer pointing at monitor stars @el misterio"
+   ],
+   "texto": "PEQUEÑOS PUNTOS ROJOS",
+   "resalta": "ROJOS"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Según varios estudios, aparecen por montones hacia los seiscientos millones de años tras el Big Bang. Y casi nadie se pone de acuerdo en qué son.",
+   "clips": [
+    "buscar:many red dots scattered dark sky",
+    "buscar:scientists arguing meeting table @se pone de acuerdo"
+   ],
+   "numero": "600",
+   "unidad": "MILLONES DE AÑOS",
+   "arriba": "APARECEN EN MASA HACIA LOS"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero este nuevo punto rojo es distinto. Está mucho más atrás en el tiempo, y eso lo cambia todo.",
+   "clips": [
+    "buscar:hourglass sand falling dark",
+    "buscar:rewind film reel old projector @más atrás en el tiempo"
+   ],
+   "texto": "MUCHO MÁS ATRÁS",
+   "resalta": "ATRÁS",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Su nombre técnico es CW-LRD-z10. Lo encontraron en un campo del cielo llamado COSMOS-Web, que el Webb fotografió con instrumentos infrarrojos.",
+   "clips": [
+    "buscar:starfield deep sky timelapse",
+    "buscar:camera sensor lens close up @instrumentos infrarrojos"
+   ],
+   "texto": "CW-LRD-z10",
+   "resalta": "z10",
+   "lugar": "CAMPO COSMOS-WEB",
+   "fuente": "EurekAlert"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Primero fue solo un candidato en una foto: un puntito muy rojo. ¿Pero estaba de verdad tan lejos, o era un espejismo?",
+   "clips": [
+    "buscar:grainy photo blurry dot zoom in",
+    "buscar:magnifying glass examining photo @un espejismo"
+   ],
+   "texto": "¿TAN LEJOS?"
+  },
+  {
+   "tipo": "numero",
+   "voz": "La prueba llegó con un espectro: la luz del objeto descompuesta en colores. Con él midieron su distancia: un corrimiento al rojo de diez coma treinta y seis.",
+   "clips": [
+    "buscar:prism light rainbow spectrum dark",
+    "buscar:laboratory computer graph data @un corrimiento al rojo"
+   ],
+   "numero": "10,36",
+   "unidad": "CORRIMIENTO AL ROJO",
+   "arriba": "LA MEDIDA CLAVE",
+   "fuente": "Astrophysical Journal Letters"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Esa cifra significa que la luz salió unos cuatrocientos cincuenta millones de años después del Big Bang. Algunos medios hablan de entre cuatrocientos y quinientos.",
+   "clips": [
+    "buscar:cosmic explosion light abstract",
+    "buscar:calendar pages flipping fast @cuatrocientos y quinientos"
+   ],
+   "texto": "DESPUÉS DEL BIG BANG",
+   "resalta": "BIG BANG"
+  },
+  {
+   "tipo": "grafico",
+   "voz": "Mira la comparación. Los puntos rojos típicos se ven hacia los seiscientos millones de años. El anterior récord, hacia los quinientos. Y este, hacia los cuatrocientos cincuenta.",
+   "clips": [
+    "buscar:stars space dark slow drift"
+   ],
+   "titulo": "EDAD DEL UNIVERSO CUANDO SALIÓ LA LUZ",
+   "valor": "450",
+   "unidad": "MILLONES DE AÑOS",
+   "barras": [
+    {
+     "l": "TÍPICOS",
+     "v": 600
+    },
+    {
+     "l": "RÉCORD ANTERIOR",
+     "v": 500
+    },
+    {
+     "l": "CW-LRD-z10",
+     "v": 450
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Parece poca diferencia, pero en un universo tan joven cien millones de años pesan muchísimo.",
+   "clips": [
+    "buscar:baby hand holding finger close up",
+    "buscar:time lapse stars night sky rotating @cien millones de años"
+   ],
+   "texto": "CIEN MILLONES DE AÑOS",
+   "resalta": "CIEN"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Aquí empieza el verdadero misterio. ¿Qué hay dentro de ese punto rojo? Hay dos grandes respuestas, y las dos son sorprendentes.",
+   "clips": [
+    "buscar:dark cave entrance mysterious fog",
+    "buscar:two paths forest fork dark @dos grandes respuestas"
+   ],
+   "texto": "¿QUÉ HAY DENTRO?",
+   "efecto": "temblor",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La primera respuesta: un agujero negro joven. Un agujero negro en crecimiento, envuelto en una nube de gas tan densa que apenas deja escapar luz.",
+   "clips": [
+    "buscar:black hole accretion disk animation",
+    "buscar:thick fog smoke dense dark @una nube de gas"
+   ],
+   "texto": "UN AGUJERO NEGRO JOVEN",
+   "resalta": "NEGRO"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Los científicos lo llaman estrella de agujero negro: un agujero negro dentro de un capullo de gas que brilla en rojo.",
+   "clips": [
+    "buscar:cocoon silk close up macro",
+    "buscar:red glowing gas cloud nebula @brilla en rojo"
+   ],
+   "titulo": "LA TEORÍA UNO",
+   "items": [
+    "ESTRELLA DE AGUJERO NEGRO",
+    "CAPULLO DE GAS",
+    "BRILLA EN ROJO"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "El título del estudio habla de la era de los agujeros negros semilla: los primeros agujeros negros, de los que habrían crecido los gigantes.",
+   "clips": [
+    "buscar:seed sprouting soil time lapse",
+    "buscar:giant black hole galaxy center @los gigantes"
+   ],
+   "texto": "AGUJEROS NEGROS SEMILLA",
+   "resalta": "SEMILLA",
+   "fuente": "arXiv"
+  },
+  {
+   "tipo": "numero",
+   "voz": "El récord anterior, un punto rojo llamado CAPERS-LRD-z9, tenía un agujero negro estimado en treinta y ocho millones de veces la masa del Sol, con un margen enorme.",
+   "clips": [
+    "buscar:sun solar flare close up",
+    "buscar:scale comparison planets sun @la masa del Sol"
+   ],
+   "numero": "38",
+   "unidad": "MILLONES DE SOLES",
+   "arriba": "EL RÉCORD ANTERIOR",
+   "fuente": "Astrophysical Journal Letters"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Si fuera así, ¿cómo pudo crecer tan deprisa, en tan poco tiempo? Nadie lo tiene claro.",
+   "clips": [
+    "buscar:fast growing plant time lapse",
+    "buscar:stopwatch ticking close up @en tan poco tiempo"
+   ],
+   "texto": "¿CRECER TAN DEPRISA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es uno de los grandes rompecabezas de la astronomía actual. Y cuanto más atrás se mira, menos tiempo hubo para crecer.",
+   "clips": [
+    "buscar:jigsaw puzzle pieces missing close up",
+    "buscar:night sky telescope dome open @la astronomía actual"
+   ],
+   "texto": "UN GRAN ROMPECABEZAS",
+   "resalta": "ROMPECABEZAS"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero espera. Porque hay una segunda explicación, y no tiene ningún agujero negro.",
+   "clips": [
+    "buscar:door opening light dark room",
+    "buscar:star bright glowing space @una segunda explicación"
+   ],
+   "texto": "NINGÚN AGUJERO NEGRO",
+   "resalta": "NINGÚN",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Según un estudio reciente, algunos de estos puntos podrían ser estrellas supermasivas, formadas con gas primordial: casi solo hidrógeno y helio.",
+   "clips": [
+    "buscar:giant star glowing blue space",
+    "buscar:hydrogen gas cloud nebula @gas primordial",
+    "buscar:balloons helium floating @hidrógeno y helio"
+   ],
+   "titulo": "LA TEORÍA DOS",
+   "items": [
+    "ESTRELLAS SUPERMASIVAS",
+    "GAS PRIMORDIAL",
+    "HIDRÓGENO Y HELIO"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Estrellas gigantescas hechas con los ingredientes más puros del universo, casi sin elementos pesados. Algo que hoy ya no vemos.",
+   "clips": [
+    "buscar:massive star explosion supernova",
+    "buscar:pure water drop close up @los ingredientes más puros"
+   ],
+   "texto": "LOS INGREDIENTES MÁS PUROS",
+   "resalta": "PUROS"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Un agujero negro bebé, o una estrella monstruosa. ¿Cuál de las dos es?",
+   "clips": [
+    "buscar:coin flip slow motion dark",
+    "buscar:two doors different colors corridor @una estrella monstruosa"
+   ],
+   "texto": "¿AGUJERO NEGRO O ESTRELLA?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "La respuesta honesta es que ni los propios autores lo han demostrado. Reconocen que todavía no está establecido que sea de verdad un pequeño punto rojo.",
+   "clips": [
+    "buscar:scientist writing notes lab",
+    "buscar:paper document stamp unconfirmed close up @no está establecido"
+   ],
+   "texto": "NO ESTÁ DEMOSTRADO",
+   "resalta": "DEMOSTRADO",
+   "fuente": "arXiv"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Falta confirmar unas líneas anchas en su luz, la huella que se busca en estos objetos. Resumen: la distancia está medida. Su naturaleza, sin confirmar.",
+   "clips": [
+    "buscar:light spectrum lines graph close up",
+    "buscar:fingerprint scanner close up @la huella"
+   ],
+   "titulo": "LO QUE SE SABE",
+   "items": [
+    "LA DISTANCIA ESTÁ MEDIDA",
+    "SU NATURALEZA, SIN CONFIRMAR"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Roberto Maiolino, astrofísico de Cambridge que no participó en el estudio, pide prudencia: por ahora solo debería llamarse posible miembro de esta familia.",
+   "clips": [
+    "buscar:university campus old building cambridge",
+    "buscar:astrophysicist professor lecture board @pide prudencia"
+   ],
+   "texto": "PIDE PRUDENCIA",
+   "resalta": "PRUDENCIA",
+   "lugar": "CAMBRIDGE · REINO UNIDO"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Hay una cifra que marca el calendario: dos mil veintisiete. Es el año previsto para un nuevo espectro con el instrumento MIRI del Webb, que podría aclararlo.",
+   "clips": [
+    "buscar:calendar new year page close up",
+    "buscar:telescope instrument cleanroom engineers @instrumento MIRI"
+   ],
+   "numero": "2027",
+   "unidad": "AÑO CLAVE",
+   "arriba": "LA PRÓXIMA PRUEBA",
+   "musica": "epica"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es decir, la respuesta tendrá que esperar. Por ahora, lo único seguro es cuándo nació esa luz: cuando el universo era un bebé.",
+   "clips": [
+    "buscar:newborn baby sleeping close up",
+    "buscar:sunrise over earth from orbit @nació esa luz"
+   ],
+   "texto": "EL UNIVERSO ERA UN BEBÉ",
+   "resalta": "BEBÉ",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cuántos puntos rojos como este esperan todavía, escondidos un poco más atrás en el tiempo?",
+   "clips": [
+    "buscar:dark ocean surface mystery night",
+    "buscar:treasure chest hidden sand @esperan todavía"
+   ],
+   "texto": "¿HAY MÁS ATRÁS?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y los récords duran poco. El anterior, CAPERS-LRD-z9, se anunció en agosto de dos mil veinticinco.",
+   "clips": [
+    "buscar:trophy podium broken record",
+    "buscar:calendar august page flipping @agosto de dos mil veinticinco"
+   ],
+   "texto": "LOS RÉCORDS DURAN POCO",
+   "resalta": "POCO"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y mira lo que está en juego. Si es un agujero negro, el universo fabricó monstruos casi desde el principio. Si es una estrella, fabricó gigantes.",
+   "clips": [
+    "buscar:giant monster silhouette dark clouds",
+    "buscar:huge star bright space @fabricó gigantes"
+   ],
+   "titulo": "LA GRAN DUDA",
+   "items": [
+    "MONSTRUOS DESDE EL PRINCIPIO",
+    "SI ES UNA ESTRELLA, GIGANTES"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cuál de las dos opciones te parece más extraña?",
+   "clips": [
+    "buscar:person thinking looking at sky night",
+    "buscar:comment bubbles phone screen @más extraña"
+   ],
+   "texto": "¿CUÁL ES MÁS EXTRAÑA?"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hace cuatro años, nadie sabía que estos puntos existían. Hoy son uno de los mayores enigmas que ha revelado el Webb.",
+   "clips": [
+    "buscar:new year fireworks night sky",
+    "buscar:telescope launch rocket night @el Webb"
+   ],
+   "texto": "NADIE SABÍA QUE EXISTÍAN",
+   "resalta": "EXISTÍAN"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que aún no sabemos. Qué son. Cómo crecieron tan rápido. Y qué hay dentro de ese punto rojo.",
+   "clips": [
+    "buscar:foggy forest path mysterious",
+    "buscar:red dot laser dark close up @ese punto rojo"
+   ],
+   "titulo": "SIN RESPUESTA",
+   "items": [
+    "QUÉ SON",
+    "CÓMO CRECIERON TAN RÁPIDO",
+    "QUÉ HAY DENTRO"
+   ],
+   "musica": "reflexion"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una mancha roja diminuta, nacida cuando el universo apenas empezaba, y que todavía nos mira sin decir qué es.",
+   "clips": [
+    "buscar:lone star dark sky slow zoom",
+    "buscar:eye close up blinking dark @nos mira"
+   ],
+   "texto": "NOS MIRA SIN DECIR QUÉ ES",
+   "resalta": "NOS MIRA",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Suscríbete para enterarte antes que nadie de lo que descubra el Webb. Y dime en los comentarios: ¿agujero negro o estrella gigante?",
+   "clips": [
+    "buscar:smartphone notification bell close up",
+    "buscar:hand typing comment phone dark @en los comentarios"
+   ],
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔 NO TE PIERDAS NADA"
+  }
+ ]
+}

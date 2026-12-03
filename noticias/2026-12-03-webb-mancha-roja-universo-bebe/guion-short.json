@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-03-webb-mancha-roja-universo-bebe",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · Webb · Mancha roja del universo bebé",
+ "titulo": "Una MANCHA ROJA de hace 13.000 millones de años 🔴 ¿qué es?",
+ "descripcion": "El telescopio James Webb ha medido un punto rojo cuya luz salió 450 millones de años después del Big Bang. ¿Agujero negro bebé o estrella monstruosa? La historia completa, en el vídeo largo del canal.\n\n#JamesWebb #espacio #misterio #shorts",
+ "etiquetas": [
+  "James Webb",
+  "punto rojo",
+  "agujero negro",
+  "universo",
+  "misterio",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Esta mancha roja diminuta lleva más de trece mil millones de años viajando hacia nosotros.",
+   "clips": [
+    "buscar:deep space red glow nebula dark",
+    "buscar:tiny red dot dark background close up"
+   ],
+   "texto": "UNA MANCHA ROJA",
+   "resalta": "ROJA",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "numero",
+   "voz": "El telescopio James Webb la ha medido: el universo tenía solo cuatrocientos cincuenta millones de años.",
+   "clips": [
+    "buscar:gold hexagon telescope mirror close up",
+    "buscar:galaxy stars universe zoom slow"
+   ],
+   "numero": "450",
+   "unidad": "MILLONES DE AÑOS",
+   "arriba": "EL UNIVERSO TENÍA SOLO"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Podría ser un agujero negro bebé, o una estrella monstruosa. Y nadie lo sabe todavía.",
+   "clips": [
+    "buscar:black hole accretion disk animation",
+    "buscar:giant star glowing blue space"
+   ],
+   "texto": "NADIE LO SABE",
+   "resalta": "NADIE"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Tú qué crees que es? Escríbelo en los comentarios.",
+   "clips": [
+    "buscar:person thinking looking at sky night",
+    "buscar:hand typing comment phone dark"
+   ],
+   "texto": "¿QUÉ CREES QUE ES?",
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las dos teorías, y la prueba que llegará en dos mil veintisiete, están en el vídeo completo, en el canal.",
+   "clips": [
+    "buscar:calendar new year page close up",
+    "buscar:red light glowing darkness slow"
+   ],
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+  }
+ ]
+}

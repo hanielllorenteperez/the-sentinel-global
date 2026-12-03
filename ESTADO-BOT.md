@@ -49,6 +49,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-02 · Muere Warren Buffett a los 96 años (Berkshire, 10.000 $ de 1964 → 697 M$, fortuna ~160.000 M$, 66.000 M$ donados, cuatro fundaciones) · [dinero/bolsa]
 - 2026-12-02 · Jensen Huang declara 11-12 h ante dos comités del Congreso (Alice Huang/Megaspeed, ~10.000 M$ en compras, «no recuerdo», «ceguera deliberada» de Mast, Moolenaar) · [tecnología/geopolítica]
 - 2026-12-02 · El Spark azul del puente peatonal de Bogotá reaparece en Yopal con el conductor esposado (video 20 jul, inmovilizado en Cajicá 30 jul, licencia, comparendos, quién conducía) · [crimen/viral]
+- 2026-12-03 · El Webb mide CW-LRD-z10, el «pequeño punto rojo» más lejano (z=10,36, ~450 M de años tras el Big Bang; ¿agujero negro bebé o estrella supermasiva?; espectro MIRI en 2027) · [espacio y ciencia]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -91,6 +92,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-02 · Declaración de Jensen Huang en el Congreso · «noticias más vistas hoy» dio portadas políticas (elecciones España, evitadas) y rumor de muerte de Michael Caine (sin confirmar, descartado); «última hora tecnología <fecha>» dio el tema vía EFE y 8+ medios (CNBC, CBS, Euronews, The Hill). Duración (11 vs casi 12 h) y fecha del Senado difieren → se dicen; relación personal solo atribuida a crónicas; sin cargos ni pruebas públicas → se repite «investigar no es condenar». WebFetch sigue sin resolver dominios. Sin wiki:.
 
 - 2026-12-02 · Spark azul (Bogotá→Yopal) · «noticias más vistas hoy» dio portadas con D4vd (víctima menor, descartado) y política; «viral hoy famosos OR cine… polémica» (extended) dio el Spark azul vía El Heraldo y 6 medios colombianos lo confirmaron. Cifras de comparendos/multas difieren (35/24 M, 43/33 M, 4,5 M Infobae, 16 M El Tiempo, 13 en Yopal) y la placa se escribe de varias formas → se dicen como discrepancia; quién conducía no está probado → «investigar no es condenar». Yopal: hora/«evadir retén» solo según El Tiempo/Pulzo, atribuido. WebFetch sigue sin resolver dominios. Sin wiki:.
+
+- 2026-12-03 · Webb y el punto rojo CW-LRD-z10 · «hallazgo insólito… » genérico devuelve noticias viejas; «científicos descubren extraño <…> <fecha>» (extended) dio titulares de hoy y luego «<tema> Webb red object 450 million years» en inglés confirmó con 8+ medios (Live Science, Cosmic Dawn Center, EurekAlert, arXiv). Nombre del autor (Tanaka/Tokio, de un solo medio) no confirmado → omitido; «candidato», no «confirmado»: los autores dicen que su naturaleza LRD no está establecida; masa del agujero negro del récord anterior (38 M soles, rango 4,5–316 M) atribuida. WebFetch sigue sin resolver dominios. Sin wiki:.
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->
