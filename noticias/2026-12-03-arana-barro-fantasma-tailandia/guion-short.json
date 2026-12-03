@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-03-arana-barro-fantasma-tailandia",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Tailandia · La araña de barro",
+ "titulo": "La ARAÑA que camina disfrazada de barro 👻 ¿qué es?",
+ "descripcion": "Una araña nueva de Tailandia camina cubierta de barro y lleva nombre de fantasma. ¿Para qué se disfraza? La historia completa, en el vídeo largo del canal.\n\n#araña #misterio #naturaleza #shorts",
+ "etiquetas": [
+  "araña de barro",
+  "nueva especie",
+  "Tailandia",
+  "misterio",
+  "naturaleza",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Esto parece un trozo de barro. Pero camina.",
+   "texto": "PERO CAMINA",
+   "resalta": "CAMINA",
+   "efecto": "flash",
+   "clips": [
+    "buscar:mud ball rolling close up",
+    "buscar:spider crawling on mud macro"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es una araña nueva, de Tailandia, cubierta de barro, arena y tierra de pies a cabeza.",
+   "texto": "CUBIERTA DE BARRO",
+   "resalta": "BARRO",
+   "clips": [
+    "buscar:spider covered in dirt macro walking",
+    "buscar:thailand tropical forest floor dry leaves"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Tiene ocho ojos. Pero los científicos le pusieron el nombre de un fantasma japonés que solo tiene uno.",
+   "numero": "8",
+   "unidad": "OJOS TIENE LA ARAÑA",
+   "arriba": "EL FANTASMA SOLO TIENE UNO",
+   "clips": [
+    "buscar:spider face eyes extreme macro",
+    "buscar:japanese temple torii gate fog night"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "¿Para qué se disfraza de tierra? Hay una idea, pero nadie la ha demostrado.",
+   "texto": "NADIE LA HA DEMOSTRADO",
+   "resalta": "NADIE",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:camouflaged insect on bark macro",
+    "buscar:question mark sign forest dark"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Tú qué crees que es? Escríbelo en los comentarios.",
+   "texto": "¿TÚ QUÉ CREES?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:person thinking looking forest",
+    "buscar:hand typing comment phone dark"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y esperaba años a que alguien la viera. Mira el vídeo completo en el canal.",
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "clips": [
+    "buscar:dusty shelf old boxes lab dim",
+    "buscar:scientist realizing surprised microscope"
+   ]
+  }
+ ]
+}

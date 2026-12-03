@@ -1,0 +1,517 @@
+{
+ "id": "2026-12-03-arana-barro-fantasma-tailandia",
+ "cinta": "The Sentinel Global · Última hora · Tailandia · La araña que camina cubierta de barro",
+ "titulo": "Una ARAÑA cubierta de barro con nombre de FANTASMA 👻 ¿para qué?",
+ "descripcion": "Científicos han descrito en Phuket (Tailandia) una araña nueva, Cryptothele dorotabo, que camina cubierta de barro, arena y tierra y que lleva el nombre de un espíritu japonés de barro con un solo ojo. ¿Por qué se disfraza? La idea más repetida es el camuflaje, pero es una hipótesis. Te contamos lo que se sabe y lo que no.\n\nSuscríbete para enterarte antes que nadie de los misterios de la naturaleza.\n\n#araña #naturaleza #misterio #ciencia #Tailandia",
+ "etiquetas": [
+  "araña de barro",
+  "Cryptothele dorotabo",
+  "nueva especie",
+  "Tailandia",
+  "Phuket",
+  "araña fantasma",
+  "camuflaje",
+  "ZooKeys",
+  "naturaleza",
+  "misterio",
+  "animales raros",
+  "ciencia"
+ ],
+ "fuentes": [
+  "https://phys.org/news/2026-11-spider-species-coats-mud-camouflage.html",
+  "https://www.eurekalert.org/news-releases/1153636",
+  "https://zookeys.pensoft.net/article/212751/",
+  "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/cryptohele-dorotabo-thailand",
+  "https://www.newswise.com/articles/muddy-spider-named-after-a-one-eyed-japanese-ghost-discovered-in-thailand",
+  "https://www.yahoo.com/news/science/articles/spider-species-named-cryptothele-dorotabo-024134226.html",
+  "https://wisevoter.com/world/2026/11/30/new-mud-coated-spider-species-thailand"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "NUEVA ESPECIE",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO SABEN"
+ ],
+ "miniatura": {
+  "texto": "ARAÑA DE BARRO",
+  "rojo": "¿O UN FANTASMA?",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. En un bosque de Tailandia, científicos han encontrado una araña que parece una bola de barro con patas. Y la han bautizado como un fantasma.",
+   "texto": "UNA BOLA DE BARRO",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "EurekAlert",
+   "efecto": "flash",
+   "musica": "misterio",
+   "clips": [
+    "buscar:thailand tropical forest floor dry leaves",
+    "buscar:mud ball rolling close up @una bola de barro",
+    "buscar:spider legs walking dark soil macro @con patas",
+    "buscar:ghost silhouette fog forest night @como un fantasma"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "No es una piedra ni un trozo de tierra. Es un animal vivo, con ocho patas, que camina cubierto de barro.",
+   "texto": "CAMINA CUBIERTO DE BARRO",
+   "resalta": "BARRO",
+   "lugar": "PHUKET, TAILANDIA · DIC 2026",
+   "clips": [
+    "buscar:rock on ground close up @una piedra",
+    "buscar:spider crawling on mud macro @camina cubierto de barro"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Por qué una araña se pone una capa de barro? ¿Y por qué los científicos la nombraron como un espíritu japonés de un solo ojo?",
+   "texto": "UN SOLO OJO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:question mark graffiti wall dark",
+    "buscar:japanese lantern shrine night mist @espíritu japonés",
+    "buscar:single eye close up dark @de un solo ojo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento cómo la encontraron, qué la hace tan rara y la pregunta que los científicos todavía no pueden responder.",
+   "texto": "QUÉDATE HASTA EL FINAL",
+   "resalta": "FINAL",
+   "clips": [
+    "buscar:scientist microscope lab close up @los científicos",
+    "buscar:magnifying glass leaf close up @qué la hace tan rara"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Piensa en el suelo de un bosque tropical: oscuro, húmedo y lleno de ojos que buscan comida. Ahí, pasar desapercibido puede ser cuestión de vida o muerte.",
+   "texto": "CUESTIÓN DE VIDA O MUERTE",
+   "resalta": "MUERTE",
+   "musica": "tension",
+   "clips": [
+    "buscar:dark tropical forest floor humid mist @oscuro, húmedo",
+    "buscar:lizard hunting insect forest floor @buscan comida",
+    "buscar:tiny insect hiding leaf macro @pasar desapercibido"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Primer dato. Treinta y cuatro de los ejemplares estudiados salieron de una sola isla tailandesa: Phuket.",
+   "numero": "34",
+   "unidad": "ARAÑAS EN PHUKET",
+   "arriba": "DE LOS EJEMPLARES ESTUDIADOS",
+   "fuente": "Discover Wildlife",
+   "clips": [
+    "buscar:phuket thailand island aerial beach",
+    "buscar:thailand jungle canopy drone @una sola isla"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Tiene ocho patas, ocho ojos y un abrigo de barro, arena y tierra.",
+   "titulo": "SU ASPECTO",
+   "items": [
+    "OCHO PATAS",
+    "OCHO OJOS",
+    "BARRO, ARENA Y TIERRA"
+   ],
+   "clips": [
+    "buscar:spider eyes macro close up @ocho ojos",
+    "buscar:wet mud texture close up @barro",
+    "buscar:sand grains macro @arena",
+    "buscar:dry soil crumbs close up @tierra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Todo empezó en dos mil dieciocho, durante un estudio de las arañas del suelo en los bosques de Tailandia.",
+   "texto": "ARAÑAS DEL SUELO",
+   "resalta": "SUELO",
+   "lugar": "TAILANDIA · 2018",
+   "clips": [
+    "buscar:researcher walking forest thailand backpack",
+    "buscar:forest floor moss leaves macro @del suelo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los científicos no buscaban fantasmas. Tamizaban la hojarasca del bosque y usaban trampas especiales para sacar a los bichos escondidos entre las hojas.",
+   "texto": "NO BUSCABAN FANTASMAS",
+   "resalta": "FANTASMAS",
+   "musica": "curiosidad",
+   "clips": [
+    "buscar:hands sifting leaf litter sieve @tamizaban la hojarasca",
+    "buscar:insect trap forest sample tray @trampas especiales",
+    "buscar:beetle hiding under leaf macro @escondidos entre las hojas"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y entre las hojas, algo se movía. Algo que parecía un grumo de tierra. ¿Quién se fijaría en un trozo de barro?",
+   "texto": "¿UN TROZO DE BARRO?",
+   "clips": [
+    "buscar:dry leaves rustling close up @algo se movía",
+    "buscar:clump of soil macro @un grumo de tierra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero ese trozo de barro caminaba.",
+   "texto": "CAMINABA",
+   "resalta": "CAMINABA",
+   "efecto": "flash",
+   "clips": [
+    "buscar:tiny spider walking slowly leaf macro"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "El año clave es dos mil dieciocho. Las arañas ya estaban recogidas, pero pasaron años hasta que alguien comprendió que eran una especie nueva.",
+   "numero": "2018",
+   "unidad": "EL AÑO DEL HALLAZGO",
+   "arriba": "LAS ARAÑAS YA ESTABAN RECOGIDAS",
+   "fuente": "Phys.org",
+   "clips": [
+    "buscar:calendar pages flipping time passing @pasaron años",
+    "buscar:museum specimen drawer collection @recogidas",
+    "buscar:scientist writing notes lab @una especie nueva"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Su nombre oficial es Cryptothele dorotabo. Pertenece a un grupo llamado arañas de barro caminantes.",
+   "texto": "ARAÑAS DE BARRO CAMINANTES",
+   "resalta": "BARRO",
+   "fuente": "ZooKeys",
+   "clips": [
+    "buscar:scientific journal page latin name close up @su nombre oficial",
+    "buscar:spider covered in dirt macro walking @arañas de barro caminantes"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Guarda este dato: el género se describió en mil ochocientos setenta y dos. Más de siglo y medio después, aparece una especie nueva.",
+   "numero": "1872",
+   "unidad": "EL AÑO DEL GÉNERO",
+   "arriba": "DESCRITO POR L. KOCH",
+   "fuente": "ZooKeys",
+   "clips": [
+    "buscar:old book pages antique naturalist drawings @el género",
+    "buscar:vintage engraving spider illustration @mil ochocientos setenta y dos"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Tres datos: aparece en Phuket, es la primera de su género en Tailandia y se parece a una araña de las islas Seychelles.",
+   "titulo": "TRES DATOS",
+   "items": [
+    "APARECE EN PHUKET",
+    "PRIMERA DE SU GÉNERO EN TAILANDIA",
+    "ARAÑA DE LAS ISLAS SEYCHELLES"
+   ],
+   "clips": [
+    "buscar:tropical island palm beach aerial @islas Seychelles",
+    "buscar:map of thailand pin close up @en Tailandia",
+    "buscar:spider macro brown abdomen @una araña"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero aquí viene el giro. ¿Por qué le pusieron nombre de fantasma?",
+   "texto": "¿NOMBRE DE FANTASMA?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:dark corridor flickering light eerie",
+    "buscar:white sheet ghost shadow wall @nombre de fantasma"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dorotabo es un espíritu del folclore japonés. Tiene un solo ojo y un cuerpo de barro.",
+   "texto": "UN CUERPO DE BARRO",
+   "resalta": "BARRO",
+   "lugar": "FOLCLORE JAPONÉS",
+   "fuente": "EurekAlert",
+   "clips": [
+    "buscar:japanese temple torii gate fog night @del folclore japonés",
+    "buscar:clay figure statue mud close up @un cuerpo de barro"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "La araña, en cambio, tiene ocho ojos. Los científicos la bautizaron así por su aspecto, no por su anatomía.",
+   "numero": "8",
+   "unidad": "OJOS TIENE LA ARAÑA",
+   "arriba": "EL FANTASMA SOLO TIENE UNO",
+   "clips": [
+    "buscar:spider face eyes extreme macro @ocho ojos",
+    "buscar:muddy creature walking forest dark @por su aspecto"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y hay más. Tanto las arañas adultas como las jóvenes llevan la capa de barro. Los autores creen que lo hacen toda la vida.",
+   "texto": "TODA LA VIDA",
+   "resalta": "VIDA",
+   "musica": "tension",
+   "clips": [
+    "buscar:baby spider tiny leaf macro @las jóvenes",
+    "buscar:adult spider mud coat close up @las arañas adultas"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero eso no es lo más raro. ¿Cómo se cubre de barro un animal sin manos?",
+   "texto": "UN ANIMAL SIN MANOS",
+   "clips": [
+    "buscar:hand covered in mud close up",
+    "buscar:spider legs moving fast macro dark @un animal sin manos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las fuentes que hemos consultado no detallan cómo lo logra. Sí dicen que las partículas de barro, arena y suelo cubren casi todo su cuerpo.",
+   "texto": "CASI TODO SU CUERPO",
+   "resalta": "TODO",
+   "clips": [
+    "buscar:magnifying glass dirt particles macro @arena y suelo",
+    "buscar:spider body covered soil particles extreme close up @casi todo su cuerpo"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Para encontrarla usaron una técnica sencilla: meter la hojarasca en un saco colgante y esperar a que los animales caigan en un frasco.",
+   "titulo": "LA TÉCNICA",
+   "items": [
+    "LA HOJARASCA",
+    "UN SACO COLGANTE",
+    "UN FRASCO"
+   ],
+   "clips": [
+    "buscar:handful dry leaves forest floor @la hojarasca",
+    "buscar:hanging mesh bag leaves sample field @un saco colgante",
+    "buscar:small glass jar insects close up @en un frasco"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y su capa es más gruesa que la de su pariente más parecido, una araña que vive muy lejos, en las islas Seychelles, en el océano Índico.",
+   "texto": "MÁS GRUESA",
+   "resalta": "GRUESA",
+   "lugar": "ISLAS SEYCHELLES · OCÉANO ÍNDICO",
+   "clips": [
+    "buscar:indian ocean waves tropical aerial @el océano Índico",
+    "buscar:thick mud layer cracked close up @más gruesa",
+    "buscar:world map globe slow rotation @muy lejos"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Para qué sirve el barro? La idea más repetida es el camuflaje: parecer un trozo de tierra para que nadie la vea.",
+   "texto": "¿PARA QUÉ SIRVE?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:camouflaged insect on bark macro @el camuflaje",
+    "buscar:predator bird eye looking forest @nadie la vea"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero ojo: que sea camuflaje es una hipótesis. En las fuentes que hemos revisado no aparecen experimentos que lo prueben.",
+   "texto": "UNA HIPÓTESIS",
+   "resalta": "HIPÓTESIS",
+   "musica": "misterio",
+   "clips": [
+    "buscar:scientist looking at screen data lab @experimentos",
+    "buscar:empty petri dish close up @que lo prueben"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Piénsalo así: si un depredador mira el suelo, solo ve tierra. Esa es la teoría. Para la araña, el barro no es suciedad: es una puerta de escape.",
+   "texto": "NO ES SUCIEDAD",
+   "resalta": "SUCIEDAD",
+   "clips": [
+    "buscar:bird pecking ground searching food @un depredador",
+    "buscar:spider hiding under leaf macro @una puerta de escape"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Según un medio, la hembra mide unos ocho milímetros y el macho, cinco. Casi cabe sobre una uña.",
+   "numero": "8",
+   "unidad": "MILÍMETROS",
+   "arriba": "LA HEMBRA, SEGÚN UN MEDIO",
+   "fuente": "medios científicos",
+   "clips": [
+    "buscar:tiny spider on fingertip macro @sobre una uña",
+    "buscar:ruler millimeters close up @milímetros"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Esta semana la noticia ha dado la vuelta al mundo. ¿Cómo un animal tan raro llevó años sin nombre?",
+   "texto": "¿SIN NOMBRE?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:newspaper stack headlines world close up @la noticia",
+    "buscar:world map lights globe night @al mundo",
+    "buscar:unnamed label tag specimen jar @sin nombre"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ahora imagina la selva de Phuket: hojas secas, sombra y una pequeña bola de tierra que avanza. A simple vista, se confunde con el suelo.",
+   "texto": "UNA PEQUEÑA BOLA DE TIERRA",
+   "resalta": "TIERRA",
+   "lugar": "SELVA DE PHUKET",
+   "efecto": "suave",
+   "clips": [
+    "buscar:shaded jungle floor sunlight dry leaves @hojas secas",
+    "buscar:small dirt ball moving leaves macro @una pequeña bola de tierra"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero hay un detalle que cambia el valor del hallazgo. ¿Quién la había visto antes?",
+   "texto": "¿QUIÉN LA HABÍA VISTO?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:old photographs table dark @antes",
+    "buscar:detective board red string @un detalle"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un ejemplar sin identificar de otra provincia, Chanthaburi, ya había sido registrado. Pero nadie lo había descrito oficialmente.",
+   "texto": "NADIE LO HABÍA DESCRITO",
+   "resalta": "NADIE",
+   "lugar": "CHANTHABURI, TAILANDIA",
+   "clips": [
+    "buscar:thailand province countryside aerial green @otra provincia",
+    "buscar:file folder unlabeled desk close up @sin identificar"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es decir, puede que llevara mucho tiempo ahí, pasando delante de los científicos. Disfrazada de tierra.",
+   "texto": "DISFRAZADA DE TIERRA",
+   "resalta": "DISFRAZADA",
+   "musica": "epica",
+   "clips": [
+    "buscar:person walking past forest ground slow motion @pasando delante",
+    "buscar:dirt texture close up pan @de tierra"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que sabemos: se publicó en la revista ZooKeys, el veintiséis de noviembre, y vive entre la hojarasca del bosque.",
+   "titulo": "LO QUE SABEMOS",
+   "items": [
+    "LA REVISTA ZOOKEYS",
+    "EL VEINTISÉIS DE NOVIEMBRE",
+    "LA HOJARASCA DEL BOSQUE"
+   ],
+   "fuente": "ZooKeys",
+   "clips": [
+    "buscar:scientific journal magazine pages flip @la revista ZooKeys",
+    "buscar:calendar november page close up @el veintiséis de noviembre",
+    "buscar:leaf litter forest floor macro @la hojarasca del bosque"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y lo que no sabemos. Hasta ahora está confirmada solo en Phuket. Las crías halladas en otro parque nacional no se han confirmado como la misma especie.",
+   "texto": "SOLO EN PHUKET",
+   "resalta": "SOLO",
+   "clips": [
+    "buscar:thailand national park mountain mist aerial @otro parque nacional",
+    "buscar:question mark sign forest dark @no se han confirmado"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "El género reúne al menos siete especies que se cubren de barro u otras partículas del suelo. No se aclara si esa cuenta incluye a la nueva.",
+   "numero": "7",
+   "unidad": "ESPECIES DEL GÉNERO",
+   "arriba": "TODAS SE CUBREN DE TIERRA",
+   "fuente": "Discover Wildlife",
+   "clips": [
+    "buscar:row of spiders specimens museum @siete especies",
+    "buscar:soil particles falling slow motion @del suelo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si hay más animales así que nadie ha visto, porque parecen tierra?",
+   "texto": "PARECEN TIERRA",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:forest floor wide shot hidden animal camouflage @más animales",
+    "buscar:dirt path close up walking boots @parecen tierra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Esta araña estuvo años esperando a que alguien se diera cuenta de lo que era.",
+   "texto": "AÑOS ESPERANDO",
+   "resalta": "ESPERANDO",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:dusty shelf old boxes lab dim @esperando",
+    "buscar:scientist realizing surprised microscope @se diera cuenta"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Cada especie nueva nos recuerda una cosa. ¿Cuánta vida sigue sin catalogar en los bosques del planeta?",
+   "texto": "¿SIN CATALOGAR?",
+   "clips": [
+    "buscar:aerial rainforest canopy endless green @los bosques del planeta",
+    "buscar:notebook field notes jungle researcher @sin catalogar"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Esa es la revelación. El misterio no era un monstruo ni un fantasma. Era un animal tan bien disfrazado que pasó años sin que nadie lo viera.",
+   "texto": "TAN BIEN DISFRAZADO",
+   "resalta": "DISFRAZADO",
+   "efecto": "flash",
+   "musica": "epica",
+   "clips": [
+    "buscar:monster shadow dark forest @un monstruo",
+    "buscar:spider camouflaged mud close up reveal @tan bien disfrazado"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Un fantasma de barro, con ocho patas, caminando por el suelo de un bosque. ¿Qué más esconde ese suelo?",
+   "texto": "¿QUÉ MÁS ESCONDE?",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:foggy forest floor dawn light slow @un bosque",
+    "buscar:spider silhouette walking dark leaves @con ocho patas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Suscríbete para enterarte antes que nadie de los misterios de la naturaleza.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "clips": [
+    "buscar:starry sky timelapse forest silhouette @los misterios",
+    "buscar:sunrise jungle mist birds @de la naturaleza"
+   ]
+  }
+ ]
+}
