@@ -130,3 +130,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-02 08:51 UTC · 2026-12-02-jensen-huang-congreso-espia · ✅ subido a YouTube · run 46838137872
 - 2026-12-02 16:38 UTC · 2026-12-02-spark-azul-esposado-yopal · ✅ subido a YouTube · run 46922371206
 - 2026-12-03 00:40 UTC · 2026-12-03-webb-mancha-roja-universo-bebe · ✅ subido a YouTube · run 47000434667
+- 2026-12-03 08:44 UTC · 2026-12-03-cartagena-390-craneos-anfiteatro · ✅ subido a YouTube · run 47063502560
