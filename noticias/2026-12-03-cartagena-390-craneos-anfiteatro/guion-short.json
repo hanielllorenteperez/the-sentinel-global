@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-03-cartagena-390-craneos-anfiteatro",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Última hora · Cartagena · 390 cráneos bajo el anfiteatro",
+ "titulo": "390 CRÁNEOS bajo un anfiteatro romano 💀 ¿Quién los puso ahí?",
+ "descripcion": "En Cartagena han aparecido 390 cráneos humanos y 22 de caballo bajo las gradas de un anfiteatro romano. ¿Batalla, ejecución o ritual? La historia completa, en el vídeo largo del canal.\n\n#Cartagena #arqueología #misterio #shorts",
+ "etiquetas": [
+  "Cartagena",
+  "anfiteatro romano",
+  "cráneos",
+  "arqueología",
+  "misterio",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Bajo las gradas de este anfiteatro había trescientos noventa cráneos humanos.",
+   "texto": "390 CRÁNEOS BAJO LAS GRADAS",
+   "resalta": "390",
+   "efecto": "flash",
+   "clips": [
+    "buscar:ancient roman amphitheater ruins aerial",
+    "buscar:human skull close up dark"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Junto a la puerta por donde se sacaban los muertos de la arena. Y veintidós cráneos de caballo.",
+   "numero": "22",
+   "unidad": "CRÁNEOS DE CABALLO",
+   "arriba": "Y ADEMÁS, JUNTO A ELLOS",
+   "clips": [
+    "buscar:old stone arch gate ruins dark",
+    "buscar:horse skull bones close up"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Son doscientos años más antiguos que el propio edificio. Nadie sabe quién los puso ahí.",
+   "texto": "NADIE SABE QUIÉN",
+   "resalta": "NADIE",
+   "clips": [
+    "buscar:hourglass sand falling dark",
+    "buscar:question mark shadow wall dark"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Fue una batalla, una ejecución o un ritual? Escríbelo en los comentarios.",
+   "texto": "¿QUÉ PASÓ AQUÍ?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:person thinking looking at ruins",
+    "buscar:hand typing comment phone dark"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La teoría de los arqueólogos, y lo que aún no está probado, en el vídeo completo, en el canal.",
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "clips": [
+    "buscar:skulls dark soil excavation close",
+    "buscar:ancient ruins fog mystery drone"
+   ]
+  }
+ ]
+}

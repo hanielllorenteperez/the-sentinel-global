@@ -50,6 +50,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-02 · Jensen Huang declara 11-12 h ante dos comités del Congreso (Alice Huang/Megaspeed, ~10.000 M$ en compras, «no recuerdo», «ceguera deliberada» de Mast, Moolenaar) · [tecnología/geopolítica]
 - 2026-12-02 · El Spark azul del puente peatonal de Bogotá reaparece en Yopal con el conductor esposado (video 20 jul, inmovilizado en Cajicá 30 jul, licencia, comparendos, quién conducía) · [crimen/viral]
 - 2026-12-03 · El Webb mide CW-LRD-z10, el «pequeño punto rojo» más lejano (z=10,36, ~450 M de años tras el Big Bang; ¿agujero negro bebé o estrella supermasiva?; espectro MIRI en 2027) · [espacio y ciencia]
+- 2026-12-03 · 390 cráneos humanos y 22 de caballo bajo el anfiteatro romano de Cartagena (Qart Hadast, Escipión 209 a. C. solo hipótesis, Noguera, antropóloga María Haber) · [arqueología/virales]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -94,6 +95,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-02 · Spark azul (Bogotá→Yopal) · «noticias más vistas hoy» dio portadas con D4vd (víctima menor, descartado) y política; «viral hoy famosos OR cine… polémica» (extended) dio el Spark azul vía El Heraldo y 6 medios colombianos lo confirmaron. Cifras de comparendos/multas difieren (35/24 M, 43/33 M, 4,5 M Infobae, 16 M El Tiempo, 13 en Yopal) y la placa se escribe de varias formas → se dicen como discrepancia; quién conducía no está probado → «investigar no es condenar». Yopal: hora/«evadir retén» solo según El Tiempo/Pulzo, atribuido. WebFetch sigue sin resolver dominios. Sin wiki:.
 
 - 2026-12-03 · Webb y el punto rojo CW-LRD-z10 · «hallazgo insólito… » genérico devuelve noticias viejas; «científicos descubren extraño <…> <fecha>» (extended) dio titulares de hoy y luego «<tema> Webb red object 450 million years» en inglés confirmó con 8+ medios (Live Science, Cosmic Dawn Center, EurekAlert, arXiv). Nombre del autor (Tanaka/Tokio, de un solo medio) no confirmado → omitido; «candidato», no «confirmado»: los autores dicen que su naturaleza LRD no está establecida; masa del agujero negro del récord anterior (38 M soles, rango 4,5–316 M) atribuida. WebFetch sigue sin resolver dominios. Sin wiki:.
+- 2026-12-03 · Cráneos bajo el anfiteatro de Cartagena · «animal raro cámara viral» salió vacío (todo viejo); «arqueólogos hallazgo misterioso esta semana <mes>» (extended) dio 3 hallazgos de hoy y luego «<tema> cráneos Escipión» en español e inglés confirmó con 6+ medios (Infobae, Libertad Digital, eldiario.es, Ara, TechTimes). Cifra 390 vs 400 (titular EFE redondea), «tres niveles» y 277 recuperados son de un solo medio → omitido o atribuido; vínculo con Escipión = hipótesis, se repite «no está probado». Mars «medusa» descartada (grupo espacio, repetía el anterior). WebFetch sigue sin resolver dominios.
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

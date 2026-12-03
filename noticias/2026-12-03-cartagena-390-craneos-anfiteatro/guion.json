@@ -1,0 +1,503 @@
+{
+ "id": "2026-12-03-cartagena-390-craneos-anfiteatro",
+ "cinta": "The Sentinel Global · Última hora · Cartagena · 390 cráneos bajo el anfiteatro romano",
+ "titulo": "390 CRÁNEOS ocultos bajo el anfiteatro romano… ¿quién los puso ahí? 💀",
+ "descripcion": "Arqueólogos han encontrado en Cartagena (Murcia) un depósito de 390 cráneos humanos y 22 de caballo bajo las gradas del anfiteatro romano, unos 200 años más antiguo que el edificio. ¿Un episodio de la Segunda Guerra Púnica, una ejecución, un ritual? Los propios investigadores dicen que la relación con Escipión es solo una hipótesis. Te contamos lo que se sabe y lo que no.\n\nSuscríbete para enterarte antes que nadie de los misterios de la historia.\n\n#Cartagena #arqueología #misterio #historia #Escipión",
+ "etiquetas": [
+  "Cartagena",
+  "anfiteatro romano",
+  "390 cráneos",
+  "arqueología",
+  "Escipión",
+  "Segunda Guerra Púnica",
+  "Qart Hadast",
+  "hallazgo arqueológico",
+  "misterio histórico",
+  "Murcia",
+  "noticias de hoy",
+  "historia"
+ ],
+ "fuentes": [
+  "https://www.infobae.com/espana/2026/12/02/un-ejercito-enterrado-bajo-el-anfiteatro-romano-de-cartagena-el-hallazgo-de-400-craneos-que-remite-a-una-guerra-de-hace-2200-anos/",
+  "https://www.libertaddigital.com/cultura/historia/2026-12-02/hallan-en-cartagena-al-menos-390-craneos-humanos-y-22-de-caballo-de-epoca-punica-bajo-el-anfiteatro-7501089/",
+  "https://www.eldiario.es/murcia/sociedad/arqueologos-hallan-400-craneos-cartagena-estudian-si-pertenecen-matanza-guerra-punica_1_13711963.html",
+  "https://es.ara.cat/cultura/historia/encuentran-390-craneos-anfiteatro-cartagena-epoca-escipion_1_5931305.html",
+  "https://www.murcianoticias.es/patrimonio/anfiteatro-romano-cartagena-390-craneos-escipion-qart-hadast-hallazgo/",
+  "https://novaciencia.es/el-anfiteatro-romano-de-cartagena-ha-escondido-durante-2-200-anos-la-sepultura-de-390-craneos-y-22-caballos-relacionados-con-la-toma-de-la-ciudad-por-el-general-escipion",
+  "https://www.techtimes.com/articles/332122/20261203/cartagena-dig-finds-390-skulls-under-roman-amphitheater-scipio-massacre-link-unproven.htm",
+  "https://en.wikipedia.org/wiki/Carthago_Nova"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "HALLAZGO EN CARTAGENA",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO SABEN"
+ ],
+ "miniatura": {
+  "texto": "390 CRÁNEOS",
+  "rojo": "BAJO LAS GRADAS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Bajo las gradas de un anfiteatro romano, en España, arqueólogos han encontrado trescientos noventa cráneos humanos. Y también cráneos de caballo.",
+   "texto": "TRESCIENTOS NOVENTA CRÁNEOS",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Infobae",
+   "efecto": "flash",
+   "musica": "misterio",
+   "clips": [
+    "buscar:ancient roman amphitheater ruins aerial",
+    "buscar:human skull close up dark @cráneos humanos",
+    "buscar:horse skull bones close up @cráneos de caballo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Estaban junto a la puerta de los muertos: la Porta Libitinaria, por donde se sacaban los cadáveres de la arena.",
+   "texto": "LA PUERTA DE LOS MUERTOS",
+   "resalta": "MUERTOS",
+   "clips": [
+    "buscar:old stone arch gate ruins dark",
+    "buscar:roman arena sand stone seats @la arena"
+   ],
+   "lugar": "CARTAGENA, MURCIA · DIC 2026"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Quiénes eran esas personas? ¿Y por qué alguien reunió tantas cabezas en un solo lugar, hace más de dos mil años?",
+   "texto": "¿QUIÉNES ERAN?",
+   "clips": [
+    "buscar:skull in soil archaeology dig",
+    "buscar:old coins and bones ancient ground @hace más de dos mil años"
+   ],
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento qué creen los arqueólogos, qué ha dicho la antropóloga y la duda que nadie ha podido resolver todavía.",
+   "texto": "QUÉDATE HASTA EL FINAL",
+   "resalta": "FINAL",
+   "clips": [
+    "buscar:archaeologist brush excavation close up @los arqueólogos",
+    "buscar:question mark shadow wall dark @la duda"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "La cifra: trescientos noventa cráneos humanos documentados hasta ahora. Algunos titulares redondean a cuatrocientos, pero la cifra documentada es de trescientos noventa.",
+   "numero": "390",
+   "unidad": "CRÁNEOS HUMANOS",
+   "arriba": "DOCUMENTADOS HASTA AHORA",
+   "clips": [
+    "buscar:rows of skulls ancient bones museum",
+    "buscar:newspaper headlines stack close up @algunos titulares"
+   ],
+   "fuente": "Libertad Digital"
+  },
+  {
+   "tipo": "lista",
+   "voz": "El depósito incluye trescientos noventa cráneos humanos, veintidós cráneos de caballo y unos trescientos fragmentos de hueso.",
+   "titulo": "LO ENCONTRADO",
+   "items": [
+    "CRÁNEOS HUMANOS",
+    "CRÁNEOS DE CABALLO",
+    "FRAGMENTOS DE HUESO"
+   ],
+   "clips": [
+    "buscar:human skull macro dark background @cráneos humanos",
+    "buscar:horse head skeleton white @cráneos de caballo",
+    "buscar:bone fragments soil close up @fragmentos de hueso"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Todo apareció de forma casual. El veinticuatro de junio de dos mil veintiséis, durante la excavación del graderío, asomaron los primeros cráneos.",
+   "texto": "LOS PRIMEROS CRÁNEOS",
+   "resalta": "PRIMEROS",
+   "clips": [
+    "buscar:archaeological excavation trench aerial @la excavación",
+    "buscar:hand brushing soil off skull @los primeros cráneos"
+   ],
+   "lugar": "ANFITEATRO ROMANO · 24 JUN 2026"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Estamos en Cartagena. Hace más de dos mil años se llamaba Qart Hadast, la ciudad nueva de los cartagineses, una de sus bases en la península.",
+   "texto": "LA CIUDAD NUEVA",
+   "resalta": "NUEVA",
+   "clips": [
+    "buscar:cartagena spain harbor aerial",
+    "buscar:ancient map carthage parchment @los cartagineses",
+    "buscar:old city wall stone ruins @la península"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Pero en el año doscientos nueve antes de Cristo, el general romano Escipión tomó la ciudad. Fue un momento decisivo de la Segunda Guerra Púnica.",
+   "numero": "209",
+   "unidad": "ANTES DE CRISTO",
+   "arriba": "EL AÑO DEL ASALTO",
+   "clips": [
+    "buscar:roman soldiers marching silhouette",
+    "buscar:ancient sword and shield close up @el general romano"
+   ],
+   "efecto": "golpe",
+   "fuente": "Wikipedia"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Guarda este dato, porque luego importa: el anfiteatro donde han aparecido los cráneos se construyó unos doscientos años después de aquello.",
+   "texto": "DOSCIENTOS AÑOS DESPUÉS",
+   "resalta": "DOSCIENTOS",
+   "clips": [
+    "buscar:hourglass sand falling dark",
+    "buscar:roman colosseum arches stone @el anfiteatro"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Es decir: los cráneos llevaban siglos allí cuando los romanos levantaron encima las gradas. ¿Sabían lo que había debajo?",
+   "texto": "¿SABÍAN LO QUE HABÍA DEBAJO?",
+   "clips": [
+    "buscar:stone steps seating ancient arena close up @las gradas",
+    "buscar:dark underground tunnel flashlight @lo que había debajo"
+   ],
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Aquí la historia se pone más rara. Casi todo son cráneos, y muy pocos huesos más: unos trescientos fragmentos.",
+   "texto": "CASI TODO SON CRÁNEOS",
+   "resalta": "CRÁNEOS",
+   "clips": [
+    "buscar:skulls lined up dark shelf",
+    "buscar:broken bones fragments table close up @fragmentos"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Para fecharlo, los arqueólogos usan tres pistas: cerámica, una moneda y un hueso de caballo. Todas apuntan al final de la Segunda Guerra Púnica.",
+   "titulo": "PISTAS PARA FECHARLO",
+   "items": [
+    "CERÁMICA",
+    "UNA MONEDA",
+    "UN HUESO DE CABALLO"
+   ],
+   "clips": [
+    "buscar:ancient pottery shards soil @cerámica",
+    "buscar:old roman coin macro close up @una moneda",
+    "buscar:horse bone close up @un hueso de caballo"
+   ],
+   "fuente": "Ara",
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Al frente de la excavación está el arqueólogo José Miguel Noguera. Su lectura es prudente: los datos invitan a pensar en un episodio de violencia colectiva.",
+   "texto": "VIOLENCIA COLECTIVA",
+   "resalta": "COLECTIVA",
+   "clips": [
+    "buscar:archaeologist man dig site portrait outdoors @el arqueólogo",
+    "buscar:dark storm clouds ancient ruins @violencia colectiva"
+   ],
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Dos mil doscientos años de silencio bajo tierra, hasta este verano.",
+   "numero": "2.200",
+   "unidad": "AÑOS DE SILENCIO",
+   "arriba": "HAN PASADO UNOS",
+   "clips": [
+    "buscar:sand dust falling slow motion dark",
+    "buscar:soil layers cross section earth @bajo tierra"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Fue una batalla? ¿Una ejecución? ¿Un ritual? De momento, nadie puede decirlo con certeza.",
+   "texto": "¿UNA EJECUCIÓN? ¿UN RITUAL?",
+   "clips": [
+    "buscar:ancient battle painting soldiers @una batalla",
+    "buscar:candles ritual dark stone altar @un ritual"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Aquí entra la antropología. Según Infobae, la antropóloga María Haber, de la Universidad de Murcia, estudia los cráneos y ya tiene una primera impresión.",
+   "texto": "UNA PRIMERA IMPRESIÓN",
+   "resalta": "PRIMERA",
+   "clips": [
+    "buscar:scientist examining skull laboratory gloves @estudia los cráneos",
+    "buscar:university building spain old facade @la Universidad de Murcia"
+   ],
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Según los primeros análisis, serían varones jóvenes, y procederían de dos grupos distintos.",
+   "titulo": "PRIMERAS PISTAS",
+   "items": [
+    "VARONES JÓVENES",
+    "DOS GRUPOS DISTINTOS"
+   ],
+   "clips": [
+    "buscar:young men silhouette ancient warriors dark @varones jóvenes",
+    "buscar:two groups people crowd silhouettes @dos grupos distintos"
+   ],
+   "efecto": "golpe"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué significa eso? ¿Dos bandos enfrentados? ¿Personas traídas de sitios distintos? Los científicos no lo afirman.",
+   "texto": "¿DOS BANDOS?",
+   "clips": [
+    "buscar:two armies facing each other ancient",
+    "buscar:ancient road path walking people @sitios distintos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y hay otro problema. Los cráneos son tan frágiles que cada uno exige un protocolo muy cuidadoso para sacarlo.",
+   "texto": "TAN FRÁGILES",
+   "resalta": "FRÁGILES",
+   "clips": [
+    "buscar:fragile bone brush careful hands close up @tan frágiles",
+    "buscar:archaeologist tools tweezers brush @un protocolo"
+   ],
+   "efecto": "suave"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Hasta ahora, según un medio, se han recuperado doscientos setenta y siete cráneos de los trescientos noventa documentados. El resto sigue en su sitio.",
+   "numero": "277",
+   "unidad": "YA RECUPERADOS",
+   "arriba": "SEGÚN UN MEDIO",
+   "clips": [
+    "buscar:museum storage boxes archaeology shelves",
+    "buscar:excavation soil layers close up @sigue en su sitio"
+   ],
+   "fuente": "Murcia Noticias"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y hay más. El depósito continúa más allá de la zona excavada, y no se ha cavado más para no dañar el edificio.",
+   "texto": "EL DEPÓSITO CONTINÚA",
+   "resalta": "CONTINÚA",
+   "clips": [
+    "buscar:excavation site aerial roman ruins @la zona excavada",
+    "buscar:stone wall ruins protective cover @el edificio"
+   ],
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿cuántos cráneos hay en realidad? Los trescientos noventa podrían ser solo el principio.",
+   "texto": "¿CUÁNTOS CRÁNEOS HAY?",
+   "clips": [
+    "buscar:dark cave skulls pile mysterious",
+    "buscar:question mark shadow dark @el principio"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ahora piensa en el momento histórico. Según los textos antiguos, Escipión tomó la ciudad al asalto, en el doscientos nueve antes de Cristo.",
+   "texto": "TOMÓ LA CIUDAD",
+   "resalta": "TOMÓ",
+   "clips": [
+    "buscar:roman legion attack ancient painting",
+    "buscar:ancient scroll parchment writing close up @los textos antiguos"
+   ],
+   "musica": "tension"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y aquí está el problema: relacionar este depósito con Escipión es una hipótesis. No está probado.",
+   "texto": "NO ESTÁ PROBADO",
+   "resalta": "PROBADO",
+   "clips": [
+    "buscar:evidence board red string dark",
+    "buscar:scientist writing notes laboratory @una hipótesis"
+   ],
+   "efecto": "flash",
+   "fuente": "TechTimes"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Faltan pruebas clave. Saber cuándo murieron, de dónde venían y quién los reunió.",
+   "titulo": "LO QUE FALTA",
+   "items": [
+    "CUÁNDO MURIERON",
+    "DE DÓNDE VENÍAN",
+    "QUIÉN LOS REUNIÓ"
+   ],
+   "clips": [
+    "buscar:calendar pages ancient time passing @cuándo murieron",
+    "buscar:ancient map route travel parchment @de dónde venían",
+    "buscar:hands collecting bones carefully @quién los reunió"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Por qué aquí? Dos siglos antes de que existiera el anfiteatro, ya había allí un depósito de cráneos.",
+   "texto": "¿POR QUÉ AQUÍ?",
+   "clips": [
+    "buscar:roman arena empty night fog @el anfiteatro",
+    "buscar:stone floor ancient ruins dark close up @un depósito"
+   ],
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Esta es la revelación: el edificio de los espectáculos se levantó sobre un lugar que ya guardaba muertos. Nadie sabe si los constructores lo sabían.",
+   "texto": "NADIE SABE SI LO SABÍAN",
+   "resalta": "NADIE",
+   "clips": [
+    "buscar:roman amphitheater sunset wide shot @el edificio",
+    "buscar:old stone foundations excavation @sobre un lugar"
+   ],
+   "musica": "drama",
+   "efecto": "flash"
+  },
+  {
+   "tipo": "numero",
+   "voz": "Doscientos años separan los cráneos del anfiteatro. Dos épocas, un mismo suelo.",
+   "numero": "200",
+   "unidad": "AÑOS DE DIFERENCIA",
+   "arriba": "LOS SEPARAN",
+   "clips": [
+    "buscar:time lapse clouds ruins",
+    "buscar:ground soil layers dig @un mismo suelo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cartagena guarda una de las ciudades antiguas más ricas de España: teatro romano, murallas púnicas y su anfiteatro. Y aun así, seguía escondiendo esto.",
+   "texto": "SEGUÍA ESCONDIENDO ESTO",
+   "resalta": "ESCONDIENDO",
+   "clips": [
+    "buscar:roman theatre ruins spain aerial @teatro romano",
+    "buscar:ancient city wall stones @murallas púnicas"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Ahora vendrán nuevas pruebas: fechar con precisión a esas personas, estudiar cada cráneo y averiguar cuándo se reunieron los restos.",
+   "titulo": "LO QUE VIENE",
+   "items": [
+    "FECHAR CON PRECISIÓN",
+    "ESTUDIAR CADA CRÁNEO",
+    "CUÁNDO SE REUNIERON"
+   ],
+   "clips": [
+    "buscar:laboratory test tubes dna analysis @fechar con precisión",
+    "buscar:microscope scientist close up @estudiar cada cráneo"
+   ],
+   "fuente": "Infobae"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Por eso los arqueólogos hablan con cautela. Una cosa es lo que sugiere un hueso de caballo. Otra, lo que demuestra un laboratorio.",
+   "texto": "LO QUE DEMUESTRA UN LABORATORIO",
+   "resalta": "DEMUESTRA",
+   "clips": [
+    "buscar:horse bone close up dirt @un hueso de caballo",
+    "buscar:laboratory scientist computer results @un laboratorio"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y tú, ¿qué crees que pasó aquí? ¿Una gran batalla, o algo mucho más oscuro? Cuéntamelo en los comentarios, que quiero leer tu teoría.",
+   "texto": "¿QUÉ PASÓ AQUÍ?",
+   "clips": [
+    "buscar:person thinking looking at ruins",
+    "buscar:hand typing comment phone dark @en los comentarios"
+   ],
+   "efecto": "temblor"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que sí sabemos cabe en una frase: bajo un edificio construido para el espectáculo, alguien dejó cientos de cráneos hace más de dos mil años.",
+   "texto": "ALGUIEN DEJÓ CIENTOS DE CRÁNEOS",
+   "resalta": "CRÁNEOS",
+   "clips": [
+    "buscar:roman arena night torch @el espectáculo",
+    "buscar:skulls dark soil excavation close @cientos de cráneos"
+   ],
+   "musica": "misterio"
+  },
+  {
+   "tipo": "lista",
+   "voz": "Resumen. Hay trescientos noventa cráneos humanos. Son muy antiguos, probablemente de varones jóvenes. Y su relación con Escipión es solo una hipótesis.",
+   "titulo": "LO QUE SE SABE",
+   "items": [
+    "CRÁNEOS HUMANOS",
+    "VARONES JÓVENES",
+    "SOLO UNA HIPÓTESIS"
+   ],
+   "clips": [
+    "buscar:museum display skull ancient @cráneos humanos",
+    "buscar:chalkboard writing hypothesis @una hipótesis"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dos mil doscientos años después, aquellos cráneos siguen haciendo la misma pregunta: ¿quién los puso ahí?",
+   "texto": "¿QUIÉN LOS PUSO AHÍ?",
+   "resalta": "QUIÉN",
+   "clips": [
+    "buscar:single skull candle dark @aquellos cráneos",
+    "buscar:question mark light dark wall"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Fueran quienes fueran, eran personas. Jóvenes que tuvieron un nombre. Y hoy, por primera vez en siglos, alguien intenta saber cuál era.",
+   "texto": "TUVIERON UN NOMBRE",
+   "resalta": "NOMBRE",
+   "clips": [
+    "buscar:old paper handwriting names close up @un nombre",
+    "buscar:sunrise over ancient ruins slow"
+   ],
+   "musica": "reflexion",
+   "efecto": "suave"
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Será la prueba de la conquista de Cartagena, o el rastro de algo que ni imaginamos?",
+   "texto": "¿LA PRUEBA?",
+   "clips": [
+    "buscar:ancient ruins fog mystery drone",
+    "buscar:footprints in sand dark @el rastro"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si quieres enterarte antes que nadie de lo que digan los laboratorios, suscríbete. Aquí seguiremos contando este misterio, sin inventar nada.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "clips": [
+    "buscar:hand pressing subscribe button phone @suscríbete",
+    "buscar:laboratory lights microscope night @los laboratorios"
+   ],
+   "chapa": "SUSCRÍBETE 🔔"
+  },
+  {
+   "tipo": "frase",
+   "voz": "Porque bajo nuestros pies siguen durmiendo historias que nadie ha leído. Y esta, la de los trescientos noventa cráneos de Cartagena, apenas acaba de abrirse.",
+   "texto": "APENAS ACABA DE ABRIRSE",
+   "resalta": "ABRIRSE",
+   "clips": [
+    "buscar:old door opening light dark @apenas acaba de abrirse",
+    "buscar:ground cracks soil macro @bajo nuestros pies"
+   ],
+   "musica": "reflexion",
+   "efecto": "suave"
+  }
+ ]
+}
