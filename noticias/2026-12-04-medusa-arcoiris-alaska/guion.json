@@ -1,0 +1,536 @@
+{
+ "id": "2026-12-04-medusa-arcoiris-alaska",
+ "cinta": "The Sentinel Global · Última hora · Alaska · La medusa del cielo",
+ "titulo": "Fotografió un arcoíris y captó una MEDUSA en el cielo 🌈 ¿qué era?",
+ "descripcion": "Una pareja de Anchorage (Alaska) fue a fotografiar un arcoíris el 15 de junio de 2026 y captó un objeto con forma de medusa que nadie ha identificado. ¿Una cometa? ¿Globos? ¿Como el famoso vídeo militar de Irak? Te contamos lo que se sabe y lo que no.\n\nSuscríbete para enterarte antes que nadie de los misterios que nadie puede explicar.\n\n#misterio #ovni #Alaska #viral #medusa",
+ "etiquetas": [
+  "medusa del cielo",
+  "ovni Alaska",
+  "Anchorage",
+  "objeto no identificado",
+  "misterio",
+  "foto viral",
+  "arcoíris",
+  "cometa pulpo",
+  "AARO",
+  "vídeo medusa Irak",
+  "misterio viral",
+  "UAP"
+ ],
+ "fuentes": [
+  "https://www.alaskasnewssource.com/2026/12/03/what-is-it-anchorage-couples-rainbow-photo-leads-viral-mystery/",
+  "https://www.wsmv.com/2026/12/03/what-is-it-rainbow-photo-leads-viral-mystery/",
+  "https://www.snopes.com/news/2026/11/23/jellyfish-ufo-aliens/",
+  "https://www.ibtimes.co.uk/anchorage-jellyfish-object-ufo-octopus-kite-1832011",
+  "https://www.ibtimes.co.uk/jellyfish-shaped-object-filmed-anchorage-1831876",
+  "https://globalnews.ca/news/10216527/jellyfish-ufo-iraq-video-uap/",
+  "https://www.newsnationnow.com/space/ufo/marine-speaks-jellyfish-uap/",
+  "https://www.otherworlders.com/ufo-sightings/bizarre-jellyfish-ufo-footage/"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "OBJETO SIN IDENTIFICAR",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO SABEN"
+ ],
+ "miniatura": {
+  "texto": "FOTO INEXPLICADA",
+  "rojo": "3 MINUTOS",
+  "escena": 10
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. En Alaska, una pareja fue a fotografiar un arcoíris. Y en la foto apareció algo que nadie sabe explicar. Algo con forma de medusa, flotando en el cielo.",
+   "texto": "FORMA DE MEDUSA",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "KTUU",
+   "efecto": "flash",
+   "musica": "misterio",
+   "clips": [
+    "buscar:rainbow over city sky storm clouds @un arcoíris",
+    "buscar:jellyfish floating dark water @forma de medusa",
+    "buscar:cloudy night sky mysterious @en el cielo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dicen que no es un montaje. Aseguran que la imagen no está manipulada. Y aun así, medio internet no se lo cree.",
+   "texto": "NO ESTÁ MANIPULADA",
+   "resalta": "MANIPULADA",
+   "lugar": "ANCHORAGE, ALASKA · 15 JUN 2026",
+   "clips": [
+    "buscar:person looking at smartphone photo close up @la imagen",
+    "buscar:social media comments scrolling phone dark @medio internet"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué es esa cosa de la foto? ¿Una cometa? ¿Un globo? ¿O algo que nadie ha conseguido identificar?",
+   "texto": "¿QUÉ ES ESA COSA?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:kite flying blue sky @una cometa",
+    "buscar:balloon floating sky @un globo",
+    "buscar:question mark neon dark"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento qué vieron, qué dicen los expertos y la explicación más sencilla, que no convence a todos.",
+   "texto": "QUÉDATE HASTA EL FINAL",
+   "resalta": "FINAL",
+   "clips": [
+    "buscar:detective board photos red string dark @qué dicen los expertos",
+    "buscar:magnifying glass photo close up @la explicación"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ella se llama Sara Jane Osborn. Vive en Anchorage, la ciudad más grande de Alaska, junto a su marido, Pete.",
+   "texto": "SARA JANE OSBORN",
+   "resalta": "OSBORN",
+   "fuente": "Alaska's News Source",
+   "clips": [
+    "buscar:anchorage alaska city aerial mountains @Anchorage",
+    "buscar:couple walking snow alaska @su marido"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Todo ocurrió el quince de junio de dos mil veintiséis. Hace casi seis meses. Y durante meses, la historia durmió en silencio.",
+   "numero": "15",
+   "unidad": "DE JUNIO DE 2026",
+   "arriba": "LA FOTO",
+   "clips": [
+    "buscar:calendar page june close up @el quince de junio",
+    "buscar:dusty drawer old photos dim @durmió en silencio"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Aquel día había un arcoíris sobre Anchorage. Ella y Pete pararon para hacer fotos. Según la televisión local KTUU, en el aparcamiento de un centro comercial.",
+   "titulo": "EL PLAN",
+   "items": [
+    "UN ARCOÍRIS SOBRE ANCHORAGE",
+    "PARARON PARA HACER FOTOS",
+    "UN CENTRO COMERCIAL"
+   ],
+   "fuente": "KTUU",
+   "efecto": "suave",
+   "clips": [
+    "buscar:rainbow over town sky @un arcoíris sobre Anchorage",
+    "buscar:car parking at roadside evening @pararon para hacer fotos",
+    "buscar:shopping mall parking lot @un centro comercial"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero entonces, a lo lejos, ella vio algo raro. Primero pensó que era un mosquito. O una mancha en la lente.",
+   "texto": "PENSÓ QUE ERA UN MOSQUITO",
+   "resalta": "MOSQUITO",
+   "clips": [
+    "buscar:mosquito macro close up @un mosquito",
+    "buscar:dirty camera lens smudge close up @una mancha en la lente"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Desde cuándo un mosquito tiene filamentos largos colgando? Ahí empezó a sospechar que algo no encajaba.",
+   "texto": "FILAMENTOS LARGOS COLGANDO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:long thin threads hanging close up dark @filamentos largos colgando",
+    "buscar:woman squinting looking sky surprised"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La forma era redondeada por arriba, como la cúpula de una medusa. Y de ella colgaban hilos, como tentáculos.",
+   "texto": "CÚPULA DE UNA MEDUSA",
+   "resalta": "MEDUSA",
+   "fuente": "Alaska's News Source",
+   "clips": [
+    "buscar:jellyfish glowing dark water close up @la cúpula de una medusa",
+    "buscar:jellyfish tentacles floating slow motion @tentáculos"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Según algunos medios, el objeto estuvo a la vista unos tres minutos. Tres minutos para mirarlo, grabarlo y no entender nada.",
+   "numero": "3",
+   "unidad": "MINUTOS A LA VISTA",
+   "arriba": "SEGÚN ALGUNOS MEDIOS",
+   "clips": [
+    "buscar:stopwatch ticking close up dark @tres minutos",
+    "buscar:smartphone recording video sky @grabarlo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quisieron acercarse. Condujeron hacia un campo cercano, el Louis Peña Field. Pero por el camino, lo perdieron de vista.",
+   "texto": "LO PERDIERON DE VISTA",
+   "resalta": "PERDIERON",
+   "fuente": "Snopes",
+   "clips": [
+    "buscar:car driving road alaska evening @Condujeron",
+    "buscar:empty field grass sky dusk @un campo cercano"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Cuando llegaron, según contaron, no había nada. Ni un objeto. Ni una cometa. Ni nadie que lo controlara.",
+   "titulo": "LO QUE ENCONTRARON",
+   "items": [
+    "NO HABÍA NADA",
+    "NI UN OBJETO",
+    "NI UNA COMETA"
+   ],
+   "efecto": "suave",
+   "clips": [
+    "buscar:empty field twilight fog @no había nada",
+    "buscar:kite string lying grass close up @una cometa",
+    "buscar:lone person silhouette field dusk @nadie que lo controlara"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Dónde se había metido? ¿Se alejó volando? ¿Se desinfló? ¿O era algo que no debía estar ahí?",
+   "texto": "¿DÓNDE SE HABÍA METIDO?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:sky clouds timelapse dusk @se alejó volando",
+    "buscar:deflated balloon ground close up @se desinfló"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La foto, sin embargo, ya estaba hecha. Ella la publicó. Y durante meses, casi nadie le hizo caso. Hasta noviembre.",
+   "texto": "HASTA NOVIEMBRE",
+   "resalta": "NOVIEMBRE",
+   "clips": [
+    "buscar:smartphone posting photo social media @la publicó",
+    "buscar:calendar november pages turning @noviembre"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Entonces, la imagen se compartió en Reddit. Y se volvió viral. De golpe, todo el mundo quería saber qué era aquello.",
+   "texto": "SE VOLVIÓ VIRAL",
+   "etiqueta": "VIRAL EN REDES",
+   "fuente": "Alaska's News Source",
+   "efecto": "flash",
+   "clips": [
+    "buscar:reddit logo style orange phone screen scroll @en Reddit",
+    "buscar:crowd people looking at phones @todo el mundo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero aquí la historia da un giro. Porque alguien recordó un vídeo militar. Un vídeo famoso. Uno de los más raros que se han filtrado.",
+   "texto": "UN VÍDEO MILITAR",
+   "resalta": "MILITAR",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:military radar screen green dark @un vídeo militar",
+    "buscar:leaked documents folder dark desk @se han filtrado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es un vídeo de infrarrojos, grabado sobre una base militar en Irak. Se filtró en dos mil veinticuatro. Y la gente lo bautizó: la medusa.",
+   "texto": "VÍDEO DE INFRARROJOS",
+   "resalta": "INFRARROJOS",
+   "lugar": "BASE AÉREA AL TAQADDUM, IRAK",
+   "fuente": "Global News",
+   "clips": [
+    "buscar:infrared thermal camera view black white @un vídeo de infrarrojos",
+    "buscar:desert military base aerial sand @una base militar en Irak"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Dos mil veinticuatro. El año en que se filtró aquel vídeo y empezaron los debates sobre si era un objeto desconocido.",
+   "numero": "2024",
+   "unidad": "SE FILTRÓ EL VÍDEO DE IRAK",
+   "clips": [
+    "buscar:computer screen video playing dark room @aquel vídeo",
+    "buscar:people debating around table @los debates"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si lo de Alaska es la misma medusa? ¿Una tecnología secreta? ¿O algo mucho más normal?",
+   "texto": "LA MISMA MEDUSA",
+   "efecto": "suave",
+   "clips": [
+    "buscar:jellyfish swimming dark blue water @la misma medusa",
+    "buscar:futuristic drone night sky @una tecnología secreta"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los aficionados a los ovnis vieron el parecido enseguida. Pero parecerse no es lo mismo que ser lo mismo. Guarda esto, porque importa.",
+   "texto": "NO ES LO MISMO",
+   "resalta": "MISMO",
+   "clips": [
+    "buscar:night sky stars telescope enthusiast @los ovnis",
+    "buscar:two photos side by side comparison @el parecido"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y había otro detalle. Junto a Anchorage está la base militar Elmendorf-Richardson. Una de sus puertas queda a unos tres kilómetros del lugar, según el reportaje.",
+   "titulo": "LA BASE JBER",
+   "items": [
+    "LA BASE MILITAR ELMENDORF-RICHARDSON",
+    "UNOS TRES KILÓMETROS"
+   ],
+   "fuente": "KTUU",
+   "clips": [
+    "buscar:military base gate sign guard aerial @la base militar Elmendorf-Richardson",
+    "buscar:fighter jet runway takeoff @militar",
+    "buscar:road distance sign kilometers @unos tres kilómetros"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Estaba el objeto sobre la base? No se sabe. Nadie ha dicho que lo estuviera. La distancia, por sí sola, no demuestra nada.",
+   "texto": "NO SE SABE",
+   "efecto": "suave",
+   "clips": [
+    "buscar:map pin location zoom dark @la base",
+    "buscar:ruler measuring distance map close up @la distancia"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La base dijo que conoce el vídeo. Pero no dio más información. Ni una explicación.",
+   "texto": "NO DIO MÁS INFORMACIÓN",
+   "resalta": "INFORMACIÓN",
+   "fuente": "KTUU",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:press office microphone podium @La base dijo",
+    "buscar:closed door military building dark @no dio más información"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mientras tanto, en internet llegaron las acusaciones. Muchos dijeron que la imagen estaba hecha con inteligencia artificial.",
+   "texto": "INTELIGENCIA ARTIFICIAL",
+   "resalta": "ARTIFICIAL",
+   "musica": "tension",
+   "clips": [
+    "buscar:artificial intelligence digital face code dark @inteligencia artificial",
+    "buscar:angry comments keyboard typing dark @las acusaciones"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "La pareja lo niega. Dicen que no manipularon nada. ¿A quién creer? ¿A quien dice que lo vio con sus propios ojos?",
+   "texto": "¿A QUIÉN CREER?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:couple standing outside serious snowy road @La pareja",
+    "buscar:human eye close up @sus propios ojos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ella ha mirado las cometas que le han enviado. Y dice que no se parecen a lo que vio.",
+   "texto": "NO SE PARECEN",
+   "resalta": "PARECEN",
+   "fuente": "Snopes",
+   "clips": [
+    "buscar:colorful kites collection sky @las cometas",
+    "buscar:woman looking laptop screen doubtful @no se parecen"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Estas son las ideas que más se repiten: una cometa con forma de pulpo, un globo, un invento de internet o algo que nadie ha identificado.",
+   "titulo": "LAS TEORÍAS",
+   "items": [
+    "UNA COMETA CON FORMA DE PULPO",
+    "UN GLOBO",
+    "UN INVENTO DE INTERNET",
+    "ALGO QUE NADIE HA IDENTIFICADO"
+   ],
+   "clips": [
+    "buscar:octopus kite flying sky @una cometa con forma de pulpo",
+    "buscar:hot air balloon sky close @un globo",
+    "buscar:unidentified flying object night sky @algo que nadie ha identificado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por la cometa. Una aficionada de Alaska, Debbie Wik, dijo a Snopes que podría ser una cometa hinchable con forma de pulpo.",
+   "texto": "FORMA DE PULPO",
+   "resalta": "PULPO",
+   "fuente": "Snopes",
+   "musica": "misterio",
+   "clips": [
+    "buscar:inflatable octopus kite sky @con forma de pulpo",
+    "buscar:kite festival beach colorful @una aficionada"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Volaba alguien una cometa esa noche? Ella misma reconoció que no sabía de nadie de su grupo que lo hiciera.",
+   "texto": "UNA COMETA ESA NOCHE",
+   "fuente": "Snopes",
+   "clips": [
+    "buscar:empty sky night dark clouds @esa noche",
+    "buscar:kite reel string close up hands @una cometa"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y ahora, la parte que cambia cómo se mira todo esto. Porque el vídeo de Irak sí tiene una explicación oficial.",
+   "texto": "UNA EXPLICACIÓN OFICIAL",
+   "resalta": "OFICIAL",
+   "efecto": "temblor",
+   "musica": "drama",
+   "clips": [
+    "buscar:official document stamp close up @una explicación oficial",
+    "buscar:pentagon building aerial @el vídeo de Irak"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "En septiembre de dos mil veinticinco, AARO, la oficina del Pentágono que estudia estos casos, concluyó con confianza alta que la medusa de Irak era compatible con globos.",
+   "texto": "COMPATIBLE CON GLOBOS",
+   "etiqueta": "REVELACIÓN",
+   "fuente": "AARO",
+   "efecto": "flash",
+   "clips": [
+    "buscar:pentagon building aerial @el Pentágono",
+    "buscar:balloons floating sky close up @con globos"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Según AARO, en el vídeo se ven globos inflados, globos a medio inflar y hilos colgando. Y el cambio de claro a oscuro lo causaba el propio sensor.",
+   "titulo": "LO QUE VIO AARO",
+   "items": [
+    "GLOBOS INFLADOS",
+    "GLOBOS A MEDIO INFLAR",
+    "HILOS COLGANDO"
+   ],
+   "fuente": "AARO",
+   "clips": [
+    "buscar:inflated balloons close up @globos inflados",
+    "buscar:half deflated balloon hanging @globos a medio inflar",
+    "buscar:strings hanging balloons close up @hilos colgando"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un marine que estuvo allí contó que el vídeo se grabó desde un aerostato, un globo grande que flotaba sobre la base.",
+   "texto": "UN AEROSTATO",
+   "resalta": "AEROSTATO",
+   "fuente": "NewsNation",
+   "clips": [
+    "buscar:large white aerostat balloon military base @un aerostato",
+    "buscar:soldier silhouette looking up sky @un marine"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿puede pasar lo mismo en Alaska? ¿Sirve la misma explicación? ¿Globos, hilos, una cometa vista desde lejos?",
+   "texto": "LA MISMA EXPLICACIÓN",
+   "efecto": "suave",
+   "clips": [
+    "buscar:balloon string sky far away @globos",
+    "buscar:binoculars looking distant sky @desde lejos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Puede ser. Pero, hasta donde hemos podido comprobar, no hay ninguna conclusión oficial sobre la foto de Alaska.",
+   "texto": "NINGUNA CONCLUSIÓN OFICIAL",
+   "resalta": "OFICIAL",
+   "musica": "misterio",
+   "clips": [
+    "buscar:folder closed file desk dark @ninguna conclusión oficial",
+    "buscar:alaska mountains cloudy sky @Alaska"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto es lo que nadie ha podido comprobar: qué tamaño tenía, a qué distancia estaba y qué era exactamente.",
+   "titulo": "LO QUE NO SE SABE",
+   "items": [
+    "QUÉ TAMAÑO TENÍA",
+    "A QUÉ DISTANCIA ESTABA",
+    "QUÉ ERA EXACTAMENTE"
+   ],
+   "clips": [
+    "buscar:tape measure close up @qué tamaño tenía",
+    "buscar:distant object sky horizon haze @a qué distancia estaba",
+    "buscar:question mark neon dark @qué era exactamente"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hay otro problema. Las fuentes no coinciden ni en el lugar. Unas hablan de un aparcamiento. Otras, de un coche en la Sexta Avenida.",
+   "texto": "LAS FUENTES NO COINCIDEN",
+   "resalta": "COINCIDEN",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:parking lot aerial dusk @un aparcamiento",
+    "buscar:street avenue car driving night @la Sexta Avenida"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Casi seis meses después, con una foto, un vídeo y muchas teorías, todavía nadie ha demostrado qué era aquello.",
+   "numero": "6",
+   "unidad": "MESES Y SIN RESPUESTA",
+   "arriba": "CASI",
+   "efecto": "flash",
+   "musica": "epica",
+   "clips": [
+    "buscar:calendar pages flipping fast @seis meses",
+    "buscar:detective board photos red string @muchas teorías"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Puede que fuera una cometa. Puede que fueran globos. O algo que nunca sabremos. Y eso, a veces, es lo más inquietante.",
+   "texto": "LO MÁS INQUIETANTE",
+   "resalta": "INQUIETANTE",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:lone silhouette watching sky dusk @algo que nunca sabremos",
+    "buscar:rainbow fading dusk sky slow @lo más inquietante"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Tú ya has visto la historia. ¿Qué crees que es? Cuéntamelo en los comentarios.",
+   "texto": "¿QUÉ CREES QUE ES?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:person thinking looking sky night",
+    "buscar:hand typing comment phone dark @en los comentarios"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Suscríbete para enterarte antes que nadie de los misterios que nadie puede explicar.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "clips": [
+    "buscar:starry sky timelapse silhouette @los misterios",
+    "buscar:aurora borealis alaska night @que nadie puede explicar"
+   ]
+  }
+ ]
+}

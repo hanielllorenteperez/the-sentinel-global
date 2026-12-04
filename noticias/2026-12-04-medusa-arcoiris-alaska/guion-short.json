@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-04-medusa-arcoiris-alaska",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Alaska · La medusa del cielo",
+ "titulo": "La MEDUSA del cielo de Alaska 🌈 ¿tú qué crees que es?",
+ "descripcion": "Una pareja fotografió un arcoíris en Alaska y captó una forma con hilos colgando que nadie ha identificado. ¿Cometa, globos o algo más? La historia completa, en el vídeo largo del canal.\n\n#misterio #ovni #Alaska #shorts",
+ "etiquetas": [
+  "medusa del cielo",
+  "ovni Alaska",
+  "misterio",
+  "foto viral",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Una pareja fotografió un arcoíris. Y apareció esto.",
+   "texto": "Y APARECIÓ ESTO",
+   "resalta": "ESTO",
+   "efecto": "flash",
+   "clips": [
+    "buscar:rainbow over city sky storm clouds",
+    "buscar:jellyfish glowing dark water close up"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una forma redonda, con hilos colgando, flotando sobre Alaska. Como una medusa en el cielo.",
+   "texto": "UNA MEDUSA EN EL CIELO",
+   "resalta": "MEDUSA",
+   "lugar": "ANCHORAGE, ALASKA",
+   "clips": [
+    "buscar:jellyfish tentacles floating slow motion",
+    "buscar:cloudy night sky mysterious"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Estuvo a la vista unos tres minutos. Intentaron acercarse. Y lo perdieron de vista.",
+   "numero": "3",
+   "unidad": "MINUTOS Y DESAPARECIÓ",
+   "arriba": "SEGÚN ALGUNOS MEDIOS",
+   "clips": [
+    "buscar:stopwatch ticking close up dark",
+    "buscar:empty field grass sky dusk"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Unos dicen que es una cometa. Otros lo comparan con un vídeo militar de Irak. Y nadie lo ha demostrado.",
+   "texto": "NADIE LO HA DEMOSTRADO",
+   "resalta": "NADIE",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:octopus kite flying sky",
+    "buscar:military radar screen green dark"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Tú qué crees que es? ¿Una cometa, un globo o algo que no conocemos? Escríbelo en los comentarios.",
+   "texto": "TÚ QUÉ CREES",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:person thinking looking sky night",
+    "buscar:hand typing comment phone dark"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y el caso de Irak sí tiene una explicación oficial. Mira el vídeo completo en el canal.",
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "clips": [
+    "buscar:pentagon building aerial",
+    "buscar:folder closed file desk dark"
+   ]
+  }
+ ]
+}
