@@ -143,3 +143,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-03 16:51 UTC · 2026-12-03-arana-barro-fantasma-tailandia · ✅ subido a YouTube · run 47146606791
 - 2026-12-04 00:48 UTC · 2026-12-04-medusa-arcoiris-alaska · ✅ subido a YouTube · run 47233211948
 - 2026-12-04 08:49 UTC · 2026-12-04-asteroide-ky26-sonda-sovietica · ✅ subido a YouTube · run 47294435710
+- 2026-12-04 16:44 UTC · 2026-12-04-luz-desaparece-popocatepetl · ✅ subido a YouTube · run 47372004656
