@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-04T14:55:17Z",
+ "leido": "2026-12-04T22:32:23Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 14,
   "suscriptores_ocultos": false,
-  "vistas": 10459,
-  "videos": 79
+  "vistas": 11367,
+  "videos": 81
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -75,7 +75,7 @@
   "1UCFJ42qJww": {
    "titulo": "Hallan TRES estrellas a 28 años luz que NO deberían existir… ni los científicos saben cómo 🌌",
    "visible": "public",
-   "vistas": 17,
+   "vistas": 19,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -275,7 +275,7 @@
   "15Y22VQyKcc": {
    "titulo": "Aprobaron UN MILLÓN de satélites… ¿fantasía o realidad? 🛰️ #shorts",
    "visible": "public",
-   "vistas": 24,
+   "vistas": 25,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -507,7 +507,7 @@
   "ux1uC4viCFE": {
    "titulo": "Una ARAÑA cubierta de barro con nombre de FANTASMA 👻 ¿para qué?",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -515,15 +515,15 @@
   "JN8y_14ZJEM": {
    "titulo": "La ARAÑA que camina disfrazada de barro 👻 ¿qué es? #shorts",
    "visible": "public",
-   "vistas": 427,
-   "likes": 3,
+   "vistas": 436,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "mWS4heqaNqo": {
    "titulo": "390 CRÁNEOS ocultos bajo el anfiteatro romano… ¿quién los puso ahí? 💀",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -531,7 +531,7 @@
   "AFWO8ljTyWo": {
    "titulo": "390 CRÁNEOS bajo un anfiteatro romano 💀 ¿Quién los puso ahí? #shorts",
    "visible": "public",
-   "vistas": 255,
+   "vistas": 289,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -539,7 +539,7 @@
   "UrIV9_6WPeI": {
    "titulo": "Webb capta una MANCHA ROJA del universo bebé… y nadie sabe qué es 🔴",
    "visible": "public",
-   "vistas": 7,
+   "vistas": 9,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -547,7 +547,7 @@
   "KQuP7q16kkY": {
    "titulo": "Una MANCHA ROJA de hace 13.000 millones de años 🔴 ¿qué es? #shorts",
    "visible": "public",
-   "vistas": 981,
+   "vistas": 998,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -555,7 +555,7 @@
   "ruYbx79ff5Y": {
    "titulo": "Una ROCA del espacio se ACELERA sola 🛰️ ¿es una sonda perdida?",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -563,15 +563,31 @@
   "LEhW4URJKVM": {
    "titulo": "Una ROCA del espacio se acelera sola 🛰️ ¿qué la empuja? #shorts",
    "visible": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "EaQNSVOEixY": {
+   "titulo": "Una LUZ cruza el Popocatépetl y desaparece 🌋 ¿qué era?",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "EEO9HkwSLbo": {
+   "titulo": "Una LUZ desaparece detrás del volcán 🌋 ¿tú qué crees que es? #shorts",
+   "visible": "public",
+   "vistas": 45,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "kZClN-biqB0": {
    "titulo": "Fotografió un arcoíris y captó una MEDUSA en el cielo 🌈 ¿qué era?",
    "visible": "public",
-   "vistas": 11,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -579,8 +595,8 @@
   "fydK5h9WcbQ": {
    "titulo": "La MEDUSA del cielo de Alaska 🌈 ¿tú qué crees que es? #shorts",
    "visible": "public",
-   "vistas": 474,
-   "likes": 8,
+   "vistas": 744,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   }
