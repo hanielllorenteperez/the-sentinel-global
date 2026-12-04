@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-04-asteroide-ky26-sonda-sovietica",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Espacio · ¿Roca o nave?",
+ "titulo": "Una ROCA del espacio se acelera sola 🛰️ ¿qué la empuja?",
+ "descripcion": "El asteroide 1998 KY26 se acelera más de lo que la gravedad explica. ¿Luz del Sol, cometa apagado o una sonda soviética perdida? La historia completa, en el vídeo largo del canal.\n\n#asteroide #espacio #misterio #shorts",
+ "etiquetas": [
+  "1998 KY26",
+  "asteroide",
+  "misterio",
+  "espacio",
+  "sonda soviética",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Esta roca de once metros se acelera, y nadie sabe del todo por qué.",
+   "texto": "SE ACELERA",
+   "resalta": "ACELERA",
+   "efecto": "flash",
+   "clips": [
+    "buscar:asteroid space close up",
+    "buscar:rocket launch acceleration slow motion"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Algo la empuja. La gravedad sola no lo explica.",
+   "texto": "ALGO LA EMPUJA",
+   "resalta": "EMPUJA",
+   "clips": [
+    "buscar:deep space stars slow motion",
+    "buscar:push hand pushing object dark"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Un científico de Harvard sugiere que podría ser una sonda soviética perdida en 1988.",
+   "texto": "¿UNA SONDA SOVIÉTICA?",
+   "etiqueta": "HIPÓTESIS",
+   "fuente": "Avi Loeb · Harvard",
+   "clips": [
+    "buscar:old soviet space probe museum",
+    "buscar:mars planet red surface"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La NASA responde que es solo un asteroide. Y la sonda que iba a mirarlo de cerca, según informes, se ha cancelado.",
+   "texto": "SOLO UN ASTEROIDE",
+   "resalta": "ASTEROIDE",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:nasa control room",
+    "buscar:empty launch pad"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Tú qué crees que es? Escríbelo en los comentarios.",
+   "texto": "¿TÚ QUÉ CREES?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:person thinking looking night sky",
+    "buscar:hand typing comment phone dark"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hay tres explicaciones y una es muy rara. Mira el vídeo completo en el canal.",
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "clips": [
+    "buscar:comet tail night sky",
+    "buscar:starry sky timelapse mountains"
+   ]
+  }
+ ]
+}

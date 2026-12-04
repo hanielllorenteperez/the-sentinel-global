@@ -1,0 +1,501 @@
+{
+ "id": "2026-12-04-asteroide-ky26-sonda-sovietica",
+ "cinta": "The Sentinel Global · Última hora · Espacio · El asteroide que se acelera solo",
+ "titulo": "Una ROCA del espacio se ACELERA sola 🛰️ ¿es una sonda perdida?",
+ "descripcion": "El asteroide 1998 KY26, de solo 11 metros, se acelera más de lo que la gravedad explica. Unos dicen que es la luz del Sol, otros un cometa apagado y un astrofísico de Harvard, Avi Loeb, sugiere que podría ser la sonda soviética Phobos 1, perdida en 1988. La NASA responde que es un asteroide, y según informes la misión que iba a visitarlo se ha cancelado. Te contamos qué se sabe y qué no.\n\nSuscríbete para enterarte antes que nadie de los misterios del espacio.\n\n#asteroide #espacio #misterio #NASA #ciencia",
+ "etiquetas": [
+  "1998 KY26",
+  "asteroide",
+  "asteroide misterioso",
+  "Phobos 1",
+  "sonda soviética",
+  "Avi Loeb",
+  "Hayabusa2",
+  "cometa oscuro",
+  "NASA",
+  "espacio",
+  "misterio",
+  "ciencia"
+ ],
+ "fuentes": [
+  "https://www.scientificamerican.com/article/weirdly-accelerating-space-rock-keeps-puzzling-astronomers/",
+  "https://www.foxnews.com/us/harvard-scientist-pushes-back-nasa-chief-mystery-space-object-not-asteroid",
+  "https://www.foxnews.com/us/mysterious-object-moving-through-space-could-be-lost-soviet-probe-nasa-weighs-theory",
+  "https://avi-loeb.medium.com/is-1998-ky26-a-dark-comet-or-the-phobos-1-spacecraft-d96a1f344871",
+  "https://www.eso.org/public/news/eso2515/",
+  "https://www.nature.com/articles/s41467-025-63697-4",
+  "https://earthsky.org/space/mystery-space-object-1998-ky26-asteroid/",
+  "https://en.wikipedia.org/wiki/1998_KY26",
+  "https://nautil.us/derelict-soviet-spacecraft-dark-comet-what-the-heck-is-1998-ky26-1286677"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "MISTERIO EN EL ESPACIO",
+  "NOTICIA EN DESARROLLO",
+  "¿ROCA O NAVE?",
+  "LO QUE NO SABEN"
+ ],
+ "miniatura": {
+  "texto": "¿ROCA O NAVE?",
+  "rojo": "SE ACELERA SOLA",
+  "escena": 2
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un objeto de once metros avanza por el espacio, y algo en su movimiento no cuadra. Algunos científicos dicen que quizá no es una roca.",
+   "texto": "QUIZÁ NO ES UNA ROCA",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Scientific American",
+   "efecto": "flash",
+   "musica": "misterio",
+   "clips": [
+    "buscar:deep space stars slow motion",
+    "buscar:asteroid rock rotating space @once metros",
+    "buscar:rock close up dark texture @una roca"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se llama 1998 KY26. Parece un asteroide cualquiera. Pero se acelera de una forma que la gravedad sola no puede explicar.",
+   "texto": "SE ACELERA",
+   "resalta": "ACELERA",
+   "lugar": "ESPACIO · NOV 2026",
+   "clips": [
+    "buscar:asteroid space close up",
+    "buscar:rocket launch acceleration slow motion @se acelera",
+    "buscar:earth gravity globe space @la gravedad"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Puede una roca espacial cambiar de rumbo sin que nadie la toque? ¿Y si alguien la fabricó?",
+   "texto": "¿Y SI ALGUIEN LA FABRICÓ?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:meteor night sky dark",
+    "buscar:satellite orbiting earth @y si alguien la fabricó"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Quédate hasta el final. Te cuento las tres explicaciones, la más loca de todas, y por qué una misión prevista para 2031 se habría cancelado.",
+   "texto": "LAS TRES EXPLICACIONES",
+   "resalta": "TRES",
+   "clips": [
+    "buscar:telescope observatory night sky",
+    "buscar:calendar pages turning @2031",
+    "buscar:spacecraft launch pad @una misión"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Mide apenas once metros. Casi como un autobús pequeño. Y da una vuelta sobre sí mismo cada cinco minutos.",
+   "numero": "11",
+   "unidad": "METROS DE ANCHO",
+   "arriba": "MIDE APENAS",
+   "clips": [
+    "buscar:small bus parked street",
+    "buscar:spinning top close up @una vuelta sobre sí mismo",
+    "buscar:clock ticking close up @cinco minutos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Durante años se creyó que era casi tres veces más grande. Una medición nueva, con el Very Large Telescope, cambió todo.",
+   "texto": "CAMBIÓ TODO",
+   "resalta": "TODO",
+   "fuente": "ESO · Nature Communications",
+   "clips": [
+    "buscar:large telescope observatory dome night",
+    "buscar:astronomer looking telescope @una medición nueva"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Dos datos rápidos. Es pequeño, de unos once metros. Y gira tan rápido que da una vuelta completa cada cinco minutos.",
+   "items": [
+    "ONCE METROS",
+    "CADA CINCO MINUTOS"
+   ],
+   "clips": [
+    "buscar:asteroid field space",
+    "buscar:ferris wheel spinning night @una vuelta completa",
+    "buscar:stopwatch close up @cinco minutos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Imagina una peonza del tamaño de un autobús girando a toda velocidad en el vacío. Así de raro es el lugar donde estamos mirando.",
+   "texto": "EN EL VACÍO",
+   "resalta": "VACÍO",
+   "efecto": "suave",
+   "clips": [
+    "buscar:spinning top slow motion",
+    "buscar:deep space black void stars @en el vacío"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "El objeto fue descubierto en 1998, de ahí su nombre. Pero fue hace poco cuando sus desvíos empezaron a llamar la atención.",
+   "texto": "DESCUBIERTO EN 1998",
+   "etiqueta": "HISTORIA",
+   "clips": [
+    "buscar:old observatory telescope",
+    "buscar:night sky stars timelapse @descubierto en 1998",
+    "buscar:scientist computer screen data @sus desvíos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los astrónomos midieron su trayectoria con precisión. Y vieron que algo lo empuja. Algo que la gravedad por sí sola no explica.",
+   "texto": "ALGO LO EMPUJA",
+   "resalta": "EMPUJA",
+   "clips": [
+    "buscar:astronomer computer orbit simulation",
+    "buscar:push hand pushing object dark @algo lo empuja",
+    "buscar:planet orbit animation @la gravedad"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero aquí la historia da un giro. Porque la pregunta ya no es qué lo empuja. Para algunos, la pregunta es quién.",
+   "texto": "¿QUÉ LO EMPUJA?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:dark space mystery fog",
+    "buscar:silhouette person looking sky night @para algunos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por lo sencillo. La luz del Sol empuja las cosas. Poco, casi nada, pero en el vacío ese empujón se nota.",
+   "texto": "LA LUZ DEL SOL EMPUJA",
+   "resalta": "SOL",
+   "clips": [
+    "buscar:sun rays space bright",
+    "buscar:solar sail spacecraft @la luz del sol",
+    "buscar:feather floating slow motion @casi nada"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Primera explicación: la luz solar. Un análisis de la NASA, publicado en 2025, concluyó que ese empuje basta para explicar su movimiento.",
+   "texto": "PRIMERA EXPLICACIÓN",
+   "etiqueta": "EXPLICACIÓN 1",
+   "fuente": "NASA",
+   "clips": [
+    "buscar:sun flare close up",
+    "buscar:nasa control room @la nasa",
+    "buscar:scientist writing equations whiteboard @un análisis"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hay un detalle que guardaremos para el final. Pero te adelanto una pista: tiene que ver con su tamaño.",
+   "texto": "TIENE QUE VER CON SU TAMAÑO",
+   "resalta": "TAMAÑO",
+   "clips": [
+    "buscar:ruler measuring close up",
+    "buscar:magnifying glass close up @una pista"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Caso cerrado, ¿no? Pues no del todo. Porque hay otra idea sobre la mesa, y es mucho más rara.",
+   "texto": "NO DEL TODO",
+   "resalta": "TODO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:gavel court close up",
+    "buscar:chess pieces dark table @otra idea"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué pasa si no es la luz? ¿Y si algo dentro de la roca, escondido, la empuja como un cohete diminuto?",
+   "texto": "COMO UN COHETE",
+   "clips": [
+    "buscar:small rocket engine fire close up",
+    "buscar:rock cracking gas vapor @como un cohete diminuto"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Segunda explicación: un cometa oscuro. Un objeto con hielo enterrado que, al calentarse, suelta gas y se da su propio empujón.",
+   "texto": "UN COMETA OSCURO",
+   "etiqueta": "EXPLICACIÓN 2",
+   "clips": [
+    "buscar:comet tail night sky",
+    "buscar:ice block melting close up @hielo enterrado",
+    "buscar:steam vent gas rock @suelta gas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un cometa que no brilla ni deja cola. Solo una roca discreta que escupe gas en silencio, sin que nadie lo vea.",
+   "texto": "NI DEJA COLA",
+   "resalta": "COLA",
+   "efecto": "suave",
+   "clips": [
+    "buscar:dark rock space slow motion",
+    "buscar:smoke whisper dark background @gas en silencio"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Pero un estudio de Georgia Tech, publicado en la revista Icarus, dice que el objeto está demasiado caliente para guardar hielo.",
+   "texto": "DEMASIADO CALIENTE",
+   "etiqueta": "ESTUDIO",
+   "fuente": "Icarus · Georgia Tech",
+   "clips": [
+    "buscar:hot sun heat haze",
+    "buscar:thermometer rising heat @demasiado caliente",
+    "buscar:scientist laboratory dark @un estudio"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Sus autores lo llaman, probablemente, un asteroide deshidratado. Eso sí, admiten que sus cálculos no descartan del todo hielo enterrado.",
+   "texto": "UN ASTEROIDE DESHIDRATADO",
+   "resalta": "DESHIDRATADO",
+   "clips": [
+    "buscar:dry cracked desert ground close up",
+    "buscar:ice crystals macro @hielo enterrado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dos teorías, dos desacuerdos. Y entonces aparece alguien con una tercera. La más escandalosa.",
+   "texto": "LA MÁS ESCANDALOSA",
+   "resalta": "ESCANDALOSA",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:storm clouds dark dramatic",
+    "buscar:man whispering secret dark @una tercera"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Avi Loeb, astrofísico de Harvard, lanza una hipótesis. Con otros dos investigadores, sostiene que KY26 podría ser una nave. Una sonda soviética perdida.",
+   "texto": "¿UNA SONDA SOVIÉTICA?",
+   "etiqueta": "HIPÓTESIS",
+   "fuente": "Avi Loeb · Harvard",
+   "efecto": "flash",
+   "clips": [
+    "buscar:harvard university building",
+    "buscar:professor lecture blackboard @astrofísico",
+    "buscar:old soviet space probe museum @una sonda soviética"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se llamaba Phobos 1. La Unión Soviética la lanzó hacia Marte en 1988. Y ese mismo año, se perdió el contacto.",
+   "texto": "SE PERDIÓ EL CONTACTO",
+   "resalta": "CONTACTO",
+   "lugar": "UNIÓN SOVIÉTICA · 1988",
+   "musica": "misterio",
+   "clips": [
+    "buscar:mars planet red surface",
+    "buscar:old rocket launch black and white @la unión soviética",
+    "buscar:radio static signal screen @se perdió el contacto"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si esa sonda nunca se estrelló? ¿Y si lleva casi cuarenta años dando vueltas al Sol, disfrazada de asteroide?",
+   "texto": "DISFRAZADA DE ASTEROIDE",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:lonely satellite floating space",
+    "buscar:sun space orbit @dando vueltas al sol",
+    "buscar:mask disguise dark @disfrazada de asteroide"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Su argumento tiene dos piezas. Primero, una trayectoria parecida a la de aquella misión. Segundo, un empuje de la luz solar sobre una sonda ligera.",
+   "items": [
+    "UNA TRAYECTORIA PARECIDA",
+    "UN EMPUJE DE LA LUZ"
+   ],
+   "clips": [
+    "buscar:orbit trajectory lines screen",
+    "buscar:sunlight reflecting metal foil @un empuje de la luz solar"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero ojo. Esta idea no ha sido revisada por otros científicos. Es una propuesta, no un hallazgo.",
+   "texto": "NO HA SIDO REVISADA",
+   "resalta": "REVISADA",
+   "clips": [
+    "buscar:scientist reading paper desk",
+    "buscar:stamp document close up @una propuesta"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "La NASA ha respondido. Su administrador, Jared Isaacman, dijo en televisión que no ha visto ninguna prueba de que sea otra cosa que un asteroide.",
+   "texto": "UN ASTEROIDE",
+   "etiqueta": "RESPUESTA",
+   "fuente": "Fox News",
+   "clips": [
+    "buscar:television studio interview",
+    "buscar:nasa logo building @la nasa",
+    "buscar:asteroid space rock @un asteroide"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿quién tiene razón? Y lo más importante: ¿cómo se puede comprobar algo así, tan lejos?",
+   "texto": "¿QUIÉN TIENE RAZÓN?",
+   "clips": [
+    "buscar:two people debating dark",
+    "buscar:deep space probe flying @tan lejos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La respuesta tenía fecha. La sonda japonesa Hayabusa2 debía llegar hasta el objeto en julio de 2031, y mirarlo de cerca.",
+   "texto": "JULIO DE 2031",
+   "resalta": "2031",
+   "lugar": "JAPÓN · HAYABUSA2",
+   "clips": [
+    "buscar:japan rocket launch",
+    "buscar:calendar july close up @julio de 2031",
+    "buscar:spacecraft approaching asteroid @mirarlo de cerca"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Faltaban cinco años. Una cita con la roca misteriosa y, por fin, imágenes de cerca.",
+   "numero": "5",
+   "unidad": "AÑOS PARA LA CITA",
+   "arriba": "HAYABUSA2",
+   "clips": [
+    "buscar:countdown clock digital",
+    "buscar:camera lens close up @imágenes de cerca"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Pero el 16 de noviembre llegó otra noticia. Según Scientific American, la agencia espacial japonesa, JAXA, renuncia a esa visita. La cita queda cancelada.",
+   "texto": "LA CITA QUEDA CANCELADA",
+   "etiqueta": "GIRO",
+   "fuente": "Scientific American",
+   "efecto": "flash",
+   "musica": "drama",
+   "clips": [
+    "buscar:empty office night desk",
+    "buscar:calendar x crossed out @la cita queda cancelada",
+    "buscar:jaxa rocket japan @la agencia espacial japonesa"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ojo: hemos visto este dato en pocos medios y no hemos encontrado un comunicado oficial. Tómalo como un informe, no como una confirmación.",
+   "texto": "COMUNICADO OFICIAL",
+   "resalta": "OFICIAL",
+   "clips": [
+    "buscar:newspaper headlines close up",
+    "buscar:document paper stamp @comunicado oficial"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Loeb reaccionó diciendo que sin esa visita se pierde la oportunidad de comprobar su idea. Y reconoció algo importante.",
+   "texto": "SE PIERDE LA OPORTUNIDAD",
+   "etiqueta": "REACCIÓN",
+   "fuente": "Avi Loeb",
+   "clips": [
+    "buscar:man thinking window dark",
+    "buscar:door closing slow motion @se pierde la oportunidad"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si la sonda hubiera encontrado una roca o hielo, su teoría habría terminado. Roca o nave: bastaba con mirar de cerca.",
+   "texto": "ROCA O NAVE",
+   "resalta": "NAVE",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:rocks close up texture",
+    "buscar:spaceship silhouette space @nave"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Hagamos balance. Lo que sabemos: mide unos once metros. Gira cada cinco minutos. Y se acelera más de lo que la gravedad explica.",
+   "items": [
+    "MIDE UNOS ONCE METROS",
+    "GIRA CADA CINCO MINUTOS",
+    "SE ACELERA MÁS"
+   ],
+   "clips": [
+    "buscar:notebook writing list close up",
+    "buscar:rotating asteroid animation @cada cinco minutos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y lo que no sabemos: si lo empuja solo la luz, si guarda hielo, o si es otra cosa. Nadie lo ha demostrado.",
+   "texto": "NADIE LO HA DEMOSTRADO",
+   "resalta": "NADIE",
+   "efecto": "suave",
+   "clips": [
+    "buscar:fog dark mystery path",
+    "buscar:question mark neon dark @nadie lo ha demostrado"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y aquí está el detalle que lo cambia todo. Al medirlo mejor, resultó casi tres veces más pequeño. Y un objeto pequeño se mueve con muy poca luz.",
+   "numero": "3",
+   "unidad": "VECES MÁS PEQUEÑO",
+   "arriba": "LO QUE CAMBIÓ TODO",
+   "efecto": "flash",
+   "musica": "epica",
+   "clips": [
+    "buscar:measuring tape close up",
+    "buscar:tiny pebble on palm @un objeto pequeño",
+    "buscar:sunbeam dust particles @muy poca luz"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Eso hoy hace a la luz del Sol la explicación más sólida. Pero los científicos siguen discutiendo, y la sonda que iba a mirarlo, según los informes, ya no irá.",
+   "texto": "YA NO IRÁ",
+   "resalta": "NO",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:scientists meeting discussion",
+    "buscar:empty launch pad @ya no irá"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Tú qué crees? ¿Roca empujada por el Sol, cometa apagado o sonda perdida? Cuéntamelo en los comentarios.",
+   "texto": "¿TÚ QUÉ CREES?",
+   "clips": [
+    "buscar:person thinking looking night sky",
+    "buscar:hand typing comment phone dark @en los comentarios"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una roca de once metros que, por ahora, guarda su secreto. Suscríbete para enterarte antes que nadie.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:starry sky timelapse mountains",
+    "buscar:subscribe button hand phone @suscríbete"
+   ]
+  }
+ ]
+}
