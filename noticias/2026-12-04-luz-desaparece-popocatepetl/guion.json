@@ -1,0 +1,515 @@
+{
+  "id": "2026-12-04-luz-desaparece-popocatepetl",
+  "cinta": "The Sentinel Global · Última hora · Popocatépetl · La luz que desapareció",
+  "titulo": "Una LUZ cruza el Popocatépetl y desaparece 🌋 ¿qué era?",
+  "descripcion": "El 1 de diciembre de 2026, a las 20:58, una cámara grabó una luz que se movía despacio y desaparecía detrás del Popocatépetl. ¿Satélite, avión, cohete o algo más? Te contamos lo que muestran las crónicas, qué explicaciones se dieron en casos anteriores y lo que todavía nadie ha podido comprobar.\n\nSuscríbete para enterarte antes que nadie de los misterios que nadie puede explicar.\n\n#misterio #Popocatépetl #ovni #viral #México",
+  "etiquetas": [
+    "Popocatépetl",
+    "luz misteriosa",
+    "ovni Popocatépetl",
+    "Don Goyo",
+    "misterio México",
+    "objeto luminoso",
+    "video viral",
+    "Webcams de México",
+    "satélites Starlink",
+    "misterio viral"
+  ],
+  "fuentes": [
+    "https://www.unotv.com/estados/puebla/misterioso-objeto-luminoso-desaparece-detras-del-popocatepetl-y-desata-teorias/",
+    "https://enblancoynegro.com.mx/2026/12/02/misteriosa-luz-sorprende-junto-al-popocatepetl-el-objeto-desaparecio-detras-del-volcan-y-desato-teorias/",
+    "https://www.telemundo.com/shows/al-rojo-vivo/internacional/video/misteriosas-luces-sobrevolando-el-popocatepetl-desatan-teorias-en-mexico-tmvo13250228",
+    "https://www.infobae.com/mexico/2026/12/03/popocatepetl-hoy-volcan-registro-37-emisiones-este-miercoles-2-de-diciembre/",
+    "https://www.infobae.com/mexico/2024/04/17/popocatepetl-esfera-de-luz-espacial-es-grabada-perdiendose-en-el-crater-del-volcan-video/",
+    "https://www.informador.mx/mexico/Popocateptl-Extrano-objeto-cruza-por-encima-del-volcan-20240509-0005.html",
+    "https://www.sopitas.com/mientras-tanto/ovni-popo-popocatepetl-avion-unam/"
+  ],
+  "musica": "misterio",
+  "rotulos": [
+    "ÚLTIMA HORA",
+    "LUZ SIN IDENTIFICAR",
+    "NOTICIA EN DESARROLLO",
+    "DETRÁS DEL MISTERIO",
+    "LO QUE NO SABEN"
+  ],
+  "miniatura": {
+    "texto": "LUZ SIN EXPLICAR",
+    "rojo": "20:58 H",
+    "escena": 10
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Última hora. Martes por la noche, veinte cincuenta y ocho. Una cámara apunta al Popocatépetl y graba una luz que se mueve despacio y desaparece detrás del volcán.",
+      "texto": "UNA LUZ QUE SE MUEVE DESPACIO",
+      "efecto": "flash",
+      "etiqueta": "ÚLTIMA HORA",
+      "fuente": "Webcams de México",
+      "musica": "misterio",
+      "clips": [
+        "buscar:volcano night sky glowing smoke @Popocatépetl",
+        "buscar:night webcam mountain timelapse stars @Una cámara",
+        "buscar:glowing orb dark sky @una luz"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pasó el uno de diciembre. Las imágenes las difundió la cuenta Webcams de México, y en pocas horas ya daban la vuelta al país.",
+      "texto": "LA VUELTA AL PAÍS",
+      "resalta": "PAÍS",
+      "lugar": "PUEBLA, MÉXICO · 1 DIC 2026",
+      "clips": [
+        "buscar:smartphone video social media scrolling night @las imágenes",
+        "buscar:mexico city night aerial @al país"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué era esa luz? ¿Un satélite, un avión o algo que nadie ha podido explicar?",
+      "texto": "¿QUÉ ERA ESA LUZ?",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:satellite orbit earth night @un satélite",
+        "buscar:airplane night sky lights @un avión",
+        "buscar:mysterious light sky dark @algo que nadie"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Quédate hasta el final. Te cuento qué se ve en el vídeo, qué explicaciones se dieron en otros casos, y el detalle que muchos pasan por alto.",
+      "texto": "QUÉDATE HASTA EL FINAL",
+      "resalta": "FINAL",
+      "clips": [
+        "buscar:video playing screen dark room @en el vídeo",
+        "buscar:magnifying glass detail close up @el detalle"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Primero, el escenario. El Popocatépetl, al que muchos llaman Don Goyo, es uno de los volcanes más vigilados de México.",
+      "texto": "DON GOYO",
+      "resalta": "GOYO",
+      "clips": [
+        "buscar:popocatepetl volcano aerial smoke @El Popocatépetl",
+        "buscar:volcano crater steam close @volcanes",
+        "buscar:scientist monitoring screens volcano @vigilados"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Mide unos cinco mil cuatrocientos metros de altura. Y está a unos setenta kilómetros de la Ciudad de México.",
+      "numero": "5.400",
+      "unidad": "METROS DE ALTURA",
+      "arriba": "DON GOYO",
+      "clips": [
+        "buscar:tall volcano snow peak sunrise @cinco mil cuatrocientos metros",
+        "buscar:mexico city skyline smog aerial @Ciudad de México"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Hay cámaras fijas apuntándole todo el día. Cámaras que graban de noche, y cuando algo cruza el cielo, queda registrado.",
+      "items": [
+        "CÁMARAS FIJAS",
+        "GRABAN DE NOCHE",
+        "QUEDA REGISTRADO"
+      ],
+      "clips": [
+        "buscar:security camera mounted pole close @cámaras fijas",
+        "buscar:night sky long exposure mountain @graban de noche",
+        "buscar:recording red light camera dark @queda registrado"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por eso no es la primera vez que una luz rara sale en esas imágenes. Pero esta vez hay detalles que han llamado la atención.",
+      "texto": "NO ES LA PRIMERA VEZ",
+      "resalta": "PRIMERA",
+      "efecto": "suave",
+      "clips": [
+        "buscar:strange light mountain night @una luz rara",
+        "buscar:people watching sky night phones @la atención"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Vamos a la noche del martes. El cielo está oscuro y la cámara graba el volcán de siempre, tranquilo, con su columna de vapor.",
+      "texto": "EL VOLCÁN DE SIEMPRE",
+      "lugar": "POPOCATÉPETL · 20:58 H",
+      "clips": [
+        "buscar:dark sky volcano silhouette steam night @el volcán",
+        "buscar:calm night landscape mountains stars @oscuro"
+      ]
+    },
+    {
+      "tipo": "titular",
+      "voz": "De pronto entra en cuadro un objeto luminoso. Redondo. Parece una esfera. Y se desplaza muy despacio.",
+      "texto": "PARECE UNA ESFERA",
+      "resalta": "ESFERA",
+      "efecto": "flash",
+      "etiqueta": "EN DIRECTO",
+      "clips": [
+        "buscar:glowing sphere floating dark sky @un objeto luminoso",
+        "buscar:orb of light slow motion night @una esfera"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Avanza lento, sin prisa, como si nada. Hasta que llega a la silueta del volcán... y desaparece detrás.",
+      "texto": "DESAPARECE DETRÁS",
+      "resalta": "DETRÁS",
+      "efecto": "temblor",
+      "musica": "tension",
+      "clips": [
+        "buscar:light passing behind mountain silhouette night @la silueta",
+        "buscar:dark mountain peak night sky @desaparece detrás"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué importa que desaparezca detrás del volcán? Es la primera pista, y ahora te explico por qué.",
+      "texto": "¿DETRÁS DEL VOLCÁN?",
+      "clips": [
+        "buscar:question mark neon dark @importa",
+        "buscar:volcano night silhouette @del volcán"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si pasa por detrás, está más lejos que la montaña. Así que no sale del cráter. Pero eso solo dice dónde no está. No qué es.",
+      "texto": "NO QUÉ ES",
+      "resalta": "QUÉ",
+      "clips": [
+        "buscar:distance mountain far horizon haze @más lejos que la montaña",
+        "buscar:crater volcano smoke close @del cráter"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y aquí empieza lo raro. Porque algunos medios hablan de una segunda luz.",
+      "texto": "UNA SEGUNDA LUZ",
+      "resalta": "SEGUNDA",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:two lights night sky @una segunda luz",
+        "buscar:strange glow mountain dark @lo raro"
+      ]
+    },
+    {
+      "tipo": "titular",
+      "voz": "Más pequeña y a la izquierda, siguiendo un camino parecido, dice un medio. Otro la describe como otra luz apenas más pequeña. No coinciden del todo.",
+      "texto": "NO COINCIDEN DEL TODO",
+      "fuente": "Uno TV · En Blanco y Negro",
+      "etiqueta": "NOTICIA EN DESARROLLO",
+      "clips": [
+        "buscar:small light beside large light dark sky @más pequeña",
+        "buscar:newspaper headlines pile @un medio",
+        "buscar:two news reporters comparing notes @No coinciden"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Esto es lo que sí cuentan las crónicas. Un objeto luminoso. Un movimiento lento. Y una desaparición detrás del volcán.",
+      "items": [
+        "UN OBJETO LUMINOSO",
+        "UN MOVIMIENTO LENTO",
+        "DETRÁS DEL VOLCÁN"
+      ],
+      "clips": [
+        "buscar:glowing light night close @Un objeto luminoso",
+        "buscar:slow motion night clouds sky @un movimiento lento",
+        "buscar:mountain silhouette stars @detrás del volcán"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y esto es lo que no cuentan. Ni la altura, ni la distancia, ni la velocidad. Nadie ha medido nada. Solo hay un vídeo.",
+      "texto": "NADIE HA MEDIDO NADA",
+      "resalta": "NADIE",
+      "clips": [
+        "buscar:ruler measuring tape close up @medido",
+        "buscar:radar screen dark green @la velocidad",
+        "buscar:video play button screen @un vídeo"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por eso las redes se llenaron de teorías. Naves extraterrestres, algo que sale del volcán. Cada quien con su teoría.",
+      "texto": "CADA QUIEN CON SU TEORÍA",
+      "efecto": "suave",
+      "clips": [
+        "buscar:alien spaceship illustration night sky @naves extraterrestres",
+        "buscar:social media comments scrolling @las redes",
+        "buscar:conspiracy board red string @teoría"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero vamos al archivo. Porque luces como esta llevan más de una década apareciendo sobre ese volcán.",
+      "numero": "+10",
+      "unidad": "AÑOS DE LUCES SOBRE EL POPO",
+      "efecto": "flash",
+      "arriba": "EL ARCHIVO",
+      "clips": [
+        "buscar:old archive footage tapes shelf @al archivo",
+        "buscar:calendar pages flipping years @una década"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "En dos mil doce, un objeto alargado quedó grabado cerca del volcán. Un experto sugirió que era un avión comercial.",
+      "texto": "UN AVIÓN COMERCIAL",
+      "resalta": "AVIÓN",
+      "lugar": "POPOCATÉPETL · 2012",
+      "fuente": "Televisa (2012)",
+      "clips": [
+        "buscar:commercial airplane flying night lights @un avión comercial",
+        "buscar:old tv broadcast static @quedó grabado"
+      ]
+    },
+    {
+      "tipo": "titular",
+      "voz": "En abril de dos mil veinticuatro, otra esfera de luz se perdió en el cráter. El investigador Robin Campion, de la UNAM, habló de una explicación científica.",
+      "texto": "EXPLICACIÓN CIENTÍFICA",
+      "resalta": "CIENTÍFICA",
+      "fuente": "Infobae",
+      "etiqueta": "EL ARCHIVO",
+      "clips": [
+        "buscar:scientist university laboratory geology @Robin Campion",
+        "buscar:light sphere sky dark crater @esfera de luz"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y en agosto de dos mil veintitrés, varias luces sobre el volcán. Campion señaló que no eran volcánicas, sino que coincidían con el paso de satélites.",
+      "texto": "EL PASO DE SATÉLITES",
+      "resalta": "SATÉLITES",
+      "clips": [
+        "buscar:satellites train night sky stars @satélites",
+        "buscar:volcano night eruption glow @volcánicas"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Entonces todo son satélites? No tan rápido. Porque no todos los casos se han cerrado así.",
+      "texto": "NO TAN RÁPIDO",
+      "efecto": "temblor",
+      "musica": "tension",
+      "clips": [
+        "buscar:question mark light dark @Entonces",
+        "buscar:locked door closed case file @se han cerrado"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "En mayo de dos mil veinticuatro, un medio relacionó otro objeto con restos de un cohete chino, un Larga Marcha.",
+      "texto": "UN COHETE CHINO",
+      "resalta": "COHETE",
+      "clips": [
+        "buscar:rocket launch night flames @un cohete chino",
+        "buscar:space debris burning atmosphere @restos"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero ojo. Eso se decía de luces vistas en Chile y Argentina, y el medio avisaba de que las imágenes de México no eran del todo similares.",
+      "texto": "NO ERAN DEL TODO SIMILARES",
+      "fuente": "El Informador",
+      "clips": [
+        "buscar:south america night sky andes stars @Chile y Argentina",
+        "buscar:comparing two photos side by side @no eran del todo similares"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Estas son las explicaciones que más se han dado en casos anteriores. Satélites. Aviones. Y restos de cohetes.",
+      "items": [
+        "SATÉLITES",
+        "AVIONES",
+        "RESTOS DE COHETES"
+      ],
+      "clips": [
+        "buscar:satellite solar panels space @Satélites",
+        "buscar:jet airliner night sky contrail @Aviones",
+        "buscar:rocket stage falling fire sky @restos de cohetes"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero ahora viene lo incómodo. Con lo que hay, nadie puede confirmar ninguna de esas explicaciones para este vídeo.",
+      "texto": "NADIE PUEDE CONFIRMAR",
+      "resalta": "NADIE",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:puzzle missing piece dark @lo incómodo",
+        "buscar:question marks dark wall @ninguna"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Para saber si fue un satélite, harían falta la dirección exacta de la cámara y los registros de satélites y de vuelos de esa noche.",
+      "texto": "REGISTROS DE SATÉLITES",
+      "clips": [
+        "buscar:satellite tracking map screen @registros de satélites",
+        "buscar:flight tracker radar airplanes map @de vuelos",
+        "buscar:camera tripod pointing mountain @la cámara"
+      ]
+    },
+    {
+      "tipo": "titular",
+      "voz": "Y eso se puede comprobar. Hay herramientas que rastrean satélites y aviones al minuto. Por eso la hora, veinte cincuenta y ocho, es la clave.",
+      "texto": "ES LA CLAVE",
+      "resalta": "CLAVE",
+      "etiqueta": "LA CLAVE",
+      "clips": [
+        "buscar:clock face close up night @la hora",
+        "buscar:laptop map tracking dark room @herramientas",
+        "buscar:key lock close up dark @la clave"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se ha mencionado otra posibilidad: insectos o aves. Con sensores nocturnos, un bicho cerca del lente puede parecer un destello enorme.",
+      "texto": "UN DESTELLO ENORME",
+      "resalta": "ENORME",
+      "fuente": "Webcams de México",
+      "clips": [
+        "buscar:moth flying close up night light @insectos",
+        "buscar:bird flying night sky @aves",
+        "buscar:night vision camera lens close @un bicho"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Aunque eso encajaría peor con un objeto que se oculta tras la montaña. Sin ver el vídeo original, no se puede descartar nada.",
+      "texto": "NO SE PUEDE DESCARTAR NADA",
+      "efecto": "suave",
+      "clips": [
+        "buscar:mountain silhouette night sky @la montaña",
+        "buscar:video editing screen timeline dark @el vídeo original"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y qué ha dicho el Cenapred? Hasta donde hemos podido comprobar, no hay un comunicado oficial sobre este vídeo.",
+      "texto": "NO HAY UN COMUNICADO OFICIAL",
+      "musica": "drama",
+      "clips": [
+        "buscar:government building mexico flag @el Cenapred",
+        "buscar:empty podium microphone press room @comunicado oficial"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Mientras tanto, el volcán sigue a lo suyo. Este miércoles registró treinta y siete emisiones, según el reporte diario.",
+      "numero": "37",
+      "unidad": "EMISIONES EL 2 DE DICIEMBRE",
+      "fuente": "Infobae",
+      "arriba": "EL VOLCÁN SIGUE ACTIVO",
+      "efecto": "flash",
+      "clips": [
+        "buscar:volcano ash emission plume day @el volcán",
+        "buscar:report document numbers clipboard @el reporte diario"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y eso importa por una razón sencilla. Con un volcán activo hay ceniza, vapor y resplandor, y según algunos observadores eso puede confundir a una cámara.",
+      "texto": "CENIZA, VAPOR Y RESPLANDOR",
+      "clips": [
+        "buscar:volcano ash cloud glow night @ceniza",
+        "buscar:steam rising mountain dusk @vapor",
+        "buscar:lens flare camera night @confundir a una cámara"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Es un misterio o una ilusión? Aquí va lo más honesto que se puede decir.",
+      "texto": "UN MISTERIO O UNA ILUSIÓN",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:optical illusion lights dark @una ilusión",
+        "buscar:person thinking silhouette night @lo más honesto"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hay un vídeo real, una hora, un lugar y ninguna explicación oficial. Nada más. Todo lo demás son teorías.",
+      "texto": "NINGUNA EXPLICACIÓN OFICIAL",
+      "resalta": "NINGUNA",
+      "efecto": "flash",
+      "musica": "epica",
+      "clips": [
+        "buscar:night sky volcano light trail @un vídeo real",
+        "buscar:blank paper typewriter dark @ninguna explicación oficial"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si hubiera que apostar, la historia de estos casos apunta a lo cotidiano: satélites, aviones o un reflejo. Pero apostar no es probar.",
+      "texto": "APOSTAR NO ES PROBAR",
+      "resalta": "PROBAR",
+      "clips": [
+        "buscar:satellite passing night sky time lapse @satélites",
+        "buscar:poker chips table dark @apostar"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Para resolverlo haría falta esto. La grabación original. La dirección de la cámara. Y los registros de esa noche.",
+      "items": [
+        "LA GRABACIÓN ORIGINAL",
+        "LA DIRECCIÓN DE LA CÁMARA",
+        "LOS REGISTROS DE ESA NOCHE"
+      ],
+      "musica": "reflexion",
+      "clips": [
+        "buscar:hard drive video file folder @La grabación original",
+        "buscar:compass direction map close @la dirección",
+        "buscar:records archive logs paper @los registros"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y ese es el detalle que muchos pasan por alto. La respuesta no está en el cielo. Está en los datos.",
+      "texto": "ESTÁ EN LOS DATOS",
+      "resalta": "DATOS",
+      "efecto": "suave",
+      "clips": [
+        "buscar:data code screen dark blue @los datos",
+        "buscar:stars sky milky way @en el cielo"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y tú, ¿qué viste en ese vídeo? ¿Un satélite, un avión o algo más? Cuéntamelo en los comentarios.",
+      "texto": "QUÉ VISTE EN ESE VÍDEO",
+      "clips": [
+        "buscar:person looking sky night phone @qué viste",
+        "buscar:hand typing comment phone dark @comentarios"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si algún día ves una luz así, anota la hora y hacia dónde apunta tu cámara. Parece poco, pero es lo que resuelve los misterios.",
+      "texto": "ANOTA LA HORA",
+      "resalta": "HORA",
+      "clips": [
+        "buscar:notebook writing pen night @anota la hora",
+        "buscar:person filming sky smartphone night @tu cámara"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un cielo lleno de luces, y casi siempre hay respuesta. Casi. Suscríbete para enterarte antes que nadie.",
+      "texto": "SUSCRÍBETE",
+      "chapa": "SUSCRÍBETE 🔔",
+      "efecto": "suave",
+      "musica": "reflexion",
+      "clips": [
+        "buscar:starry sky mountain night timelapse @Un cielo lleno de luces",
+        "buscar:subscribe bell notification dark @Suscríbete"
+      ]
+    }
+  ]
+}

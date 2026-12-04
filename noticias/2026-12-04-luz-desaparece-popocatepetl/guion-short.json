@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-04-luz-desaparece-popocatepetl",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Popocatépetl · La luz que desapareció",
+  "titulo": "Una LUZ desaparece detrás del volcán 🌋 ¿tú qué crees que es?",
+  "descripcion": "Una cámara grabó una luz que se movía despacio y desaparecía detrás del Popocatépetl. ¿Satélite, avión o algo más? La historia completa, en el vídeo largo del canal.\n\n#misterio #Popocatépetl #ovni #shorts",
+  "etiquetas": [
+    "Popocatépetl",
+    "luz misteriosa",
+    "misterio",
+    "video viral",
+    "shorts"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una cámara apuntaba a un volcán. Y apareció esta luz.",
+      "texto": "APARECIÓ ESTA LUZ",
+      "resalta": "LUZ",
+      "efecto": "flash",
+      "clips": [
+        "buscar:glowing orb dark sky volcano night",
+        "buscar:night webcam mountain stars"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Redonda, lenta, sin prisa. Cruza el cielo del Popocatépetl, en México.",
+      "texto": "REDONDA, LENTA",
+      "resalta": "LENTA",
+      "lugar": "POPOCATÉPETL · 1 DIC 2026",
+      "clips": [
+        "buscar:glowing sphere floating slow motion night",
+        "buscar:popocatepetl volcano night smoke"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Eran las veinte cincuenta y ocho. Y de pronto desaparece detrás del volcán.",
+      "numero": "20:58",
+      "unidad": "Y DESAPARECE",
+      "arriba": "EL 1 DE DICIEMBRE",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:clock face close up dark",
+        "buscar:mountain silhouette night sky light"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Unos dicen satélite. Otros, avión. Y nadie ha dado una explicación oficial.",
+      "texto": "NADIE LO HA EXPLICADO",
+      "resalta": "NADIE",
+      "clips": [
+        "buscar:satellite orbit earth night",
+        "buscar:airplane night sky lights"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que es? ¿Un satélite, un avión o algo más? Escríbelo en los comentarios.",
+      "texto": "TÚ QUÉ CREES",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:person looking sky night phone",
+        "buscar:hand typing comment phone dark"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y hay un detalle que casi nadie nota. Mira el vídeo completo en el canal.",
+      "texto": "MIRA EL VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+      "clips": [
+        "buscar:magnifying glass detail close up",
+        "buscar:night sky stars volcano"
+      ]
+    }
+  ]
+}
