@@ -1,0 +1,84 @@
+{
+  "id": "2026-12-05-pterosaurio-cajon-cambridge",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Ciencia · El cráneo del cajón",
+  "titulo": "Un CRÁNEO guardado 150 años en un cajón 🦖 ¿qué escondía?",
+  "descripcion": "Un cráneo de reptil volador estuvo más de 150 años en un museo de Cambridge con una etiqueta equivocada. ¿Qué había dentro? La historia completa, en el vídeo largo del canal.\n\n#pterosaurio #fosil #misterio #shorts",
+  "etiquetas": [
+    "pterosaurio",
+    "fósil",
+    "reptil volador",
+    "Cambridge",
+    "misterio",
+    "ciencia",
+    "shorts"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este cráneo estuvo ciento cincuenta años en un cajón. Y nadie sabía lo que era.",
+      "texto": "CIENTO CINCUENTA AÑOS EN UN CAJÓN",
+      "resalta": "CAJÓN",
+      "efecto": "flash",
+      "clips": [
+        "buscar:old fossil skull museum drawer close up",
+        "buscar:dark museum archive shelves dusty"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es de un reptil volador que vivió hace más de cien millones de años, en lo que hoy es Inglaterra.",
+      "texto": "UN REPTIL VOLADOR",
+      "resalta": "VOLADOR",
+      "lugar": "CAMBRIDGE · INGLATERRA",
+      "clips": [
+        "buscar:pterosaur flying prehistoric sky",
+        "buscar:england coast cliffs aerial"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Tenía una etiqueta equivocada desde mil ochocientos setenta. Hasta que lo escanearon por dentro.",
+      "numero": "1870",
+      "arriba": "ETIQUETA EQUIVOCADA DESDE",
+      "texto": "HASTA QUE LO ESCANEARON",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:old label tag handwriting close up",
+        "buscar:ct scanner machine rotating"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y dentro encontraron algo que lleva el nombre de una mujer que huyó de los nazis.",
+      "texto": "EL NOMBRE DE UNA MUJER",
+      "resalta": "MUJER",
+      "clips": [
+        "buscar:brain 3d scan glowing blue",
+        "buscar:old photograph woman scientist vintage"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que hay dentro de un cráneo de ciento cinco millones de años? Escríbelo en los comentarios.",
+      "texto": "¿TÚ QUÉ CREES?",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:person typing comment phone dark",
+        "buscar:skull fossil dramatic light"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "La respuesta es más rara de lo que parece. Mira el vídeo completo en el canal.",
+      "texto": "MIRA EL VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+      "clips": [
+        "buscar:magnifying glass fossil close up",
+        "buscar:museum drawer opening slow"
+      ]
+    }
+  ]
+}

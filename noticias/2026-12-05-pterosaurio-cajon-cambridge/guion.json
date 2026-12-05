@@ -1,0 +1,530 @@
+{
+  "id": "2026-12-05-pterosaurio-cajon-cambridge",
+  "cinta": "The Sentinel Global · Ciencia · El cráneo del cajón · Hintighernia edingerae",
+  "titulo": "El CRÁNEO que durmió 150 años en un cajón… y cambió la historia 🦖",
+  "descripcion": "Un cráneo de reptil volador estuvo guardado más de 150 años en un museo de Cambridge con una etiqueta equivocada. Un equipo con la paleontóloga brasileña Rubi Pêgas lo escaneó, reconstruyó su cerebro y lo bautizó como Hintighernia edingerae. Te contamos qué se sabe, qué es solo hipótesis y quién fue Tilly Edinger, la mujer cuyo nombre lleva.\n\nSuscríbete para enterarte antes que nadie de los misterios que esconde la ciencia.\n\n#pterosaurio #paleontologia #fosil #ciencia #misterio",
+  "etiquetas": [
+    "pterosaurio",
+    "Hintighernia edingerae",
+    "nueva especie",
+    "fósil",
+    "paleontología",
+    "Cambridge",
+    "Tilly Edinger",
+    "Rubi Pêgas",
+    "reptil volador",
+    "misterio científico",
+    "ciencia"
+  ],
+  "fuentes": [
+    "https://www.sci.news/paleontology/hintighernia-edingerae-15186.html",
+    "https://tetzoo.com/blog/2026/10/31/1tapejarid-pterosaur-from-cambridge-greensand",
+    "https://en.wikipedia.org/wiki/Hintighernia",
+    "https://www.agazeta.com.br/mundo/a-nova-especie-de-pterossauro-identificada-por-brasileira-a-partir-de-fossil-guardado-ha-150-anos-1226",
+    "https://mais.opovo.com.br/colunistas/catalina-leite/2026/11/04/pterossauro-homenageia-paleontologa-que-fugiu-do-nazismo.html",
+    "https://theobjective.com/sociedad/ciencia/2026-11-13/nuevo-pterosaurio-evoluciono-cerebro-volar/"
+  ],
+  "musica": "misterio",
+  "rotulos": [
+    "ÚLTIMA HORA",
+    "FÓSIL SIN NOMBRE",
+    "NOTICIA EN DESARROLLO",
+    "DETRÁS DEL MISTERIO",
+    "LO QUE NO SABÍAS"
+  ],
+  "miniatura": {
+    "texto": "EL CRÁNEO OLVIDADO",
+    "rojo": "150 AÑOS",
+    "escena": 1
+  },
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Última hora. Un cráneo de un reptil volador pasó ciento cincuenta años en un cajón de museo. Y acaba de revelar un secreto.",
+      "texto": "UN CRÁNEO EN UN CAJÓN",
+      "efecto": "flash",
+      "etiqueta": "ÚLTIMA HORA",
+      "fuente": "Zoological Journal of the Linnean Society",
+      "musica": "misterio",
+      "clips": [
+        "buscar:museum drawer old fossil skull close up @un cráneo",
+        "buscar:dark museum archive shelves dusty @cajón de museo",
+        "buscar:pterosaur flying silhouette sky @un reptil volador"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Nadie lo había mirado de verdad. Hasta ahora. Y lo que han encontrado dentro de esa cabeza de piedra cambia lo que creíamos.",
+      "texto": "LO QUE HAN ENCONTRADO",
+      "resalta": "ENCONTRADO",
+      "lugar": "CAMBRIDGE · INGLATERRA · 2026",
+      "clips": [
+        "buscar:hands brushing fossil skull @cabeza de piedra",
+        "buscar:scientist looking microscope lab @lo que han encontrado"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué puede esconder un hueso que lleva siglo y medio olvidado? Quédate hasta el final, porque el detalle del nombre te va a sorprender.",
+      "texto": "¿QUÉ ESCONDÍA EL CRÁNEO?",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:old drawer opening museum collection @un hueso",
+        "buscar:question mark dark mystery light @el detalle del nombre"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Empecemos por el principio. Hace más de cien millones de años, el cielo de lo que hoy es Inglaterra no era de aves. Era de reptiles voladores.",
+      "texto": "REPTILES VOLADORES",
+      "resalta": "VOLADORES",
+      "clips": [
+        "buscar:aerial england coast cliffs @Inglaterra",
+        "buscar:pterosaur flying prehistoric sky @reptiles voladores",
+        "buscar:prehistoric landscape cretaceous sunset @hace más de cien millones de años"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Eran los pterosaurios. Y este vivió hace entre ciento cinco y cien millones de años, en pleno Cretácico.",
+      "arriba": "HACE ENTRE",
+      "numero": "105",
+      "texto": "Y 100 MILLONES DE AÑOS",
+      "clips": [
+        "buscar:dinosaur era volcano landscape @Cretácico",
+        "buscar:fossil layers rock cliff close up @ciento cinco"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Su cráneo lo desenterraron en una zona de Inglaterra llamada Cambridge Greensand, y lo registraron allá por mil ochocientos setenta.",
+      "texto": "DE DÓNDE SALIÓ",
+      "titulo": "LO QUE SABEMOS",
+      "items": [
+        "ZONA CAMBRIDGE GREENSAND",
+        "REGISTRADO EN 1870",
+        "GUARDADO EN CAMBRIDGE"
+      ],
+      "lugar": "CAMBRIDGE · MUSEO SEDGWICK",
+      "clips": [
+        "buscar:old museum collection stone fossil @su cráneo",
+        "buscar:english countryside field quarry @Inglaterra",
+        "buscar:old paper handwritten label vintage @mil ochocientos setenta"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Desde entonces, el cráneo se quedó en la colección del Museo Sedgwick, de la Universidad de Cambridge. Años, décadas, un siglo y medio.",
+      "texto": "UN SIGLO Y MEDIO",
+      "resalta": "MEDIO",
+      "efecto": "suave",
+      "clips": [
+        "buscar:university cambridge old building @Universidad de Cambridge",
+        "buscar:museum storage cabinet drawers @colección",
+        "buscar:calendar pages turning time lapse @un siglo y medio"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero ¿cómo es posible que una pieza así pasara tanto tiempo sin que nadie la entendiera del todo?",
+      "texto": "¿CÓMO ES POSIBLE?",
+      "clips": [
+        "buscar:person puzzled thinking dark room @nadie la entendiera",
+        "buscar:old fossil skull dust @una pieza así"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Porque le habían puesto una etiqueta equivocada. Los científicos de entonces la apuntaron como un reptil que ya conocían. Y ahí se quedó.",
+      "texto": "ETIQUETA EQUIVOCADA",
+      "resalta": "EQUIVOCADA",
+      "clips": [
+        "buscar:old label tag handwriting close up @una etiqueta equivocada",
+        "buscar:museum archive boxes shelves @ahí se quedó"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "En concreto, lo asignaron a una especie llamada Ornithostoma sedgwicki. Un nombre largo para un error pequeño que duró generaciones.",
+      "texto": "UN ERROR PEQUEÑO",
+      "resalta": "ERROR",
+      "clips": [
+        "buscar:old book latin names pages @un nombre largo",
+        "buscar:hands turning old book pages dark @generaciones"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si ese fósil no era lo que decía la etiqueta? Guarda este dato, porque ahora entra en escena una investigadora.",
+      "texto": "¿Y SI NO ERA LO QUE DECÍA?",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:fossil tag museum label @la etiqueta",
+        "buscar:woman paleontologist lab fossil @una investigadora"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Se llama Rubi Pêgas. Es paleontóloga, es brasileña, y trabaja con otros tres colegas: Kamila Bandeira, Borja Holgado y Darren Naish.",
+      "arriba": "UN EQUIPO DE",
+      "musica": "curiosidad",
+      "numero": "4",
+      "texto": "PALEONTÓLOGOS",
+      "clips": [
+        "buscar:woman scientist lab coat laptop @es paleontóloga",
+        "buscar:group scientists discussing fossil table @tres colegas"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su idea fue sencilla y valiente: volver a mirar ese cráneo de cerca, sin dar nada por hecho. Como si nadie lo hubiera visto antes.",
+      "texto": "MIRARLO DE CERCA",
+      "resalta": "CERCA",
+      "clips": [
+        "buscar:magnifying glass fossil close up @mirar ese cráneo",
+        "buscar:scientist hands examining skull gloves @de cerca"
+      ]
+    },
+    {
+      "tipo": "titular",
+      "voz": "Y lo primero que notaron fue que algo no encajaba. La forma del cráneo no era la de la especie de la etiqueta.",
+      "texto": "ALGO NO ENCAJABA",
+      "etiqueta": "DETALLE CLAVE",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:skull fossil rotating 3d @la forma del cráneo",
+        "buscar:warning red light flash dark @algo no encajaba"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Se fijaron en las aberturas de la parte superior del cráneo, y en una cresta marcada en la zona de atrás de la cabeza.",
+      "texto": "LO QUE LES LLAMÓ LA ATENCIÓN",
+      "titulo": "RASGOS RAROS",
+      "items": [
+        "ABERTURAS DEL CRÁNEO",
+        "CRESTA EN LA NUCA",
+        "FORMA DISTINTA"
+      ],
+      "clips": [
+        "buscar:fossil skull top view close up @la parte superior del cráneo",
+        "buscar:bone ridge crest detail macro @una cresta marcada",
+        "buscar:scientist pointing at skull @la zona de atrás"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Esos rasgos no eran de un animal ya conocido. Eran de uno que la ciencia todavía no había puesto en ningún libro.",
+      "texto": "NO ESTABA EN NINGÚN LIBRO",
+      "resalta": "LIBRO",
+      "clips": [
+        "buscar:open book empty page library dark @ningún libro",
+        "buscar:fossil skull dramatic light @animal"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero eso no fue todo. Porque quedaba la gran pregunta: ¿qué había dentro de esa cabeza?",
+      "texto": "¿QUÉ HABÍA DENTRO?",
+      "efecto": "temblor",
+      "musica": "tension",
+      "clips": [
+        "buscar:skull x-ray scan dark @dentro de esa cabeza",
+        "buscar:ct scanner machine medical @la gran pregunta"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Para saberlo, no rompieron nada. Usaron una máquina que mira dentro de las piedras sin tocarlas: una microtomografía computarizada.",
+      "texto": "NO ROMPIERON NADA",
+      "resalta": "ROMPIERON",
+      "clips": [
+        "buscar:ct scanner machine rotating @una máquina",
+        "buscar:computer screen 3d scan skull @microtomografía",
+        "buscar:scientist computer lab dark screen @computarizada"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Con esos escáneres, reconstruyeron en el ordenador el hueco que dejó el cerebro del animal. Una especie de molde de su mente, de ciento cinco millones de años.",
+      "arriba": "UN CEREBRO DE HACE",
+      "efecto": "flash",
+      "musica": "epica",
+      "numero": "105",
+      "texto": "MILLONES DE AÑOS",
+      "clips": [
+        "buscar:brain 3d model rotating blue @el cerebro",
+        "buscar:computer rendering brain scan @molde",
+        "buscar:digital brain neurons glow @su mente"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es decir, vieron la forma exacta de un cerebro que dejó de pensar hace más de cien millones de años.",
+      "texto": "LA FORMA EXACTA",
+      "resalta": "EXACTA",
+      "efecto": "suave",
+      "clips": [
+        "buscar:brain hologram dark blue light @la forma exacta de un cerebro",
+        "buscar:ancient fossil museum light @hace más de cien millones de años"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y a qué se parecía ese cerebro? La respuesta les llevó a otro continente.",
+      "texto": "¿A QUÉ SE PARECÍA?",
+      "clips": [
+        "buscar:world map globe rotating @otro continente",
+        "buscar:brain scan screen @ese cerebro"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Se parecía mucho al de Tapejara wellnhoferi, un pterosaurio de Brasil. Un animal sin dientes, con crestas llamativas en la cabeza.",
+      "texto": "SE PARECÍA AL DE BRASIL",
+      "titulo": "LOS TAPEJÁRIDOS",
+      "items": [
+        "SIN DIENTES",
+        "CRESTAS EN LA CABEZA",
+        "ANTES, SOLO BRASIL"
+      ],
+      "lugar": "BRASIL · COMPARACIÓN",
+      "clips": [
+        "buscar:brazil aerial green landscape @de Brasil",
+        "buscar:pterosaur crest head illustration @crestas llamativas",
+        "buscar:bird beak toothless close up @sin dientes"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Esa familia de reptiles, los tapejáridos, siempre se había asociado sobre todo con Brasil. Y de repente aparece uno en Inglaterra.",
+      "texto": "DE REPENTE, INGLATERRA",
+      "resalta": "INGLATERRA",
+      "efecto": "temblor",
+      "clips": [
+        "buscar:brazil rainforest river aerial @Brasil",
+        "buscar:england green hills aerial @Inglaterra"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si esos reptiles no nacieron en Brasil? ¿Y si la historia empezó en Europa?",
+      "texto": "¿Y SI EMPEZÓ EN EUROPA?",
+      "efecto": "temblor",
+      "musica": "misterio",
+      "clips": [
+        "buscar:europe map zoom satellite @en Europa",
+        "buscar:fossil footprint ancient trail @la historia"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Esa es la hipótesis que plantea el estudio. Que los tapejáridos pudieron tener raíces profundas en Europa antes de extenderse por otros lugares.",
+      "texto": "RAÍCES EN EUROPA",
+      "resalta": "EUROPA",
+      "fuente": "Pêgas et al., 2026",
+      "clips": [
+        "buscar:tree roots underground close up @raíces profundas",
+        "buscar:continents map ancient pangea @otros lugares"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ojo: es una hipótesis. Los propios autores la plantean como una posibilidad, no como un hecho cerrado. Y todavía falta mucho por estudiar.",
+      "texto": "SOLO UNA HIPÓTESIS",
+      "resalta": "HIPÓTESIS",
+      "efecto": "suave",
+      "clips": [
+        "buscar:scientist writing notes lab @una hipótesis",
+        "buscar:question mark chalkboard @un hecho cerrado"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero había más. Revisando otros fósiles de la misma zona, encontraron un fragmento de la punta de un hocico que podría ser del mismo animal.",
+      "arriba": "UN FRAGMENTO DE",
+      "musica": "tension",
+      "numero": "1",
+      "texto": "HOCICO QUE PODRÍA SER SUYO",
+      "clips": [
+        "buscar:small bone fragment tweezers close up @un fragmento",
+        "buscar:fossil snout tip macro @la punta de un hocico"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo anotaron con cautela, con las letras cf. delante del nombre. Que en ciencia significa: parece el mismo, pero no estamos seguros.",
+      "texto": "NO ESTAMOS SEGUROS",
+      "resalta": "SEGUROS",
+      "clips": [
+        "buscar:scientist cautious looking fossil @con cautela",
+        "buscar:handwriting notes lab notebook @las letras"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿cómo se llama este animal? Aquí llega el detalle que te prometí al principio.",
+      "texto": "¿CÓMO SE LLAMA?",
+      "efecto": "temblor",
+      "musica": "drama",
+      "clips": [
+        "buscar:name tag blank close up @cómo se llama",
+        "buscar:drumroll spotlight dark @el detalle que te prometí"
+      ]
+    },
+    {
+      "tipo": "titular",
+      "voz": "Hintighernia edingerae. Ese es el nombre científico. Un género nuevo y una especie nueva, descritos en la revista Zoological Journal of the Linnean Society.",
+      "texto": "HINTIGHERNIA EDINGERAE",
+      "etiqueta": "NUEVA ESPECIE",
+      "efecto": "flash",
+      "fuente": "Zoological Journal of the Linnean Society",
+      "clips": [
+        "buscar:scientific journal pages close up @la revista",
+        "buscar:microscope lab science dark @nombre científico",
+        "buscar:pterosaur skull museum display @especie nueva"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "La primera parte del nombre, Hintighernia, no es un nombre cualquiera. Pero la segunda, edingerae, lo cambia todo.",
+      "texto": "EDINGERAE LO CAMBIA TODO",
+      "resalta": "CAMBIA TODO",
+      "musica": "epica",
+      "clips": [
+        "buscar:old black white portrait woman scientist @edingerae",
+        "buscar:name plate engraved metal @el nombre"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Edingerae honra a Tilly Edinger. Una científica alemana que vivió entre mil ochocientos noventa y siete y mil novecientos sesenta y siete.",
+      "texto": "TILLY EDINGER",
+      "resalta": "EDINGER",
+      "lugar": "ALEMANIA · 1897-1967",
+      "efecto": "suave",
+      "clips": [
+        "buscar:vintage laboratory woman scientist 1930s @una científica alemana",
+        "buscar:old german city street 1930s @alemana",
+        "buscar:vintage books desk lamp @mil novecientos sesenta y siete"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Edinger fue una pionera de la paleoneurología: la ciencia que estudia el cerebro de animales extintos a partir de fósiles.",
+      "arriba": "NACIÓ EN",
+      "efecto": "suave",
+      "musica": "reflexion",
+      "numero": "1897",
+      "texto": "PIONERA DE LA PALEONEUROLOGÍA",
+      "clips": [
+        "buscar:brain model close up science @el cerebro",
+        "buscar:fossil skull brain cast museum @animales extintos"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Era judía, y tuvo que huir de la Alemania nazi para salvar su vida. Aun así, no dejó de estudiar los cerebros del pasado.",
+      "texto": "ALEMANIA NAZI",
+      "resalta": "NAZI",
+      "efecto": "suave",
+      "clips": [
+        "buscar:old suitcase train station vintage @huir",
+        "buscar:woman looking through window sad vintage @salvar su vida"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y mira qué casualidad: un cerebro reconstruido con tecnología del siglo veintiuno, bautizado con el nombre de la mujer que inventó esa forma de mirar.",
+      "texto": "¿CASUALIDAD?",
+      "efecto": "suave",
+      "clips": [
+        "buscar:brain 3d scan glowing modern @tecnología del siglo veintiuno",
+        "buscar:old photograph woman scientist @la mujer"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "El nombre es un homenaje. Y también un recordatorio de que algunas historias importantes pasan décadas guardadas, esperando a que alguien vuelva a mirarlas.",
+      "texto": "UN HOMENAJE",
+      "resalta": "HOMENAJE",
+      "efecto": "suave",
+      "musica": "reflexion",
+      "clips": [
+        "buscar:candle light dark quiet @un homenaje",
+        "buscar:museum hallway night empty @esperando"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "voz": "Hagamos un resumen de lo que está confirmado por el estudio, y de lo que todavía son preguntas abiertas.",
+      "texto": "LO QUE SABEMOS Y LO QUE NO",
+      "titulo": "RESUMEN",
+      "items": [
+        "ESPECIE NUEVA: SÍ",
+        "CEREBRO RECONSTRUIDO: SÍ",
+        "ORIGEN EN EUROPA: HIPÓTESIS"
+      ],
+      "clips": [
+        "buscar:checklist notebook pen close up @un resumen",
+        "buscar:question marks floating dark @preguntas abiertas"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Algunos medios cuentan que comía plantas, otros que quizá también comía otras cosas. Lo cierto es que aún se discute y no hay una respuesta cerrada.",
+      "texto": "AÚN SE DISCUTE",
+      "resalta": "DISCUTE",
+      "fuente": "Prensa científica",
+      "clips": [
+        "buscar:green plants prehistoric ferns @plantas",
+        "buscar:question mark fossil @no hay una respuesta cerrada"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿cuántos secretos más habrá guardados en los cajones de los museos del mundo?",
+      "texto": "¿CUÁNTOS SECRETOS MÁS?",
+      "efecto": "temblor",
+      "musica": "misterio",
+      "clips": [
+        "buscar:museum storage rows of drawers @cajones de los museos",
+        "buscar:world globe rotating dark @del mundo"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hay millones de fósiles apilados en almacenes, esperando una segunda mirada. Cada uno podría ser el próximo giro de la historia de la vida.",
+      "texto": "LA SEGUNDA MIRADA",
+      "resalta": "SEGUNDA",
+      "clips": [
+        "buscar:fossil collection warehouse shelves @almacenes",
+        "buscar:scientist flashlight fossil dark @una segunda mirada"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un cajón, un error de etiqueta y ciento cincuenta años después, una brasileña le da un nombre a un reptil que volaba sobre Inglaterra.",
+      "arriba": "UN CAJÓN, UN ERROR Y",
+      "musica": "reflexion",
+      "efecto": "suave",
+      "numero": "150",
+      "texto": "AÑOS DESPUÉS",
+      "clips": [
+        "buscar:pterosaur flying over ocean cliffs sunset @un reptil que volaba",
+        "buscar:old drawer closing slow @un cajón"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si te gustan los misterios que se esconden a plena vista, suscríbete y activa la campanita. Mañana, otro secreto que nadie ha contado.",
+      "texto": "SUSCRÍBETE",
+      "resalta": "SUSCRÍBETE",
+      "chapa": "SUSCRÍBETE 🔔",
+      "clips": [
+        "buscar:night sky stars slow @misterios",
+        "buscar:finger pressing bell notification phone @activa la campanita"
+      ]
+    }
+  ]
+}
