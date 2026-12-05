@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-05T07:53:15Z",
+ "leido": "2026-12-05T18:03:53Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 14,
   "suscriptores_ocultos": false,
-  "vistas": 11367,
-  "videos": 82
+  "vistas": 12476,
+  "videos": 87
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -315,7 +315,7 @@
   "seLEVbFpWqQ": {
    "titulo": "Piden CANCELAR esta serie de Netflix… y arrasa en todo el mundo 📺",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -331,7 +331,7 @@
   "KsrXz-buqIM": {
    "titulo": "Un barco volcado con 7.000 toneladas de gasóleo… y una pregunta sin respuesta 🚢",
    "visible": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -427,7 +427,7 @@
   "kENNPBH96UI": {
    "titulo": "15.000 millones en UN día… ¿récord real o TRUCO de precios? 🛒",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -483,7 +483,7 @@
   "aO6GeDGGm2s": {
    "titulo": "10.000 $ → 697 millones… y murió Warren Buffett 💔 #shorts",
    "visible": "public",
-   "vistas": 910,
+   "vistas": 911,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -515,7 +515,7 @@
   "JN8y_14ZJEM": {
    "titulo": "La ARAÑA que camina disfrazada de barro 👻 ¿qué es? #shorts",
    "visible": "public",
-   "vistas": 462,
+   "vistas": 483,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -523,7 +523,7 @@
   "mWS4heqaNqo": {
    "titulo": "390 CRÁNEOS ocultos bajo el anfiteatro romano… ¿quién los puso ahí? 💀",
    "visible": "public",
-   "vistas": 15,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -531,7 +531,7 @@
   "AFWO8ljTyWo": {
    "titulo": "390 CRÁNEOS bajo un anfiteatro romano 💀 ¿Quién los puso ahí? #shorts",
    "visible": "public",
-   "vistas": 310,
+   "vistas": 318,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -547,7 +547,7 @@
   "KQuP7q16kkY": {
    "titulo": "Una MANCHA ROJA de hace 13.000 millones de años 🔴 ¿qué es? #shorts",
    "visible": "public",
-   "vistas": 998,
+   "vistas": 999,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -579,7 +579,7 @@
   "EEO9HkwSLbo": {
    "titulo": "Una LUZ desaparece detrás del volcán 🌋 ¿tú qué crees que es? #shorts",
    "visible": "public",
-   "vistas": 95,
+   "vistas": 133,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -587,7 +587,7 @@
   "kZClN-biqB0": {
    "titulo": "Fotografió un arcoíris y captó una MEDUSA en el cielo 🌈 ¿qué era?",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -595,15 +595,31 @@
   "fydK5h9WcbQ": {
    "titulo": "La MEDUSA del cielo de Alaska 🌈 ¿tú qué crees que es? #shorts",
    "visible": "public",
-   "vistas": 864,
+   "vistas": 892,
    "likes": 12,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "QpFHNocntQ4": {
+   "titulo": "Un BARCO de 86 metros se queda CLAVADO bajo un puente… ¿cómo? 🚢",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "rSRp-hZXrmk": {
+   "titulo": "¿Cómo se queda un BARCO de 86 metros bajo un puente? 🚢🌫️ #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "BQdLj-21UoQ": {
    "titulo": "El CRÁNEO que durmió 150 años en un cajón… y cambió la historia 🦖",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -611,8 +627,24 @@
   "bCEog3PKgKc": {
    "titulo": "Un CRÁNEO guardado 150 años en un cajón 🦖 ¿qué escondía? #shorts",
    "visible": "public",
-   "vistas": 303,
+   "vistas": 473,
    "likes": 5,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "6TtO7_uMAx4": {
+   "titulo": "Una PLANCHA de tortillas en la tumba de un rey maya… ¿quién la dejó? 🏺",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "jYtJRCtkZTg": {
+   "titulo": "¿Una PLANCHA de tortillas en una tumba maya sellada? 🏺 #shorts",
+   "visible": "public",
+   "vistas": 100,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   }
