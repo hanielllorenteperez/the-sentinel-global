@@ -1,0 +1,477 @@
+{
+ "id": "2026-12-05-barco-clavado-puente-niebla",
+ "cinta": "The Sentinel Global · Misterio visual · Barco clavado bajo un puente · Zuidhorn, Países Bajos",
+ "titulo": "Un BARCO de 86 metros se queda CLAVADO bajo un puente… ¿cómo? 🚢",
+ "descripcion": "El viernes 4 de diciembre de 2026, el buque Fata Morgana (86 m) chocó en plena niebla contra el puente de Zuidhorn (Groninga, Países Bajos) y quedó encajado debajo. Hubo vídeo, hubo cero heridos y hay preguntas: qué dijo el patrón, qué pasa con la niebla y por qué es el segundo golpe a este puente. Te contamos lo que se sabe y lo que no.\n\nSuscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.\n\n#barco #puente #viral #paisesbajos #misterio",
+ "etiquetas": [
+  "barco atascado bajo puente",
+  "Fata Morgana",
+  "Zuidhorn",
+  "Países Bajos",
+  "Groninga",
+  "canal Van Starkenborgh",
+  "niebla",
+  "accidente sin heridos",
+  "vídeo viral",
+  "misterio visual"
+ ],
+ "fuentes": [
+  "https://www.rtvnoord.nl/verkeer/1457504/schip-vaart-in-de-mist-tegen-brug-bij-zuidhorn",
+  "https://www.schuttevaer.nl/nieuws/actueel/2026/12/04/binnenvaartschip-vaart-in-mist-tegen-brug-zuidhorn-op-van-starkenborghkanaal/",
+  "https://www.infoleek.nl/115969/2026/12/04/aanvaring-bij-tafelbrug-zuidhorn-wegverkeer-en-vaarverkeer-gestremd/",
+  "https://rtvzulthe.nl/nieuws/schip-vaart-tegen-brug-zuidhorn-door-mist-weg-en-scheepvaartverkeer-gestremd/",
+  "https://www.vkmag.com/magazine/binnenvaartschip-ramt-brug-bij-zuidhorn-en-komt-er-muurvast-onder-te-zitten",
+  "https://www.transport-online.nl/147149/binnenvaartschip-ramt-brug-in-zuidhorn-en-komt-vast-te-zitten-tijdens-dichte-mist/",
+  "https://actualidad-rt.com/actualidad/641296-barcaza-arapada-puente-paises-bajos",
+  "https://www.rijkswaterstaat.nl/nieuws/archief/2026/02/brug-zuidhorn-weer-open-vanaf-27-februari-2026"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "CLAVADO BAJO EL PUENTE",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DE LA NIEBLA",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "CLAVADO BAJO EL PUENTE",
+  "rojo": "86 METROS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un barco de ochenta y seis metros se metió en la niebla, chocó contra un puente y se quedó clavado debajo. Y todo quedó grabado.",
+   "texto": "SE QUEDÓ CLAVADO",
+   "efecto": "flash",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "RTV Noord",
+   "musica": "misterio",
+   "clips": [
+    "buscar:cargo ship inland canal thick fog @un barco de ochenta y seis metros",
+    "buscar:bridge over canal in fog @un puente",
+    "buscar:ship bow under concrete bridge close up @clavado debajo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pasó el viernes cuatro de diciembre, en el norte de los Países Bajos. Nadie resultó herido. Pero el vídeo del choque parece imposible.",
+   "texto": "PARECE IMPOSIBLE",
+   "resalta": "IMPOSIBLE",
+   "lugar": "ZUIDHORN · PAÍSES BAJOS · 4 DIC 2026",
+   "clips": [
+    "buscar:netherlands canal aerial winter @los Países Bajos",
+    "buscar:smartphone recording video close up @el vídeo del choque"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo se queda un barco enorme atrapado debajo de un puente? Quédate hasta el final, porque el capitán dio una explicación muy corta.",
+   "texto": "¿CÓMO SE QUEDA ATRAPADO?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:giant ship stuck bridge @un barco enorme",
+    "buscar:ship captain wheelhouse silhouette @el capitán"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Primero, el escenario. El canal Van Starkenborgh, una vía de agua recta y tranquila que cruza la provincia de Groninga.",
+   "texto": "CANAL VAN STARKENBORGH",
+   "resalta": "STARKENBORGH",
+   "fuente": "Rijkswaterstaat",
+   "clips": [
+    "buscar:straight canal aerial flat landscape @una vía de agua recta",
+    "buscar:calm water canal morning @tranquila"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "El barco se llama Fata Morgana. Es un buque de navegación interior, de los que llevan carga por canales y ríos. Mide ochenta y seis metros de largo.",
+   "texto": "METROS DE LARGO",
+   "arriba": "MIDE",
+   "numero": "86",
+   "clips": [
+    "buscar:inland cargo vessel river barge @un buque de navegación interior",
+    "buscar:cargo hold barge deck @llevan carga",
+    "buscar:ship bow water wake @ochenta y seis metros"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Aquella mañana se juntaron tres ingredientes: niebla densa, un barco muy largo y un puente. Y los tres son importantes.",
+   "items": [
+    "NIEBLA DENSA",
+    "UN BARCO MUY LARGO",
+    "UN PUENTE"
+   ],
+   "clips": [
+    "buscar:dense fog morning water @niebla densa",
+    "buscar:long barge sailing canal @un barco muy largo",
+    "buscar:steel bridge span canal @un puente"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los medios neerlandeses hablan de niebla muy espesa. La visibilidad era limitada, y eso pesa en lo que vas a ver.",
+   "texto": "NIEBLA MUY ESPESA",
+   "resalta": "ESPESA",
+   "clips": [
+    "buscar:thick fog trees road morning @niebla muy espesa",
+    "buscar:foggy canal bank low visibility @la visibilidad era limitada"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Sobre las diez y cincuenta de la mañana. Algunos medios dicen que a las once. Rijkswaterstaat, el organismo de canales, recibió el aviso a las diez y cincuenta y cinco.",
+   "texto": "AVISO A LAS 10:55",
+   "etiqueta": "NOTICIA EN DESARROLLO",
+   "fuente": "Rijkswaterstaat",
+   "efecto": "golpe",
+   "clips": [
+    "buscar:wall clock close up @las diez y cincuenta",
+    "buscar:emergency phone call dispatcher @recibió el aviso"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y entonces, el choque. El Fata Morgana golpeó el puente que cruza el canal entre Zuidhorn y Noordhorn.",
+   "texto": "EL CHOQUE",
+   "resalta": "CHOQUE",
+   "efecto": "temblor",
+   "musica": "tension",
+   "lugar": "ENTRE ZUIDHORN Y NOORDHORN",
+   "clips": [
+    "buscar:ship collides bridge @el choque",
+    "buscar:bridge steel structure road @el puente que cruza el canal"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero atención al detalle del puente. ¿Qué clase de puente es, y por qué lleva meses dando de qué hablar?",
+   "texto": "¿QUÉ CLASE DE PUENTE?",
+   "clips": [
+    "buscar:lift bridge deck raised towers @qué clase de puente",
+    "buscar:old calendar pages flipping @meses"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los medios lo llaman «tafelbrug», un puente de mesa: toda la plataforma de la carretera sube y baja como una bandeja entre dos torres.",
+   "texto": "UN PUENTE DE MESA",
+   "resalta": "MESA",
+   "clips": [
+    "buscar:vertical lift bridge towers @un puente de mesa",
+    "buscar:road deck lifting between towers @toda la plataforma de la carretera",
+    "buscar:serving tray close up @una bandeja"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Este mismo puente estuvo cerrado al tráfico desde el veintitrés de diciembre de dos mil veinticinco, por problemas con sus cables de acero. Fueron unos sesenta y seis días.",
+   "texto": "DÍAS CERRADO",
+   "arriba": "UNOS",
+   "numero": "66",
+   "fuente": "Rijkswaterstaat",
+   "clips": [
+    "buscar:steel cables bridge close up @cables de acero",
+    "buscar:road closed barrier sign @cerrado al tráfico",
+    "buscar:calendar pages turning winter @sesenta y seis días"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Reabrió el veintisiete de febrero de este año. Es decir: apenas llevaba unos meses funcionando otra vez cuando un barco se le quedó debajo.",
+   "texto": "REABRIÓ EL 27 DE FEBRERO",
+   "resalta": "FEBRERO",
+   "clips": [
+    "buscar:bridge reopening traffic cars crossing @reabrió",
+    "buscar:ship under bridge dark @un barco se le quedó debajo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Mala suerte? ¿Un fallo humano? ¿La niebla? Guarda esas tres preguntas, porque la respuesta llega más adelante.",
+   "texto": "¿MALA SUERTE?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:question mark neon dark @mala suerte",
+    "buscar:foggy night road headlights @la niebla",
+    "buscar:detective evidence board @guarda esas tres preguntas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Veamos qué se ve en el vídeo. Un testigo lo grabó y el vídeo se difundió en los medios neerlandeses. En las imágenes, el barco se acerca al puente.",
+   "texto": "SE ACERCA AL PUENTE",
+   "resalta": "ACERCA",
+   "clips": [
+    "buscar:bystander filming canal phone @un testigo",
+    "buscar:boat slowly approaching bridge @lo grabó",
+    "buscar:ship moving forward misty water @se acerca al puente"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y de pronto, el golpe. El barco queda encajado bajo la estructura y se detiene en seco.",
+   "texto": "SE DETIENE EN SECO",
+   "resalta": "SECO",
+   "efecto": "flash",
+   "clips": [
+    "buscar:ship stuck under bridge crash @el golpe",
+    "buscar:metal hull scraping concrete @el barco queda encajado",
+    "buscar:massive ship stopped still @se detiene en seco"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "El resultado: el barco quedó clavado bajo el puente. Y el tráfico de carretera y el de barcos quedó cortado.",
+   "texto": "QUEDÓ CORTADO",
+   "etiqueta": "EN DIRECTO",
+   "efecto": "golpe",
+   "clips": [
+    "buscar:traffic stopped road barrier @el tráfico de carretera",
+    "buscar:canal closed boats waiting @el de barcos",
+    "buscar:ship wedged beneath bridge @clavado bajo el puente"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ni los coches podían cruzar por arriba, ni los barcos pasar por abajo. Un nudo en mitad del canal.",
+   "texto": "UN NUDO EN EL CANAL",
+   "resalta": "NUDO",
+   "clips": [
+    "buscar:cars waiting road closed fog @los coches",
+    "buscar:canal blocked ship @los barcos pasar por abajo"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y ahora, lo que ha tranquilizado a todos: cero heridos. Lo que pudo ser una tragedia quedó en un susto enorme.",
+   "texto": "HERIDOS",
+   "arriba": "CERO",
+   "numero": "0",
+   "efecto": "suave",
+   "fuente": "RTV Noord",
+   "clips": [
+    "buscar:ambulance lights standing by @cero heridos",
+    "buscar:relieved people watching harbour @un susto enorme"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Rijkswaterstaat cerró el puente mientras evaluaban qué había pasado. Los daños, de momento, no estaban claros.",
+   "texto": "DAÑOS NO ESTABAN CLAROS",
+   "resalta": "CLAROS",
+   "clips": [
+    "buscar:engineers inspecting bridge structure @evaluaban",
+    "buscar:crack concrete close up damage @los daños"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y cómo se inspecciona un puente cuando tiene un barco de ochenta y seis metros pegado debajo? Con ayuda de un pontón.",
+   "texto": "¿CÓMO SE INSPECCIONA?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:floating pontoon platform water @un pontón",
+    "buscar:inspector hard hat clipboard bridge @se inspecciona un puente"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según los reportes, desde la orilla no se puede valorar el daño. Por eso van a revisarlo desde una plataforma flotante.",
+   "texto": "UNA PLATAFORMA FLOTANTE",
+   "resalta": "FLOTANTE",
+   "clips": [
+    "buscar:floating platform workers canal @una plataforma flotante",
+    "buscar:binoculars looking bridge shore @desde la orilla"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hasta aquí, lo que se sabe seguro. Pero la gran duda era otra: ¿por qué el barco no frenó a tiempo?",
+   "texto": "¿POR QUÉ NO FRENÓ?",
+   "resalta": "FRENÓ",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:ship engine room gauges @frenó",
+    "buscar:man steering ship wheel night @el barco"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Ahí llega el primer giro. El patrón del barco habló con la televisión regional RTV Noord y reconoció una cosa: una mala estimación.",
+   "texto": "MALA ESTIMACIÓN",
+   "arriba": "UNA",
+   "numero": "1",
+   "fuente": "RTV Noord",
+   "efecto": "flash",
+   "musica": "epica",
+   "clips": [
+    "buscar:ship captain interview microphone @habló con la televisión regional",
+    "buscar:person looking down regret @reconoció una cosa"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dicho de forma sencilla, según el propio patrón, calculó mal. Algo tan humano y tan simple como eso.",
+   "texto": "CALCULÓ MAL",
+   "resalta": "MAL",
+   "clips": [
+    "buscar:hand pointing misjudged distance @calculó mal",
+    "buscar:ship bridge radar screen @el propio patrón"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y la niebla? ¿Tuvo algo que ver? Todavía no se sabe. Las fuentes lo dejan abierto, y eso es lo inquietante.",
+   "texto": "¿TUVO ALGO QUE VER?",
+   "musica": "tension",
+   "clips": [
+    "buscar:fog rolling canal drone @la niebla",
+    "buscar:radar screen sweep green @todavía no se sabe"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La policía investiga lo ocurrido, incluida una prueba de alcoholemia, que es un trámite habitual en estos casos.",
+   "texto": "LA POLICÍA INVESTIGA",
+   "resalta": "INVESTIGA",
+   "fuente": "RTV Noord",
+   "clips": [
+    "buscar:police car lights morning @la policía",
+    "buscar:official report documents desk @investiga lo ocurrido"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una prueba así no significa que haya sospecha: forma parte del procedimiento. Investigar no es acusar.",
+   "texto": "INVESTIGAR NO ES ACUSAR",
+   "resalta": "ACUSAR",
+   "efecto": "suave",
+   "clips": [
+    "buscar:police officer notebook writing @una prueba así",
+    "buscar:scales of justice close @no es acusar"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Y hay más. Un vecino que vive junto al puente contó que ese ruido le resultaba familiar. Porque ya había pasado antes.",
+   "texto": "YA HABÍA PASADO ANTES",
+   "etiqueta": "LO QUE NO TE CUENTAN",
+   "fuente": "RTV Noord",
+   "efecto": "golpe",
+   "clips": [
+    "buscar:resident window looking bridge @un vecino",
+    "buscar:old photograph aged paper @ya había pasado antes"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según la prensa neerlandesa, no es el primer golpe contra este puente. Es el segundo. Un medio recuerda otro choque, en dos mil dieciocho.",
+   "texto": "EL SEGUNDO GOLPE",
+   "resalta": "SEGUNDO",
+   "lugar": "EL ANTERIOR, EN 2018",
+   "clips": [
+    "buscar:bridge impact scratches steel @el primer golpe",
+    "buscar:newspaper headline close up @un medio recuerda"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ese medio asegura que entonces el barco perdió su caseta de mando. Es el dato de un solo medio, así que lo damos con cautela.",
+   "texto": "PERDIÓ SU CASETA",
+   "resalta": "CAUTELA",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:ship wheelhouse cabin exterior @su caseta de mando",
+    "buscar:caution sign yellow @con cautela"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "En cifras: ochenta y seis metros de barco, cero heridos y unos sesenta y seis días de puente cerrado.",
+   "items": [
+    "METROS DE BARCO",
+    "CERO HERIDOS",
+    "SESENTA Y SEIS DÍAS"
+   ],
+   "clips": [
+    "buscar:ship from above canal @ochenta y seis metros de barco",
+    "buscar:calm hospital corridor empty @cero heridos",
+    "buscar:bridge steel cables dusk @sesenta y seis días"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿era un misterio? Depende de lo que pensabas al empezar. La imagen asusta; la explicación es más simple.",
+   "texto": "¿ERA UN MISTERIO?",
+   "efecto": "temblor",
+   "musica": "misterio",
+   "clips": [
+    "buscar:mystery fog silhouette ship @un misterio",
+    "buscar:puzzle piece missing close up @la explicación"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Aquí viene la revelación. No hubo magia, ni sabotaje, ni fallo del puente. Según el patrón, un cálculo equivocado. Una sola decisión.",
+   "texto": "UN SOLO CÁLCULO",
+   "arriba": "FUE",
+   "numero": "1",
+   "efecto": "flash",
+   "musica": "epica",
+   "clips": [
+    "buscar:single decision fork road @una sola decisión",
+    "buscar:calculator hand close up @un cálculo equivocado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero no todo está cerrado. Falta saber qué daños tiene el puente, cuándo volverá a abrir y qué papel jugó de verdad la niebla.",
+   "texto": "FALTA SABER",
+   "resalta": "SABER",
+   "clips": [
+    "buscar:question marks swirling dark @falta saber",
+    "buscar:bridge construction workers crane @cuándo volverá a abrir",
+    "buscar:fog lifting over canal sunrise @la niebla"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que sí deja es una lección sencilla: una pequeña estimación mal hecha, en el momento equivocado, puede parar una carretera y un canal entero.",
+   "texto": "UNA LECCIÓN SENCILLA",
+   "resalta": "LECCIÓN",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:road closed sign foggy @parar una carretera",
+    "buscar:canal boats waiting still water @un canal entero"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y tú, ¿qué te parece más inquietante: la niebla o la decisión de seguir adelante sin ver? Cuéntamelo en los comentarios.",
+   "texto": "¿NIEBLA O DECISIÓN?",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:person walking fog alone @la niebla",
+    "buscar:smartphone typing comment @en los comentarios"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un barco enorme, una niebla espesa y un puente que no se movió. Suscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:huge ship under bridge dusk @un barco enorme",
+    "buscar:subscribe button red click @suscríbete"
+   ]
+  }
+ ]
+}

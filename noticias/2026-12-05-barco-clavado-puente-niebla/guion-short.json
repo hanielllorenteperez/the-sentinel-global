@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-05-barco-clavado-puente-niebla",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Misterio visual · Barco clavado bajo un puente",
+ "titulo": "¿Cómo se queda un BARCO de 86 metros bajo un puente? 🚢🌫️",
+ "descripcion": "Un barco enorme, una niebla espesa y un puente. ¿Qué crees tú que pasó? La historia completa, en el vídeo largo del canal.\n\n#barco #puente #misterio #shorts",
+ "etiquetas": [
+  "barco",
+  "puente",
+  "niebla",
+  "Países Bajos",
+  "misterio",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Un barco de ochenta y seis metros se quedó clavado bajo un puente. Y todo quedó grabado.",
+   "texto": "CLAVADO BAJO UN PUENTE",
+   "resalta": "CLAVADO",
+   "efecto": "flash",
+   "clips": [
+    "buscar:giant ship stuck under bridge",
+    "buscar:cargo ship fog canal"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Era viernes, en los Países Bajos, con niebla muy densa. El barco se acercaba al puente.",
+   "texto": "METROS DE BARCO",
+   "arriba": "MIDE",
+   "numero": "86",
+   "lugar": "ZUIDHORN · PAÍSES BAJOS",
+   "clips": [
+    "buscar:dense fog canal morning",
+    "buscar:boat approaching bridge"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Llegó el golpe. El casco se detuvo en seco. La carretera y el canal quedaron cortados.",
+   "texto": "SE DETUVO EN SECO",
+   "resalta": "SECO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:ship hull scraping concrete",
+    "buscar:road closed barrier fog"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Fue la niebla, un fallo, o algo más? ¿Tú qué piensas? Escríbelo en los comentarios.",
+   "texto": "¿FUE LA NIEBLA?",
+   "clips": [
+    "buscar:question mark fog dark",
+    "buscar:smartphone typing comment"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "El patrón dijo una frase sencilla. Mira el vídeo completo en el canal.",
+   "texto": "VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "efecto": "suave",
+   "clips": [
+    "buscar:ship captain silhouette wheelhouse",
+    "buscar:huge ship under bridge dusk"
+   ]
+  }
+ ]
+}
