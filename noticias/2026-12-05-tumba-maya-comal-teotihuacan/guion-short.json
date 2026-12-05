@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-05-tumba-maya-comal-teotihuacan",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Arqueología · La tumba del comal",
+ "titulo": "¿Una PLANCHA de tortillas en una tumba maya sellada? 🏺",
+ "descripcion": "Una tumba real maya sellada 1.500 años guardaba un comal y apunta a Teotihuacán. ¿Qué crees tú? La historia completa, en el vídeo largo del canal.\n\n#maya #arqueologia #misterio #shorts",
+ "etiquetas": [
+  "tumba maya",
+  "comal",
+  "Teotihuacán",
+  "Guatemala",
+  "misterio",
+  "arqueología",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "tono": "sobrio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Abrieron una tumba maya sellada hace mil quinientos años. Y dentro había una plancha para hacer tortillas.",
+   "texto": "PLANCHA PARA HACER TORTILLAS",
+   "resalta": "TORTILLAS",
+   "efecto": "flash",
+   "clips": [
+    "buscar:maya pyramid jungle aerial",
+    "buscar:tortilla clay griddle cooking close up"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Estaba junto a un rey, entre jade y vasijas. En Guatemala, a unos mil kilómetros de Teotihuacán.",
+   "texto": "DE TEOTIHUACÁN",
+   "arriba": "A UNOS",
+   "numero": "1.000",
+   "lugar": "PETÉN · GUATEMALA",
+   "clips": [
+    "buscar:jade jewelry ancient close up",
+    "buscar:teotihuacan pyramid aerial"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "A ocho kilómetros apareció un pozo dentro de una pirámide, con restos de al menos noventa personas.",
+   "texto": "AL MENOS NOVENTA PERSONAS",
+   "resalta": "NOVENTA",
+   "efecto": "suave",
+   "clips": [
+    "buscar:dark deep shaft stone looking down",
+    "buscar:maya pyramid overgrown trees"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Doce cráneos del pozo tienen una deformación típica de Teotihuacán. Y la tumba tenía un comal.",
+   "texto": "DOCE CRÁNEOS",
+   "resalta": "DOCE",
+   "clips": [
+    "buscar:ancient skull museum display dark",
+    "buscar:clay comal fire"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Era un rey enviado desde fuera? ¿Tú qué crees? Escríbelo en los comentarios.",
+   "texto": "¿TÚ QUÉ CREES?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:person typing comment phone dark",
+    "buscar:silhouette king crown dark mist"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La explicación podría ser una toma de poder hostil. Mira el vídeo completo en el canal.",
+   "texto": "MIRA EL VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "clips": [
+    "buscar:chess king falling dark",
+    "buscar:door opening light dark stone"
+   ]
+  }
+ ]
+}

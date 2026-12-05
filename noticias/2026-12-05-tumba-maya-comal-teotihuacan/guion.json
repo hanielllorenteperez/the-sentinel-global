@@ -1,0 +1,497 @@
+{
+ "id": "2026-12-05-tumba-maya-comal-teotihuacan",
+ "cinta": "The Sentinel Global · Arqueología · La tumba del comal · Petén, Guatemala",
+ "titulo": "Una PLANCHA de tortillas en la tumba de un rey maya… ¿quién la dejó? 🏺",
+ "descripcion": "Arqueólogos del Proyecto Holmul abrieron en Petén (Guatemala) dos tumbas reales mayas selladas más de 1.500 años y un pozo ritual en Chochkitam. Entre el jade apareció un comal, y varios indicios apuntan a Teotihuacán, a unos mil kilómetros. Te contamos qué dicen los investigadores, qué cifras difieren según la fuente y qué es solo hipótesis.\n\nSuscríbete para enterarte antes que nadie de los misterios que esconde la historia.\n\n#maya #arqueologia #guatemala #teotihuacan #misterio",
+ "etiquetas": [
+  "tumbas mayas",
+  "Guatemala",
+  "Petén",
+  "La Honradez",
+  "Chochkitam",
+  "Teotihuacán",
+  "comal",
+  "Estrada-Belli",
+  "Proyecto Holmul",
+  "arqueología",
+  "misterio histórico"
+ ],
+ "fuentes": [
+  "https://noticias.mcd.gob.gt/2026/12/03/proyecto-arqueologico-holmul-descubren-nuevos-hallazgos-arqueologicos-en-la-honradez-y-chochkitam-de-la-civilizacion-maya/",
+  "https://dca.gob.gt/noticias-guatemala-diario-centro-america/hallan-tumbas-reales-mayas-intactas-de-mas-de-1500-anos-en-peten/",
+  "https://www.infobae.com/guatemala/2026/12/03/descubren-tumbas-reales-y-un-deposito-ritual-con-mas-de-100-cuerpos-en-ciudades-mayas-de-peten-guatemala/",
+  "https://www.nationalgeographic.com/history/article/maya-royal-tomb-discovery-cremation-pit",
+  "https://ticotimes.net/2026/12/04/royal-maya-tombs-guatemala-la-honradez",
+  "https://arkeonews.net/two-royal-tombs-sealed-for-over-1500-years-discovered-beneath-an-ancient-maya-palace/",
+  "https://pollar.news/en/event/guatemala-intact-maya-royal-tombs"
+ ],
+ "musica": "misterio",
+ "tono": "sobrio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "TUMBA SELLADA",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO SABÍAS"
+ ],
+ "miniatura": {
+  "texto": "TUMBA SELLADA",
+  "rojo": "1.500 AÑOS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Dos tumbas de reyes mayas llevaban más de mil quinientos años selladas. Y nadie las había abierto. Hasta ahora.",
+   "texto": "TUMBAS DE REYES MAYAS",
+   "efecto": "flash",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Ministerio de Cultura de Guatemala",
+   "musica": "misterio",
+   "clips": [
+    "buscar:maya pyramid jungle aerial @tumbas de reyes mayas",
+    "buscar:archaeologist entering dark stone chamber torch @selladas",
+    "buscar:ancient stone door sealed close up @nadie las había abierto"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dentro había jade, vasijas y un objeto tan normal que parece una broma: una plancha para hacer tortillas. Y ese detalle lo cambia todo.",
+   "texto": "PLANCHA PARA HACER TORTILLAS",
+   "resalta": "TORTILLAS",
+   "lugar": "PETÉN · GUATEMALA · 3 DIC 2026",
+   "clips": [
+    "buscar:jade jewelry ancient close up @jade",
+    "buscar:clay pots ancient pottery @vasijas",
+    "buscar:tortilla cooking clay griddle hands @una plancha para hacer tortillas"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué hace una sartén de tortillas en la tumba de un rey? Quédate hasta el final, porque la respuesta apunta a una ciudad a mil kilómetros.",
+   "texto": "¿QUÉ HACE UNA SARTÉN?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:question mark dark stone wall light @qué hace una sartén",
+    "buscar:map mexico guatemala glowing route @una ciudad a mil kilómetros"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y hay más. A solo ocho kilómetros apareció un pozo dentro de una pirámide, con restos de decenas de personas. Pero vamos por partes.",
+   "texto": "DENTRO DE UNA PIRÁMIDE",
+   "resalta": "PIRÁMIDE",
+   "clips": [
+    "buscar:maya pyramid stone steps jungle @una pirámide",
+    "buscar:dark vertical shaft stone looking down @un pozo",
+    "buscar:archaeologists excavating site brush @vamos por partes"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Estamos en el norte de Guatemala, en la selva de Petén, casi en la frontera con Belice. Aquí, hace mil setecientos años, había ciudades mayas poderosas.",
+   "texto": "SELVA DE PETÉN",
+   "efecto": "suave",
+   "resalta": "PETÉN",
+   "clips": [
+    "buscar:rainforest canopy aerial mist @la selva de Petén",
+    "buscar:maya temple ruins jungle sunrise @ciudades mayas poderosas"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Es el Proyecto Holmul. Excavaron de agosto de dos mil veinticinco a febrero de este año. Y el Ministerio de Cultura de Guatemala lo anunció esta semana.",
+   "texto": "EL PROYECTO",
+   "titulo": "EL PROYECTO",
+   "items": [
+    "PROYECTO HOLMUL",
+    "DE AGOSTO A FEBRERO",
+    "MINISTERIO DE CULTURA"
+   ],
+   "clips": [
+    "buscar:archaeology dig site team tents jungle @Proyecto Holmul",
+    "buscar:calendar pages turning @de agosto",
+    "buscar:government building flag guatemala @Ministerio de Cultura"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Detrás hay un equipo de unos cincuenta especialistas de Guatemala, México y Estados Unidos, dirigido por el arqueólogo Francisco Estrada-Belli.",
+   "texto": "ESPECIALISTAS",
+   "arriba": "UN EQUIPO DE",
+   "numero": "50",
+   "clips": [
+    "buscar:group of archaeologists working excavation @cincuenta especialistas",
+    "buscar:archaeologist brushing artifact close up @el arqueólogo",
+    "buscar:three flags guatemala mexico usa @Guatemala, México y Estados Unidos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por La Honradez. Bajo un antiguo palacio, los arqueólogos encontraron dos tumbas reales. Y estaban intactas.",
+   "texto": "ESTABAN INTACTAS",
+   "resalta": "INTACTAS",
+   "lugar": "LA HONRADEZ · PETÉN",
+   "clips": [
+    "buscar:ancient palace ruins stone platform jungle @un antiguo palacio",
+    "buscar:excavation trench stone chamber light @dos tumbas reales"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Más de mil quinientos años sellados. Alguien las cerró en el siglo cuarto, y nadie volvió a entrar.",
+   "texto": "AÑOS SELLADOS",
+   "arriba": "MÁS DE",
+   "numero": "1.500",
+   "efecto": "suave",
+   "clips": [
+    "buscar:old stone door dust opening slowly @sellados",
+    "buscar:hourglass sand time lapse @nadie volvió a entrar"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según algunos reportes, los saqueadores habían revuelto el palacio de arriba. Pero estas dos cámaras, escondidas debajo, se les escaparon.",
+   "texto": "SE LES ESCAPARON",
+   "resalta": "ESCAPARON",
+   "fuente": "Infobae",
+   "clips": [
+    "buscar:dark tunnel underground stone flashlight @cámaras, escondidas debajo",
+    "buscar:shovel digging soil ruins @los saqueadores"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "¿Qué había dentro? Un colgante de jade del dios de la lluvia, Chaak, un collar de conchas marinas y trece vasijas de cerámica.",
+   "texto": "UN COLGANTE DE JADE",
+   "titulo": "LAS OFRENDAS",
+   "items": [
+    "COLGANTE DE JADE",
+    "COLLAR DE CONCHAS",
+    "TRECE VASIJAS"
+   ],
+   "fuente": "Ministerio de Cultura de Guatemala",
+   "clips": [
+    "buscar:jade pendant green stone close up @un colgante de jade",
+    "buscar:seashell necklace close up @un collar de conchas marinas",
+    "buscar:ancient ceramic vessels shelf museum @trece vasijas de cerámica"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero aquí la historia da un giro. Porque entre tanto jade, había un objeto que no pegaba nada.",
+   "texto": "UN OBJETO QUE NO PEGABA",
+   "resalta": "NO PEGABA",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:jade treasure dark spotlight @tanto jade",
+    "buscar:single object spotlight dark background mystery @un objeto"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Un comal. Una plancha de cerámica, entera, para cocer tortillas. ¿Por qué dejar un comal junto a un rey?",
+   "texto": "¿UN COMAL JUNTO A UN REY?",
+   "clips": [
+    "buscar:clay comal griddle fire cooking @Un comal",
+    "buscar:tortillas cooking traditional kitchen @para cocer tortillas",
+    "buscar:ancient king statue stone face @un rey"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una fuente lo describe como el comal más antiguo de la zona. Y Estrada-Belli ha dicho que podría indicar que su dueño era un extranjero.",
+   "texto": "SU DUEÑO ERA UN EXTRANJERO",
+   "resalta": "EXTRANJERO",
+   "fuente": "National Geographic",
+   "clips": [
+    "buscar:ancient pottery archaeology lab table @el comal más antiguo",
+    "buscar:silhouette man walking alone desert horizon @un extranjero"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Según el ministerio, las inscripciones vinculan a un gobernante, K'inich Chan K'awiil, con Tikal, Xultún, Río Azul y Altún Ha. Una red de ciudades aliadas.",
+   "texto": "ALIANZAS",
+   "titulo": "CIUDADES ALIADAS",
+   "items": [
+    "TIKAL",
+    "XULTÚN",
+    "RÍO AZUL",
+    "ALTÚN HA"
+   ],
+   "clips": [
+    "buscar:maya hieroglyphs carved stone close up @las inscripciones",
+    "buscar:tikal temple aerial jungle @Tikal",
+    "buscar:ancient maya city ruins drone @ciudades aliadas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hasta aquí, un rey rodeado de aliados y de lujo. Pero ahora viajemos ocho kilómetros, a un sitio llamado Chochkitam.",
+   "texto": "OCHO KILÓMETROS",
+   "resalta": "KILÓMETROS",
+   "lugar": "CHOCHKITAM · PETÉN",
+   "musica": "drama",
+   "clips": [
+    "buscar:dirt path through jungle walking @viajemos ocho kilómetros",
+    "buscar:maya pyramid overgrown trees @Chochkitam"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Allí, dentro de una pirámide que domina la plaza principal, el equipo encontró un pozo. De unos nueve o diez metros de profundidad.",
+   "texto": "NUEVE O DIEZ METROS",
+   "efecto": "suave",
+   "resalta": "DIEZ",
+   "clips": [
+    "buscar:maya pyramid plaza overview @la plaza principal",
+    "buscar:deep dark shaft stone wall looking down @un pozo",
+    "buscar:measuring tape archaeology excavation @metros de profundidad"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y dentro, restos de al menos noventa personas. Algunos reportes, entre ellos uno de National Geographic, hablan de más de cien.",
+   "texto": "PERSONAS",
+   "arriba": "AL MENOS",
+   "numero": "90",
+   "fuente": "Ministerio de Cultura de Guatemala",
+   "efecto": "suave",
+   "clips": [
+    "buscar:archaeologist carefully excavating bones soil @restos",
+    "buscar:museum display ancient skeleton respectful @noventa personas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Conviene decirlo con calma: la cifra oficial es de al menos noventa. Lo de más de cien viene de otros reportes. Por eso la damos como rango.",
+   "texto": "AL MENOS NOVENTA",
+   "resalta": "NOVENTA",
+   "clips": [
+    "buscar:official document stamp close up @la cifra oficial",
+    "buscar:magnifying glass numbers paper @como rango"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Quiénes eran? ¿Por qué acabaron todos en el mismo pozo, dentro de una pirámide?",
+   "texto": "¿QUIÉNES ERAN?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:dark stone pyramid night fog @dentro de una pirámide",
+    "buscar:silhouettes people ancient ritual fire night @quiénes eran"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los restos presentan señales de violencia y de fuego. Sin entrar en detalles, lo importante es lo que dicen sobre el poder.",
+   "texto": "SEÑALES DE VIOLENCIA",
+   "resalta": "VIOLENCIA",
+   "fuente": "Infobae",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:burnt wood embers dark close up @de fuego",
+    "buscar:stone throne ancient ruins @sobre el poder"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y entre los objetos hay pistas muy concretas: obsidiana verde de Pachuca, en México, puntas de dardo y una vasija pintada con guerreros.",
+   "texto": "PISTAS MUY CONCRETAS",
+   "titulo": "LAS PISTAS",
+   "items": [
+    "OBSIDIANA VERDE",
+    "PUNTAS DE DARDO",
+    "VASIJA CON GUERREROS"
+   ],
+   "clips": [
+    "buscar:green obsidian stone close up @obsidiana verde",
+    "buscar:ancient stone arrow dart points @puntas de dardo",
+    "buscar:painted ceramic vessel warriors maya @una vasija pintada con guerreros"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Pero la pista más fuerte está en los cráneos. Al menos doce muestran una deformación típica de Teotihuacán.",
+   "texto": "TÍPICA DE TEOTIHUACÁN",
+   "arriba": "AL MENOS",
+   "numero": "12",
+   "efecto": "flash",
+   "musica": "misterio",
+   "clips": [
+    "buscar:ancient skull museum display dark @los cráneos",
+    "buscar:teotihuacan pyramid avenue aerial @Teotihuacán"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Teotihuacán era la gran metrópolis del centro de México, con pirámides gigantes. Y está a unos mil kilómetros de aquí.",
+   "texto": "UNOS MIL KILÓMETROS",
+   "resalta": "MIL",
+   "lugar": "TEOTIHUACÁN · MÉXICO",
+   "clips": [
+    "buscar:teotihuacan pyramid of the sun aerial @la gran metrópolis",
+    "buscar:map route mexico guatemala animated @unos mil kilómetros"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo llegó la huella de Teotihuacán hasta una selva a mil kilómetros? Hay dos posibles respuestas, y una es mucho más inquietante.",
+   "texto": "¿CÓMO LLEGÓ LA HUELLA?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:footprint ancient stone dust close up @la huella",
+    "buscar:jungle fog mysterious path @una selva"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La primera: comercio y contactos. Se sabe que las ciudades mayas y Teotihuacán intercambiaban objetos e ideas.",
+   "texto": "COMERCIO Y CONTACTOS",
+   "resalta": "COMERCIO",
+   "clips": [
+    "buscar:ancient market traders goods baskets @comercio",
+    "buscar:hands exchanging goods close up @intercambiaban objetos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La segunda posibilidad es la que está haciendo ruido. Y tiene fecha: el año trescientos setenta y ocho.",
+   "texto": "LA SEGUNDA POSIBILIDAD",
+   "resalta": "SEGUNDA",
+   "efecto": "temblor",
+   "musica": "drama",
+   "clips": [
+    "buscar:dark storm clouds over pyramid @haciendo ruido",
+    "buscar:old calendar stone carving @tiene fecha"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Según los reportes, hacia ese año un ejército ligado a Teotihuacán habría llegado a la región y puesto gobernantes leales a la gran ciudad.",
+   "texto": "LIGADO A TEOTIHUACÁN",
+   "arriba": "HACIA EL AÑO",
+   "numero": "378",
+   "efecto": "suave",
+   "clips": [
+    "buscar:ancient warriors silhouette marching dawn @un ejército",
+    "buscar:crown ancient golden dark @gobernantes leales"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es un episodio conocido como «la entrada». Y Estrada-Belli ha dicho que podrían ser de las pruebas más fuertes de una toma de poder hostil.",
+   "texto": "TOMA DE PODER HOSTIL",
+   "resalta": "HOSTIL",
+   "fuente": "National Geographic",
+   "clips": [
+    "buscar:chess king falling dark @una toma de poder",
+    "buscar:stone relief warriors ancient @la entrada"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Si es así, ¿el hombre de la tumba era un rey enviado desde Teotihuacán? Estrada-Belli ha sugerido que podría serlo.",
+   "texto": "¿UN REY ENVIADO?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:ancient tomb chamber skeleton jade respectful @el hombre de la tumba",
+    "buscar:silhouette king crown dark mist @un rey enviado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y ahí encajaría el comal. La plancha de cocina de alguien que quizá no era de aquí. Un detalle pequeño que cuenta una historia enorme.",
+   "texto": "UN DETALLE PEQUEÑO",
+   "resalta": "ENORME",
+   "clips": [
+    "buscar:clay griddle fire close up @el comal",
+    "buscar:tiny object spotlight dark macro @un detalle pequeño"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero cuidado. Esto es una hipótesis, no una conclusión cerrada. Otros investigadores tienen lecturas distintas sobre los lazos con Teotihuacán.",
+   "texto": "UNA HIPÓTESIS",
+   "resalta": "HIPÓTESIS",
+   "clips": [
+    "buscar:scientists debate table papers @otros investigadores",
+    "buscar:question mark chalkboard @una hipótesis"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Hay cosas que, hasta donde sabemos, siguen abiertas: quién era exactamente el hombre de la tumba, quiénes eran las personas del pozo y por qué murieron.",
+   "texto": "SIGUEN ABIERTAS",
+   "titulo": "LO QUE NO SABEMOS",
+   "items": [
+    "QUIÉN ERA EL HOMBRE",
+    "QUIÉNES ERAN LAS PERSONAS",
+    "POR QUÉ MURIERON"
+   ],
+   "clips": [
+    "buscar:fog empty stone corridor @siguen abiertas",
+    "buscar:old bones lab examination @las personas del pozo",
+    "buscar:candle dark ancient tomb @por qué murieron"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si la lectura es correcta, no habría sido solo un viaje de comerciantes, sino un cambio de poder impuesto desde fuera, a cientos de kilómetros.",
+   "texto": "UN CAMBIO DE PODER",
+   "resalta": "PODER",
+   "clips": [
+    "buscar:map ancient cities arrows spreading @desde fuera",
+    "buscar:crown on stone table dark @un cambio de poder"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cuántas tumbas más seguirán selladas bajo la selva, esperando que alguien abra la puerta?",
+   "texto": "¿CUÁNTAS TUMBAS MÁS?",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:jungle ruins hidden under trees aerial @bajo la selva",
+    "buscar:door opening light dark stone @abra la puerta"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un rey, una plancha de cocina y un pozo. Piezas sueltas de un rompecabezas que lleva mil setecientos años esperando.",
+   "texto": "UN ROMPECABEZAS",
+   "resalta": "ROMPECABEZAS",
+   "efecto": "suave",
+   "clips": [
+    "buscar:puzzle pieces ancient map dark @un rompecabezas",
+    "buscar:hourglass sand falling slow @mil setecientos años"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Recuerda: tumbas intactas, un comal, doce cráneos y un posible golpe de poder. Todo según los investigadores, y con dudas abiertas.",
+   "texto": "CON DUDAS ABIERTAS",
+   "arriba": "UNA HISTORIA",
+   "numero": "1.700",
+   "efecto": "suave",
+   "clips": [
+    "buscar:tomb chamber ancient torch light @tumbas intactas",
+    "buscar:notebook archaeologist writing field @los investigadores"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si te gustan los misterios enterrados bajo la historia, suscríbete y activa la campanita. Mañana, otro enigma que nadie ha contado.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "efecto": "suave",
+   "clips": [
+    "buscar:night sky stars slow @misterios",
+    "buscar:finger pressing bell notification phone @activa la campanita"
+   ]
+  }
+ ]
+}
