@@ -147,3 +147,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-04 00:48 UTC · 2026-12-04-medusa-arcoiris-alaska · ✅ subido a YouTube · run 47233211948
 - 2026-12-04 08:49 UTC · 2026-12-04-asteroide-ky26-sonda-sovietica · ✅ subido a YouTube · run 47294435710
 - 2026-12-04 16:44 UTC · 2026-12-04-luz-desaparece-popocatepetl · ✅ subido a YouTube · run 47372004656
+- 2026-12-05 00:51 UTC · 2026-12-05-pterosaurio-cajon-cambridge · ✅ subido a YouTube · run 47451666066
