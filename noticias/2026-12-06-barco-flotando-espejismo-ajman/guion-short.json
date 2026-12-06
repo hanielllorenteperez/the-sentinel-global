@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-06-barco-flotando-espejismo-ajman",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Misterio visual · El barco que flota",
+ "titulo": "¿Un BARCO flotando en el aire? 🚢",
+ "descripcion": "Un carguero que parece flotar sobre el mar y más de treinta millones de visitas. ¿Qué crees que pasa? Escríbelo. La historia completa, en el vídeo largo del canal.\n\n#barco #misterio #viral #shorts",
+ "etiquetas": [
+  "barco flotando",
+  "misterio",
+  "vídeo viral",
+  "ilusión óptica",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Un barco gigante flota sobre el mar. Sin tocar el agua. Y este vídeo ya tiene más de treinta millones de visitas.",
+   "texto": "SIN TOCAR EL AGUA",
+   "resalta": "SIN TOCAR",
+   "efecto": "flash",
+   "clips": [
+    "buscar:cargo ship on horizon sea",
+    "buscar:mirage over ocean horizon"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Se grabó el veinticinco de noviembre en Ajmán, Emiratos Árabes Unidos. Y entre el casco y el mar se ve un hueco.",
+   "texto": "SE VE UN HUECO",
+   "etiqueta": "EMIRATOS",
+   "lugar": "AJMÁN · EMIRATOS ÁRABES UNIDOS",
+   "clips": [
+    "buscar:ajman corniche beach aerial",
+    "buscar:gap between ship and sea horizon"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "¿Inteligencia artificial? ¿Un montaje? Muchos pensaron que sí. Pero lo grabó un fotógrafo, con su teléfono, y lo cubrieron medios de Emiratos.",
+   "texto": "LO GRABÓ UN FOTÓGRAFO",
+   "resalta": "FOTÓGRAFO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:photographer holding camera beach",
+    "buscar:smartphone filming sea"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿cómo puede un barco flotar así? ¿Tú qué crees que pasa? Escríbelo en los comentarios.",
+   "texto": "¿TÚ QUÉ CREES?",
+   "clips": [
+    "buscar:person typing comment smartphone",
+    "buscar:cargo ship far sea"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La respuesta está en el aire, no en el barco. Mira el vídeo completo en el canal.",
+   "texto": "EN EL AIRE, NO EN EL BARCO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "resalta": "AIRE",
+   "efecto": "suave",
+   "clips": [
+    "buscar:air haze above sea",
+    "buscar:cargo ship sailing sunset horizon"
+   ]
+  }
+ ]
+}

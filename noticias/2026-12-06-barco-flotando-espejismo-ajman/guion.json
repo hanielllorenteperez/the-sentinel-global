@@ -1,0 +1,518 @@
+{
+ "id": "2026-12-06-barco-flotando-espejismo-ajman",
+ "cinta": "The Sentinel Global · Misterio visual · El barco que flota",
+ "titulo": "Un BARCO flota sobre el mar y 31 millones no lo creen 🚢",
+ "descripcion": "Un enorme carguero parece flotar en el aire frente a Ajmán, en Emiratos Árabes Unidos, y su vídeo supera los treinta millones de visitas. ¿Inteligencia artificial, montaje o algo real? Te contamos quién lo grabó, qué explican los medios, qué sigue sin confirmarse y qué premio recibió el fotógrafo.\n\nSuscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.\n\n#espejismo #barco #misterio #ciencia #viral",
+ "etiquetas": [
+  "barco flotando",
+  "espejismo superior",
+  "Ajmán",
+  "Emiratos Árabes Unidos",
+  "Fata Morgana",
+  "vídeo viral",
+  "ilusión óptica",
+  "misterio",
+  "Jaseel Peralasseri",
+  "ciencia",
+  "misterio visual"
+ ],
+ "fuentes": [
+  "https://gulfnews.com/uae/ajman/uae-cargo-ship-appears-to-float-above-sea-off-ajman-in-viral-mirage-video-1.500763779",
+  "https://www.khaleejtimes.com/uae/uae-floating-ships-ajman-beach-viral-video-mirage-jaseel-azeez",
+  "https://www.khaleejtimes.com/uae/indian-photographer-wins-ajman-award-viral-video-floating-ship",
+  "https://gulfnews.com/uae/ajman/ajman-honours-indian-photographer-behind-viral-floating-cargo-ship-video-1.500768652",
+  "https://www.thedailyjagran.com/lite/india/news/indian-photographer-captures-floating-cargo-ship-off-ajman-coast-viral-video-gets-31-million-views-watch-10338529",
+  "https://www.telemundo.com/noticias/noticias-telemundo/shorts/un-barco-flotando-en-el-cielo-la-ilusion-que-intriga-a-millones-tmvo13249160",
+  "https://www.meteored.cl/noticias/actualidad/barcos-que-vuelan-conoce-el-misterioso-efecto-fata-morgana-ilusion-optica.html",
+  "https://es.digitaltrends.com/tendencias/barco-que-flota-en-el-aire-sobre-el-mar-por-que/",
+  "https://www.cbsnews.com/news/hovering-ship-optical-illusion-superior-mirage/",
+  "https://www.freethinkersinternational.net/no-that-viral-video-of-a-giant-wave-swamping-a-container-ship-is-not-real/"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "EL BARCO QUE FLOTA",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "¿BARCO VOLADOR?",
+  "rojo": "31 MILLONES",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un enorme carguero parece flotar en el aire, sin tocar el mar. Su vídeo ya supera los treinta millones de visitas. ¿Es real?",
+   "texto": "SIN TOCAR EL MAR",
+   "efecto": "flash",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Gulf News",
+   "musica": "misterio",
+   "clips": [
+    "buscar:cargo ship on horizon sea @Un enorme carguero",
+    "buscar:mirage over ocean horizon @flotar en el aire",
+    "buscar:smartphone social media video views @treinta millones de visitas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se grabó el veinticinco de noviembre, frente a Ajmán, en Emiratos Árabes Unidos. Y entre el casco y el agua se ve un hueco.",
+   "texto": "SE VE UN HUECO",
+   "resalta": "HUECO",
+   "lugar": "AJMÁN · EMIRATOS ÁRABES UNIDOS · 25 NOV 2026",
+   "clips": [
+    "buscar:ajman corniche beach aerial @frente a Ajmán",
+    "buscar:cargo ship hull waterline close up @entre el casco y el agua",
+    "buscar:gap between ship and sea horizon @un hueco"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Es un truco? ¿Es inteligencia artificial? ¿O es real? Y al final te cuento qué es de verdad, y qué le pasó a quien lo grabó.",
+   "texto": "¿ES REAL?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:person looking at screen suspicious @un truco",
+    "buscar:artificial intelligence code screen dark @inteligencia artificial",
+    "buscar:ocean horizon calm sunset @qué es de verdad"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Empecemos por quien lo grabó. Jaseel Peralasseri, fotógrafo indio de Kerala que vive en Dubái. Tiene unos veintiocho o veintinueve años.",
+   "texto": "JASEEL PERALASSERI",
+   "resalta": "PERALASSERI",
+   "fuente": "Gulf News",
+   "clips": [
+    "buscar:photographer holding camera beach @quien lo grabó",
+    "buscar:dubai skyline sunset @que vive en Dubái",
+    "buscar:young man smartphone sea @veintiocho"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Ese día fue una visita corta a la playa. Había terminado una sesión de trabajo con sus compañeros y pasó por Ajmán.",
+   "items": [
+    "UNA VISITA CORTA",
+    "UNA SESIÓN DE TRABAJO",
+    "SUS COMPAÑEROS"
+   ],
+   "clips": [
+    "buscar:walking on beach evening @una visita corta",
+    "buscar:people working together office meeting @una sesión de trabajo",
+    "buscar:friends colleagues talking outdoors @sus compañeros"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Entonces miró al horizonte y algo no cuadraba. Según contó, se quedó confundido, sin entender qué estaba viendo. Sacó el teléfono y empezó a grabar.",
+   "texto": "SIN ENTENDER",
+   "resalta": "SIN ENTENDER",
+   "efecto": "suave",
+   "fuente": "Khaleej Times",
+   "clips": [
+    "buscar:man staring at horizon sea @miró al horizonte",
+    "buscar:confused face close up @confundido",
+    "buscar:hand holding smartphone recording sea @Sacó el teléfono"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Lo subió a Instagram. En veinte horas, más de treinta y un millones de visualizaciones y un millón y medio de me gusta.",
+   "texto": "MILLONES DE VISUALIZACIONES",
+   "arriba": "EN 20 HORAS",
+   "numero": "31",
+   "fuente": "Khaleej Times",
+   "clips": [
+    "buscar:instagram app phone scrolling @Lo subió a Instagram",
+    "buscar:counter numbers rising screen @treinta y un millones",
+    "buscar:heart likes social media @me gusta"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Muchos hablaron de una maravilla de la naturaleza. Otros aseguraban que, si te fijabas bien, el barco seguía apoyado en el agua.",
+   "texto": "SEGUÍA APOYADO EN EL AGUA",
+   "resalta": "APOYADO",
+   "clips": [
+    "buscar:nature wonder sky ocean @una maravilla de la naturaleza",
+    "buscar:cargo ship floating on water close @el barco seguía apoyado",
+    "buscar:people arguing online phone @Otros aseguraban"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Quién tenía razón? Y aquí viene el giro: los dos tenían parte de razón. Pero para entenderlo hay que mirar el aire, no el barco.",
+   "texto": "¿QUIÉN TENÍA RAZÓN?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:two people debate silhouettes @Quién tenía razón",
+    "buscar:clear air sky horizon haze @mirar el aire",
+    "buscar:cargo ship far sea @el barco"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y hay que decirlo. En noviembre circuló otro vídeo de barcos: una ola gigante tragándose un carguero. Ese sí era falso, hecho con inteligencia artificial.",
+   "texto": "ESE SÍ ERA FALSO",
+   "resalta": "FALSO",
+   "fuente": "Snopes",
+   "clips": [
+    "buscar:giant ocean wave storm ship @una ola gigante",
+    "buscar:container ship rough sea @un carguero",
+    "buscar:computer generated glitch screen @inteligencia artificial"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Por eso había tres sospechas. Un montaje. Inteligencia artificial. O un barco que flotaba.",
+   "items": [
+    "UN MONTAJE",
+    "INTELIGENCIA ARTIFICIAL",
+    "UN BARCO QUE FLOTABA"
+   ],
+   "clips": [
+    "buscar:video editing timeline computer @Un montaje",
+    "buscar:robot ai face digital @Inteligencia artificial",
+    "buscar:ship floating sea sunset @un barco que flotaba"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero antes de la respuesta, una pista. Seguro que has visto un charco en la carretera en un día de calor. Un charco que no existe.",
+   "texto": "UN CHARCO QUE NO EXISTE",
+   "resalta": "NO EXISTE",
+   "efecto": "golpe",
+   "clips": [
+    "buscar:hot road heat haze driving @un charco en la carretera",
+    "buscar:desert highway shimmering heat @un día de calor",
+    "buscar:empty road horizon mirage @que no existe"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es un espejismo. Pasa cuando el aire pegado al suelo está muy caliente. La luz se curva hacia arriba, y ves cielo donde crees ver agua.",
+   "texto": "LA LUZ SE CURVA",
+   "resalta": "CURVA",
+   "efecto": "suave",
+   "musica": "curiosidad",
+   "clips": [
+    "buscar:hot air shimmer asphalt close @el aire pegado al suelo",
+    "buscar:light rays bending prism @La luz se curva",
+    "buscar:blue sky reflected on road @ves cielo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si en el mar ocurriera justo lo contrario? ¿Aire frío abajo, y aire más cálido arriba?",
+   "texto": "¿Y SI EN EL MAR?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:cold sea mist morning @Aire frío abajo",
+    "buscar:warm sun over ocean @aire más cálido arriba",
+    "buscar:thermometer cold close up @lo contrario"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ahora imagina esa capa de aire frío pegada al mar, y encima, aire más cálido. Esa es la clave de todo.",
+   "texto": "LA CLAVE DE TODO",
+   "resalta": "CLAVE",
+   "musica": "misterio",
+   "clips": [
+    "buscar:cold air layer over sea fog @capa de aire frío",
+    "buscar:warm air sunrise sea haze @aire más cálido",
+    "buscar:key unlocking close up @la clave"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "En esa situación pasan tres cosas. El aire frío es más denso. La luz se curva. Y lo hace hacia abajo.",
+   "items": [
+    "EL AIRE FRÍO ES MÁS DENSO",
+    "LA LUZ SE CURVA",
+    "HACIA ABAJO"
+   ],
+   "clips": [
+    "buscar:fog dense cold air @El aire frío es más denso",
+    "buscar:laser light beam bending glass @La luz se curva",
+    "buscar:arrow pointing down animation @hacia abajo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y tu cerebro no lo sabe. Cree que la luz siempre viaja en línea recta, y coloca el barco más arriba de donde está.",
+   "texto": "MÁS ARRIBA DE DONDE ESTÁ",
+   "resalta": "ARRIBA",
+   "clips": [
+    "buscar:human eye close up @tu cerebro",
+    "buscar:straight light ray line @en línea recta",
+    "buscar:ship appearing higher over horizon @el barco más arriba"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y el hueco que se ve bajo el casco? Es el aire jugando con la luz: lo que se eleva es la imagen del barco.",
+   "texto": "¿Y EL HUECO?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:ship image above water horizon @bajo el casco",
+    "buscar:light through glass refraction @jugando con la luz",
+    "buscar:cargo ship silhouette horizon @la imagen del barco"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que se desplaza es la imagen, no el barco. El carguero sigue sobre el agua, flotando como flotan todos los barcos.",
+   "texto": "LA IMAGEN, NO EL BARCO",
+   "resalta": "IMAGEN",
+   "clips": [
+    "buscar:cargo ship sailing calm sea @El carguero sigue sobre el agua",
+    "buscar:ship hull in water close up @flotando",
+    "buscar:container ships port aerial @todos los barcos"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Los medios que cubrieron el caso le ponen nombre: espejismo superior. Superior, porque la imagen aparece por encima de donde debería.",
+   "texto": "ESPEJISMO SUPERIOR",
+   "efecto": "flash",
+   "etiqueta": "LA EXPLICACIÓN",
+   "fuente": "Gulf News",
+   "musica": "epica",
+   "clips": [
+    "buscar:mirage horizon desert sea @espejismo superior",
+    "buscar:object floating above horizon illusion @por encima",
+    "buscar:newspaper headlines reading @los medios"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Si es moderada, el objeto solo se ve elevado. Si es intensa, aparecen varias imágenes. Unas derechas. Otras invertidas.",
+   "items": [
+    "SE VE ELEVADO",
+    "VARIAS IMÁGENES",
+    "OTRAS INVERTIDAS"
+   ],
+   "clips": [
+    "buscar:ship above horizon distortion @se ve elevado",
+    "buscar:multiple reflections mirror ocean @varias imágenes",
+    "buscar:upside down reflection lake @invertidas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Una versión muy compleja se llama Fata Morgana. Por Morgana, la hechicera del rey Arturo. Los marineros creían ver castillos de hadas flotando.",
+   "texto": "CASTILLOS DE HADAS",
+   "resalta": "HADAS",
+   "musica": "reflexion",
+   "fuente": "Meteored",
+   "clips": [
+    "buscar:medieval castle fog sea @castillos de hadas",
+    "buscar:old sailing ship storm painting @Los marineros",
+    "buscar:fairy tale castle mist floating @flotando"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Es la primera vez? No. Ya se vio un barco gigante flotando frente a la costa de Inglaterra, también por un espejismo superior.",
+   "texto": "¿ES LA PRIMERA VEZ?",
+   "fuente": "CBS News",
+   "lugar": "COSTA DE INGLATERRA · CASO ANTERIOR",
+   "clips": [
+    "buscar:english coast cliffs sea @frente a la costa de Inglaterra",
+    "buscar:large ship hovering sky sea @un barco gigante flotando",
+    "buscar:coastline england aerial @Inglaterra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Este fenómeno es más frecuente en zonas costeras y polares. Pero puede ocurrir en cualquier lugar donde el aire se ordene así.",
+   "texto": "ZONAS COSTERAS Y POLARES",
+   "efecto": "suave",
+   "clips": [
+    "buscar:polar ice sea horizon @polares",
+    "buscar:coast waves sunrise aerial @zonas costeras",
+    "buscar:layers of air fog valley @el aire se ordene"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero aquí viene lo que nadie ha aclarado. ¿Qué barco era? ¿Y qué temperatura había ese día en el mar?",
+   "texto": "¿QUÉ BARCO ERA?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:ship name hull close up @Qué barco era",
+    "buscar:thermometer sea water @qué temperatura",
+    "buscar:question mark fog sea @nadie ha aclarado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las autoridades de Emiratos no han confirmado ni la identidad del buque ni las condiciones de temperatura del momento de la grabación.",
+   "texto": "NO HAN CONFIRMADO",
+   "resalta": "CONFIRMADO",
+   "fuente": "Gulf News",
+   "clips": [
+    "buscar:government building uae @Las autoridades",
+    "buscar:cargo ship anchored sea @del buque",
+    "buscar:weather station sky @condiciones de temperatura"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Es la explicación que dan todos los medios. Pero, que sepamos, no se ha publicado ninguna medición del aire de ese día.",
+   "texto": "NINGUNA MEDICIÓN",
+   "efecto": "suave",
+   "resalta": "MEDICIÓN",
+   "clips": [
+    "buscar:scientist measuring air weather instrument @medición del aire",
+    "buscar:news reporters writing @los medios",
+    "buscar:calendar page turning @de ese día"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿cómo sabemos que no es un montaje? Hay cuatro razones, y las cuatro son verificables.",
+   "texto": "¿ES UN MONTAJE?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:detective magnifying glass documents @cómo sabemos",
+    "buscar:four fingers hand counting @cuatro razones",
+    "buscar:checklist pen close up @verificables"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo grabó un fotógrafo con nombre y apellidos. Lo grabó con un teléfono. Lo cubrieron medios de Emiratos. Y un organismo oficial lo reconoció.",
+   "items": [
+    "UN FOTÓGRAFO CON NOMBRE",
+    "CON UN TELÉFONO",
+    "MEDIOS DE EMIRATOS",
+    "UN ORGANISMO OFICIAL"
+   ],
+   "clips": [
+    "buscar:photographer portrait camera @un fotógrafo",
+    "buscar:smartphone filming sea @con un teléfono",
+    "buscar:newspaper printing press @medios de Emiratos"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Mientras tanto, el vídeo siguió creciendo. Un medio habla ya de más de treinta y tres millones de visualizaciones.",
+   "texto": "MILLONES DE VISUALIZACIONES",
+   "arriba": "YA SUPERA",
+   "numero": "33",
+   "fuente": "The Daily Jagran",
+   "clips": [
+    "buscar:phone screen views counter @siguió creciendo",
+    "buscar:crowd of people watching phones @treinta y tres millones",
+    "buscar:data numbers glowing dark @visualizaciones"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y qué pasó con Jaseel después de ese vídeo? Ahora te lo cuento.",
+   "texto": "¿Y QUÉ PASÓ CON JASEEL?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:photographer walking dubai sunset @con Jaseel",
+    "buscar:video playing on phone screen @ese vídeo",
+    "buscar:trophy award stage close up @Ahora te lo cuento"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La oficina de medios del Gobierno de Ajmán lo recibió para reconocerlo. Y el Premio de Fotografía de Ajmán lo honró por captar el fenómeno.",
+   "texto": "PREMIO DE FOTOGRAFÍA DE AJMÁN",
+   "resalta": "PREMIO",
+   "efecto": "flash",
+   "fuente": "Gulf News",
+   "lugar": "AJMÁN · EMIRATOS ÁRABES UNIDOS",
+   "musica": "epica",
+   "clips": [
+    "buscar:award ceremony stage applause @lo honró",
+    "buscar:photography exhibition camera @Premio de Fotografía",
+    "buscar:official handshake certificate @lo recibió para reconocerlo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Najla Abdullah Lootah, presidenta del comité del premio, dijo que reconocían una escena captada de forma espontánea, en una visita corta a la playa.",
+   "texto": "DE FORMA ESPONTÁNEA",
+   "resalta": "ESPONTÁNEA",
+   "fuente": "Khaleej Times",
+   "clips": [
+    "buscar:woman speaking microphone conference @presidenta del comité",
+    "buscar:beach visit footprints sand @una visita corta a la playa",
+    "buscar:camera lens close up @una escena captada"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué premio concreto recibió? No se ha informado. Lo que sí sabemos es que el vídeo puso a Ajmán en millones de pantallas.",
+   "texto": "¿QUÉ PREMIO CONCRETO?",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:trophy on table close up @qué premio concreto",
+    "buscar:ajman coast skyline @a Ajmán",
+    "buscar:many phone screens crowd @millones de pantallas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Así que la respuesta es esta. Era real. El barco nunca despegó del agua. Lo que se levantó fue la imagen, por culpa del aire.",
+   "texto": "LO QUE SE LEVANTÓ FUE LA IMAGEN",
+   "resalta": "IMAGEN",
+   "efecto": "flash",
+   "musica": "epica",
+   "clips": [
+    "buscar:cargo ship sailing sunset horizon @El barco nunca despegó",
+    "buscar:light bending over water slow @la imagen",
+    "buscar:air haze above sea @por culpa del aire"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y esa es la parte que me da escalofríos. No hizo falta ninguna magia. Solo dos capas de aire, y nuestros ojos creyendo lo que ven.",
+   "texto": "NUESTROS OJOS",
+   "resalta": "OJOS",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:human eye iris close up @nuestros ojos",
+    "buscar:two layers of fog over sea @dos capas de aire",
+    "buscar:mysterious horizon dusk @ninguna magia"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y tú, ¿habías visto alguna vez un barco flotando así? ¿O un espejismo en el mar? Cuéntalo en los comentarios.",
+   "texto": "¿HABÍAS VISTO ALGUNA VEZ?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:person typing comment smartphone @en los comentarios",
+    "buscar:sea horizon contemplating person @un espejismo en el mar",
+    "buscar:ship far sea @un barco flotando"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Suscríbete para enterarte antes que nadie. Porque cuando el mundo parece romper sus reglas, aquí te enseñamos el truco.",
+   "texto": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "clips": [
+    "buscar:night sky ocean stars @Suscríbete",
+    "buscar:magician hand trick dark @el truco",
+    "buscar:sea horizon fog sunset @el mundo"
+   ]
+  }
+ ]
+}
