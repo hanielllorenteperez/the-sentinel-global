@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-06T07:39:51Z",
+ "leido": "2026-12-06T17:55:37Z",
  "canal": {
   "nombre": "The Sentinel Global",
-  "suscriptores": 14,
+  "suscriptores": 15,
   "suscriptores_ocultos": false,
-  "vistas": 12476,
-  "videos": 89
+  "vistas": 14213,
+  "videos": 91
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -83,7 +83,7 @@
   "vS8vTw12yrU": {
    "titulo": "Tres estrellas que NO deberían existir… y están a 28 años luz 🌌 #shorts",
    "visible": "public",
-   "vistas": 830,
+   "vistas": 831,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -243,7 +243,7 @@
   "jgn9vE9OUXo": {
    "titulo": "Cayó el Chapo Isidro… y esta no era su primera captura 🚨 #shorts",
    "visible": "public",
-   "vistas": 700,
+   "vistas": 701,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -339,8 +339,8 @@
   "CbN1C0-eQbo": {
    "titulo": "El barco que flota BOCA ABAJO con 7.000 toneladas de gasóleo 🚢 #shorts",
    "visible": "public",
-   "vistas": 1096,
-   "likes": 4,
+   "vistas": 1099,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
@@ -547,7 +547,7 @@
   "KQuP7q16kkY": {
    "titulo": "Una MANCHA ROJA de hace 13.000 millones de años 🔴 ¿qué es? #shorts",
    "visible": "public",
-   "vistas": 999,
+   "vistas": 983,
    "likes": 14,
    "comentarios": 0,
    "ultimos": []
@@ -571,7 +571,7 @@
   "EaQNSVOEixY": {
    "titulo": "Una LUZ cruza el Popocatépetl y desaparece 🌋 ¿qué era?",
    "visible": "public",
-   "vistas": 23,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -611,7 +611,7 @@
   "rSRp-hZXrmk": {
    "titulo": "¿Cómo se queda un BARCO de 86 metros bajo un puente? 🚢🌫️ #shorts",
    "visible": "public",
-   "vistas": 348,
+   "vistas": 379,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -627,7 +627,7 @@
   "bCEog3PKgKc": {
    "titulo": "Un CRÁNEO guardado 150 años en un cajón 🦖 ¿qué escondía? #shorts",
    "visible": "public",
-   "vistas": 838,
+   "vistas": 886,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -635,7 +635,7 @@
   "6TtO7_uMAx4": {
    "titulo": "Una PLANCHA de tortillas en la tumba de un rey maya… ¿quién la dejó? 🏺",
    "visible": "public",
-   "vistas": 20,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -643,15 +643,31 @@
   "jYtJRCtkZTg": {
    "titulo": "¿Una PLANCHA de tortillas en una tumba maya sellada? 🏺 #shorts",
    "visible": "public",
-   "vistas": 376,
-   "likes": 6,
+   "vistas": 505,
+   "likes": 7,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "w7WpqtPi_PQ": {
+   "titulo": "Un BARCO flota sobre el mar y 31 millones no lo creen 🚢",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "-QlHqI4ZuSs": {
+   "titulo": "¿Un BARCO flotando en el aire? 🚢 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "281ACsYDnTY": {
    "titulo": "Un PEZ DE LAS PROFUNDIDADES grabado comiendo por primera vez… 😱",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -659,7 +675,23 @@
   "iWIeyZXWf1Q": {
    "titulo": "¿Cómo COME este pez de las profundidades? 😱🌊 #shorts",
    "visible": "public",
-   "vistas": 241,
+   "vistas": 460,
+   "likes": 4,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ONX_f29FYPk": {
+   "titulo": "La PIEDRA de Stonehenge que nadie sabe de dónde vino 🗿",
+   "visible": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "yBQ_wCE_-CQ": {
+   "titulo": "¿De dónde vino la PIEDRA de Stonehenge? 🗿 #shorts",
+   "visible": "public",
+   "vistas": 71,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
