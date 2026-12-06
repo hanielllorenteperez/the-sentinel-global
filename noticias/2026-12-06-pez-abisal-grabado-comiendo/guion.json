@@ -1,0 +1,508 @@
+{
+ "id": "2026-12-06-pez-abisal-grabado-comiendo",
+ "cinta": "The Sentinel Global · Misterio visual · Rape abisal grabado comiendo · Costa de Namibia",
+ "titulo": "Un PEZ DE LAS PROFUNDIDADES grabado comiendo por primera vez… 😱",
+ "descripcion": "Un rape abisal pescado a unos 500 metros frente a Namibia en 2021 fue grabado mientras se comía a otro pez. El estudio, publicado en Marine Biodiversity, describe una boca que se abre, aspira a su presa y no la deja salir. Pero hay un detalle del experimento que cambia cómo debemos entender estas imágenes, y te lo contamos con lo que se sabe y lo que no.\n\nSuscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.\n\n#pezabisal #rapeabisal #oceano #ciencia #misterio",
+ "etiquetas": [
+  "rape abisal",
+  "pez de las profundidades",
+  "Melanocetus johnsonii",
+  "primera grabación",
+  "Namibia",
+  "Marine Biodiversity",
+  "Eva Paulus",
+  "océano profundo",
+  "vídeo científico",
+  "misterio visual"
+ ],
+ "fuentes": [
+  "https://phys.org/news/2026-12-deep-sea-anglerfish-reveals-devours.html",
+  "https://gizmodo.com/scientists-finally-know-how-this-deep-sea-monster-eats-and-its-not-pretty-2000848153",
+  "https://vice.com/en/article/scientists-just-filmed-an-anglerfish-eating-for-the-first-time-and-its-nightmare-fuel",
+  "https://interestingengineering.com/science/anglerfish-caught-feeding-camera-first-time",
+  "https://mlq.ai/news/deep-sea-anglerfish-filmed-eating-for-what-may-be-the-first-time/",
+  "https://time.news/researchers-capture-live-anglerfish-film-gape-and-suck-feeding/",
+  "https://www.cnnchile.com/mundo/captan-vivo-el-primer-avistamiento-en-la-historia-del-pez-diablo-negro_20250207/"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "GRABADO EN LA OSCURIDAD",
+  "NOTICIA EN DESARROLLO",
+  "BAJO EL OCÉANO",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "LO GRABARON COMIENDO",
+  "rojo": "500 METROS",
+  "escena": 2
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un pez que vive a quinientos metros de profundidad acaba de ser grabado mientras se come a otro. Y parece una pesadilla.",
+   "texto": "ACABA DE SER GRABADO",
+   "efecto": "flash",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Marine Biodiversity",
+   "clips": [
+    "buscar:anglerfish deep sea dark water",
+    "buscar:deep sea fish open mouth teeth close up @se come a otro"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La boca se abre como una trampa. La mandíbula se estira hacia delante. Y la presa desaparece en un instante.",
+   "texto": "DESAPARECE EN UN INSTANTE",
+   "resalta": "INSTANTE",
+   "lugar": "COSTA DE NAMIBIA · CAPTURADO EN 2021",
+   "clips": [
+    "buscar:fish mouth wide open close up @La boca se abre",
+    "buscar:small fish swallowed underwater @la presa desaparece"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo come un pez que vive en la oscuridad total? Quédate hasta el final, porque hay un detalle del experimento que cambia cómo se entiende todo esto.",
+   "texto": "¿CÓMO COME UN PEZ?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:pitch black ocean depth dark @la oscuridad total",
+    "buscar:scientist laboratory tank looking @del experimento"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se llama rape abisal. Es el pez de las profundidades que lleva una lucecita colgando delante de la cara, como una linterna.",
+   "texto": "UNA LUCECITA COLGANDO",
+   "resalta": "LUCECITA",
+   "clips": [
+    "buscar:anglerfish glowing lure dark ocean",
+    "buscar:bioluminescent light deep sea @una lucecita colgando",
+    "buscar:flashlight beam dark close up @una linterna"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Vive en la oscuridad. Lleva su propia luz. Y hasta ahora, casi nadie lo había visto comer.",
+   "items": [
+    "VIVE EN LA OSCURIDAD",
+    "LLEVA SU PROPIA LUZ",
+    "CASI NADIE LO HABÍA VISTO COMER"
+   ],
+   "clips": [
+    "buscar:dark deep ocean abyss @Vive en la oscuridad",
+    "buscar:glowing light orb dark water @su propia luz",
+    "buscar:fish eating underwater close up @comer"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Esta especie suele vivir entre doscientos y dos mil metros bajo la superficie. El ejemplar del vídeo fue pescado a unos quinientos metros.",
+   "texto": "QUINIENTOS METROS",
+   "arriba": "PESCADO A",
+   "numero": "500",
+   "clips": [
+    "buscar:ocean depth diagram underwater blue dark @entre doscientos y dos mil metros",
+    "buscar:fishing net deep sea trawl @fue pescado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "A esa profundidad no llega el sol. Hace mucho frío, y la presión aplastaría a una persona. Estudiar a estos animales es dificilísimo.",
+   "texto": "NO LLEGA EL SOL",
+   "resalta": "SOL",
+   "efecto": "suave",
+   "clips": [
+    "buscar:sun rays fading deep blue water @no llega el sol",
+    "buscar:submarine deep sea exploration light @estudiar a estos animales"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿cómo se grabó algo así? Porque casi todo lo que sabíamos de su forma de comer eran suposiciones.",
+   "texto": "¿CÓMO SE GRABÓ?",
+   "clips": [
+    "buscar:video camera lens close up @se grabó",
+    "buscar:scientist writing notes lab @suposiciones"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La respuesta está en un estudio publicado a finales de noviembre de 2026, en la revista Marine Biodiversity.",
+   "texto": "UN ESTUDIO NUEVO",
+   "resalta": "NUEVO",
+   "fuente": "Marine Biodiversity",
+   "lugar": "ESTUDIO · NOVIEMBRE 2026",
+   "clips": [
+    "buscar:scientific journal pages close up @un estudio publicado",
+    "buscar:researcher reading paper laptop @la revista"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Todo empezó en el año dos mil veintiuno, durante una expedición científica frente a la costa de Namibia, en África. Hace ya cinco años.",
+   "texto": "HACE YA CINCO AÑOS",
+   "arriba": "HACE",
+   "numero": "5",
+   "efecto": "golpe",
+   "clips": [
+    "buscar:research vessel ship ocean aerial @una expedición científica",
+    "buscar:africa atlantic coast waves @Namibia",
+    "buscar:ship deck scientists working sea @expedición"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La científica Eva Paulus, de la Universidad James Cook, lidera el trabajo. Con ella firma el fotógrafo de vida salvaje Solvin Zankl.",
+   "texto": "EVA PAULUS LIDERA",
+   "resalta": "PAULUS",
+   "fuente": "James Cook University",
+   "clips": [
+    "buscar:marine biologist woman lab @La científica Eva Paulus",
+    "buscar:wildlife photographer camera underwater @el fotógrafo de vida salvaje"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Aquel día subieron una red con una sorpresa viva: un rape abisal hembra, de la especie Melanocetus johnsonii. Vivo, y a bordo.",
+   "items": [
+    "UNA HEMBRA",
+    "MELANOCETUS JOHNSONII",
+    "VIVA Y A BORDO"
+   ],
+   "clips": [
+    "buscar:fishing net hauled aboard ship @subieron una red",
+    "buscar:deep sea fish held in tank @un rape abisal hembra",
+    "buscar:ship deck wet equipment sea @a bordo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La mayoría de estos peces mueren al subir a la superficie. Esta vez, el equipo logró mantenerla viva en un tanque frío.",
+   "texto": "MANTENERLA VIVA",
+   "resalta": "VIVA",
+   "clips": [
+    "buscar:aquarium tank cold water lab @un tanque frío",
+    "buscar:scientist checking fish tank @mantenerla viva"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Un pez de las profundidades vivo, delante de una cámara, en un barco? Pero aquí la historia da un giro que nadie esperaba.",
+   "texto": "¿VIVO, EN UN BARCO?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:camera recording aquarium dark room @delante de una cámara",
+    "buscar:ship at sea waves night @en un barco"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cuando encendieron los focos para grabar, el animal se desorientó. Un pez que vive en la penumbra, de pronto, bajo una luz potente.",
+   "texto": "LOS FOCOS LO DESORIENTARON",
+   "resalta": "FOCOS",
+   "efecto": "suave",
+   "clips": [
+    "buscar:bright studio light flash dark room @encendieron los focos",
+    "buscar:fish confused swimming tank @se desorientó"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los científicos le pusieron delante a un pez linterna, su comida habitual en el océano. Y el rape lo ignoró por completo.",
+   "texto": "LO IGNORÓ POR COMPLETO",
+   "resalta": "IGNORÓ",
+   "fuente": "Gizmodo",
+   "clips": [
+    "buscar:lanternfish small silver deep sea @un pez linterna",
+    "buscar:fish ignoring food tank @lo ignoró"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Pasaban los minutos. La cámara seguía grabando. Y el pez seguía quieto, sin intentar atacar. ¿Se había acabado la oportunidad?",
+   "items": [
+    "PASABAN LOS MINUTOS",
+    "LA CÁMARA SEGUÍA GRABANDO",
+    "EL PEZ SEGUÍA QUIETO"
+   ],
+   "clips": [
+    "buscar:clock ticking time passing close up @Pasaban los minutos",
+    "buscar:camera red recording light @La cámara seguía grabando"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y si todo lo que habían buscado se quedaba sin grabar? Entonces el equipo hizo algo muy sencillo, y todo cambió.",
+   "texto": "¿SE QUEDABA SIN GRABAR?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:worried scientist watching screen @sin grabar",
+    "buscar:hand moving close to tank @algo muy sencillo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Acercaron el pez linterna hasta la boca del rape. Y ese contacto bastó para disparar un reflejo.",
+   "texto": "UN REFLEJO",
+   "resalta": "REFLEJO",
+   "efecto": "flash",
+   "fuente": "Gizmodo",
+   "clips": [
+    "buscar:hands holding forceps fish lab @Acercaron el pez linterna",
+    "buscar:fish mouth strike underwater @disparar un reflejo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Según los medios que lo cuentan, el pez linterna llegó a la boca del rape casi tocándola. Un solo medio añade que se usaron pinzas.",
+   "texto": "SE USARON PINZAS",
+   "resalta": "PINZAS",
+   "efecto": "suave",
+   "clips": [
+    "buscar:tweezers forceps close up @se usaron pinzas",
+    "buscar:small fish approaching mouth @casi tocándola"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y entonces ocurrió. La cámara grabó el golpe en una fracción de segundo. Todo pasó tan rápido que hizo falta verlo a cámara lenta.",
+   "texto": "FRACCIÓN DE SEGUNDO",
+   "arriba": "EN UNA",
+   "numero": "1",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:slow motion water splash dark @cámara lenta",
+    "buscar:fish snapping prey slow motion @el golpe"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Primero, la mandíbula de arriba salta hacia delante. Después, la de abajo se baja. La boca se convierte en un agujero enorme.",
+   "texto": "LA BOCA SE ABRE ENORME",
+   "resalta": "ENORME",
+   "clips": [
+    "buscar:fish jaw protruding close up @la mandíbula de arriba",
+    "buscar:wide open fish mouth dark @un agujero enorme"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Además, los huesos de dentro de la boca se separan y se expanden. Esto crea una presión negativa: la presa es succionada hacia el interior.",
+   "items": [
+    "MANDÍBULA HACIA DELANTE",
+    "HUESOS QUE SE EXPANDEN",
+    "PRESIÓN NEGATIVA"
+   ],
+   "fuente": "Time News",
+   "clips": [
+    "buscar:inflating balloon expanding close up @se expanden",
+    "buscar:water vortex suction @succionada hacia el interior",
+    "buscar:x ray fish skull @los huesos de dentro de la boca"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los investigadores lo llaman «abrir y succionar». En inglés, gape and suck. Una boca que no muerde: aspira.",
+   "texto": "UNA BOCA QUE ASPIRA",
+   "resalta": "ASPIRA",
+   "clips": [
+    "buscar:vacuum suction air close up @aspira",
+    "buscar:fish gulp prey underwater @abrir y succionar"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y qué pasa cuando la presa ya está dentro? Aquí viene la parte más inquietante de todo el estudio.",
+   "texto": "LA PRESA YA ESTÁ DENTRO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:dark tunnel throat inside @ya está dentro",
+    "buscar:scary deep sea creature teeth @más inquietante"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los dientes del rape se curvan hacia dentro. Por eso, la presa puede entrar fácilmente, pero salir es casi imposible.",
+   "texto": "SALIR ES CASI IMPOSIBLE",
+   "resalta": "IMPOSIBLE",
+   "fuente": "Gizmodo",
+   "clips": [
+    "buscar:sharp teeth close up curved @se curvan hacia dentro",
+    "buscar:trap door metal @salir es casi imposible"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Al fondo, unas mandíbulas más pequeñas, las faríngeas, agarran la presa y la arrastran hacia el estómago. Una trampa de un solo sentido.",
+   "texto": "UNA TRAMPA DE UN SOLO SENTIDO",
+   "resalta": "TRAMPA",
+   "clips": [
+    "buscar:one way arrow sign dark @un solo sentido",
+    "buscar:fish throat dissection anatomy @las faríngeas"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿ya está resuelto el misterio? No tan rápido. Los propios científicos ponen una advertencia importante.",
+   "texto": "¿YA ESTÁ RESUELTO?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:scientist raising hand warning @una advertencia importante",
+    "buscar:question mark light dark @No tan rápido"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "El experimento no fue en condiciones naturales. Los focos, el estrés de la captura y el tanque pudieron influir en cómo se movió.",
+   "texto": "CONDICIONES NATURALES",
+   "resalta": "HÁBITAT",
+   "efecto": "suave",
+   "fuente": "Gizmodo",
+   "clips": [
+    "buscar:aquarium tank lights lab @el tanque",
+    "buscar:stressed fish captivity @el estrés de la captura"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "No cazó por sí misma. Alguien le puso la comida en la boca. Por eso esta grabación no enseña cómo caza en el océano.",
+   "texto": "NO CAZÓ POR SÍ MISMA",
+   "resalta": "SÍ MISMA",
+   "clips": [
+    "buscar:fish hunting deep ocean dark @cómo caza en el océano",
+    "buscar:hand holding prey fish @le puso la comida en la boca"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y hay otro matiz. Algunos medios dicen que es la primera grabación así. Otros escriben «quizá la primera». No todos están de acuerdo.",
+   "texto": "QUIZÁ LA PRIMERA",
+   "arriba": "¿LA",
+   "numero": "1",
+   "fuente": "Mlq.ai",
+   "clips": [
+    "buscar:newspaper headlines scrolling @Algunos medios",
+    "buscar:number one gold close up @la primera"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que sí dicen los autores es que la grabación apoya hipótesis anteriores: la gran expansión de la cabeza es clave para atrapar la presa.",
+   "texto": "LA CABEZA ES CLAVE",
+   "resalta": "CLAVE",
+   "fuente": "Marine Biodiversity",
+   "clips": [
+    "buscar:fish skull anatomy close up @la gran expansión de la cabeza",
+    "buscar:researchers discussing results lab @hipótesis anteriores"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Esta especie ya dio que hablar. En febrero de dos mil veinticinco, un pez diablo negro apareció cerca de la superficie en Tenerife.",
+   "texto": "UN PEZ DIABLO NEGRO",
+   "resalta": "TENERIFE",
+   "lugar": "TENERIFE · ISLAS CANARIAS · FEB 2025",
+   "fuente": "CNN Chile",
+   "clips": [
+    "buscar:tenerife coast canary islands aerial @en Tenerife",
+    "buscar:fish near surface sea daylight @cerca de la superficie"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo vieron a plena luz del día, algo rarísimo para un animal de las profundidades. Murió pocos días después.",
+   "items": [
+    "A PLENA LUZ DEL DÍA",
+    "ALGO RARÍSIMO",
+    "MURIÓ POCOS DÍAS DESPUÉS"
+   ],
+   "clips": [
+    "buscar:deep sea fish sea surface light @plena luz del día",
+    "buscar:marine biologist examining fish @algo rarísimo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Por qué tantos misterios alrededor de un solo pez? Porque casi todo lo que ocurre allá abajo sigue sin verse.",
+   "texto": "¿POR QUÉ TANTOS MISTERIOS?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:deep ocean dark unexplored @sigue sin verse",
+    "buscar:submersible lights dark ocean floor @allá abajo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los científicos recuerdan que la parte del planeta donde viven estos animales es la menos explorada, y que el calentamiento, la acidificación y la minería la amenazan.",
+   "texto": "LA MENOS EXPLORADA",
+   "resalta": "EXPLORADO",
+   "fuente": "Eva Paulus",
+   "clips": [
+    "buscar:ocean warming coral reef bleaching @el calentamiento",
+    "buscar:deep sea mining machine seabed @la minería",
+    "buscar:earth from space ocean @del planeta"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Eva Paulus lo advierte: antes de proteger lo que hay en las profundidades, hay que conocerlo. Y de este pez, apenas sabemos nada.",
+   "texto": "APENAS SABEMOS NADA",
+   "resalta": "NADA",
+   "efecto": "suave",
+   "clips": [
+    "buscar:scientist looking at ocean horizon @antes de proteger",
+    "buscar:anglerfish dark water lure @este pez"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Esto es lo que sabemos con certeza: una hembra viva, un tanque a bordo, una boca que aspira y unos dientes que no dejan salir.",
+   "items": [
+    "UNA HEMBRA VIVA",
+    "UNA BOCA QUE ASPIRA",
+    "DIENTES QUE NO DEJAN SALIR"
+   ],
+   "clips": [
+    "buscar:female fish tank ship @una hembra viva",
+    "buscar:fish mouth sucking prey @una boca que aspira",
+    "buscar:sharp fish teeth close up @unos dientes"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Cinco años después de la expedición, y a quinientos metros de profundidad, por fin tenemos una imagen. Una sola. Y cambia lo que sabíamos.",
+   "texto": "UNA SOLA IMAGEN",
+   "arriba": "SOLO",
+   "numero": "1",
+   "efecto": "flash",
+   "clips": [
+    "buscar:single light dark ocean @una imagen",
+    "buscar:camera screen playback footage @por fin tenemos"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que parecía un monstruo de película resulta ser una máquina de succión perfecta. La naturaleza no necesita inventar nada más.",
+   "texto": "UNA MÁQUINA PERFECTA",
+   "resalta": "PERFECTA",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:anglerfish glowing lure dark @un monstruo de película",
+    "buscar:machine gears precision close up @una máquina de succión perfecta"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y tú, ¿habías imaginado así a este pez? Cuéntamelo en los comentarios, y suscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.",
+   "texto": "¿LO HABÍAS IMAGINADO ASÍ?",
+   "efecto": "suave",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:person watching video on phone @Cuéntamelo en los comentarios",
+    "buscar:subscribe button click @suscríbete"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-06-pez-abisal-grabado-comiendo",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Misterio visual · Rape abisal grabado comiendo",
+ "titulo": "¿Cómo COME este pez de las profundidades? 😱🌊",
+ "descripcion": "Un rape abisal fue grabado comiendo a 500 metros de profundidad. ¿Qué detalle del experimento cambia todo? Cuéntanoslo en los comentarios. La historia completa, en el vídeo largo del canal.\n\n#pezabisal #oceano #misterio #shorts",
+ "etiquetas": [
+  "rape abisal",
+  "pez de las profundidades",
+  "océano",
+  "misterio",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Un pez de las profundidades acaba de ser grabado comiendo. Y su boca no muerde: aspira.",
+   "texto": "SU BOCA NO MUERDE",
+   "resalta": "NO MUERDE",
+   "efecto": "flash",
+   "clips": [
+    "buscar:anglerfish deep sea dark water",
+    "buscar:fish mouth wide open close up"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Vive a unos quinientos metros de profundidad, en la oscuridad total, con una luz colgando de la cara.",
+   "texto": "QUINIENTOS METROS",
+   "arriba": "VIVE A",
+   "numero": "500",
+   "lugar": "COSTA DE NAMIBIA · 2021",
+   "clips": [
+    "buscar:pitch black ocean depth",
+    "buscar:bioluminescent light deep sea"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La mandíbula salta hacia delante, la boca se expande y la presa es succionada en una fracción de segundo.",
+   "texto": "UNA FRACCIÓN DE SEGUNDO",
+   "resalta": "FRACCIÓN",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:fish jaw protruding close up",
+    "buscar:small fish swallowed underwater"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero los propios científicos avisan: hubo un detalle del experimento que cambia cómo se entiende. ¿Tú qué crees que fue? Escríbelo.",
+   "texto": "¿QUÉ DETALLE FUE?",
+   "clips": [
+    "buscar:scientist laboratory tank looking",
+    "buscar:smartphone typing comment"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Mira el vídeo completo en el canal. Un pez que vive en la oscuridad, y que casi nadie había visto comer.",
+   "texto": "VÍDEO COMPLETO",
+   "resalta": "COMPLETO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "efecto": "suave",
+   "clips": [
+    "buscar:anglerfish glowing lure dark",
+    "buscar:dark deep ocean abyss"
+   ]
+  }
+ ]
+}
