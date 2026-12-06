@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-06-stonehenge-piedra-altar-sin-origen",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Misterio visual · Stonehenge",
+ "titulo": "¿De dónde vino la PIEDRA de Stonehenge? 🗿",
+ "descripcion": "Una piedra de seis toneladas, cinco mil años en Stonehenge y ningún origen seguro. ¿Tú de dónde crees que vino? La historia completa, en el vídeo largo del canal.\n\n#stonehenge #misterio #arqueologia #shorts",
+ "etiquetas": [
+  "Stonehenge",
+  "piedra del altar",
+  "misterio",
+  "arqueología",
+  "shorts"
+ ],
+ "musica": "misterio",
+ "escenas": [
+  {
+   "tipo": "frase",
+   "voz": "Una piedra de seis toneladas lleva cinco mil años en Stonehenge. Y nadie sabe de dónde vino.",
+   "texto": "NADIE SABE DE DÓNDE VINO",
+   "resalta": "NADIE",
+   "efecto": "flash",
+   "clips": [
+    "buscar:stonehenge aerial sunrise",
+    "buscar:huge stone close up"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Primero dijeron Gales. Luego, a setecientos cincuenta kilómetros, el noreste de Escocia.",
+   "texto": "KILÓMETROS",
+   "arriba": "HASTA",
+   "numero": "750",
+   "lugar": "STONEHENGE · INGLATERRA",
+   "clips": [
+    "buscar:map of britain old paper",
+    "buscar:scotland coast cliffs"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero un nuevo estudio dice que ese lugar es muy improbable. Y que tampoco es del sur.",
+   "texto": "MUY IMPROBABLE",
+   "resalta": "IMPROBABLE",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:geologist lab rock sample",
+    "buscar:scientist microscope"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿de dónde vino? ¿Escocia, el norte de Inglaterra, Irlanda? Dímelo en los comentarios.",
+   "texto": "¿DE DÓNDE VINO?",
+   "clips": [
+    "buscar:foggy stone circle mysterious",
+    "buscar:person typing comment smartphone"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y hay un detalle: no pueden llevarse ni un trozo. Mira el vídeo completo en el canal.",
+   "texto": "NI UN TROZO",
+   "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL",
+   "efecto": "suave",
+   "resalta": "TROZO",
+   "clips": [
+    "buscar:hand touching ancient stone",
+    "buscar:stonehenge dusk"
+   ]
+  }
+ ]
+}

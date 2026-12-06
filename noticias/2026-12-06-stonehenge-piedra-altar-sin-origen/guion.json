@@ -1,0 +1,510 @@
+{
+ "id": "2026-12-06-stonehenge-piedra-altar-sin-origen",
+ "cinta": "The Sentinel Global · Misterio visual · Stonehenge · La piedra sin origen",
+ "titulo": "La PIEDRA de Stonehenge que nadie sabe de dónde vino 🗿",
+ "descripcion": "Una piedra de seis toneladas lleva cinco mil años en Stonehenge… y un nuevo estudio acaba de dejarla sin origen. Primero dijeron Gales, luego el noreste de Escocia; ahora los geólogos descartan también ese lugar y la lista de sospechosos se alarga. Te contamos qué se sabe, qué es solo hipótesis y por qué no pueden ni tocar la piedra.\n\nSuscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.\n\n#stonehenge #misterio #arqueologia #ciencia #historia",
+ "etiquetas": [
+  "Stonehenge",
+  "piedra del altar",
+  "Altar Stone",
+  "misterio",
+  "arqueología",
+  "Escocia",
+  "Gales",
+  "Duncan Pirrie",
+  "Nature",
+  "geología",
+  "origen desconocido",
+  "misterio visual"
+ ],
+ "fuentes": [
+  "https://www.smithsonianmag.com/smart-news/where-did-stonehenges-mysterious-six-ton-altar-stone-really-come-from-geologists-rule-out-the-scottish-hypothesis-as-search-deepens-180989833/",
+  "https://www.lyellcollection.org/doi/full/10.1144/jgs2026-090",
+  "https://www.ancient-origins.net/news-history-archaeology/stonehenge-altar-stone-source-search-not-over-00128369",
+  "https://www.nature.com/articles/s41586-024-07652-1",
+  "https://theconversation.com/the-altar-stone-of-stonehenge-came-from-an-unexpectedly-distant-place-new-study-reveals-232391",
+  "https://onlinelibrary.wiley.com/doi/full/10.1002/jqs.70080",
+  "https://www.abc.com.py/ciencia/2026/06/04/stonehenge-el-altar-habria-llegado-desde-escocia-gracias-al-hielo-glaciar/",
+  "https://en.wikipedia.org/wiki/Altar_Stone_(Stonehenge)"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "LA PIEDRA SIN ORIGEN",
+  "NOTICIA EN DESARROLLO",
+  "DETRÁS DEL MISTERIO",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "¿DE DÓNDE VINO?",
+  "rojo": "6 TONELADAS",
+  "escena": 1
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Una piedra de seis toneladas lleva cinco mil años en Stonehenge. Y acaba de quedarse sin origen. Nadie sabe de dónde vino.",
+   "texto": "QUEDARSE SIN ORIGEN",
+   "efecto": "flash",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Journal of the Geological Society",
+   "musica": "misterio",
+   "clips": [
+    "buscar:stonehenge aerial sunrise @en Stonehenge",
+    "buscar:huge standing stones close up @una piedra de seis toneladas",
+    "buscar:question mark dark mystery @sin origen"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Primero dijeron Gales. Después, el noreste de Escocia. Y un nuevo estudio dice que ese lugar tampoco encaja.",
+   "texto": "TAMPOCO ENCAJA",
+   "resalta": "TAMPOCO",
+   "lugar": "STONEHENGE · INGLATERRA · DIC 2026",
+   "clips": [
+    "buscar:map of britain old paper @Gales",
+    "buscar:scotland highlands aerial @el noreste de Escocia",
+    "buscar:scientist looking microscope @un nuevo estudio"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿De dónde sacaron los constructores esa roca? Y al final te cuento por qué los científicos no pueden coger ni un trocito de ella.",
+   "texto": "¿DE DÓNDE SACARON ESO?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:neolithic people carrying stone drawing @los constructores",
+    "buscar:geologist hand holding rock sample @esa roca",
+    "buscar:museum glass display stone fragment @ni un trocito"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Stonehenge, en el sur de Inglaterra, es uno de los monumentos más famosos del mundo. Sus piedras gigantes se levantaron hace unos cinco mil años.",
+   "texto": "HACE CINCO MIL AÑOS",
+   "resalta": "CINCO MIL",
+   "fuente": "Wikipedia",
+   "clips": [
+    "buscar:stonehenge wide shot green field @en el sur de Inglaterra",
+    "buscar:stonehenge stones close up cloudy @sus piedras gigantes",
+    "buscar:ancient stone circle sunset @hace unos cinco mil años"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Pero no todas las piedras son iguales. Hay gigantes locales, hay rocas traídas de lejos, y hay una que no encaja con ninguna.",
+   "items": [
+    "GIGANTES LOCALES",
+    "ROCAS TRAÍDAS DE LEJOS",
+    "UNA QUE NO ENCAJA"
+   ],
+   "clips": [
+    "buscar:large boulders field @gigantes locales",
+    "buscar:truck transporting big rock road @rocas traídas de lejos",
+    "buscar:single stone lying on grass @una que no encaja"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las más grandes salieron de unos veinticinco kilómetros de distancia. Las piedras azules, más pequeñas, viajaron desde Gales, a unos doscientos veinticinco.",
+   "texto": "UNOS DOSCIENTOS VEINTICINCO",
+   "clips": [
+    "buscar:big sandstone blocks quarry @las más grandes",
+    "buscar:blue grey rocks wales hills @desde Gales",
+    "buscar:long road through countryside aerial @doscientos veinticinco"
+   ]
+  },
+  {
+   "tipo": "grafico",
+   "voz": "Compara las distancias. Veinticinco, doscientos veinticinco… y la piedra del altar, al menos setecientos cincuenta, según el estudio de dos mil veinticuatro.",
+   "titulo": "DISTANCIA DE CADA PIEDRA (KM)",
+   "valor": "750",
+   "unidad": "KM (ESTIMACIÓN 2024)",
+   "barras": [
+    {
+     "l": "Piedras grandes",
+     "v": 25
+    },
+    {
+     "l": "Piedras azules",
+     "v": 225
+    },
+    {
+     "l": "Piedra del altar",
+     "v": 750
+    }
+   ],
+   "clips": [
+    "buscar:map route lines animation dark @las distancias"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Esa piedra del altar pesa unas seis toneladas y mide casi cinco metros de largo. Hoy está tumbada, en el centro del monumento, parcialmente cubierta por otras piedras caídas.",
+   "texto": "TONELADAS",
+   "arriba": "PESA",
+   "numero": "6",
+   "clips": [
+    "buscar:heavy stone slab lying ground @tumbada",
+    "buscar:crane lifting heavy block @seis toneladas",
+    "buscar:stonehenge center stones fallen @en el centro del monumento"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y es distinta a todas: es arenisca, una roca hecha de arena compactada durante millones de años. No es roca ígnea como las piedras azules.",
+   "texto": "ES ARENISCA",
+   "resalta": "ARENISCA",
+   "clips": [
+    "buscar:sandstone layers close up @arenisca",
+    "buscar:sand grains macro @arena compactada",
+    "buscar:volcanic rock texture dark @roca ígnea"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Durante décadas se pensó que venía de Gales, igual que las piedras azules. Parecía lógico: la misma región, el mismo tipo de viaje.",
+   "texto": "VENÍA DE GALES",
+   "musica": "curiosidad",
+   "clips": [
+    "buscar:welsh countryside hills @de Gales",
+    "buscar:old photograph archaeology dig @durante décadas",
+    "buscar:ancient road path through hills @el mismo tipo de viaje"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Pero en dos mil veinticuatro llegó el primer golpe. Un equipo de la Universidad Curtin, en Australia, publicó en la revista Nature que la piedra no venía de Gales.",
+   "texto": "NO VENÍA DE GALES",
+   "efecto": "flash",
+   "etiqueta": "ESTUDIO",
+   "fuente": "Nature (2024)",
+   "musica": "tension",
+   "clips": [
+    "buscar:university laboratory scientists @un equipo de la Universidad Curtin",
+    "buscar:australia perth aerial @en Australia",
+    "buscar:scientific journal pages close up @la revista Nature"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Analizaron la edad de granos minúsculos de minerales dentro de la roca. Y el resultado apuntaba a un lugar lejísimo: el noreste de Escocia.",
+   "texto": "EL NORESTE DE ESCOCIA",
+   "resalta": "ESCOCIA",
+   "lugar": "CUENCA DE ORCADIA · ESCOCIA",
+   "clips": [
+    "buscar:microscope mineral crystals @granos minúsculos de minerales",
+    "buscar:scotland orkney coast cliffs @el noreste de Escocia"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Setecientos cincuenta kilómetros como mínimo. Una roca de seis toneladas, hace cinco mil años, sin motores ni carreteras.",
+   "texto": "KILÓMETROS",
+   "arriba": "COMO MÍNIMO",
+   "numero": "750",
+   "clips": [
+    "buscar:long empty road mountains @setecientos cincuenta kilómetros",
+    "buscar:heavy rock close up @una roca de seis toneladas",
+    "buscar:prehistoric hut landscape @sin motores ni carreteras"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Piénsalo: mover una piedra así exigió organización, tiempo y mucha gente. Quien lo hizo tenía una razón muy poderosa.",
+   "texto": "UNA RAZÓN MUY PODEROSA",
+   "resalta": "PODEROSA",
+   "clips": [
+    "buscar:group of people pulling heavy load rope @mucha gente",
+    "buscar:ancient ritual fire night @una razón muy poderosa"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "¿Cómo la movieron? Se ha propuesto barcos por la costa, o arrastrarla sobre hielo glaciar. Pero son hipótesis: nadie lo ha demostrado.",
+   "texto": "SON HIPÓTESIS",
+   "resalta": "HIPÓTESIS",
+   "clips": [
+    "buscar:wooden boat sea waves @barcos por la costa",
+    "buscar:glacier ice sheet aerial @hielo glaciar",
+    "buscar:question mark chalkboard @nadie lo ha demostrado"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Y por qué tanto esfuerzo por una sola piedra? Una idea: fue un regalo del norte de Escocia, una señal de alianza. Otra vez, solo una idea.",
+   "texto": "¿UN REGALO?",
+   "musica": "misterio",
+   "clips": [
+    "buscar:gift box wrapped dark @un regalo",
+    "buscar:two people handshake silhouette @una señal de alianza",
+    "buscar:stone monument night stars @una sola piedra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hasta aquí, la versión que se repetía en titulares: Escocia, un viaje épico, un regalo. Una historia redonda. Demasiado redonda.",
+   "texto": "DEMASIADO REDONDA",
+   "resalta": "REDONDA",
+   "clips": [
+    "buscar:newspaper headlines pile close up @en titulares",
+    "buscar:perfect circle shape dark @una historia redonda"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero entonces, estos días, la historia da un giro que nadie esperaba.",
+   "texto": "UN GIRO QUE NADIE ESPERABA",
+   "efecto": "temblor",
+   "resalta": "NADIE",
+   "clips": [
+    "buscar:dark clouds timelapse over field",
+    "buscar:flash of light lightning storm @un giro"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Un nuevo estudio, publicado en el Journal of the Geological Society, dice que el noreste de Escocia es muy improbable como origen de la piedra.",
+   "texto": "MUY IMPROBABLE",
+   "etiqueta": "NUEVO ESTUDIO",
+   "fuente": "Journal of the Geological Society",
+   "musica": "tension",
+   "efecto": "flash",
+   "clips": [
+    "buscar:geology journal paper scientist reading @un nuevo estudio",
+    "buscar:scotland map pin red @el noreste de Escocia",
+    "buscar:geologist field rocks hammer @de la piedra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo lidera el geólogo Duncan Pirrie, de la Universidad de Gales del Sur. Su equipo quiso comprobar con más detalle la teoría de Escocia.",
+   "texto": "DUNCAN PIRRIE",
+   "resalta": "PIRRIE",
+   "lugar": "UNIVERSIDAD DE GALES DEL SUR",
+   "clips": [
+    "buscar:geologist working lab portrait @el geólogo",
+    "buscar:university campus wales @la Universidad de Gales del Sur",
+    "buscar:researchers discussing data screen @su equipo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Pero hay un problema enorme. ¿Cómo estudias una piedra de Stonehenge, si no puedes llevarte ni un trozo?",
+   "texto": "¿NI UN TROZO?",
+   "clips": [
+    "buscar:hand reaching to touch ancient stone @una piedra de Stonehenge",
+    "buscar:rock core drill sample @un trozo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Stonehenge es Patrimonio de la Humanidad. La piedra no se puede muestrear directamente. Así que los científicos tuvieron que ingeniárselas.",
+   "texto": "TUVIERON QUE INGENIÁRSELAS",
+   "resalta": "INGENIÁRSELAS",
+   "clips": [
+    "buscar:world heritage monument tourists @Patrimonio de la Humanidad",
+    "buscar:scientists thinking whiteboard ideas @tuvieron que ingeniárselas"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Usaron ocho fragmentos vinculados a la piedra y guardados en museos, y un aparato portátil de rayos X sobre las zonas visibles.",
+   "items": [
+    "OCHO FRAGMENTOS",
+    "GUARDADOS EN MUSEOS",
+    "APARATO PORTÁTIL DE RAYOS X"
+   ],
+   "clips": [
+    "buscar:small rock fragments table @ocho fragmentos",
+    "buscar:museum archive storage shelves @guardados en museos",
+    "buscar:handheld xrf analyzer rock @un aparato portátil de rayos X"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Compararon todo con rocas de la cuenca de Orcadia, en el noreste de Escocia. Y aquí viene lo inesperado: no coincidían.",
+   "texto": "NO COINCIDÍAN",
+   "efecto": "flash",
+   "resalta": "COINCIDÍAN",
+   "clips": [
+    "buscar:orkney islands sandstone cliffs @la cuenca de Orcadia",
+    "buscar:comparison two rock samples side by side @compararon todo",
+    "buscar:red cross mark failure @no coincidían"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Dos equipos, dos conclusiones. Los autores del estudio de dos mil veinticuatro afinaron su idea en un trabajo posterior. El nuevo estudio dice que no encaja.",
+   "texto": "DOS EQUIPOS, DOS CONCLUSIONES",
+   "fuente": "Journal of Quaternary Science",
+   "clips": [
+    "buscar:two scientists disagreeing debate @dos equipos",
+    "buscar:research paper pages turning @un trabajo posterior"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "El estudio descarta el sur de Gran Bretaña, con total seguridad. Y también las zonas de Escocia que se habían señalado, incluida la cuenca de Orcadia.",
+   "items": [
+    "DESCARTA EL SUR",
+    "ZONAS DE ESCOCIA",
+    "LA CUENCA DE ORCADIA"
+   ],
+   "clips": [
+    "buscar:britain map south highlighted @el sur de Gran Bretaña",
+    "buscar:scotland map highlands @zonas de Escocia",
+    "buscar:geology map colored layers @la cuenca de Orcadia"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Entonces, ¿de dónde viene? Aquí va la parte más inquietante: los científicos todavía no lo saben.",
+   "texto": "¿DE DÓNDE VIENE?",
+   "efecto": "temblor",
+   "musica": "tension",
+   "clips": [
+    "buscar:foggy stone circle mysterious @de dónde viene",
+    "buscar:scientist puzzled looking at rock @todavía no lo saben"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Los candidatos que quedan: otras zonas de Escocia, el norte de Inglaterra, o Irlanda. Son posibilidades, no conclusiones.",
+   "items": [
+    "OTRAS ZONAS DE ESCOCIA",
+    "EL NORTE DE INGLATERRA",
+    "IRLANDA"
+   ],
+   "clips": [
+    "buscar:scotland landscape lochs @otras zonas de Escocia",
+    "buscar:northern england moors @el norte de Inglaterra",
+    "buscar:ireland coast green cliffs @Irlanda"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Ojo, que se entienda: el estudio no dice que sea de Irlanda. Dice dónde no está. Y la lista se alarga.",
+   "texto": "LA LISTA SE ALARGA",
+   "resalta": "ALARGA",
+   "clips": [
+    "buscar:list notebook pen writing @la lista",
+    "buscar:map pins many locations @dónde no está"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "El equipo trabajó con solo ocho fragmentos. Ocho trocitos para resolver el viaje de una roca de seis toneladas.",
+   "texto": "FRAGMENTOS",
+   "arriba": "SOLO",
+   "numero": "8",
+   "clips": [
+    "buscar:eight small stones row @ocho fragmentos",
+    "buscar:big boulder next to small pebbles @una roca de seis toneladas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "En internet verás titulares que dicen «revelan el verdadero origen». Cuidado. Ninguno de los estudios ha cerrado el caso.",
+   "texto": "NINGUNO HA CERRADO EL CASO",
+   "resalta": "CUIDADO",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:smartphone scrolling news headlines @titulares",
+    "buscar:warning sign red @cuidado"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Por eso importa tanto. Si sabes de dónde salió, sabes hasta dónde llegaba la red de contactos de quienes levantaron Stonehenge.",
+   "texto": "HASTA DÓNDE LLEGABA",
+   "resalta": "LLEGABA",
+   "musica": "epica",
+   "clips": [
+    "buscar:ancient trade route map animation @hasta dónde llegaba",
+    "buscar:people gathering at stone monument dawn @quienes levantaron Stonehenge"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Hubo rutas, acuerdos y viajes por mar entre pueblos que ni imaginamos? No lo sabemos. Pero esta roca podría contarlo.",
+   "texto": "RUTAS, ACUERDOS Y VIAJES",
+   "clips": [
+    "buscar:ancient boat sailing misty sea @viajes por mar",
+    "buscar:old stone close up texture moss @esta roca"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y aquí está la revelación que te prometí: no es una respuesta, es una pregunta nueva. Tras dos estudios, la piedra sigue sin origen seguro.",
+   "texto": "SIGUE SIN ORIGEN SEGURO",
+   "efecto": "flash",
+   "resalta": "PREGUNTA",
+   "musica": "epica",
+   "clips": [
+    "buscar:stone circle night spotlight dramatic @la revelación",
+    "buscar:question mark glowing dark @una pregunta nueva"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Un detalle importante: nadie dice que el estudio de dos mil veinticuatro fuera inventado. Hay desacuerdo entre expertos. Así funciona la ciencia.",
+   "texto": "ASÍ FUNCIONA LA CIENCIA",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:scientists meeting discussion table @entre expertos",
+    "buscar:laboratory work microscope @la ciencia"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Lo que sabemos: pesa seis toneladas. Lo que no sabemos: de dónde vino, cómo llegó y para qué.",
+   "items": [
+    "PESA SEIS TONELADAS",
+    "DE DÓNDE VINO",
+    "CÓMO LLEGÓ",
+    "PARA QUÉ"
+   ],
+   "efecto": "suave",
+   "clips": [
+    "buscar:heavy weight scale stone @pesa seis toneladas",
+    "buscar:foggy path in the distance @de dónde vino",
+    "buscar:silhouette standing among stones @para qué"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cinco mil años después, una roca nos recuerda algo: lo que creíamos resuelto puede volver a abrirse.",
+   "texto": "VOLVER A ABRIRSE",
+   "efecto": "suave",
+   "resalta": "ABRIRSE",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:stonehenge sunset silhouette @cinco mil años después",
+    "buscar:door opening light slowly @volver a abrirse"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y tú, ¿de dónde crees que vino? ¿Escocia, Irlanda, el norte de Inglaterra? Escríbelo en los comentarios.",
+   "texto": "¿DE DÓNDE CREES QUE VINO?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:person typing comment smartphone @en los comentarios",
+    "buscar:scotland ireland england map @Escocia"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Suscríbete para enterarte antes que nadie. Porque cuando la ciencia cambia de idea, aquí te lo contamos.",
+   "texto": "SUSCRÍBETE",
+   "chapa": "SUSCRÍBETE 🔔",
+   "efecto": "suave",
+   "resalta": "SUSCRÍBETE",
+   "clips": [
+    "buscar:stonehenge dusk timelapse stars @Suscríbete",
+    "buscar:night sky milky way stone @la ciencia"
+   ]
+  }
+ ]
+}
