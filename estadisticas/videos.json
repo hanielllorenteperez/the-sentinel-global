@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-06T00:09:22Z",
+ "leido": "2026-12-06T07:39:51Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 14,
   "suscriptores_ocultos": false,
   "vistas": 12476,
-  "videos": 87
+  "videos": 89
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -379,7 +379,7 @@
   "bATC_ikYR_Q": {
    "titulo": "Le preguntó a la IA cómo robar una camioneta… y DELATÓ a toda su banda 📱🚨",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -555,7 +555,7 @@
   "ruYbx79ff5Y": {
    "titulo": "Una ROCA del espacio se ACELERA sola 🛰️ ¿es una sonda perdida?",
    "visible": "public",
-   "vistas": 11,
+   "vistas": 12,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -603,7 +603,7 @@
   "QpFHNocntQ4": {
    "titulo": "Un BARCO de 86 metros se queda CLAVADO bajo un puente… ¿cómo? 🚢",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -611,7 +611,7 @@
   "rSRp-hZXrmk": {
    "titulo": "¿Cómo se queda un BARCO de 86 metros bajo un puente? 🚢🌫️ #shorts",
    "visible": "public",
-   "vistas": 251,
+   "vistas": 348,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -627,15 +627,15 @@
   "bCEog3PKgKc": {
    "titulo": "Un CRÁNEO guardado 150 años en un cajón 🦖 ¿qué escondía? #shorts",
    "visible": "public",
-   "vistas": 834,
-   "likes": 6,
+   "vistas": 838,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "6TtO7_uMAx4": {
    "titulo": "Una PLANCHA de tortillas en la tumba de un rey maya… ¿quién la dejó? 🏺",
    "visible": "public",
-   "vistas": 19,
+   "vistas": 20,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -643,8 +643,24 @@
   "jYtJRCtkZTg": {
    "titulo": "¿Una PLANCHA de tortillas en una tumba maya sellada? 🏺 #shorts",
    "visible": "public",
-   "vistas": 279,
+   "vistas": 376,
    "likes": 6,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "281ACsYDnTY": {
+   "titulo": "Un PEZ DE LAS PROFUNDIDADES grabado comiendo por primera vez… 😱",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "iWIeyZXWf1Q": {
+   "titulo": "¿Cómo COME este pez de las profundidades? 😱🌊 #shorts",
+   "visible": "public",
+   "vistas": 241,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   }
