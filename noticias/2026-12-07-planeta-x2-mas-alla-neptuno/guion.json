@@ -1,0 +1,564 @@
+{
+  "id": "2026-12-07-planeta-x2-mas-alla-neptuno",
+  "cinta": "The Sentinel Global · Última hora · Planeta X2 · Más allá de Neptuno · Hipótesis sin detectar",
+  "titulo": "¿Un PLANETA escondido tras Neptuno? Lo que dicen las órbitas 🪐",
+  "descripcion": "Un estudio publicado en Monthly Notices of the Royal Astronomical Society (Patryk Sofia Lykawka, Universidad Kindai) propone un planeta hipotético, el «Planeta X2», de 1,5 a 2 masas terrestres, a cientos de veces la distancia Tierra-Sol, para explicar las órbitas raras de objetos helados. Es una simulación: no se ha detectado. El Observatorio Vera Rubin podría ponerlo a prueba.\n\nSuscríbete para enterarte de las noticias más misteriosas antes que nadie.\n\n#PlanetaX2 #Neptuno #espacio #astronomia #misterio",
+  "etiquetas": [
+    "Planeta X2",
+    "planeta oculto",
+    "más allá de Neptuno",
+    "Planeta Nueve",
+    "sistema solar",
+    "astronomía",
+    "Observatorio Vera Rubin",
+    "Sedna",
+    "noticias de ciencia",
+    "misterio espacial"
+  ],
+  "fuentes": [
+    "https://ras.ac.uk/news-and-press/research-highlights/could-astronomers-be-closing-hidden-planet-beyond-neptune",
+    "https://www.newsweek.com/scientists-say-earth-sized-planet-could-be-hiding-beyond-neptune-12755805",
+    "https://www.thebrighterside.news/post/planet-x2-a-hidden-world-twice-earths-mass-could-be-lurking-beyond-neptune/",
+    "https://www.nacion.com/ciencia/planeta-x2-nuevo-estudio-halla-indicios-de-un/PX43GM2MJFCMPBSD6YI7KANYGM/story/"
+  ],
+  "miniatura": {
+    "texto": "PLANETA ESCONDIDO",
+    "rojo": "2 VECES LA TIERRA",
+    "escena": 18
+  },
+  "musica": "misterio",
+  "rotulos": [
+    "EN DIRECTO",
+    "HIPÓTESIS, NO HALLAZGO",
+    "DETRÁS DE LA VERDAD",
+    "ESPACIO PROFUNDO",
+    "LO QUE NO TE CUENTAN",
+    "INVESTIGACIÓN"
+  ],
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Más allá de Neptuno, en la oscuridad total, podría esconderse un planeta que nadie ha visto jamás.",
+      "clips": [
+        "buscar:deep space dark planet nebula",
+        "buscar:neptune blue planet rotating @Neptuno"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "UN PLANETA QUE NADIE HA VISTO",
+      "efecto": "flash",
+      "lugar": "SISTEMA SOLAR · DICIEMBRE 2026",
+      "fuente": "Royal Astronomical Society"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si el sistema solar tuviera un planeta escondido, justo ahí, y llevara toda la vida mirándonos?",
+      "clips": [
+        "buscar:dark space stars slow @el sistema solar",
+        "buscar:telescope looking at night sky @mirándonos"
+      ],
+      "texto": "¿UN PLANETA ESCONDIDO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un nuevo estudio dice que sí es posible. Y al final te cuento por qué los propios autores piden prudencia.",
+      "clips": [
+        "buscar:scientist computer screen simulation @nuevo estudio",
+        "buscar:night sky milky way timelapse @al final"
+      ],
+      "texto": "SÍ ES POSIBLE",
+      "resalta": "POSIBLE"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Primero, una cifra. Neptuno, el último planeta que conocemos, está a treinta veces la distancia entre la Tierra y el Sol.",
+      "clips": [
+        "buscar:solar system planets animation",
+        "buscar:neptune planet close up @Neptuno"
+      ],
+      "numero": "30",
+      "arriba": "NEPTUNO ESTÁ A",
+      "texto": "VECES LA DISTANCIA TIERRA-SOL",
+      "chapa": "UNIDADES ASTRONÓMICAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pues bien, el planeta del que hablamos estaría a entre trescientas cincuenta y quinientas veces esa distancia.",
+      "clips": [
+        "buscar:deep space void stars",
+        "buscar:spaceship distance galaxy @quinientas veces"
+      ],
+      "texto": "HASTA 500 VECES",
+      "resalta": "500",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Lo firma Patryk Sofia Lykawka, de la Universidad Kindai, en Japón, junto a colegas de Australia y Estados Unidos.",
+      "clips": [
+        "buscar:scientist working laptop office",
+        "buscar:university campus japan @Universidad Kindai",
+        "buscar:research team lab discussion @colegas"
+      ],
+      "titulo": "EL ESTUDIO",
+      "items": [
+        "PATRYK SOFIA LYKAWKA",
+        "UNIVERSIDAD KINDAI, JAPÓN",
+        "COLEGAS DE AUSTRALIA Y EE. UU."
+      ],
+      "fuente": "Monthly Notices of the RAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo publicó la revista Monthly Notices of the Royal Astronomical Society a finales de noviembre, y la sociedad lo difundió el tres de diciembre.",
+      "clips": [
+        "buscar:scientific journal pages close up",
+        "buscar:telescope observatory dome night @sociedad"
+      ],
+      "texto": "PUBLICADO A FINALES DE NOVIEMBRE",
+      "resalta": "NOVIEMBRE",
+      "chapa": "DIFUNDIDO EL 3 DE DICIEMBRE"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué alguien pensaría que hay un planeta ahí fuera, si nunca se ha visto ni un destello?",
+      "clips": [
+        "buscar:telescope night sky observatory",
+        "buscar:dark empty space @ni un destello"
+      ],
+      "texto": "¿POR QUÉ UN PLANETA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por una pista muy rara: unos objetos helados que giran allá lejos siguen órbitas que no deberían tener.",
+      "clips": [
+        "buscar:icy asteroid space rotating",
+        "buscar:comet ice tail space @objetos helados",
+        "buscar:orbit lines animation space @órbitas"
+      ],
+      "texto": "ÓRBITAS QUE NO DEBERÍAN EXISTIR",
+      "resalta": "NO DEBERÍAN"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los científicos estudiaron once de estos cuerpos, llamados objetos transneptunianos extremos. Entre ellos, uno famoso: Sedna.",
+      "clips": [
+        "buscar:ice frozen asteroid dark space",
+        "buscar:red planet dwarf small dark space @Sedna"
+      ],
+      "numero": "11",
+      "arriba": "OBJETOS HELADOS EXTREMOS",
+      "texto": "Y UNO FAMOSO: SEDNA",
+      "lugar": "BORDE DEL SISTEMA SOLAR",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Son mundos pequeños, helados, tan lejanos que tardan miles de años en dar una sola vuelta al Sol.",
+      "clips": [
+        "buscar:frozen planet surface ice",
+        "buscar:sun distant star space @al Sol",
+        "buscar:clock time lapse @miles de años"
+      ],
+      "texto": "MILES DE AÑOS POR VUELTA",
+      "resalta": "MILES DE AÑOS"
+    },
+    {
+      "tipo": "grafico",
+      "voz": "Para que te hagas una idea de las distancias, mira esta comparación, medida en unidades astronómicas.",
+      "clips": [
+        "buscar:solar system scale animation",
+        "buscar:distance measurement space"
+      ],
+      "titulo": "DISTANCIA AL SOL",
+      "valor": "500",
+      "unidad": "UA · EL PLANETA MÁS LEJANO SEGÚN EL ESTUDIO",
+      "barras": [
+        {
+          "l": "NEPTUNO",
+          "v": 30
+        },
+        {
+          "l": "PLUTÓN",
+          "v": 39
+        },
+        {
+          "l": "PX2 CERCA",
+          "v": 200
+        },
+        {
+          "l": "PX2 LEJOS",
+          "v": 500,
+          "destaca": true
+        }
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Con tanta distancia, la luz del Sol tardaría más de dos días en llegar hasta allí.",
+      "clips": [
+        "buscar:sun rays space light",
+        "buscar:clock ticking days @dos días"
+      ],
+      "texto": "LA LUZ TARDARÍA DOS DÍAS",
+      "resalta": "DOS DÍAS",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Piénsalo un momento: vivimos en el sistema solar, nuestro barrio cósmico, y todavía podría haber un mundo entero que no conocemos.",
+      "clips": [
+        "buscar:earth night city lights aerial",
+        "buscar:dark space stars slow @un mundo entero"
+      ],
+      "texto": "¿UN MUNDO QUE NO CONOCEMOS?",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero entonces, ¿qué empuja esos objetos para que se comporten así? Y aquí la historia se pone interesante.",
+      "clips": [
+        "buscar:mystery dark space nebula",
+        "buscar:gravity force space animation @empuja"
+      ],
+      "texto": "¿QUÉ LOS EMPUJA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Durante años, muchos astrónomos han sospechado de algo invisible. Un gran planeta, llamado Planeta Nueve, de cinco a diez veces la masa de la Tierra.",
+      "clips": [
+        "buscar:astronomer telescope looking",
+        "buscar:giant planet dark space rotating @Planeta Nueve",
+        "buscar:earth planet spinning @de la Tierra"
+      ],
+      "texto": "PLANETA NUEVE",
+      "resalta": "NUEVE",
+      "chapa": "HIPÓTESIS DESDE 2016"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Nadie lo ha encontrado. Y este nuevo estudio propone otra cosa, bastante más pequeña.",
+      "clips": [
+        "buscar:empty dark space stars",
+        "buscar:small planet moon space @más pequeña"
+      ],
+      "texto": "OTRA IDEA, MÁS PEQUEÑA",
+      "resalta": "MÁS PEQUEÑA"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama Planeta X2. O, para abreviar, P X dos.",
+      "clips": [
+        "buscar:dark planet space glowing edge",
+        "buscar:stars space slow zoom @P X dos"
+      ],
+      "etiqueta": "HIPOTÉTICO",
+      "texto": "PLANETA X2",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según el modelo, tendría entre una y media y dos veces la masa de la Tierra.",
+      "clips": [
+        "buscar:earth planet from space rotating",
+        "buscar:two planets size comparison space @Tierra"
+      ],
+      "numero": "1,5–2",
+      "arriba": "VECES LA MASA DE LA TIERRA",
+      "texto": "SEGÚN EL MODELO",
+      "chapa": "NO SE HA DETECTADO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Seguiría una órbita muy alargada, que lo llevaría hasta unas doscientas veces la distancia Tierra-Sol en su punto más cercano.",
+      "clips": [
+        "buscar:orbit ellipse animation space",
+        "buscar:sun star bright space @Sol"
+      ],
+      "texto": "UNA ÓRBITA MUY ALARGADA",
+      "resalta": "MUY ALARGADA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Recuerda esta cifra: doscientas unidades astronómicas, su punto más cercano al Sol. Es unas cinco veces más lejos que Plutón.",
+      "clips": [
+        "buscar:pluto dwarf planet close up",
+        "buscar:rocket launch slow motion @más lejos"
+      ],
+      "numero": "200",
+      "arriba": "SU PUNTO MÁS CERCANO",
+      "texto": "CINCO VECES MÁS LEJOS QUE PLUTÓN",
+      "chapa": "UNIDADES ASTRONÓMICAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ninguna sonda humana ha llegado tan lejos, así que ahora mismo solo podemos mirar con telescopios y calcular con ordenadores.",
+      "clips": [
+        "buscar:space probe spacecraft dark",
+        "buscar:scientist keyboard night @ordenadores"
+      ],
+      "texto": "SOLO PODEMOS CALCULAR",
+      "resalta": "CALCULAR"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y si el planeta existe, ¿cómo llegó hasta una órbita tan lejana, tan solitaria, tan fría?",
+      "clips": [
+        "buscar:frozen landscape cold wind",
+        "buscar:lonely planet dark space @tan solitaria"
+      ],
+      "texto": "¿CÓMO LLEGÓ TAN LEJOS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y cómo llegaron a esa idea? No miraron por un telescopio. Usaron algo muy distinto.",
+      "clips": [
+        "buscar:telescope night sky stars",
+        "buscar:supercomputer server room @algo muy distinto"
+      ],
+      "texto": "¿CÓMO LLEGARON AQUÍ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hicieron simulaciones por ordenador de los últimos cuatro mil quinientos millones de años del sistema solar.",
+      "clips": [
+        "buscar:computer simulation code screen",
+        "buscar:solar system animation orbit @del sistema solar",
+        "buscar:time lapse galaxy space @millones de años"
+      ],
+      "texto": "4.500 MILLONES DE AÑOS",
+      "resalta": "4.500 MILLONES",
+      "lugar": "SIMULACIÓN POR ORDENADOR",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Incluyeron un detalle clave: Neptuno no siempre estuvo donde está. Se fue desplazando hacia fuera, empujando un disco de hielo primitivo.",
+      "clips": [
+        "buscar:neptune blue planet orbit",
+        "buscar:ice particles disk space @disco de hielo",
+        "buscar:planet moving space animation @se fue desplazando"
+      ],
+      "texto": "NEPTUNO SE MOVIÓ",
+      "resalta": "SE MOVIÓ"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Luego probaron varios escenarios y compararon cada uno con lo que realmente se observa en el cielo.",
+      "clips": [
+        "buscar:scientist comparing graphs screen",
+        "buscar:data charts analysis computer @compararon"
+      ],
+      "titulo": "LA PRUEBA",
+      "items": [
+        "VARIOS ESCENARIOS",
+        "SIN PLANETA EXTRA",
+        "CON PLANETA EXTRA"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "voz": "Y el que mejor explicaba esas órbitas raras fue el que tenía un planeta escondido. Reproducía los once casos.",
+      "clips": [
+        "buscar:scientist surprised screen result",
+        "buscar:graph matching data lines @mejor"
+      ],
+      "numero": "11",
+      "arriba": "ÓRBITAS EXPLICADAS",
+      "texto": "CON EL PLANETA X2",
+      "chapa": "SEGÚN LA SIMULACIÓN",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su gravedad podría soltar a esos objetos de la influencia de Neptuno, o inclinar sus órbitas hasta ángulos enormes.",
+      "clips": [
+        "buscar:gravity space planet animation",
+        "buscar:icy objects orbit tilt animation @inclinar sus órbitas"
+      ],
+      "texto": "SU GRAVEDAD LOS EMPUJA",
+      "resalta": "GRAVEDAD"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿ya está resuelto? ¿Hay un planeta nuevo en el sistema solar? Aquí viene el giro.",
+      "clips": [
+        "buscar:question mark dark smoke",
+        "buscar:scientist thinking window @ya está resuelto"
+      ],
+      "texto": "¿YA ESTÁ RESUELTO?",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No. Y lo dicen los propios autores: las simulaciones no demuestran que el planeta exista.",
+      "clips": [
+        "buscar:red warning light dark",
+        "buscar:scientist shaking head desk @los propios autores"
+      ],
+      "texto": "NO LO DEMUESTRAN",
+      "resalta": "NO",
+      "efecto": "flash",
+      "fuente": "Royal Astronomical Society"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Su modelo reproduce varias rarezas, pero otras todavía no encajan. Lykawka reconoce que quedan diferencias por investigar.",
+      "clips": [
+        "buscar:puzzle pieces missing close up",
+        "buscar:scientist notes whiteboard @diferencias"
+      ],
+      "titulo": "LO QUE FALTA",
+      "items": [
+        "VARIAS RAREZAS SÍ ENCAJAN",
+        "OTRAS TODAVÍA NO ENCAJAN",
+        "QUEDAN DIFERENCIAS POR INVESTIGAR"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y hay más. Los modelos con planeta y sin planeta coinciden en algunas observaciones, así que ese ajuste tampoco prueba nada.",
+      "clips": [
+        "buscar:two graphs side by side screen",
+        "buscar:magnifying glass data @sin planeta"
+      ],
+      "texto": "EL AJUSTE NO PRUEBA NADA",
+      "resalta": "NO PRUEBA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿cómo se sabrá si está ahí? La respuesta mira hacia Chile.",
+      "clips": [
+        "buscar:mountain observatory night chile",
+        "buscar:telescope dome stars @Chile"
+      ],
+      "texto": "¿CÓMO SABERLO?",
+      "efecto": "temblor",
+      "lugar": "CERRO PACHÓN · CHILE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se llama Observatorio Vera Rubin, y fotografiará todo el cielo del sur una y otra vez durante años, en un sondeo llamado L S S T.",
+      "clips": [
+        "buscar:observatory telescope night sky",
+        "buscar:time lapse stars sky rotating @todo el cielo",
+        "buscar:camera telescope mirror close up @fotografiará"
+      ],
+      "texto": "FOTOGRAFIARÁ TODO EL CIELO",
+      "resalta": "TODO EL CIELO",
+      "fuente": "Royal Astronomical Society"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Si el planeta fuera lo bastante brillante, podría verlo directamente. Si no, podría descubrir otros cuerpos helados cuyas órbitas decidan la cuestión.",
+      "clips": [
+        "buscar:bright star appearing night sky",
+        "buscar:icy comet space close @cuerpos helados",
+        "buscar:scientist celebrating screen @la cuestión"
+      ],
+      "titulo": "DOS CAMINOS",
+      "items": [
+        "VERLO DIRECTAMENTE",
+        "OTROS CUERPOS HELADOS"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y fíjate en esto. Podría haber un planeta, dos, o ninguno. Planeta Nueve y Planeta X2 son ideas distintas, y las dos pueden ser falsas.",
+      "clips": [
+        "buscar:two planets dark space",
+        "buscar:space empty dark stars slow @ninguno"
+      ],
+      "texto": "UNO, DOS... O NINGUNO",
+      "resalta": "NINGUNO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Las fuentes tampoco coinciden del todo: según el medio, la órbita va de trescientas a quinientas cincuenta veces la distancia al Sol.",
+      "clips": [
+        "buscar:newspaper headlines close up",
+        "buscar:calculator numbers desk @las fuentes"
+      ],
+      "titulo": "LAS CIFRAS VARÍAN",
+      "items": [
+        "MASA: 1 A 2 TIERRAS",
+        "ÓRBITA: 300 A 550 UA"
+      ],
+      "fuente": "varias fuentes"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por eso la clave es esta palabra: hipotético. Es una idea nacida de un ordenador, no una foto de un planeta.",
+      "clips": [
+        "buscar:laptop code dark room",
+        "buscar:telescope eyepiece night sky @una foto"
+      ],
+      "texto": "HIPOTÉTICO",
+      "resalta": "HIPOTÉTICO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero la ciencia está llena de planetas que fueron una sospecha. En mil ochocientos cuarenta y seis, Neptuno se encontró así: alguien calculó dónde debía estar.",
+      "clips": [
+        "buscar:old astronomy books library",
+        "buscar:neptune planet blue close @Neptuno"
+      ],
+      "numero": "1846",
+      "arriba": "NEPTUNO FUE PRIMERO UN CÁLCULO",
+      "texto": "ALGUIEN CALCULÓ DÓNDE ESTABA",
+      "chapa": "HECHO HISTÓRICO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si dentro de unos años, una cámara en Chile encuentra un puntito donde nadie miraba?",
+      "clips": [
+        "buscar:tiny star dot telescope view",
+        "buscar:night sky camera lens @una cámara"
+      ],
+      "texto": "¿UN PUNTITO EN LA OSCURIDAD?",
+      "efecto": "temblor",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Quizá sea un planeta con el doble de masa que la Tierra, que lleva cuatro mil millones de años en silencio.",
+      "clips": [
+        "buscar:earth planet dark space glow",
+        "buscar:stars deep space silence @en silencio"
+      ],
+      "texto": "EN SILENCIO",
+      "resalta": "SILENCIO",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿O quizá no hay nada, y el misterio de esas órbitas es todavía más raro? Por ahora, nadie lo sabe.",
+      "clips": [
+        "buscar:empty dark space universe",
+        "buscar:scientist looking out window @nadie lo sabe"
+      ],
+      "texto": "NADIE LO SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Te leo en los comentarios: ¿crees que hay un planeta ahí fuera? Y suscríbete para enterarte antes que nadie.",
+      "clips": [
+        "buscar:night sky stars subscribe",
+        "buscar:milky way timelapse mountain @suscríbete"
+      ],
+      "texto": "SUSCRÍBETE",
+      "resalta": "SUSCRÍBETE",
+      "chapa": "ANTES QUE NADIE",
+      "musica": "reflexion"
+    }
+  ]
+}

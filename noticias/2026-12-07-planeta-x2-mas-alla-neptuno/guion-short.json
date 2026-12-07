@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-07-planeta-x2-mas-alla-neptuno",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Planeta X2 · Más allá de Neptuno",
+  "titulo": "¿Un PLANETA escondido tras Neptuno que nadie ha visto? 🪐",
+  "descripcion": "Un estudio propone un planeta hipotético más allá de Neptuno, el «Planeta X2». La historia completa, en el vídeo largo del canal.\n\n#PlanetaX2 #Neptuno #espacio #misterio",
+  "etiquetas": [
+    "Planeta X2",
+    "Neptuno",
+    "espacio",
+    "misterio",
+    "astronomía",
+    "shorts"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Podría haber un planeta escondido más allá de Neptuno. Y nadie lo ha visto jamás.",
+      "clips": [
+        "buscar:dark deep space planet silhouette"
+      ],
+      "texto": "UN PLANETA ESCONDIDO",
+      "resalta": "ESCONDIDO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un estudio dice que tendría el doble de masa que la Tierra, y estaría a quinientas veces la distancia al Sol.",
+      "clips": [
+        "buscar:earth planet spinning space",
+        "buscar:solar system distance animation @al Sol"
+      ],
+      "numero": "500",
+      "arriba": "VECES LA DISTANCIA AL SOL",
+      "texto": "UN PLANETA OCULTO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo deduce una simulación por ordenador, porque unos objetos helados se mueven de una forma que no debería existir.",
+      "clips": [
+        "buscar:icy asteroid space rotating",
+        "buscar:computer simulation screen @simulación"
+      ],
+      "texto": "ÓRBITAS QUE NO DEBERÍAN EXISTIR",
+      "resalta": "NO DEBERÍAN"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero ojo: es solo una hipótesis. Los propios autores dicen que no está demostrado.",
+      "clips": [
+        "buscar:red warning light dark"
+      ],
+      "texto": "NO ESTÁ DEMOSTRADO",
+      "resalta": "NO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú crees que hay un planeta ahí fuera? Escríbelo en los comentarios.",
+      "clips": [
+        "buscar:night sky stars telescope"
+      ],
+      "texto": "¿HAY UN PLANETA AHÍ FUERA?",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mira el vídeo completo en el canal, y descubre cómo podrían comprobarlo, y quizá nadie lo ha visto.",
+      "clips": [
+        "buscar:observatory telescope night sky"
+      ],
+      "texto": "MIRA EL VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+    }
+  ],
+  "musica": "misterio"
+}
