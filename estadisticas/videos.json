@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-07T00:18:31Z",
+ "leido": "2026-12-07T13:35:34Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 16,
   "suscriptores_ocultos": false,
-  "vistas": 14213,
-  "videos": 92
+  "vistas": 15310,
+  "videos": 96
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -315,7 +315,7 @@
   "seLEVbFpWqQ": {
    "titulo": "Piden CANCELAR esta serie de Netflix… y arrasa en todo el mundo 📺",
    "visible": "public",
-   "vistas": 13,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -491,7 +491,7 @@
   "hoJcvWMh1zc": {
    "titulo": "El SPARK AZUL del puente peatonal REAPARECIÓ: conductor esposado 🚨",
    "visible": "public",
-   "vistas": 31,
+   "vistas": 34,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -555,7 +555,7 @@
   "ruYbx79ff5Y": {
    "titulo": "Una ROCA del espacio se ACELERA sola 🛰️ ¿es una sonda perdida?",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -571,7 +571,7 @@
   "EaQNSVOEixY": {
    "titulo": "Una LUZ cruza el Popocatépetl y desaparece 🌋 ¿qué era?",
    "visible": "public",
-   "vistas": 24,
+   "vistas": 27,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -603,7 +603,7 @@
   "QpFHNocntQ4": {
    "titulo": "Un BARCO de 86 metros se queda CLAVADO bajo un puente… ¿cómo? 🚢",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -611,7 +611,7 @@
   "rSRp-hZXrmk": {
    "titulo": "¿Cómo se queda un BARCO de 86 metros bajo un puente? 🚢🌫️ #shorts",
    "visible": "public",
-   "vistas": 427,
+   "vistas": 467,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -635,7 +635,7 @@
   "6TtO7_uMAx4": {
    "titulo": "Una PLANCHA de tortillas en la tumba de un rey maya… ¿quién la dejó? 🏺",
    "visible": "public",
-   "vistas": 40,
+   "vistas": 64,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -643,7 +643,7 @@
   "jYtJRCtkZTg": {
    "titulo": "¿Una PLANCHA de tortillas en una tumba maya sellada? 🏺 #shorts",
    "visible": "public",
-   "vistas": 562,
+   "vistas": 631,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -651,7 +651,7 @@
   "w7WpqtPi_PQ": {
    "titulo": "Un BARCO flota sobre el mar y 31 millones no lo creen 🚢",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -659,8 +659,8 @@
   "-QlHqI4ZuSs": {
    "titulo": "¿Un BARCO flotando en el aire? 🚢 #shorts",
    "visible": "public",
-   "vistas": 127,
-   "likes": 2,
+   "vistas": 282,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
@@ -675,7 +675,7 @@
   "iWIeyZXWf1Q": {
    "titulo": "¿Cómo COME este pez de las profundidades? 😱🌊 #shorts",
    "visible": "public",
-   "vistas": 857,
+   "vistas": 869,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -683,7 +683,7 @@
   "ONX_f29FYPk": {
    "titulo": "La PIEDRA de Stonehenge que nadie sabe de dónde vino 🗿",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -691,8 +691,40 @@
   "yBQ_wCE_-CQ": {
    "titulo": "¿De dónde vino la PIEDRA de Stonehenge? 🗿 #shorts",
    "visible": "public",
-   "vistas": 278,
+   "vistas": 514,
    "likes": 2,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "1Rg7K4D-PPQ": {
+   "titulo": "Un PEZ que NADIE había visto vivo… salió del estómago de otro 😱",
+   "visible": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "jPskCciengk": {
+   "titulo": "¿De qué COLOR es este pez que nadie ha visto vivo? 🐟😱 #shorts",
+   "visible": "public",
+   "vistas": 211,
+   "likes": 4,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "YMhdQhMiOf8": {
+   "titulo": "¿Un PLANETA escondido tras Neptuno? Lo que dicen las órbitas 🪐",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "k2bI1fjfDe0": {
+   "titulo": "¿Un PLANETA escondido tras Neptuno que nadie ha visto? 🪐 #shorts",
+   "visible": "public",
+   "vistas": 19,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   }
