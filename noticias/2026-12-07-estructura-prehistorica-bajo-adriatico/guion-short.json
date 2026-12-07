@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-07-estructura-prehistorica-bajo-adriatico",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Estructura prehistórica · Mar Adriático",
+  "titulo": "Hallan 150 METROS de madera bajo el mar… ¿qué es? 🌊",
+  "descripcion": "Una estructura de madera de 150 metros, a cinco metros bajo el Adriático. Nadie sabe qué era ni de qué época es. La historia completa, en el vídeo largo del canal.\n\n#Arqueologia #Croacia #misterio #shorts",
+  "etiquetas": [
+    "estructura prehistórica",
+    "Adriático",
+    "Croacia",
+    "misterio",
+    "arqueología",
+    "shorts"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "A cinco metros bajo el mar, unos buzos tocaron vigas de madera que nadie debería haber visto.",
+      "clips": [
+        "buscar:underwater wooden beams diver"
+      ],
+      "texto": "VIGAS BAJO EL MAR",
+      "resalta": "VIGAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "numero",
+      "voz": "La estructura mide ciento cincuenta metros. Más larga que un campo de fútbol.",
+      "clips": [
+        "buscar:football stadium aerial",
+        "buscar:diver along seabed @ciento cincuenta metros"
+      ],
+      "numero": "150",
+      "arriba": "MIDE",
+      "texto": "METROS DE LARGO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Está en Croacia, en el Adriático. Y entre la madera aparecieron cerámica prehistórica y hojas de sílex.",
+      "clips": [
+        "buscar:croatia adriatic coast aerial",
+        "buscar:ancient pottery shards close up @cerámica prehistórica"
+      ],
+      "texto": "CERÁMICA Y SÍLEX",
+      "resalta": "SÍLEX"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Un puente? ¿Un dique? ¿La base de un edificio? Nadie sabe ni de qué época es.",
+      "clips": [
+        "buscar:mystery ancient ruins sea fog"
+      ],
+      "texto": "NADIE SABE QUÉ ES",
+      "resalta": "NADIE",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que era? Escríbelo en los comentarios.",
+      "clips": [
+        "buscar:diver exploring dark water"
+      ],
+      "texto": "¿QUÉ ERA?",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mira el vídeo completo en el canal. Y descubre qué dice la madera.",
+      "clips": [
+        "buscar:underwater light rays deep blue"
+      ],
+      "texto": "MIRA EL VÍDEO COMPLETO",
+      "resalta": "COMPLETO",
+      "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL"
+    }
+  ],
+  "musica": "misterio"
+}

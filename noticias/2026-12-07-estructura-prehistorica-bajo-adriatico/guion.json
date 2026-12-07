@@ -1,0 +1,514 @@
+{
+  "id": "2026-12-07-estructura-prehistorica-bajo-adriatico",
+  "cinta": "The Sentinel Global · Última hora · Estructura prehistórica · Mar Adriático · Croacia",
+  "titulo": "Hallan una ESTRUCTURA gigante bajo el mar y nadie sabe qué es 🌊",
+  "descripcion": "Arqueólogos de la Universidad de Zadar han encontrado, a cinco metros bajo el mar Adriático (Pakoštane, Croacia), una estructura de madera de unos 150 metros de largo. Aún no se sabe qué era ni de qué época es: hay muestras en análisis. Te cuento lo que se sabe, lo que no, y las teorías.\n\nSuscríbete para enterarte de las noticias más misteriosas antes que nadie.\n\n#Arqueologia #Croacia #misterio #historia #hallazgo",
+  "etiquetas": [
+    "estructura prehistórica",
+    "mar Adriático",
+    "Croacia",
+    "Pakoštane",
+    "arqueología subacuática",
+    "Neolítico",
+    "hallazgo arqueológico",
+    "misterio",
+    "Universidad de Zadar",
+    "historia"
+  ],
+  "fuentes": [
+    "https://total-croatia-news.com/news/pre-historic-structure/",
+    "https://www.croatiaweek.com/prehistoric-structure-discovered-croatia-adriatic/",
+    "https://archaeology.org/news/2026/12/03/prehistoric-wood-foundation-found-off-croatian-coast/",
+    "https://greekreporter.com/2026/12/03/prehistoric-structure-adriatic-sea/",
+    "https://www.archaeology.wiki/blog/2026/12/04/monumental-prehistoric-structure-discovered-off-croatian-coast/"
+  ],
+  "miniatura": {
+    "texto": "BAJO EL MAR",
+    "rojo": "150 METROS",
+    "escena": 14
+  },
+  "musica": "misterio",
+  "rotulos": [
+    "EN DIRECTO",
+    "HALLAZGO EN EL ADRIÁTICO",
+    "DETRÁS DE LA VERDAD",
+    "EDAD SIN CONFIRMAR",
+    "LO QUE NO TE CUENTAN",
+    "INVESTIGACIÓN"
+  ],
+  "escenas": [
+    {
+      "tipo": "titular",
+      "voz": "Bajo el mar Adriático, a cinco metros de profundidad, acaban de encontrar algo que no debería estar ahí.",
+      "clips": [
+        "buscar:underwater dark sea floor diver",
+        "buscar:adriatic sea coast aerial @Adriático"
+      ],
+      "texto": "ALGO NO DEBERÍA ESTAR AHÍ",
+      "etiqueta": "ÚLTIMA HORA",
+      "efecto": "flash",
+      "lugar": "PAKOŠTANE, CROACIA · DICIEMBRE 2026",
+      "fuente": "Universidad de Zadar"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Una línea de vigas de madera, de ciento cincuenta metros. ¿Quién la puso ahí, y para qué?",
+      "clips": [
+        "buscar:wooden beams underwater ancient @vigas de madera",
+        "buscar:diver swimming along seabed @ciento cincuenta metros"
+      ],
+      "texto": "¿QUIÉN LA PUSO AHÍ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Nadie lo sabe todavía. Y al final te cuento el dato que, si se confirma, cambiaría la edad de todo esto.",
+      "clips": [
+        "buscar:mystery ancient ruins sea fog",
+        "buscar:ocean waves slow motion @al final"
+      ],
+      "texto": "NADIE LO SABE TODAVÍA",
+      "resalta": "NADIE"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Primero, la cifra. La estructura mide unos ciento cincuenta metros de largo. Más que un campo de fútbol.",
+      "clips": [
+        "buscar:football stadium aerial @campo de fútbol",
+        "buscar:measuring tape ruler close up @ciento cincuenta metros"
+      ],
+      "texto": "METROS DE LARGO",
+      "numero": "150",
+      "arriba": "MIDE UNOS",
+      "chapa": "BAJO EL AGUA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y casi trece metros de ancho. Es una obra enorme, y estaba escondida a solo cinco metros bajo la superficie.",
+      "clips": [
+        "buscar:turquoise sea shallow water aerial",
+        "buscar:diver depth gauge underwater @cinco metros"
+      ],
+      "texto": "CINCO METROS BAJO EL MAR",
+      "resalta": "CINCO",
+      "lugar": "ENTRE PUNTA E ISLOTE BABULJAŠ"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Está en Croacia, cerca de Pakoštane, entre un punto de la costa llamado Punta y el pequeño islote de Babuljaš.",
+      "clips": [
+        "buscar:croatia coast village aerial",
+        "buscar:small rocky island sea @islote",
+        "buscar:fishing boat croatian coast"
+      ],
+      "titulo": "DÓNDE ESTÁ",
+      "items": [
+        "COSTA DE CROACIA",
+        "CERCA DE PAKOŠTANE",
+        "ISLOTE DE BABULJAŠ"
+      ],
+      "fuente": "Total Croatia News"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo es posible que una construcción así pasara desapercibida durante miles de años?",
+      "clips": [
+        "buscar:ancient wood timber texture close up",
+        "buscar:sunlight rays underwater sea @miles de años"
+      ],
+      "texto": "¿CÓMO PASÓ DESAPERCIBIDA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La respuesta empieza con el mar. Hace unos doce mil años, al acabar la última glaciación, el nivel del agua empezó a subir.",
+      "clips": [
+        "buscar:glacier ice melting @glaciación",
+        "buscar:sea waves rising coast storm @el nivel del agua"
+      ],
+      "texto": "EL MAR SUBIÓ",
+      "resalta": "SUBIÓ",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Con los siglos, tierras que eran costa o llanura quedaron sumergidas. Y con ellas, pueblos enteros que nadie recuerda.",
+      "clips": [
+        "buscar:flooded village water ruins",
+        "buscar:old stone wall underwater @pueblos enteros"
+      ],
+      "texto": "PUEBLOS ENTEROS BAJO EL AGUA",
+      "resalta": "ENTEROS"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un equipo de la Universidad de Zadar buscaba justo eso: poblados neolíticos hundidos a lo largo de la costa croata.",
+      "clips": [
+        "buscar:university researchers boat sea",
+        "buscar:archaeologist diving equipment @poblados neolíticos",
+        "buscar:scientists map sea coast"
+      ],
+      "texto": "BUSCABAN POBLADOS HUNDIDOS",
+      "etiqueta": "LA INVESTIGACIÓN",
+      "lugar": "UNIVERSIDAD DE ZADAR · CROACIA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El proyecto está financiado por la Fundación Croata de Ciencia y lo dirige el arqueólogo Mate Parica.",
+      "clips": [
+        "buscar:professor archaeologist portrait research @Mate Parica",
+        "buscar:research funding documents desk"
+      ],
+      "texto": "LO DIRIGE MATE PARICA",
+      "resalta": "PARICA",
+      "fuente": "Archaeology Magazine"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Lo que no esperaban era encontrar algo de este tamaño en unas simples excavaciones de prueba. ¿Qué habían tocado?",
+      "clips": [
+        "buscar:diver trowel excavation seabed @excavaciones de prueba",
+        "buscar:dark water bubbles underwater"
+      ],
+      "texto": "¿QUÉ HABÍAN TOCADO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Bajo el fondo marino aparecieron vigas de madera colocadas con orden. Una base, una cimentación, hecha por manos humanas.",
+      "clips": [
+        "buscar:wooden beams foundation ancient construction close up @vigas de madera",
+        "buscar:diver hand touching wood underwater @manos humanas"
+      ],
+      "texto": "UNA BASE HECHA POR HUMANOS",
+      "resalta": "HUMANOS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Por ahora solo han estudiado una parte muy pequeña. Todo lo demás sigue enterrado bajo la arena y el agua.",
+      "clips": [
+        "buscar:sand seabed dark underwater",
+        "buscar:diver exploring seafloor @arena"
+      ],
+      "texto": "PARTE PEQUEÑA",
+      "numero": "1",
+      "arriba": "SOLO SE HA EXCAVADO UNA",
+      "chapa": "EL RESTO, SIN TOCAR"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La madera suele pudrirse en pocos años. Pero bajo el mar, sin oxígeno y cubierta de sedimento, puede conservarse durante miles de años.",
+      "clips": [
+        "buscar:old wood decay close up @La madera",
+        "buscar:sediment seabed underwater @sedimento"
+      ],
+      "texto": "LA MADERA SOBREVIVIÓ",
+      "resalta": "SOBREVIVIÓ"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y junto a la madera encontraron fragmentos de cerámica prehistórica y hojas de sílex, afiladas como cuchillas.",
+      "clips": [
+        "buscar:ancient pottery shards close up @cerámica prehistórica",
+        "buscar:flint blade stone tool @hojas de sílex"
+      ],
+      "texto": "CERÁMICA Y SÍLEX",
+      "resalta": "SÍLEX",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y para qué servían esas hojas de sílex? Eran el acero de la Edad de Piedra: con ellas se cortaba carne, cuero y cuerda.",
+      "clips": [
+        "buscar:flint stone tool hands prehistoric @hojas de sílex",
+        "buscar:cutting leather knife close up @cuero"
+      ],
+      "texto": "EL ACERO DE LA EDAD DE PIEDRA",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero entonces, ¿qué era exactamente esa construcción? Aquí es donde los expertos se dividen.",
+      "clips": [
+        "buscar:archaeologists discussing ruins map",
+        "buscar:question mark chalkboard @los expertos"
+      ],
+      "texto": "¿QUÉ ERA ESA CONSTRUCCIÓN?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Hay tres ideas sobre la mesa: un puente antiguo, un dique que protegía la costa, o la base de un edificio mucho mayor.",
+      "clips": [
+        "buscar:ancient wooden bridge river @un puente",
+        "buscar:stone breakwater sea waves @un dique",
+        "buscar:ancient stone building ruins @un edificio"
+      ],
+      "titulo": "TRES TEORÍAS",
+      "items": [
+        "UN PUENTE ANTIGUO",
+        "UN DIQUE EN LA COSTA",
+        "LA BASE DE UN EDIFICIO"
+      ],
+      "fuente": "Greek Reporter"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los investigadores creen que la madera pudo servir de cimiento para una construcción de piedra. Pero es solo una idea.",
+      "clips": [
+        "buscar:stone masonry wall ancient @construcción de piedra",
+        "buscar:caution sign yellow close up @solo una idea"
+      ],
+      "texto": "SOLO ES UNA IDEA",
+      "resalta": "IDEA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y aquí viene un detalle que casi nadie cuenta: todavía no se sabe de qué época es. Esa es la gran incógnita.",
+      "clips": [
+        "buscar:old clock gears close up @época",
+        "buscar:hourglass sand falling @la gran incógnita"
+      ],
+      "texto": "¿DE QUÉ ÉPOCA ES?",
+      "resalta": "ÉPOCA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Mil años? ¿Cinco mil? ¿Más? Cada respuesta cambiaría lo que sabemos de quién vivía en esta costa.",
+      "clips": [
+        "buscar:timeline ancient history museum",
+        "buscar:ancient coast sunset prehistoric @esta costa"
+      ],
+      "texto": "¿CUÁNTOS AÑOS TIENE?",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Para averiguarlo, los arqueólogos tomaron muestras de la madera y las enviaron a analizar con carbono catorce.",
+      "clips": [
+        "buscar:laboratory sample test tube close up @muestras de la madera",
+        "buscar:scientist microscope laboratory @carbono catorce"
+      ],
+      "texto": "MUESTRAS A DATAR",
+      "resalta": "DATAR",
+      "fuente": "Total Croatia News"
+    },
+    {
+      "tipo": "lista",
+      "voz": "El carbono catorce mide cuánto queda de un isótopo en la madera. Así se calcula cuándo murió el árbol.",
+      "clips": [
+        "buscar:tree rings cut trunk close up @la madera",
+        "buscar:laboratory machine analysis @carbono catorce",
+        "buscar:forest tree falling @el árbol"
+      ],
+      "titulo": "CÓMO SE DATA",
+      "items": [
+        "SE TOMA UNA MUESTRA",
+        "SE MIDE EL CARBONO CATORCE",
+        "SE CALCULA CUÁNDO MURIÓ EL ÁRBOL"
+      ]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mientras llegan los resultados, un medio ya habla de una fecha: hacia el cuatro mil ochocientos antes de Cristo.",
+      "clips": [
+        "buscar:calendar pages flipping @una fecha",
+        "buscar:ancient stone age landscape @antes de Cristo"
+      ],
+      "texto": "¿HACIA EL 4800 A. C.?",
+      "resalta": "4800",
+      "efecto": "flash",
+      "fuente": "Un solo medio, sin confirmar"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero ojo: otras fuentes dicen que la edad exacta está por establecer. Hasta que llegue el análisis, es una cifra sin confirmar.",
+      "clips": [
+        "buscar:red warning light dark @sin confirmar",
+        "buscar:laboratory waiting results clock"
+      ],
+      "texto": "SIN CONFIRMAR",
+      "resalta": "SIN",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Si fuera cierta, hablaríamos de casi siete mil años. Más antiguo que las pirámides de Egipto y que Stonehenge.",
+      "clips": [
+        "buscar:egypt pyramids aerial @las pirámides",
+        "buscar:stonehenge sunrise @Stonehenge"
+      ],
+      "texto": "AÑOS DE ANTIGÜEDAD",
+      "numero": "7000",
+      "arriba": "CASI",
+      "chapa": "SI SE CONFIRMA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y quién era capaz de levantar algo así hace tanto tiempo, sin metal, sin ruedas y bajo un clima distinto?",
+      "clips": [
+        "buscar:neolithic village reconstruction @hace tanto tiempo",
+        "buscar:stone age tools hands working wood @sin metal"
+      ],
+      "texto": "¿QUIÉN LO CONSTRUYÓ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El Adriático es un viejo conocido de estos hallazgos. Hay otros poblados neolíticos hundidos en la costa croata.",
+      "clips": [
+        "buscar:croatian islands aerial adriatic",
+        "buscar:underwater neolithic site diver @poblados neolíticos"
+      ],
+      "texto": "NO ES EL PRIMERO",
+      "resalta": "PRIMERO",
+      "lugar": "COSTA CROATA · MAR ADRIÁTICO",
+      "fuente": "Croatia Week"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y cerca de la isla de Korčula, unos buscadores encontraron lo que parece una calzada prehistórica bajo el agua, de edad parecida.",
+      "clips": [
+        "buscar:ancient stone road path sea @una calzada",
+        "buscar:korcula island croatia aerial @Korčula"
+      ],
+      "texto": "UNA CALZADA BAJO EL MAR",
+      "resalta": "CALZADA",
+      "fuente": "Fox Weather"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si la costa croata esconde toda una civilización sumergida que apenas empezamos a ver?",
+      "clips": [
+        "buscar:lost city underwater ruins diver",
+        "buscar:dark sea depth blue gradient @civilización"
+      ],
+      "texto": "¿UNA CIVILIZACIÓN HUNDIDA?",
+      "efecto": "temblor",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cuidado con exagerar. Nadie ha dicho que sea una ciudad perdida, ni un templo. Hoy solo hay madera, cerámica y preguntas.",
+      "clips": [
+        "buscar:old wood beam seabed close up @madera",
+        "buscar:empty sea horizon calm @preguntas"
+      ],
+      "texto": "MADERA, CERÁMICA Y PREGUNTAS",
+      "resalta": "PREGUNTAS",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo que sí se sabe es que el trabajo apenas empieza. Habrá más campañas bajo el agua para abrir otras zonas.",
+      "clips": [
+        "buscar:research boat diving platform sea @bajo el agua",
+        "buscar:diver preparing equipment boat"
+      ],
+      "texto": "EL TRABAJO APENAS EMPIEZA",
+      "resalta": "EMPIEZA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Será un puente que unía la costa con el islote de Babuljaš? Es una posibilidad, pero nadie lo ha demostrado.",
+      "clips": [
+        "buscar:wooden bridge over sea island @un puente",
+        "buscar:small island sea aerial @islote de Babuljaš"
+      ],
+      "texto": "¿UN PUENTE A LA ISLA?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Además, es un hallazgo preliminar. Las medidas, la forma e incluso la función pueden cambiar cuando se excave más.",
+      "clips": [
+        "buscar:measuring tape close up @las medidas",
+        "buscar:archaeologist excavation notes @se excave más"
+      ],
+      "texto": "HALLAZGO PRELIMINAR",
+      "resalta": "PRELIMINAR"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Esto es lo que ya sabemos, y lo que todavía no.",
+      "clips": [
+        "buscar:notebook pen checklist desk",
+        "buscar:archaeologist writing notes field @lo que ya sabemos"
+      ],
+      "titulo": "LO QUE SABEMOS",
+      "items": [
+        "150 M DE LARGO, 13 DE ANCHO",
+        "VIGAS DE MADERA A 5 M",
+        "EDAD EXACTA: SIN CONFIRMAR",
+        "FUNCIÓN: UN MISTERIO"
+      ],
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y por qué importa esto a alguien que no es arqueólogo? Porque cambia cómo imaginamos a los primeros agricultores.",
+      "clips": [
+        "buscar:neolithic farmers field ancient @los primeros agricultores",
+        "buscar:people looking at old map table"
+      ],
+      "texto": "¿POR QUÉ IMPORTA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pensamos en ellos como gente sencilla, en cabañas. Pero una obra de ciento cincuenta metros exige organización y mucha gente trabajando junta.",
+      "clips": [
+        "buscar:large group people building construction @mucha gente",
+        "buscar:ancient hut village @cabañas"
+      ],
+      "texto": "ORGANIZACIÓN Y MUCHA GENTE",
+      "resalta": "ORGANIZACIÓN",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Y eso, si se confirma, sugiere comunidades más complejas de lo que creíamos hace miles de años, junto al mar.",
+      "clips": [
+        "buscar:ancient community people gathering fire",
+        "buscar:sea coast sunrise ancient @junto al mar"
+      ],
+      "texto": "MÁS COMPLEJOS DE LO QUE CREÍAMOS",
+      "resalta": "COMPLEJOS",
+      "etiqueta": "LA CLAVE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por eso los resultados de la madera pueden decirlo todo. Hasta entonces, el misterio sigue bajo el agua, en silencio.",
+      "clips": [
+        "buscar:wood sample laboratory results @los resultados",
+        "buscar:dark deep sea silence calm @en silencio"
+      ],
+      "texto": "EL MISTERIO SIGUE BAJO EL AGUA",
+      "resalta": "MISTERIO",
+      "musica": "reflexion",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que era: un puente, un dique o la base de algo enorme? Escríbelo en los comentarios.",
+      "clips": [
+        "buscar:ancient bridge sea fog @un puente",
+        "buscar:stone harbor ancient @un dique"
+      ],
+      "texto": "¿PUENTE, DIQUE O EDIFICIO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Suscríbete para enterarte antes que nadie cuando se sepa la edad de esta estructura que duerme bajo el Adriático.",
+      "clips": [
+        "buscar:underwater light rays deep blue @el Adriático",
+        "buscar:adriatic sea sunset waves"
+      ],
+      "texto": "SUSCRÍBETE Y ENTÉRATE",
+      "resalta": "SUSCRÍBETE",
+      "musica": "reflexion",
+      "efecto": "suave"
+    }
+  ]
+}
