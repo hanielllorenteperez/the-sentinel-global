@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-07-pez-del-estomago-42-anos-museo",
+ "cinta": "The Sentinel Global · Misterio visual · Pez hallado en el estómago de otro · Islas Ogasawara",
+ "titulo": "Un PEZ que NADIE había visto vivo… salió del estómago de otro 😱",
+ "descripcion": "Un pez de unos 8 centímetros, hallado en 1984 dentro del estómago de otro pez frente a las islas Ogasawara (Japón), acaba de ser descrito como especie nueva: Epigonus masamunei. Lleva 42 años guardado en un museo, solo se conoce un ejemplar y nadie sabe de qué color era ni cómo nada. Te contamos lo que sí se sabe, lo que no y la pregunta que sigue sin respuesta.\n\nSuscríbete para enterarte antes que nadie de los misterios que sí se pueden ver.\n\n#pez #especienueva #oceano #ciencia #misterio",
+ "etiquetas": [
+  "pez nuevo",
+  "especie nueva",
+  "Epigonus masamunei",
+  "pez de las profundidades",
+  "estómago de otro pez",
+  "museo Universidad de Tokio",
+  "Ogasawara",
+  "Ichthyological Research",
+  "océano profundo",
+  "misterio visual"
+ ],
+ "fuentes": [
+  "https://phys.org/news/2026-11-deep-sea-fish-species-stomach.html",
+  "https://scienceillustrated.com/nature/retrieved-from-a-depth-of-450-m-predatory-fish-turned-out-to-hold-a-huge-surprise-in-its-stomach",
+  "https://thegoodnewsbrief.com/stories/new-deep-sea-cardinalfish-species-identified-from-1984-stomach-contents-1hfz87y",
+  "https://en.clickpetroleoegas.com.br/deep-sea-fish-eaten-1984-new-species-epigonus-masamunei-davila",
+  "https://indiandefencereview.com/fish-swallowed-42-years-species-unknown/",
+  "https://es.gizmodo.com/descubren-nueva-especie-pez-estomago-otro-42-anos-2000275999",
+  "https://snob.ru/news/novyi-vid-glubokovodnoi-ryby-obnaruzhili-v-zheludke-khishchnika/",
+  "https://www.infobae.com/america/medio-ambiente/2026/12/04/descubren-una-nueva-especie-de-escorpion-en-el-desierto-de-atacama/",
+  "https://www.elheraldo.co/colombia/2026/12/06/sin-ojos-pero-con-mucho-por-revelar-descubren-nueva-especie-de-aracnido-en-cordoba/"
+ ],
+ "musica": "misterio",
+ "rotulos": [
+  "ÚLTIMA HORA",
+  "42 AÑOS EN UN MUSEO",
+  "NOTICIA EN DESARROLLO",
+  "BAJO EL OCÉANO",
+  "LO QUE NO TE CUENTAN"
+ ],
+ "miniatura": {
+  "texto": "NADIE LO HA VISTO VIVO",
+  "rojo": "42 AÑOS",
+  "escena": 2
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "voz": "Última hora. Un pez que nadie había visto jamás acaba de recibir nombre, después de pasar cuarenta y dos años guardado en un museo.",
+   "texto": "NADIE HABÍA VISTO JAMÁS",
+   "efecto": "flash",
+   "etiqueta": "ÚLTIMA HORA",
+   "fuente": "Ichthyological Research",
+   "clips": [
+    "buscar:deep sea fish dark water",
+    "buscar:museum shelves old specimens @guardado en un museo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Y lo más extraño es cómo llegó hasta allí. No lo pescó nadie. Estaba dentro del estómago de otro pez.",
+   "texto": "DENTRO DEL ESTÓMAGO",
+   "resalta": "ESTÓMAGO",
+   "clips": [
+    "buscar:small fish swimming dark blue water",
+    "buscar:fish skeleton x-ray @estómago de otro pez"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo se descubre una especie que llega ya sin vida? Quédate hasta el final, porque hay una pregunta que todavía no tiene respuesta.",
+   "texto": "¿CÓMO SE DESCUBRE?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:scientist examining specimen laboratory @se descubre una especie",
+    "buscar:dark deep ocean abyss @hasta el final"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Todo empieza en julio de mil novecientos ochenta y cuatro. Un buque de investigación pesca frente a Kita-iwo, una isla del archipiélago japonés de Ogasawara.",
+   "texto": "OCHENTA Y CUATRO",
+   "arriba": "JULIO DE",
+   "numero": "1984",
+   "lugar": "ISLA KITA-IWO · OGASAWARA · JAPÓN · 1984",
+   "clips": [
+    "buscar:research vessel ocean sunset",
+    "buscar:remote tropical island aerial pacific @una isla",
+    "buscar:fishing net hauling deck sea @pesca"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "En la captura hay un pez barba japonés. Parece uno más. Pero dentro de su estómago viaja otro pez, mucho más pequeño.",
+   "texto": "PARECE UNO MÁS",
+   "resalta": "UNO",
+   "clips": [
+    "buscar:silver fish on fishing boat deck close up @un pez barba",
+    "buscar:tiny fish close up macro @mucho más pequeño"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Que estuviera allí es fácil de entender. En el mar profundo, casi todo lo que cabe en una boca acaba dentro de ella.",
+   "texto": "TODO LO QUE CABE",
+   "resalta": "CABE",
+   "clips": [
+    "buscar:fish open mouth underwater",
+    "buscar:deep sea dark water particles @el mar profundo"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Mide unos ocho centímetros. Es un pez de aguas profundas. Y lleva una espina muy larga en la aleta de la espalda.",
+   "items": [
+    "OCHO CENTÍMETROS",
+    "AGUAS PROFUNDAS",
+    "UNA ESPINA MUY LARGA"
+   ],
+   "clips": [
+    "buscar:ruler measuring small fish @Mide unos ocho centímetros",
+    "buscar:deep blue ocean darkness @aguas profundas",
+    "buscar:fish dorsal fin spine close up @una espina muy larga"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero nadie lo describe como especie nueva. Termina en las colecciones del museo de la Universidad de Tokio.",
+   "texto": "UNIVERSIDAD DE TOKIO",
+   "resalta": "TOKIO",
+   "lugar": "TOKIO · MUSEO UNIVERSITARIO",
+   "clips": [
+    "buscar:tokyo skyline aerial",
+    "buscar:university museum corridor @del museo",
+    "buscar:storage drawers archive collection @las colecciones"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y allí espera. Un año. Diez. Veinte. Treinta. Hasta cumplir cuarenta y dos años dentro de una colección, sin que nadie lo mire con atención.",
+   "texto": "CUARENTA Y DOS AÑOS",
+   "arriba": "ESPERÓ",
+   "numero": "42",
+   "efecto": "suave",
+   "clips": [
+    "buscar:calendar pages flipping time passing @Un año",
+    "buscar:dusty archive shelves boxes @una colección"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Cuarenta y dos años después, un ictiólogo japonés, Okamoto, examina por fin ese pez con detalle.",
+   "texto": "EXAMINA POR FIN",
+   "resalta": "FIN",
+   "lugar": "AGENCIA JAPONESA DE INVESTIGACIÓN PESQUERA",
+   "fuente": "Ichthyological Research",
+   "clips": [
+    "buscar:scientist microscope laboratory close up @examina",
+    "buscar:researcher hands holding specimen jar @ese pez"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Pero aquí la historia da un giro. De esta especie solo se conoce un ejemplar. Uno. En todo el mundo.",
+   "texto": "UN EJEMPLAR",
+   "arriba": "SOLO SE CONOCE",
+   "numero": "1",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:single fish alone dark water @Uno",
+    "buscar:world globe slowly rotating @en todo el mundo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Piénsalo. Toda una especie, conocida por una única muestra que salió del estómago de otro animal.",
+   "texto": "UNA ÚNICA MUESTRA",
+   "resalta": "ÚNICA",
+   "clips": [
+    "buscar:single glass jar specimen lab @una única muestra",
+    "buscar:fish swimming deep ocean @otro animal"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "En taxonomía, al ejemplar único sobre el que se describe una especie se le suele llamar holotipo. ¿Puede bastar uno solo para demostrar algo así?",
+   "texto": "¿PUEDE BASTAR UNO?",
+   "clips": [
+    "buscar:magnifying glass examining small specimen @holotipo",
+    "buscar:scientist taking notes lab @demostrar"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Para identificarlo, Okamoto hizo tres cosas. Midió la cabeza, los ojos y las espinas. Contó las escamas. Y lo estudió con rayos X y tomografía.",
+   "items": [
+    "LA CABEZA, LOS OJOS",
+    "CONTÓ LAS ESCAMAS",
+    "RAYOS X Y TOMOGRAFÍA"
+   ],
+   "fuente": "Phys.org",
+   "clips": [
+    "buscar:digital caliper measuring fish head @Midió la cabeza",
+    "buscar:fish scales macro close up @las escamas",
+    "buscar:x-ray scan skeleton screen @rayos X y tomografía"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los rayos X y la tomografía permiten algo clave: ver el esqueleto por dentro sin romper un ejemplar que no se puede reemplazar.",
+   "texto": "SIN ROMPER",
+   "resalta": "ROMPER",
+   "clips": [
+    "buscar:ct scanner machine rotating @la tomografía",
+    "buscar:skeleton xray fish bones glowing @el esqueleto por dentro"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Qué buscaba? Una respuesta sencilla. ¿Este pez ya tiene nombre, o es algo que la ciencia nunca había descrito?",
+   "texto": "¿YA TIENE NOMBRE?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:old book taxonomy pages close up @ya tiene nombre",
+    "buscar:scientist thinking looking at screen @nunca había descrito"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo comparó con las especies conocidas de su grupo. Son los llamados cardenales de profundidad, la familia Epigonidae.",
+   "texto": "CARDENALES DE PROFUNDIDAD",
+   "resalta": "PROFUNDIDAD",
+   "clips": [
+    "buscar:red fish deep sea close up @cardenales de profundidad",
+    "buscar:scientist comparing specimens table @Lo comparó"
+   ]
+  },
+  {
+   "tipo": "grafico",
+   "voz": "Con este hallazgo, el género Epigonus suma cuarenta y cinco especies conocidas. Ocho de ellas viven en aguas de Japón.",
+   "titulo": "ESPECIES DEL GÉNERO EPIGONUS",
+   "valor": "45",
+   "unidad": "CONOCIDAS",
+   "barras": [
+    {
+     "l": "EN JAPÓN",
+     "v": 8
+    },
+    {
+     "l": "EN EL MUNDO",
+     "v": 45
+    }
+   ],
+   "clips": [
+    "buscar:ocean waves aerial japan coast",
+    "buscar:school of fish underwater @cuarenta y cinco especies"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Las medidas no coincidían con ninguna especie conocida. Ahí estaba la prueba que buscaba.",
+   "texto": "NINGUNA ESPECIE CONOCIDA",
+   "resalta": "NINGUNA",
+   "efecto": "flash",
+   "musica": "drama",
+   "clips": [
+    "buscar:scientist eureka looking at data @la prueba",
+    "buscar:laboratory measurement table notes @Las medidas"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "Es oficial. El dieciséis de noviembre de dos mil veintiséis, Ichthyological Research publica el estudio en línea: es una especie nueva para la ciencia.",
+   "texto": "ESPECIE NUEVA",
+   "etiqueta": "ES OFICIAL",
+   "fuente": "Ichthyological Research · Springer",
+   "lugar": "16 NOV 2026 · PUBLICACIÓN EN LÍNEA",
+   "clips": [
+    "buscar:scientific journal laptop screen @publica el estudio",
+    "buscar:researcher celebrating laboratory @una especie nueva"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y como toda especie nueva, necesitaba un nombre. ¿Sabes de dónde viene el que eligió Okamoto?",
+   "texto": "¿DE DÓNDE VIENE?",
+   "musica": "misterio",
+   "clips": [
+    "buscar:name tag blank label mystery @un nombre",
+    "buscar:japanese calligraphy ink brush @de dónde viene"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Se llama Epigonus masamunei. Y, según una de las fuentes, el nombre rinde homenaje a las espadas japonesas y a los maestros que las forjaban.",
+   "texto": "ESPADAS JAPONESAS",
+   "resalta": "ESPADAS",
+   "clips": [
+    "buscar:japanese katana sword close up @las espadas japonesas",
+    "buscar:blacksmith forging blade sparks @los maestros que las forjaban"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "El motivo, según esa fuente, sería la espina larga de su aleta dorsal. Una espada diminuta, escondida en un pez de ocho centímetros.",
+   "texto": "UNA ESPADA DIMINUTA",
+   "resalta": "DIMINUTA",
+   "clips": [
+    "buscar:tiny sword blade macro @Una espada diminuta",
+    "buscar:fish fin spine macro close @espina larga de su aleta"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Pero aquí viene lo más inquietante. Nadie sabe de qué color era. Nadie conoce cómo nada. Nadie lo ha visto vivo.",
+   "items": [
+    "NADIE SABE DE QUÉ COLOR ERA",
+    "NADIE CONOCE CÓMO NADA",
+    "NADIE LO HA VISTO VIVO"
+   ],
+   "musica": "tension",
+   "clips": [
+    "buscar:colorful fish silhouette dark water @de qué color era",
+    "buscar:fish swimming slowly dark @cómo nada",
+    "buscar:empty dark ocean depth @vivo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Lo que existe es un pez conservado. Su color natural, el que lucía en las profundidades, se desconoce.",
+   "texto": "SU COLOR SE DESCONOCE",
+   "resalta": "DESCONOCE",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:preserved specimen jar laboratory @un pez conservado",
+    "buscar:deep ocean darkness blue black @en las profundidades"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Cómo se comporta? ¿Vive solo o en grupo? ¿Cuántos quedan? Son preguntas que hoy nadie puede responder.",
+   "texto": "¿CUÁNTOS QUEDAN?",
+   "clips": [
+    "buscar:school of small fish deep sea @en grupo",
+    "buscar:question mark dark mysterious @preguntas"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Con un solo ejemplar, nadie puede decir si es un pez común o rarísimo. Todo lo demás son hipótesis.",
+   "texto": "UN SOLO EJEMPLAR",
+   "resalta": "SOLO",
+   "clips": [
+    "buscar:single fish swimming alone dark @un solo ejemplar",
+    "buscar:blank puzzle pieces missing @hipótesis"
+   ]
+  },
+  {
+   "tipo": "numero",
+   "voz": "Y hay algo más. Una de las fuentes sitúa la captura a unos cuatrocientos cincuenta metros de profundidad. Otras no dan la cifra.",
+   "texto": "CUATROCIENTOS CINCUENTA METROS",
+   "arriba": "A UNOS",
+   "numero": "450",
+   "fuente": "Science Illustrated",
+   "clips": [
+    "buscar:ocean depth underwater descending blue @de profundidad",
+    "buscar:research ship winch cable sea @la captura"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "A esa profundidad llega muy poca luz. Es un mundo de penumbra donde casi nadie baja a mirar.",
+   "texto": "MUY POCA LUZ",
+   "resalta": "POCA",
+   "efecto": "suave",
+   "clips": [
+    "buscar:faint light rays underwater dark blue @muy poca luz",
+    "buscar:deep sea dark water floating particles @un mundo de penumbra"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Los peces de las profundidades comen lo que encuentran. Por eso, abrir el estómago de un depredador es asomarse a una ventana del fondo del mar.",
+   "texto": "UNA VENTANA DEL FONDO",
+   "resalta": "VENTANA",
+   "clips": [
+    "buscar:predator fish teeth underwater @un depredador",
+    "buscar:looking through window ocean deep @una ventana"
+   ]
+  },
+  {
+   "tipo": "titular",
+   "voz": "El pez barba se comió al pececito. Y, sin querer, lo guardó para la ciencia.",
+   "texto": "LO GUARDÓ PARA LA CIENCIA",
+   "etiqueta": "EL GIRO",
+   "musica": "curiosidad",
+   "clips": [
+    "buscar:silver fish swimming dark water @El pez barba",
+    "buscar:scientist holding jar specimen @para la ciencia"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y eso deja una pregunta incómoda. ¿Cuántas especies más duermen en cajones y colecciones, esperando que alguien las mire?",
+   "texto": "¿CUÁNTAS ESPECIES MÁS?",
+   "efecto": "temblor",
+   "clips": [
+    "buscar:museum archive drawers opening @cajones",
+    "buscar:specimen jars shelf rows lab @colecciones"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Nadie lo sabe. Pero este pececito demuestra que descubrir no siempre significa viajar al fin del mundo. A veces basta con abrir un cajón.",
+   "texto": "ABRIR UN CAJÓN",
+   "resalta": "CAJÓN",
+   "clips": [
+    "buscar:hand opening wooden drawer old @abrir un cajón",
+    "buscar:explorer map globe adventure @viajar al fin del mundo"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Y no es la única novedad. Esta semana se han descrito un escorpión de Atacama, un arácnido de Colombia y este pez del estómago.",
+   "items": [
+    "ESCORPIÓN DE ATACAMA",
+    "ARÁCNIDO DE COLOMBIA",
+    "PEZ DEL ESTÓMAGO"
+   ],
+   "fuente": "Infobae · El Heraldo",
+   "clips": [
+    "buscar:scorpion desert close up @un escorpión de Atacama",
+    "buscar:whip spider cave dark @un arácnido de Colombia",
+    "buscar:small fish macro lab @este pez del estómago"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Pero ninguno tiene un misterio tan difícil de resolver. Este pez ni siquiera se ha visto nunca vivo.",
+   "texto": "NUNCA VIVO",
+   "resalta": "NUNCA",
+   "musica": "drama",
+   "clips": [
+    "buscar:dark ocean abyss empty @ni siquiera",
+    "buscar:deep sea submersible lights darkness @nunca vivo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "¿Seguirá nadando, ahora mismo, a cientos de metros bajo las olas de Japón? Nadie puede asegurarlo.",
+   "texto": "¿SEGUIRÁ NADANDO?",
+   "efecto": "flash",
+   "clips": [
+    "buscar:japan ocean waves night @bajo las olas de Japón",
+    "buscar:deep sea fish swimming away dark @nadando"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Esa es la pregunta sin respuesta: cuarenta y dos años para ponerle nombre, un solo cuerpo y ninguna imagen del pez vivo.",
+   "texto": "NINGUNA IMAGEN",
+   "resalta": "NINGUNA",
+   "clips": [
+    "buscar:empty frame black screen mysterious @ninguna imagen",
+    "buscar:old specimen jar close dramatic @un solo cuerpo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "La gran pregunta que deja este hallazgo: ¿cómo es, de verdad, este pez cuando nada libre en la oscuridad?",
+   "texto": "CUANDO NADA LIBRE",
+   "resalta": "LIBRE",
+   "musica": "reflexion",
+   "clips": [
+    "buscar:fish swimming free dark ocean @cuando nada libre",
+    "buscar:glowing deep sea darkness @en la oscuridad"
+   ]
+  },
+  {
+   "tipo": "lista",
+   "voz": "Resumen rápido. Se llama Epigonus masamunei. Salió del estómago de otro pez. Y fue descrito en dos mil veintiséis.",
+   "items": [
+    "EPIGONUS MASAMUNEI",
+    "ESTÓMAGO DE OTRO PEZ",
+    "DESCRITO EN DOS MIL VEINTISÉIS"
+   ],
+   "clips": [
+    "buscar:scientific name latin book @Epigonus masamunei",
+    "buscar:fish skeleton xray @estómago de otro pez",
+    "buscar:scientific journal pages @descrito"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Hay peces que tardan cuarenta y dos años en tener nombre. Este esperó en silencio, en una colección, hasta que alguien volvió a mirarlo.",
+   "texto": "ESPERÓ EN SILENCIO",
+   "resalta": "SILENCIO",
+   "efecto": "suave",
+   "musica": "triste",
+   "clips": [
+    "buscar:dusty museum collection quiet light @esperó en silencio",
+    "buscar:scientist looking at jar thoughtful @alguien volvió a mirarlo"
+   ]
+  },
+  {
+   "tipo": "pregunta",
+   "voz": "Y tú, ¿crees que algún día lo veremos vivo? Cuéntamelo en los comentarios.",
+   "texto": "¿LO VEREMOS VIVO?",
+   "efecto": "suave",
+   "clips": [
+    "buscar:person typing comment smartphone @Cuéntamelo en los comentarios",
+    "buscar:deep sea submersible exploring @lo veremos vivo"
+   ]
+  },
+  {
+   "tipo": "frase",
+   "voz": "Si te gustan los misterios que sí se pueden ver, suscríbete para enterarte antes que nadie.",
+   "texto": "SUSCRÍBETE",
+   "resalta": "SUSCRÍBETE",
+   "efecto": "suave",
+   "chapa": "SUSCRÍBETE 🔔",
+   "clips": [
+    "buscar:subscribe button click red @suscríbete",
+    "buscar:deep ocean blue dark glow @los misterios"
+   ]
+  }
+ ]
+}

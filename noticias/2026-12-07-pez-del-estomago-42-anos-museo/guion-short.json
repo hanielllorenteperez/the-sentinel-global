@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-07-pez-del-estomago-42-anos-museo",
+ "formato": "short",
+ "cinta": "The Sentinel Global · Misterio visual · Pez hallado en el estómago de otro",
+ "titulo": "¿De qué COLOR es este pez que nadie ha visto vivo? 🐟😱",
+ "descripcion": "Un pez de 8 centímetros salió del estómago de otro en 1984 y acaba de ser descrito como especie nueva. Solo se conoce un ejemplar. ¿De qué color crees que era? Cuéntanoslo en los comentarios. La historia completa, en el vídeo largo del canal.\n\n#pez #oceano #misterio #shorts",
+ "etiquetas": ["pez nuevo", "especie nueva", "océano profundo", "misterio", "shorts"],
+ "musica": "misterio",
+ "escenas": [
+  {"tipo": "frase", "voz": "Este pez estuvo cuarenta y dos años dentro de un museo. Y nadie lo había visto jamás.", "texto": "NADIE LO HABÍA VISTO", "resalta": "NADIE", "efecto": "flash",
+   "clips": ["buscar:deep sea fish dark water", "buscar:museum shelves old specimens"]},
+  {"tipo": "numero", "voz": "Lo sacaron del estómago de otro pez, en julio de mil novecientos ochenta y cuatro. Mide ocho centímetros.", "texto": "OCHO CENTÍMETROS", "arriba": "MIDE", "numero": "8", "lugar": "OGASAWARA · JAPÓN · 1984",
+   "clips": ["buscar:silver fish on fishing boat deck close up", "buscar:ruler measuring small fish"]},
+  {"tipo": "frase", "voz": "Ahora un científico japonés acaba de confirmar que es una especie nueva. Y solo existe un ejemplar en el mundo.", "texto": "SOLO UN EJEMPLAR", "resalta": "SOLO", "efecto": "temblor",
+   "clips": ["buscar:scientist microscope laboratory close up", "buscar:single glass jar specimen lab"]},
+  {"tipo": "lista", "voz": "Nadie sabe de qué color era. Nadie sabe cómo nada. Y nadie lo ha visto vivo.", "items": ["NADIE SABE DE QUÉ COLOR ERA", "NADIE SABE CÓMO NADA", "NADIE LO HA VISTO VIVO"],
+   "clips": ["buscar:colorful fish silhouette dark water", "buscar:fish swimming slowly dark", "buscar:empty dark ocean depth"]},
+  {"tipo": "pregunta", "voz": "¿De qué color crees que era? Escríbelo en los comentarios.", "texto": "¿DE QUÉ COLOR ERA?",
+   "clips": ["buscar:person typing comment smartphone", "buscar:deep ocean blue dark glow"]},
+  {"tipo": "frase", "voz": "Mira el vídeo completo en el canal. Un pez que esperó cuarenta y dos años para tener nombre.", "texto": "VÍDEO COMPLETO", "resalta": "COMPLETO", "chapa": "VÍDEO COMPLETO 👇 EN EL CANAL", "efecto": "suave",
+   "clips": ["buscar:dusty museum collection quiet light", "buscar:deep sea fish dark water"]}
+ ]
+}
