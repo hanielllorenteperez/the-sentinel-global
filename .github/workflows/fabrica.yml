@@ -36,7 +36,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_PRIVACIDAD: private
-      YT_PUBLICAR: "02:00,10:00,18:00"   # UTC = 23:00, 7:00 y 15:00 en São Paulo: se hace público solo a esa hora
+      YT_PUBLICAR: "02:00,06:00,10:00,14:00,18:00,22:00"   # UTC: 1 Short cada 4 h (23, 3, 7, 11, 15 y 19 h São Paulo)
       CONCURRENCIA: "100%"
     steps:
       - uses: actions/checkout@v4
@@ -160,7 +160,7 @@ jobs:
             if [ -z "$FALTA" ] && [ -f "salida/$N/subidos.json" ]; then
               CUERPO=$(python -c "import json;d=json.load(open('salida/$N/subidos.json'));print('\n'.join(f\"- {v['titulo']}: {v['url']}\" for v in d.values()))")
               gh issue create --title "✅ Vídeo listo: $N" --body "$(printf 'Ya están en tu canal (en PRIVADO). Míralos y ponlos públicos en YouTube Studio:\n\n%s\n\nRecuerda: en el Short, «Vídeo relacionado» → el vídeo largo.\n\nDescargar: %s' "$CUERPO" "$RUN")"
-            elif [ -f "salida/$N/$N.mp4" ]; then
+            elif [ -f "salida/$N/$N.mp4" ] || [ -f "salida/$N/$N-short.mp4" ]; then
               gh issue create --title "⏳ Montado, falta subir ($FALTA): $N" --body "Está apuntado en la libreta: en la próxima ejecución se sube solo (no empieza de 0). Descárgalo aquí si quieres (Artifacts, 30 días): $RUN"
             else
               gh issue create --title "❌ Falló la noticia: $N" --body "Se reintentará sola en la próxima ejecución. Mira qué pasó: $RUN"
