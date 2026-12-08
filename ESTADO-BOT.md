@@ -175,3 +175,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-07 00:47 UTC · 2026-12-07-pez-del-estomago-42-anos-museo · ✅ subido a YouTube · run 47720069236
 - 2026-12-07 08:44 UTC · 2026-12-07-planeta-x2-mas-alla-neptuno · ✅ subido a YouTube · run 47777074324
 - 2026-12-07 16:50 UTC · 2026-12-07-estructura-prehistorica-bajo-adriatico · ✅ subido a YouTube · run 47861865739
+- 2026-12-08 00:15 UTC · 2026-12-08-destello-oregon-madrugada · ✅ subido a YouTube · run 47950347090
+- 2026-12-08 00:15 UTC · 2026-12-08-velociraptor-cuatro-especies · ✅ subido a YouTube · run 47950347090
