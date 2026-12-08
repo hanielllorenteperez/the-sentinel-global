@@ -185,3 +185,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-08 00:15 UTC · 2026-12-08-velociraptor-cuatro-especies · ✅ subido a YouTube · run 47950347090
 - 2026-12-08 08:12 UTC · 2026-12-08-guerrero-flecha-edad-bronce · ✅ subido a YouTube · run 48016041455
 - 2026-12-08 08:12 UTC · 2026-12-08-tuneles-lava-bajo-la-luna · ✅ subido a YouTube · run 48016041455
+- 2026-12-08 16:14 UTC · 2026-12-08-carguero-varado-estambul-tormenta · ✅ subido a YouTube · run 48101202549
+- 2026-12-08 16:14 UTC · 2026-12-08-criatura-cuernos-loki-abismo · ✅ subido a YouTube · run 48101202549
