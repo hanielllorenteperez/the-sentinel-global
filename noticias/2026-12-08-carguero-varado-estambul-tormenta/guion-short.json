@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-08-carguero-varado-estambul-tormenta",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Barcos · Estambul",
+  "titulo": "Un CARGUERO clavado frente a Estambul… y 10 hombres atrapados 🚢",
+  "descripcion": "Una tormenta empujó al carguero Alya Beren contra la costa de Kilyos, en Estambul. Diez marineros esperaron más de 36 horas hasta que los sacaron uno a uno con cuerdas. Todos vivos. ¿Tú te habrías subido a la cuerda? Escríbelo.\n\nSuscríbete para un misterio cada 4 horas.\n\n#shorts #barcos #estambul #rescate #tormenta",
+  "etiquetas": [
+    "carguero",
+    "Estambul",
+    "Alya Beren",
+    "rescate",
+    "tormenta",
+    "Kilyos",
+    "shorts"
+  ],
+  "fuentes": [
+    "NTV",
+    "Medyascope",
+    "Hürriyet Daily News",
+    "The Star",
+    "gCaptain",
+    "Maritime Executive",
+    "Marine Insight"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un barco de setenta y ocho metros, clavado a pocos metros de la playa. Y diez hombres dentro.",
+      "clips": [
+        "buscar:cargo ship aground stormy sea coast",
+        "buscar:huge waves hitting ship storm @de setenta y ocho metros"
+      ],
+      "texto": "DIEZ HOMBRES DENTRO",
+      "resalta": "DIEZ",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Ocurrió el dos de diciembre en Kilyos, junto a Estambul. Una tormenta empujó al carguero Alya Beren contra la costa.",
+      "clips": [
+        "buscar:istanbul coast storm sea waves @junto a Estambul",
+        "buscar:cargo ship rough sea night @una tormenta",
+        "buscar:aerial rocky coastline waves crashing @contra la costa"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "VARADO EN ESTAMBUL",
+      "lugar": "KILYOS · ESTAMBUL · 2 DIC 2026",
+      "fuente": "NTV"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Llevaba casi tres mil toneladas de grano. Y empezó a hacer agua.",
+      "clips": [
+        "buscar:grain wheat pouring close up @de grano",
+        "buscar:ship hull water leak storm @a hacer agua"
+      ],
+      "numero": "36 H",
+      "texto": "MÁS DE 36 HORAS",
+      "unidad": "ATRAPADOS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las olas eran tan fuertes que los rescatistas tuvieron que retirar una balsa. Probaron entonces con un sistema de cuerdas.",
+      "clips": [
+        "buscar:rescue team rope coast storm @los rescatistas",
+        "buscar:life raft rough sea waves @una balsa",
+        "buscar:rope line rescue ship @sistema de cuerdas"
+      ],
+      "texto": "UN SISTEMA DE CUERDAS",
+      "resalta": "CUERDAS",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo se saca a diez marineros de un barco varado entre olas gigantes? Uno a uno, colgados de una cuerda.",
+      "clips": [
+        "buscar:sailors rescue rope sea waves @diez marineros",
+        "buscar:coast guard rescue storm night @uno a uno"
+      ],
+      "texto": "¿CÓMO LOS SACARON?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Tras unas treinta y seis horas, los diez estaban en tierra, a salvo. ¿Tú te habrías subido a esa cuerda? Escríbelo.",
+      "clips": [
+        "buscar:rescued sailors safe on shore blanket @a salvo",
+        "buscar:cargo ship aground beach aerial @esa cuerda"
+      ],
+      "texto": "LOS DIEZ A SALVO",
+      "resalta": "SALVO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "musica": "tension"
+}

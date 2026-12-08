@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-08-criatura-cuernos-loki-abismo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Mar de Argentina",
+  "titulo": "Tiene CUERNOS y vive a 2.577 metros bajo el mar 😳",
+  "descripcion": "Un pepino de mar con «cuernos», apodado Loki, grabado a 2.577 metros en el cañón submarino de Mar del Plata (Argentina). Aún no tiene nombre científico oficial. ¿Tú qué crees que hace con esos cuernos? Escríbelo.\n\nSuscríbete para un misterio cada 4 horas.\n\n#shorts #oceano #animales #misterio #especienueva",
+  "etiquetas": [
+    "Loki",
+    "pepino de mar",
+    "especie nueva",
+    "mar profundo",
+    "Argentina",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Nautilus",
+    "Popular Science",
+    "Mongabay",
+    "Discover Wildlife",
+    "Fox Weather",
+    "Nekton Ocean Census"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Tiene cuernos. Vive a más de dos kilómetros y medio de profundidad. Y nadie lo había visto antes.",
+      "clips": [
+        "buscar:deep sea creature dark ocean underwater",
+        "buscar:underwater robot camera deep ocean floor @de profundidad"
+      ],
+      "texto": "TIENE CUERNOS",
+      "resalta": "CUERNOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es un pepino de mar de unos diez centímetros, grabado frente a Argentina, en el cañón submarino de Mar del Plata.",
+      "clips": [
+        "buscar:sea cucumber underwater close up @un pepino de mar",
+        "buscar:aerial ocean coast argentina @frente a Argentina",
+        "buscar:submarine canyon deep blue sea @cañón submarino"
+      ],
+      "etiqueta": "NUEVA ESPECIE",
+      "texto": "PEPINO DE MAR",
+      "lugar": "MAR DEL PLATA · ARGENTINA",
+      "fuente": "Nautilus"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Estaba a dos mil quinientos setenta y siete metros. Donde ya no llega la luz del sol.",
+      "clips": [
+        "buscar:dark deep ocean descending sunlight fading @la luz del sol",
+        "buscar:submersible lights deep sea @dos mil quinientos"
+      ],
+      "numero": "2.577 M",
+      "texto": "2.577 METROS",
+      "unidad": "DE PROFUNDIDAD"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los científicos lo apodaron Loki, como el dios nórdico de las travesuras, por esos apéndices que parecen cuernos.",
+      "clips": [
+        "buscar:viking horned helmet norse @dios nórdico",
+        "buscar:scientist laboratory microscope marine specimen @los científicos",
+        "buscar:sea creature tentacles deep ocean @apéndices"
+      ],
+      "texto": "LO APODARON LOKI",
+      "resalta": "LOKI",
+      "musica": "curiosidad"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Para qué sirven esos cuernos? Todavía no se sabe. Y aún no tiene nombre científico oficial.",
+      "clips": [
+        "buscar:question mystery deep sea creature @esos cuernos",
+        "buscar:ocean floor sediment deep dark @todavía no se sabe"
+      ],
+      "texto": "¿PARA QUÉ SIRVEN?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es una de las cincuenta y siete especies nuevas halladas en ese cañón. ¿Tú qué crees que hace con esos cuernos? Escríbelo.",
+      "clips": [
+        "buscar:deep sea animals bioluminescent @cincuenta y siete especies",
+        "buscar:sea cucumber deep ocean floor @esos cuernos"
+      ],
+      "texto": "¿QUÉ HACE CON ESOS CUERNOS?",
+      "resalta": "CUERNOS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "misterio"
+    }
+  ],
+  "musica": "misterio"
+}
