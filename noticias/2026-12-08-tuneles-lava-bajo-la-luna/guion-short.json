@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-08-tuneles-lava-bajo-la-luna",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · La Luna",
+  "titulo": "Hay TÚNELES gigantes ocultos bajo la Luna, y nadie los ha visto 🌕",
+  "descripcion": "Un nuevo análisis de datos de gravedad de la NASA señala cuatro posibles túneles de lava bajo la superficie de la Luna. Son candidatos: aún no están confirmados. ¿Tú qué crees que hay ahí abajo?\n\nSuscríbete para un misterio cada 4 horas.\n\n#shorts #luna #espacio #misterio #nasa",
+  "etiquetas": [
+    "Luna",
+    "túneles de lava",
+    "NASA",
+    "GRAIL",
+    "espacio",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Icarus (Losarcos y Dombard, Universidad de Illinois en Chicago)",
+    "EarthSky",
+    "The Debrief",
+    "The Brighter Side of News"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Hay algo enorme escondido bajo la superficie de la Luna. Y nadie lo ha visto nunca.",
+      "clips": [
+        "buscar:full moon close up craters dark sky",
+        "buscar:moon surface craters telescope view @la superficie de la Luna"
+      ],
+      "texto": "ALGO ENORME ESCONDIDO",
+      "resalta": "ENORME",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Cuatro túneles. Es lo que señala un estudio de la Universidad de Illinois en Chicago, publicado en la revista Icarus.",
+      "clips": [
+        "buscar:scientist analyzing data computer screen @un estudio",
+        "buscar:moon rotating globe 3d @Illinois"
+      ],
+      "etiqueta": "EL ESTUDIO",
+      "texto": "CUATRO TÚNELES",
+      "fuente": "Icarus"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Podrían medir más de un kilómetro de ancho y estar a unos cien metros bajo tierra.",
+      "clips": [
+        "buscar:cave tunnel underground dark @un kilómetro de ancho",
+        "buscar:aerial canyon valley moon like landscape @bajo tierra"
+      ],
+      "numero": "1 KM",
+      "texto": "UN KILÓMETRO DE ANCHO",
+      "unidad": "DE ANCHO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No los vieron con una cámara. Los dedujeron con la gravedad: datos de las sondas GRAIL de la NASA.",
+      "clips": [
+        "buscar:spacecraft orbiting moon satellite @las sondas",
+        "buscar:nasa rocket space probe launch @de la NASA"
+      ],
+      "texto": "LA GRAVEDAD LOS DELATÓ",
+      "resalta": "GRAVEDAD"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si solo es roca porosa? Puede ser. Los autores dicen que son candidatos, no túneles confirmados.",
+      "clips": [
+        "buscar:porous volcanic rock close up @roca porosa",
+        "buscar:lava cave tube inside @túneles"
+      ],
+      "texto": "¿SOLO ROCA POROSA?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si existen, podrían servir de refugio a futuros astronautas. ¿Tú qué crees que hay bajo la Luna? Escríbelo.",
+      "clips": [
+        "buscar:astronaut walking moon surface @futuros astronautas",
+        "buscar:full moon night sky glowing @la Luna"
+      ],
+      "texto": "¿QUÉ HAY BAJO LA LUNA?",
+      "resalta": "BAJO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "misterio"
+    }
+  ],
+  "musica": "misterio"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-08-guerrero-flecha-edad-bronce",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Turingia, Alemania",
+  "titulo": "Lo enterraron BOCABAJO con una flecha en el pecho… hace 3.000 años 🏹",
+  "descripcion": "Al preparar un parque eólico en Turingia (Alemania), arqueólogos hallaron un hombre de la Edad del Bronce enterrado boca abajo con una punta de flecha entre las costillas. Aún no se sabe quién fue ni por qué. ¿Tú qué crees que pasó?\n\nSuscríbete para un misterio cada 4 horas.\n\n#shorts #arqueologia #historia #misterio #edaddelbronce",
+  "etiquetas": [
+    "arqueología",
+    "Edad del Bronce",
+    "Alemania",
+    "Turingia",
+    "flecha",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Smithsonian Magazine",
+    "Gizmodo",
+    "Archaeology Magazine",
+    "Euronews"
+  ],
+  "tono": "sobrio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Lo enterraron boca abajo. Con una flecha clavada en el pecho.",
+      "clips": [
+        "buscar:archaeologists excavating grave brushes soil",
+        "buscar:ancient skeleton excavation close up @boca abajo"
+      ],
+      "texto": "BOCA ABAJO",
+      "resalta": "ABAJO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Ocurrió en Turingia, Alemania, mientras preparaban el terreno de un futuro parque eólico.",
+      "clips": [
+        "buscar:wind turbines field aerial @un futuro parque eólico",
+        "buscar:excavator digging field construction @preparaban el terreno"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "PARQUE EÓLICO",
+      "fuente": "Smithsonian",
+      "lugar": "TURINGIA · ALEMANIA · DIC 2026"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es de la Edad del Bronce, hace unos 3.000 años. Junto a él, una espada rarísima en la región, con señales de haber sido usada en combate.",
+      "clips": [
+        "buscar:bronze sword ancient artifact museum @una espada",
+        "buscar:bronze age artifacts close up display @la Edad del Bronce"
+      ],
+      "texto": "UNA ESPADA RARÍSIMA",
+      "resalta": "RARÍSIMA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Fue un guerrero? ¿Una ejecución? ¿Un ritual? Todavía no se ha podido aclarar.",
+      "clips": [
+        "buscar:old burial mound grass field mist @un ritual",
+        "buscar:archaeologist examining bones lab @aclarar"
+      ],
+      "texto": "¿UN GUERRERO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hay más: cerca, una mujer enterrada con alfileres de cabeza de rueda. Y las fechas aún se discuten.",
+      "clips": [
+        "buscar:ancient bronze pin jewelry close up @alfileres",
+        "buscar:archaeology dig site overhead @una mujer"
+      ],
+      "texto": "LAS FECHAS SE DISCUTEN",
+      "resalta": "DISCUTEN"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Nadie sabe por qué lo enterraron boca abajo, ni quién disparó esa flecha. ¿Tú qué crees que pasó? Escríbelo.",
+      "clips": [
+        "buscar:ancient arrowhead stone close up @una flecha",
+        "buscar:archaeologists grave skeleton dig @boca abajo"
+      ],
+      "texto": "¿QUÉ CREES QUE PASÓ?",
+      "resalta": "PASÓ",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "musica": "misterio"
+}
