@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-08-destello-oregon-madrugada",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Oregón",
+  "titulo": "A las 2:17 de la madrugada, el cielo ESTALLÓ en luz 🔥",
+  "descripcion": "Cámaras de seguridad grabaron un destello enorme sobre Oregón el 2 de diciembre. ¿Meteoro o satélite? Aún no está confirmado. Cuéntanos qué crees en los comentarios.\n\nSuscríbete para un misterio cada pocas horas.\n\n#shorts #meteoro #oregon #misterio #cielo",
+  "etiquetas": [
+    "Oregón",
+    "bólido",
+    "meteoro",
+    "destello",
+    "Starlink",
+    "misterio",
+    "cámaras de seguridad",
+    "shorts"
+  ],
+  "fuentes": [
+    "KGW (Portland): What was that bright flash over Southeast Portland",
+    "RV Times: A bright flash lit up the Oregon night sky. What was it?",
+    "Yahoo News: bright flash over Southeast Portland",
+    "Archynewsy: Oregon Museum Director Notes Flash Seen From Vancouver to San Jose"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "A las 2:17 de la madrugada, todo Oregón se encendió.",
+      "clips": [
+        "buscar:night sky bright flash clouds",
+        "buscar:security camera night footage @madrugada"
+      ],
+      "texto": "OREGÓN SE ENCENDIÓ",
+      "resalta": "ENCENDIÓ",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Cámaras de seguridad grabaron un destello enorme el 2 de diciembre. Se vio desde Vancouver hasta San José.",
+      "clips": [
+        "buscar:doorbell camera night street @Cámaras de seguridad",
+        "buscar:night sky meteor streak @un destello enorme",
+        "buscar:west coast map aerial night @desde Vancouver hasta San José"
+      ],
+      "etiqueta": "MISTERIO",
+      "texto": "DESDE VANCOUVER HASTA SAN JOSÉ",
+      "lugar": "OREGÓN · 2 DIC 2026",
+      "fuente": "KGW"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué era? ¿Un meteoro o un satélite?",
+      "clips": [
+        "buscar:meteor falling night sky @un meteoro",
+        "buscar:satellite orbit earth @un satélite"
+      ],
+      "texto": "¿METEORO O SATÉLITE?",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Jim Todd, del museo OMSI de Portland, dice que lo más probable es un bólido: un meteoro enorme.",
+      "clips": [
+        "buscar:science museum planetarium @del museo",
+        "buscar:fireball meteor night sky @un meteoro enorme"
+      ],
+      "texto": "LO MÁS PROBABLE ES UN BÓLIDO",
+      "resalta": "BÓLIDO",
+      "fuente": "KGW"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Otra idea: un satélite Starlink cayendo, justo cuando bajaban unos mil satélites viejos. Pero ese vínculo es solo una hipótesis.",
+      "clips": [
+        "buscar:satellites orbit earth night @un satélite Starlink",
+        "buscar:rocket launch night @unos mil satélites viejos"
+      ],
+      "numero": "1.000",
+      "arriba": "UNOS",
+      "texto": "MIL SATÉLITES VIEJOS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Aún no está confirmado. No se sabe si cayó algún trozo al suelo. No hubo heridos ni daños.",
+      "clips": [
+        "buscar:dark forest night sky stars @al suelo",
+        "buscar:mystery fog night @No se sabe"
+      ],
+      "texto": "AÚN NO ESTÁ CONFIRMADO",
+      "resalta": "CONFIRMADO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que fue? Escríbelo. Porque a las 2:17, Oregón se encendió… y aún no se sabe con seguridad qué era.",
+      "clips": [
+        "buscar:night sky stars timelapse @Escríbelo",
+        "buscar:bright flash sky clouds night @Oregón se encendió"
+      ],
+      "texto": "¿TÚ QUÉ CREES QUE FUE?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "musica": "misterio"
+}

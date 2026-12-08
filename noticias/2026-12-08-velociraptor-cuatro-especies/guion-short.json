@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-08-velociraptor-cuatro-especies",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Ciencia · Velociraptor",
+  "titulo": "El VELOCIRAPTOR que conoces… nunca fue uno solo 🦖",
+  "descripcion": "Un estudio nuevo divide al Velociraptor más famoso en cuatro especies, tres de ellas nuevas para la ciencia. ¿Qué crees tú? Cuéntalo en los comentarios.\n\nSuscríbete para un misterio cada pocas horas.\n\n#shorts #velociraptor #dinosaurios #paleontologia #ciencia",
+  "etiquetas": [
+    "velociraptor",
+    "dinosaurios",
+    "paleontología",
+    "nueva especie",
+    "Mongolia",
+    "ciencia",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "National Geographic: The Most Famous Velociraptor Was Never Just One Species",
+    "Stony Brook University: Multiple Species of the Fearsome Velociraptor Existed",
+    "Mirage News: Research Finds Multiple Velociraptor Species",
+    "Yahoo News (entrevista a James Napoli)"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "El Velociraptor más famoso del mundo nunca fue uno solo.",
+      "clips": [
+        "buscar:velociraptor dinosaur skeleton museum",
+        "buscar:dinosaur skull close up @nunca fue uno solo"
+      ],
+      "texto": "NUNCA FUE UNO SOLO",
+      "resalta": "NUNCA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un estudio publicado en PNAS, liderado por la Universidad de Stony Brook y el Museo de Historia Natural de Nueva York, lo divide en cuatro especies.",
+      "clips": [
+        "buscar:museum dinosaur fossil display",
+        "buscar:scientist examining fossil skull @Museo de Historia Natural",
+        "buscar:fossil bones brush @cuatro especies"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "CUATRO ESPECIES",
+      "fuente": "National Geographic"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo pasó desapercibido tanto tiempo? Compararon con estadística cráneos guardados en museos, traídos del desierto de Gobi.",
+      "clips": [
+        "buscar:question mark dark mystery",
+        "buscar:gobi desert dunes aerial @desierto de Gobi",
+        "buscar:museum storage fossils drawers @guardados en museos"
+      ],
+      "texto": "¿CÓMO PASÓ DESAPERCIBIDO?",
+      "lugar": "DESIERTO DE GOBI · MONGOLIA",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "numero",
+      "voz": "De las cuatro, tres son nuevas para la ciencia: dos Velociraptor nuevos y un pariente llamado Pterolestes, el ladrón de alas.",
+      "clips": [
+        "buscar:dinosaur feathers illustration @un pariente",
+        "buscar:fossil claw close up @el ladrón de alas"
+      ],
+      "numero": "3",
+      "arriba": "NUEVAS PARA LA CIENCIA",
+      "texto": "EL LADRÓN DE ALAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los dos Velociraptor nuevos vivieron en sitios de edad parecida, así que probablemente convivieron.",
+      "clips": [
+        "buscar:desert cretaceous landscape @vivieron",
+        "buscar:two birds walking desert @convivieron"
+      ],
+      "texto": "PROBABLEMENTE CONVIVIERON",
+      "resalta": "CONVIVIERON",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ojo: es un estudio nuevo y otros expertos son cautos. Hay que comprobarlo.",
+      "clips": [
+        "buscar:scientists discussing fossil lab @otros expertos",
+        "buscar:microscope lab close up @comprobarlo"
+      ],
+      "texto": "HAY QUE COMPROBARLO",
+      "resalta": "COMPROBARLO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y el que viste en el cine? Dinos qué crees tú que era. Escríbelo. Porque el Velociraptor… nunca fue uno solo.",
+      "clips": [
+        "buscar:movie theater dark screen @en el cine",
+        "buscar:dinosaur skeleton dark @nunca fue uno solo"
+      ],
+      "texto": "¿QUÉ CREES QUE ERA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "musica": "misterio"
+}
