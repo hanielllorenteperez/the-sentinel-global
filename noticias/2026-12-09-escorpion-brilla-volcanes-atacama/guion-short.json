@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-09-escorpion-brilla-volcanes-atacama",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Atacama (Chile)",
+  "titulo": "Un escorpión BRILLA en la oscuridad… y vive a 4.000 metros 🦂",
+  "descripcion": "Científicos de Chile y Argentina describen una especie nueva de escorpión que vive entre volcanes del altiplano chileno, a unos 4.000 metros de altura, y que se encontró de noche gracias a su brillo bajo luz ultravioleta. ¿Cómo sobrevive ahí arriba? Cuéntanos qué crees.\n\nSuscríbete para un misterio cada 4 horas.\n\n#shorts #escorpion #atacama #naturaleza #misterio",
+  "etiquetas": ["escorpión", "Atacama", "Chile", "luz ultravioleta", "especie nueva", "naturaleza", "misterio", "shorts"],
+  "fuentes": [
+    "PLOS One (descripción de Brachistosternus ascotan)",
+    "Discover Wildlife",
+    "EMOL (2 dic 2026)",
+    "Cooperativa.cl (3 dic 2026)",
+    "StudyFinds"
+  ],
+  "rotulos": ["ESPECIE NUEVA", "BRILLA DE NOCHE", "A 4.000 METROS", "ATACAMA"],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Lo encontraron de noche porque brilla en la oscuridad. Y vive a cuatro mil metros de altura.",
+      "clips": [
+        "buscar:scorpion glowing blue green ultraviolet light night",
+        "buscar:scorpion close up desert night @brilla en la oscuridad"
+      ],
+      "texto": "BRILLA EN LA OSCURIDAD",
+      "resalta": "BRILLA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es una especie nueva para la ciencia, hallada entre volcanes del desierto de Atacama, en Chile.",
+      "clips": [
+        "buscar:aerial volcano altiplano desert andes @volcanes",
+        "buscar:atacama desert landscape salt flat @desierto de Atacama"
+      ],
+      "etiqueta": "ESPECIE NUEVA",
+      "texto": "ESPECIE NUEVA",
+      "lugar": "ATACAMA · CHILE · DIC 2026",
+      "fuente": "PLOS One"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Mide unos cuatro centímetros y la vieron a unos 3.800 y 4.100 metros sobre el nivel del mar.",
+      "clips": [
+        "buscar:scorpion on rock macro @cuatro centímetros",
+        "buscar:high altitude mountain snow volcano andes @sobre el nivel del mar"
+      ],
+      "texto": "4.100 METROS",
+      "valor": "4.100",
+      "unidad": "METROS DE ALTURA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo sobrevive un escorpión donde hace un frío extremo y casi no hay aire?",
+      "clips": [
+        "buscar:cold windy mountain desert dusk @un frío extremo",
+        "buscar:scorpion walking sand slow motion"
+      ],
+      "texto": "¿CÓMO SOBREVIVE?",
+      "efecto": "temblor",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los científicos creen que solo vive en esa zona. Su pariente más cercano está a más de cuatrocientos kilómetros, en Bolivia.",
+      "clips": [
+        "buscar:map bolivia chile border andes @en Bolivia",
+        "buscar:scientist uv lamp field night desert @los científicos"
+      ],
+      "texto": "400 KM DE SU PARIENTE",
+      "resalta": "400",
+      "fuente": "Discover Wildlife"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por qué brillan los escorpiones aún se discute. Y de este, todavía se sabe muy poco.",
+      "clips": [
+        "buscar:scorpion glowing ultraviolet flashlight @por qué brillan",
+        "buscar:dark desert night stars @todavía se sabe muy poco"
+      ],
+      "texto": "SE SABE MUY POCO",
+      "resalta": "POCO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Para qué crees que brilla? Escríbelo. Y recuerda: lo vieron de noche porque brilla en la oscuridad.",
+      "clips": [
+        "buscar:scorpion glowing blue ultraviolet dark @brilla en la oscuridad",
+        "buscar:glowing scorpion macro uv"
+      ],
+      "texto": "¿PARA QUÉ BRILLA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "musica": "misterio"
+}
