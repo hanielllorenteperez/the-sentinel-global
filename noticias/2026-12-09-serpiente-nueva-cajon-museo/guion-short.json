@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-09-serpiente-nueva-cajon-museo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Illinois · México",
+  "titulo": "Una SERPIENTE guardada desde 1965 que nadie conocía 🐍",
+  "descripcion": "Un estudiante vio que una serpiente recogida en México en 1965 y guardada en una colección de museo no encajaba con ninguna especie conocida. Fue a buscar más, el ADN lo confirmó y ahora tiene nombre: Thamnophis citlaltepetl. ¿Cuántas especies más habrá en los museos? Cuéntanoslo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #serpiente #naturaleza #misterio #ciencia",
+  "etiquetas": ["serpiente nueva", "Thamnophis citlaltepetl", "especie nueva", "México", "Pico de Orizaba", "museo", "naturaleza", "ciencia", "shorts"],
+  "fuentes": [
+    "ScienceDaily (7 dic 2026)",
+    "Phys.org / University of Illinois (dic 2026)",
+    "Popular Science (dic 2026)",
+    "Discover Magazine (dic 2026)"
+  ],
+  "rotulos": ["ESPECIE NUEVA", "NATURALEZA", "HALLAZGO", "ÚLTIMA HORA"],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una serpiente guardada desde 1965. Y nadie la conocía.",
+      "clips": ["buscar:garter snake close up slithering grass", "buscar:old museum specimen jar shelf @desde mil novecientos sesenta y cinco"],
+      "texto": "NADIE LA CONOCÍA",
+      "resalta": "NADIE",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La recogieron en México en 1965 y acabó en una colección de museo, en Illinois.",
+      "clips": ["buscar:mexico mountain cloud forest aerial", "buscar:museum collection drawers specimens @una colección de museo"],
+      "etiqueta": "HALLAZGO",
+      "texto": "ESPECIE NUEVA",
+      "lugar": "MÉXICO · ILLINOIS · DIC 2026",
+      "fuente": "Phys.org"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué tenía de raro? Un estudiante, Nathan Kutok, la notó mientras catalogaba ejemplares.",
+      "clips": ["buscar:student examining specimen laboratory close up", "buscar:snake scales macro close up @catalogaba ejemplares"],
+      "texto": "¿QUÉ TENÍA DE RARO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Viajó a México a buscar más. Encontró seis serpientes vivas en bosques de niebla de Hidalgo y Veracruz.",
+      "clips": ["buscar:foggy cloud forest mountain mexico", "buscar:person searching forest undergrowth flashlight @seis serpientes vivas"],
+      "texto": "SEIS SERPIENTES VIVAS",
+      "resalta": "SEIS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "El ADN lo confirmó: un cinco por ciento de diferencia genética con sus parientes. Mucha distancia entre serpientes de jardín.",
+      "clips": ["buscar:dna sequence laboratory screen", "buscar:scientist pipette laboratory @diferencia genética"],
+      "texto": "DIFERENCIA GENÉTICA",
+      "resalta": "GENÉTICA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se llama Thamnophis citlaltepetl, por el Pico de Orizaba. Y su bosque está amenazado por la pérdida de hábitat y el clima.",
+      "clips": ["buscar:snow capped volcano mountain mexico", "buscar:deforestation forest aerial @pérdida de hábitat"],
+      "texto": "SU BOSQUE ESTÁ AMENAZADO",
+      "resalta": "AMENAZADO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Cincuenta y cinco años en un cajón. ¿Cuántas especies más esperan en otros museos? Escríbelo. Y síguenos: un misterio cada cuatro horas.",
+      "clips": ["buscar:old museum storage shelves specimens dark", "buscar:garter snake close up slithering grass @cuántas especies más"],
+      "texto": "¿CUÁNTAS MÁS ESPERAN?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "musica": "misterio"
+}
