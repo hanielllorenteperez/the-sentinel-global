@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-09-cuencos-magicos-ramla",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Ramla, Israel",
+  "titulo": "Dos CUENCOS de hace 1.000 años con una palabra escrita dentro 😨",
+  "descripcion": "Arqueólogos hallaron en Ramla (Israel) dos cuencos de cerámica de la época abasí, uno junto al otro, con la palabra «protección» escrita en árabe en su interior. Dicen que son los primeros de este tipo sacados de una excavación científica en Israel. ¿Para qué los usaban? Cuéntanoslo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #misterio #historia #Israel",
+  "etiquetas": ["cuencos mágicos", "Ramla", "Israel", "arqueología", "época abasí", "hallazgo", "misterio", "historia", "shorts"],
+  "fuentes": [
+    "Archaeology Magazine (4 dic 2026)",
+    "Archaeology Magazine online / archaeologymag.com (dic 2026)",
+    "Jewish News",
+    "Archaeology Wiki (7 dic 2026)"
+  ],
+  "rotulos": ["HALLAZGO", "ARQUEOLOGÍA", "MISTERIO", "ÚLTIMA HORA"],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Dos cuencos. Mil años enterrados. Y una palabra escrita dentro.",
+      "clips": ["buscar:ancient clay bowl close up archaeology", "buscar:hands brushing dust off pottery @mil años enterrados"],
+      "texto": "UNA PALABRA ESCRITA DENTRO",
+      "resalta": "PALABRA",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Los han encontrado en Ramla, en Israel. Estaban uno junto al otro, en un edificio de la época abasí.",
+      "clips": ["buscar:archaeological excavation site Israel aerial", "buscar:archaeologists digging trench @un edificio"],
+      "etiqueta": "HALLAZGO",
+      "texto": "RAMLA, ISRAEL",
+      "lugar": "RAMLA · ISRAEL · DIC 2026",
+      "fuente": "Archaeology Magazine"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué pone? En árabe, la palabra «protección». Escrita por dentro de cada cuenco.",
+      "clips": ["buscar:arabic calligraphy writing close up", "buscar:old ceramic bowl inside inscription @escrita por dentro"],
+      "texto": "¿QUÉ PONE?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Son cuencos de encantamiento: los llaman cuencos mágicos. Datan de entre los siglos ocho y diez.",
+      "clips": ["buscar:ancient pottery shards museum", "buscar:old pottery bowls shelf @cuencos mágicos"],
+      "texto": "CUENCOS MÁGICOS",
+      "resalta": "MÁGICOS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Y aquí está lo raro. Casi todos los que se conocen salieron del mercado de antigüedades. Estos son los primeros de una excavación científica en Israel.",
+      "clips": ["buscar:museum artifacts display glass case", "buscar:archaeologist measuring artifact @una excavación científica"],
+      "texto": "LOS PRIMEROS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Para qué servían? No se sabe del todo. La idea es que protegían una casa o a quien vivía en ella, pero es una hipótesis.",
+      "clips": ["buscar:old stone house doorway ancient", "buscar:candle flame dark room @una casa"],
+      "texto": "SOLO UNA HIPÓTESIS",
+      "resalta": "HIPÓTESIS",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Una palabra, dos cuencos, mil años de silencio. ¿Tú qué crees que protegían? Escríbelo. Y síguenos: un misterio cada cuatro horas.",
+      "clips": ["buscar:ancient clay bowl close up archaeology", "buscar:dark old pottery slow motion @mil años de silencio"],
+      "texto": "¿QUÉ PROTEGÍAN?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "musica": "misterio"
+}
