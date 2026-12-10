@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-10-destello-morado-osaka",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Virales · Osaka · Japón",
+  "titulo": "El cielo se puso MORADO y se oyó un estruendo en Osaka ⚡",
+  "descripcion": "La mañana del 6 de diciembre una cámara en directo grabó un destello morado sobre Osaka y vecinos contaron un estruendo como de explosión. No hay explicación oficial confirmada: la pista más fuerte es una tormenta, pero el color sigue sin aclararse. ¿Rayo o fallo de cámara? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #misterio #japon #viral #osaka",
+  "etiquetas": [
+    "Osaka",
+    "Japón",
+    "cielo morado",
+    "destello",
+    "estruendo",
+    "rayo",
+    "misterio",
+    "viral",
+    "shorts"
+  ],
+  "fuentes": [
+    "IBTimes UK (7 dic 2026)",
+    "Aaj Tak (7 dic 2026)",
+    "MenToday (7 dic 2026)",
+    "iefimerida (dic 2026)",
+    "RCTI+ (dic 2026)",
+    "UDN (dic 2026)"
+  ],
+  "rotulos": [
+    "MISTERIO",
+    "ÚLTIMA HORA",
+    "LO QUE NO SE VE",
+    "JAPÓN"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "El cielo de Osaka se puso morado. Y después se oyó un estruendo.",
+      "clips": [
+        "buscar:purple sky night city lightning",
+        "buscar:lightning storm city skyline night @se oyó un estruendo"
+      ],
+      "texto": "SE PUSO MORADO",
+      "resalta": "MORADO",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La mañana del seis de diciembre, una cámara grabó el destello. Vecinos dijeron que oyeron un estruendo, como una explosión.",
+      "clips": [
+        "buscar:osaka city aerial morning",
+        "buscar:webcam city skyline foggy morning @una cámara grabó el destello",
+        "buscar:people looking up sky city street @Vecinos dijeron"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "COMO UNA EXPLOSIÓN",
+      "lugar": "OSAKA, JAPÓN · 6 DIC 2026",
+      "fuente": "IBTimes UK"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Fue una explosión? ¿Un meteorito? ¿O algo mucho más simple?",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:meteor streak night sky @Un meteorito"
+      ],
+      "texto": "¿UNA EXPLOSIÓN?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hasta ahora no hay explicación oficial confirmada. Pero la pista más fuerte es una tormenta: ese día había avisos por rayos en Osaka.",
+      "clips": [
+        "buscar:thunderstorm dark clouds city",
+        "buscar:lightning bolt strike close @avisos por rayos"
+      ],
+      "texto": "AVISOS POR RAYOS",
+      "resalta": "RAYOS",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Teoría uno: un rayo con niebla se ve rosa o morado. Teoría dos: la cámara pudo fallar al ajustar el color.",
+      "clips": [
+        "buscar:fog city lights night purple",
+        "buscar:security camera close up @la cámara pudo fallar"
+      ],
+      "titulo": "DOS TEORÍAS",
+      "items": [
+        "UN RAYO CON NIEBLA",
+        "LA CÁMARA PUDO FALLAR"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que fue? ¿Rayo o fallo de cámara? Escríbelo.",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:purple lightning sky timelapse @Rayo o fallo de cámara"
+      ],
+      "texto": "¿RAYO O FALLO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El cielo de Osaka se puso morado. Míralo otra vez.",
+      "clips": [
+        "buscar:purple sky night city lightning",
+        "buscar:purple clouds storm night"
+      ],
+      "texto": "MÍRALO OTRA VEZ",
+      "resalta": "OTRA"
+    }
+  ],
+  "musica": "misterio"
+}

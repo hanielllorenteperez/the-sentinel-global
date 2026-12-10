@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-10-ondas-sonido-sol-misterio",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · El Sol · Ciencia",
+  "titulo": "El SOL tiene un misterio de 50 años: su aire está más caliente ☀️",
+  "descripcion": "La superficie del Sol ronda los 5.500 grados, pero su atmósfera supera el millón. Un equipo del Centro de Astrofísica de Harvard y Smithsonian propone que las ondas de sonido darían un primer empujón al viento solar. Es una propuesta: falta medir su velocidad y su energía. ¿Crees que lo resolverán? Escríbelo.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #sol #espacio #ciencia #misterio",
+  "etiquetas": [
+    "Sol",
+    "corona solar",
+    "viento solar",
+    "ondas de sonido",
+    "Parker Solar Probe",
+    "Solar Orbiter",
+    "espacio",
+    "ciencia",
+    "shorts"
+  ],
+  "fuentes": [
+    "Center for Astrophysics | Harvard & Smithsonian (EurekAlert, dic 2026)",
+    "Mirage News (dic 2026)",
+    "Astronomy.com (dic 2026)",
+    "Scientific American (dic 2026)",
+    "ScienceDaily (7 dic 2026)"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "ÚLTIMA HORA",
+    "LO QUE NO SE VE",
+    "CIENCIA"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "La superficie del Sol está a cinco mil quinientos grados. Su atmósfera, a más de un millón. ¿Cómo es posible?",
+      "clips": [
+        "buscar:sun surface solar flare close up",
+        "buscar:solar corona eclipse @Su atmósfera"
+      ],
+      "texto": "MÁS DE UN MILLÓN",
+      "resalta": "MILLÓN",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Esa pregunta lleva medio siglo sin respuesta. Un equipo de Harvard y Smithsonian cree tener una pista.",
+      "clips": [
+        "buscar:old astronomy telescope observatory",
+        "buscar:scientists looking at screens data lab @un equipo de Harvard"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "MEDIO SIGLO SIN RESPUESTA",
+      "fuente": "Harvard-Smithsonian CfA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "En dos mil veintidós, dos sondas, Parker y Solar Orbiter, se alinearon por casualidad. Y siguieron el mismo chorro de viento solar.",
+      "clips": [
+        "buscar:space probe spacecraft near sun animation",
+        "buscar:solar wind plasma stream space @el mismo chorro de viento solar"
+      ],
+      "numero": "2022",
+      "arriba": "DOS SONDAS ALINEADAS",
+      "texto": "SE ALINEARON POR CASUALIDAD"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La pista: las ondas de sonido. Darían un primer empujón al viento solar, como cohetes de arranque.",
+      "clips": [
+        "buscar:rocket launch booster separation",
+        "buscar:sound waves visualization abstract @las ondas de sonido",
+        "buscar:sun eruption plasma @viento solar"
+      ],
+      "texto": "COMO COHETES DE ARRANQUE",
+      "resalta": "COHETES",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Pero es una propuesta. Aún falta medir la velocidad de esas ondas y cuánta energía entregan.",
+      "clips": [
+        "buscar:scientist measuring data graph screen",
+        "buscar:spacecraft instrument close up @cuánta energía entregan"
+      ],
+      "titulo": "LO QUE FALTA",
+      "items": [
+        "LA VELOCIDAD DE ESAS ONDAS",
+        "CUÁNTA ENERGÍA ENTREGAN"
+      ]
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Será esta la respuesta a un misterio de cincuenta años? ¿Tú qué crees? Escríbelo.",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:sun close up orange glowing @un misterio de cincuenta años"
+      ],
+      "texto": "¿MISTERIO DE CINCUENTA AÑOS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un Sol a cinco mil quinientos grados, con una atmósfera de un millón. Míralo otra vez.",
+      "clips": [
+        "buscar:sun surface solar flare close up",
+        "buscar:sun corona glowing space"
+      ],
+      "texto": "MÍRALO OTRA VEZ",
+      "resalta": "OTRA"
+    }
+  ],
+  "musica": "misterio"
+}
