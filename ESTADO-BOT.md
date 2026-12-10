@@ -200,3 +200,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-09 00:09 UTC · 2026-12-09-escorpion-brilla-volcanes-atacama · ✅ subido a YouTube · run 48192621971
 - 2026-12-09 08:11 UTC · 2026-12-09-cuencos-magicos-ramla · ✅ subido a YouTube · run 48257361792
 - 2026-12-09 16:09 UTC · 2026-12-09-serpiente-nueva-cajon-museo · ✅ subido a YouTube · run 48344252106
+- 2026-12-10 00:12 UTC · 2026-12-10-cota-malla-naufragio-gribshunden · ✅ subido a YouTube · run 48436292065
+- 2026-12-10 00:12 UTC · 2026-12-10-telescopio-roman-primeras-imagenes · ✅ subido a YouTube · run 48436292065
