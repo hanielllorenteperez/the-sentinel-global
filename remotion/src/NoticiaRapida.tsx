@@ -60,6 +60,7 @@ export type NoticiaProps = {
   rotulos?: string[]; // textos de la caja roja de la cinta (van cambiando)
   musica: string;
   volumenMusica?: number;
+  volumenes?: Record<string, number>; // (10/12) volumen propio de cada canción para que todas suenen igual de bajo
   marca?: string; // nombre del canal arriba a la izquierda
   subtitulos?: boolean; // subtítulos palabra a palabra (por defecto sí)
   escenas: Escena[];
@@ -605,7 +606,7 @@ export const NoticiaRapida: React.FC<NoticiaProps> = (p) => {
               src={staticFile(m.src)}
               loop
               volume={(fr) =>
-                interpolate(fr, [0, i > 0 ? X : 20, largo - finM, largo], [0, vol, vol, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+                interpolate(fr, [0, i > 0 ? X : 20, largo - finM, largo], [0, p.volumenes?.[m.src] ?? vol, p.volumenes?.[m.src] ?? vol, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
               }
             />
           </Sequence>

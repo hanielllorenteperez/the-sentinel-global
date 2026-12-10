@@ -46,6 +46,61 @@ AMBIENTES = {  # ambiente → canción (remotion/public/musica/<nombre>.mp3)
     "industrial": "industrial--americana",
 }
 
+# (10/12) Haniel: «los Shorts sale la misma música de fondo y muy alta». Casi todos empiezan en «misterio» y esa
+# canción (Hidden Past) es de las más fuertes: suena ~13 dB más que las otras. Arreglo:
+#  1) cada ambiente tiene varias canciones parecidas y cada Short coge la siguiente por turno (sin repetir seguidas);
+#  2) cada canción lleva su propio volumen para que todas suenen igual de bajo (~30 dB por debajo de la voz).
+FAMILIAS = {
+    "misterio": ["misterio--hidden-past", "noche--midnight-tale", "curiosidad--investigations", "antigua--teller-of-the-tales"],
+    "curiosidad": ["curiosidad--investigations", "gracia--sneaky-snitch", "antigua--teller-of-the-tales", "misterio--hidden-past"],
+    "tension": ["tension--interloper", "guerra--impending-boom", "noche--midnight-tale"],
+    "noche": ["noche--midnight-tale", "misterio--hidden-past", "tension--interloper"],
+    "reflexion": ["reflexion--rumination", "triste--decline", "triste--heavy-heart"],
+    "triste": ["triste--heavy-heart", "triste--decline", "reflexion--rumination"],
+    "drama": ["triste--decline", "triste--heavy-heart", "reflexion--rumination"],
+    "epica": ["epica--rising-tide", "epica--call-to-adventure", "guerra--undaunted"],
+    "aventura": ["epica--call-to-adventure", "epica--rising-tide", "guerra--undaunted"],
+    "guerra": ["guerra--impending-boom", "guerra--crusade-heavy-industry", "guerra--undaunted"],
+    "humor": ["gracia--sneaky-snitch", "gracia--mischief-maker"],
+}
+# Volumen medio de cada mp3 (dB, medido el 10/12 con ffmpeg). Canción nueva sin medir → volumen de siempre (0.05).
+NIVEL_DB = {
+    "barroco--procession-of-the-king": -31.8, "triste--decline": -31.2, "reflexion--rumination": -30.6,
+    "guerra--impending-boom": -28.3, "triste--heavy-heart": -28.0, "medieval--lord-of-the-land": -27.9,
+    "antigua--teller-of-the-tales": -27.1, "epica--rising-tide": -27.0, "industrial--americana": -26.6,
+    "curiosidad--investigations": -24.8, "tension--interloper": -23.8, "noche--midnight-tale": -22.6,
+    "gracia--sneaky-snitch": -22.2, "guerra--undaunted": -21.5, "guerra--crusade-heavy-industry": -20.8,
+    "epica--call-to-adventure": -20.8, "gracia--mischief-maker": -16.0, "misterio--hidden-past": -15.0,
+    "medieval--village-consort": -13.2,
+}
+NIVEL_MUSICA = -52  # dB a los que queda la música en el vídeo (la voz va a unos -21 dB)
+
+
+def volumen_musica(ruta):
+    nombre = os.path.basename(ruta).replace(".mp3", "")
+    med = NIVEL_DB.get(nombre)
+    return 0.05 if med is None else round(min(0.12, 10 ** ((NIVEL_MUSICA - med) / 20)), 4)
+
+
+def turno_de(guion_path, short):
+    """Puesto de esta noticia entre todas (por orden de fecha) → cada Short coge la siguiente canción de la familia."""
+    carpeta = os.path.dirname(os.path.dirname(guion_path))
+    lista = sorted(os.path.basename(os.path.dirname(p)) for p in
+                   glob.glob(os.path.join(carpeta, "*", "guion-short.json" if short else "guion.json")))
+    nid = os.path.basename(os.path.dirname(guion_path))
+    return lista.index(nid) if nid in lista else len(lista)
+
+
+def elegir_cancion(ambiente, turno, evitar=None):
+    fam = FAMILIAS.get(ambiente)
+    if not fam:
+        return ambiente
+    for k in range(len(fam)):
+        c = fam[(turno + k) % len(fam)]
+        if c != evitar:
+            return c
+    return fam[0]
+
 
 def log(*a):
     print(*a, flush=True)
@@ -319,7 +374,9 @@ def main():
         for e in g["escenas"]:
             e["efecto"] = "suave"
             e["sonido"] = "ninguno"
-    musica = preparar_musica(g.get("musica", "tension"), usadas)
+    turno = turno_de(guion_path, short)
+    musica = preparar_musica(elegir_cancion(g.get("musica", "tension"), turno), usadas)
+    sonando, ambiente = musica, g.get("musica", "tension")
     escenas, rutas_por_escena = [], []
     for i, e in enumerate(g["escenas"], 1):
         log(f"Escena {i}/{len(g['escenas'])}")
@@ -338,12 +395,22 @@ def main():
             clips.append(info)
         sal = {k: v for k, v in e.items() if k not in ("voz", "clips", "musica")}
         if e.get("musica"):
-            sal["musica"] = preparar_musica(e["musica"], usadas)
+            # la misma canción que ya suena no se repite; si el ambiente cambia, otra de su familia
+            if e["musica"] == ambiente:
+                pass  # mismo ambiente que ya suena → sigue la misma canción
+            else:
+                ambiente = e["musica"]
+                nueva = preparar_musica(elegir_cancion(e["musica"], turno + i, evitar=os.path.basename(sonando).replace(".mp3", "")), usadas)
+                if nueva != sonando:
+                    sal["musica"] = sonando = nueva
         sal.update({"voz": f"{pub_rel}/v{i}.mp3", "dur": round(duracion(mp3), 3), "clips": clips, "palabras": palabras_de(mp3)})
         escenas.append(sal)
         rutas_por_escena.append(rutas)
 
-    props = {"cinta": g.get("cinta", ""), "rotulos": g.get("rotulos", []), "musica": musica, "volumenMusica": 0.05, "escenas": escenas}
+    props = {"cinta": g.get("cinta", ""), "rotulos": g.get("rotulos", []), "musica": musica, "volumenMusica": 0.05,
+             "volumenes": {m: volumen_musica(m) for m in {musica, *[e["musica"] for e in escenas if e.get("musica")]}},
+             "escenas": escenas}
+    log("Música:", ", ".join(f"{os.path.basename(m)} ({v})" for m, v in props["volumenes"].items()))
     props_path = os.path.join(salida_dir, f"props{suf}.json")
     json.dump(props, open(props_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     total = sum(e["dur"] + 0.3 for e in escenas) + 0.5
