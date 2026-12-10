@@ -210,3 +210,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-10 00:12 UTC · 2026-12-10-telescopio-roman-primeras-imagenes · ✅ subido a YouTube · run 48436292065
 - 2026-12-10 08:15 UTC · 2026-12-10-chinita-andes-4000-metros · ✅ subido a YouTube · run 48501070393
 - 2026-12-10 08:15 UTC · 2026-12-10-tumba-griega-rumania-coronas-doradas · ✅ subido a YouTube · run 48501070393
+- 2026-12-10 16:12 UTC · 2026-12-10-destello-morado-osaka · ✅ subido a YouTube · run 48587993736
+- 2026-12-10 16:12 UTC · 2026-12-10-ondas-sonido-sol-misterio · ✅ subido a YouTube · run 48587993736
