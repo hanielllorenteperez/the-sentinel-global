@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-10-cota-malla-naufragio-gribshunden",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Suecia · Báltico",
+  "titulo": "Encuentran ARMADURA a la vista en el barco de un rey hundido ⚔️",
+  "descripcion": "Arqueólogos que documentaban un cofre de munición en el naufragio del Gribshunden, el buque insignia del rey Hans de Dinamarca hundido en 1495, hallaron cota de malla a la vista. ¿De quién era? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #naufragio #historia #misterio",
+  "etiquetas": [
+    "Gribshunden",
+    "cota de malla",
+    "naufragio",
+    "rey Hans",
+    "Báltico",
+    "Suecia",
+    "arqueología",
+    "historia",
+    "shorts"
+  ],
+  "fuentes": [
+    "Universidad de Southampton (nov 2026)",
+    "Archaeology Magazine (30 nov 2026)",
+    "Live Science (dic 2026)",
+    "Popular Science (dic 2026)",
+    "Medievalists.net (nov 2026)"
+  ],
+  "rotulos": [
+    "ARQUEOLOGÍA",
+    "HALLAZGO",
+    "BAJO EL MAR",
+    "ÚLTIMA HORA"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una armadura de hace quinientos años. Tirada a la vista, en el fondo del mar.",
+      "clips": [
+        "buscar:medieval chain mail armor close up",
+        "buscar:underwater shipwreck diver dark @en el fondo del mar"
+      ],
+      "texto": "A LA VISTA",
+      "resalta": "VISTA",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Está en el Gribshunden, el buque insignia del rey Hans de Dinamarca, hundido en mil cuatrocientos noventa y cinco frente a Suecia.",
+      "clips": [
+        "buscar:old sailing warship painting",
+        "buscar:baltic sea waves cold coast @frente a Suecia"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "EL BARCO DEL REY",
+      "lugar": "MAR BÁLTICO · SUECIA",
+      "fuente": "Universidad de Southampton"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los arqueólogos documentaban un cofre de munición cuando la vieron. Según el director del proyecto, estaba completamente expuesta.",
+      "clips": [
+        "buscar:underwater archaeologist documenting wreck",
+        "buscar:diver flashlight wooden beams @un cofre de munición"
+      ],
+      "texto": "COMPLETAMENTE EXPUESTA",
+      "resalta": "EXPUESTA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "El barco lleva bajo el agua más de quinientos años. Los buzos locales lo encontraron en mil novecientos setenta y uno.",
+      "clips": [
+        "buscar:underwater dark murky sea floor",
+        "buscar:scuba divers boat sea @los buzos locales"
+      ],
+      "numero": "1495",
+      "arriba": "AÑO DEL HUNDIMIENTO",
+      "texto": "EN EL FONDO DEL BÁLTICO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es una malla de aleación de cobre de calidad excepcional. Pero no se sabe si era de un caballero de élite.",
+      "clips": [
+        "buscar:metal rings chain mail macro",
+        "buscar:medieval knight armor museum @un caballero"
+      ],
+      "texto": "¿UN CABALLERO DE ÉLITE?",
+      "resalta": "ÉLITE",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Ahora analizan el metal para saber dónde se fabricó. ¿De quién era esta armadura? ¿Tú qué crees? Escríbelo.",
+      "clips": [
+        "buscar:laboratory scientist microscope metal sample @analizan el metal",
+        "buscar:question mark neon dark wall"
+      ],
+      "texto": "¿DE QUIÉN ERA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una armadura de hace quinientos años, a la vista. Míralo otra vez.",
+      "clips": [
+        "buscar:medieval chain mail armor close up",
+        "buscar:underwater shipwreck diver dark"
+      ],
+      "texto": "MÍRALO OTRA VEZ",
+      "resalta": "OTRA"
+    }
+  ],
+  "musica": "misterio"
+}

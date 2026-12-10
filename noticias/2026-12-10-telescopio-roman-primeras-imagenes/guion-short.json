@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-10-telescopio-roman-primeras-imagenes",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · NASA · Vía Láctea",
+  "titulo": "Esta FOTO tiene 300 millones de estrellas y no es un montaje 🌌",
+  "descripcion": "El 7 de diciembre la NASA enseñó las primeras imágenes del telescopio Nancy Grace Roman. La del centro de la Vía Láctea une 28 tomas hechas en 10 horas y reúne más de 300 millones de estrellas. ¿Qué crees que descubrirá? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #nasa #viaLactea #ciencia",
+  "etiquetas": [
+    "telescopio Roman",
+    "NASA",
+    "Vía Láctea",
+    "300 millones de estrellas",
+    "espacio",
+    "astronomía",
+    "nebulosa de Carina",
+    "ciencia",
+    "shorts"
+  ],
+  "fuentes": [
+    "NASA (7 dic 2026)",
+    "Space.com (dic 2026)",
+    "Popular Science (dic 2026)",
+    "PetaPixel (7 dic 2026)",
+    "Sky at Night Magazine (dic 2026)"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "ÚLTIMA HORA",
+    "LO QUE NO SE VE",
+    "NASA"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta imagen tiene más de trescientos millones de estrellas. Y se hizo en diez horas.",
+      "clips": [
+        "buscar:milky way galaxy core stars night sky",
+        "buscar:stars timelapse dark sky @trescientos millones de estrellas"
+      ],
+      "texto": "MILLONES DE ESTRELLAS",
+      "resalta": "MILLONES",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "El lunes siete de diciembre, la NASA enseñó las primeras imágenes de su nuevo telescopio, el Nancy Grace Roman.",
+      "clips": [
+        "buscar:space telescope satellite orbit earth",
+        "buscar:nasa control room screens @la NASA"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "NANCY GRACE ROMAN",
+      "lugar": "SAN FRANCISCO · 7 DIC 2026",
+      "fuente": "NASA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Apunta al corazón de la Vía Láctea, donde vive un agujero negro monstruoso. Son veintiocho tomas unidas en un solo mosaico.",
+      "clips": [
+        "buscar:milky way over mountains night",
+        "buscar:black hole space animation @un agujero negro monstruoso",
+        "buscar:puzzle pieces fitting together close up @unidas en un solo mosaico"
+      ],
+      "texto": "EL CORAZÓN DE LA VÍA LÁCTEA",
+      "resalta": "CORAZÓN"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Para fotografiar la nebulosa de Carina bastaron nueve horas. Con otros telescopios, hacía falta más de un mes.",
+      "clips": [
+        "buscar:nebula colorful space",
+        "buscar:calendar pages flipping fast @más de un mes"
+      ],
+      "numero": "9",
+      "arriba": "HORAS EN VEZ DE UN MES",
+      "texto": "MÁS DE UN MES",
+      "fuente": "NASA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y todavía no ha empezado su trabajo de verdad. Las observaciones científicas llegarán a principios de dos mil veintisiete.",
+      "clips": [
+        "buscar:telescope mirror close up lab",
+        "buscar:calendar new year @principios de dos mil veintisiete"
+      ],
+      "texto": "AÚN NO HA EMPEZADO",
+      "resalta": "AÚN",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Si esto es solo la prueba, ¿qué habrá escondido entre esos millones de puntos? ¿Tú qué crees? Escríbelo.",
+      "clips": [
+        "buscar:question mark neon dark wall",
+        "buscar:starfield zoom into stars @entre esos millones de puntos"
+      ],
+      "texto": "¿QUÉ HAY ENTRE LAS ESTRELLAS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Trescientos millones de estrellas, en una sola foto. Míralo otra vez.",
+      "clips": [
+        "buscar:milky way galaxy core stars night sky",
+        "buscar:galaxy spiral rotating space"
+      ],
+      "texto": "MÍRALO OTRA VEZ",
+      "resalta": "OTRA"
+    }
+  ],
+  "musica": "misterio"
+}
