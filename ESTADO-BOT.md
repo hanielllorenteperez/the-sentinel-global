@@ -75,6 +75,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-09 · Serpiente nueva Thamnophis citlaltepetl (jarretera de bosque de niebla de Hidalgo/Veracruz; ejemplar de 1965 en el Illinois Natural History Survey, Nathan Kutok, 6 vivas, ADN 5 % de divergencia; ZooKeys; Pico de Orizaba) · [naturaleza]
 - 2026-12-10 · Telescopio Roman: primeras imágenes (NASA, 7 dic; mosaico del centro de la Vía Láctea con 28 tomas, +300 M de estrellas, 10 h; Carina en 9 h vs +1 mes; ciencia desde principios de 2027) · [espacio y ciencia]
 - 2026-12-10 · Cota de malla a la vista en el naufragio Gribshunden (buque del rey Hans, 1495, Suecia; Southampton/Södertörn/Estocolmo, Rolf Warming; aleación de cobre, calidad excepcional, dueño y origen sin aclarar, análisis en curso) · [arqueología/barcos]
+- 2026-12-10 · Chinita nueva Eriopis maricunga a +4.000 m (bofedales de las lagunas Santa Rosa y Verde, Atacama, Chile; Alpine Entomology; 24horas, El Destape, Está Pasando; «la más austral por encima de 4.000 m» según prensa; sin cifras del estudio) · [naturaleza]
+- 2026-12-10 · Tumba griega del túmulo de Dulcești (Mangalia, Rumanía; ~2.200 años; 12 m × 70 m; coronas doradas de mirto y hiedra, sarcófagos pintados; saqueada y reconsagrada; familia griega de Calatis = hipótesis; nº de coronas discrepa: 3 vs 6) · [arqueología]
 
 ## Diario del guionista
 <!-- 1–3 líneas por ejecución: fecha · noticia · lección nueva (si la hay) -->
@@ -143,6 +145,7 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-09 · Serpiente nueva de un cajón de 1965 (solo 1 Short, 3.ª ejecución del día) · «new species December 2026» (extended) dio la serpiente (ScienceDaily 7 dic, Phys.org, PopSci, Discover); descartados: Pa 30 (estudio de 2024), exolunas de Orión y estructura IMAP (sin 2.ª fuente), puma de Calabasas (menor), orbe de Bogotá (1 fuente). Los medios dicen 55 o 60 años: en voz se dice «1965».
 
 - 2026-12-10 · Telescopio Roman + cota de malla del Gribshunden (2 Shorts) · «strange sighting…», «archaeologists unearth…» y «NASA… baffled this week» dieron candidatos; descartados: barco atascado bajo el puente de Siracusa (solo Daily Dot, sin 2.ª fuente), puma de Calabasas (menor, ya descartado), luz de Largs (1 fuente), Cat's Tail de Beta Pictoris (3 semanas). Roman confirmado con NASA, Space.com, PopSci, PetaPixel, Sky at Night; Gribshunden con Southampton, Archaeology, Live Science, PopSci, Medievalists. WebFetch sigue sin resolver dominios. Grupos: espacio + arqueología/barcos.
+- 2026-12-10 · Chinita de los Andes + tumba griega de Mangalia (2 Shorts, 2.ª ejecución) · «strange discovery baffled», «hallazgo insólito nueva especie» y «archaeologists unearth» dieron candidatos; descartados: crustáceo de Atacama (es de dic 2024), estatua de Perge (1 dic, ya >72 h), Antártida/ANITA (viejo), puma de Calabasas (menor). Live Science dice 6 coronas y otras fuentes 3 → la voz no da cifra. WebFetch sigue sin resolver dominios. Grupos: naturaleza + arqueología.
 
 ## Diario de la fábrica
 <!-- lo escribe GitHub Actions solo -->

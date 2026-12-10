@@ -1,0 +1,109 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Chile · Andes",
+  "titulo": "Hallan una ESPECIE NUEVA a 4.000 metros… y parece de juguete 🐞",
+  "descripcion": "Científicos describen una nueva especie de chinita, Eriopis maricunga, en los humedales de gran altura de los Andes de Atacama, Chile. ¿Cómo sobrevive allí? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #naturaleza #chile #animales #misterio",
+  "etiquetas": [
+    "chinita",
+    "Eriopis maricunga",
+    "nueva especie",
+    "Chile",
+    "Atacama",
+    "Andes",
+    "insectos",
+    "naturaleza",
+    "shorts"
+  ],
+  "fuentes": [
+    "24horas.cl (dic 2026)",
+    "El Destape (8 dic 2026)",
+    "Está Pasando (dic 2026)",
+    "Alpine Entomology (estudio original)"
+  ],
+  "rotulos": [
+    "NUEVA ESPECIE",
+    "HALLAZGO",
+    "EN LOS ANDES",
+    "ÚLTIMA HORA"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un bichito rojo con puntos, a más de cuatro mil metros de altura. Y nadie lo conocía.",
+      "clips": [
+        "buscar:ladybug close up red macro",
+        "buscar:high altitude andes mountains lake @cuatro mil metros"
+      ],
+      "texto": "NADIE LO CONOCÍA",
+      "resalta": "NADIE",
+      "efecto": "flash",
+      "musica": "curiosidad"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Científicos acaban de describir una nueva especie de chinita en los Andes de la región de Atacama, en Chile.",
+      "clips": [
+        "buscar:andes altiplano landscape chile",
+        "buscar:ladybug on green leaf @una nueva especie de chinita"
+      ],
+      "etiqueta": "NUEVA ESPECIE",
+      "texto": "CHINITA NUEVA",
+      "lugar": "ATACAMA · CHILE · DIC 2026",
+      "fuente": "Alpine Entomology"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se llama Eriopis maricunga. Vive en los bofedales, humedales de altura junto a las lagunas Santa Rosa y Verde.",
+      "clips": [
+        "buscar:high altitude wetland lagoon andes",
+        "buscar:ladybug crawling grass macro @Eriopis maricunga"
+      ],
+      "texto": "EN LOS BOFEDALES",
+      "resalta": "BOFEDALES"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según la prensa chilena, es la chinita más austral hallada por encima de los cuatro mil metros en Sudamérica.",
+      "clips": [
+        "buscar:south america map andes mountains aerial",
+        "buscar:snow capped andes peaks sunrise @cuatro mil metros"
+      ],
+      "numero": "4.000",
+      "arriba": "METROS DE ALTURA",
+      "texto": "SOBRE EL NIVEL DEL MAR"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Allí hace frío, hay poco oxígeno y mucho sol. Cómo se las arregla un insecto tan pequeño es lo que aún falta por estudiar.",
+      "clips": [
+        "buscar:cold mountain wind snow plateau",
+        "buscar:insect tiny leaf frost macro @un insecto tan pequeño"
+      ],
+      "texto": "¿CÓMO SOBREVIVE?",
+      "resalta": "SOBREVIVE",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y esos humedales están en zonas con interés minero, así que piden protegerlos. ¿Tú qué crees que le permite vivir ahí? Escríbelo.",
+      "clips": [
+        "buscar:mining salt flat desert aerial @interés minero",
+        "buscar:question mark neon dark wall"
+      ],
+      "texto": "¿CÓMO VIVE AHÍ?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un bichito rojo con puntos, a más de cuatro mil metros. Míralo otra vez.",
+      "clips": [
+        "buscar:ladybug close up red macro",
+        "buscar:high altitude andes mountains lake"
+      ],
+      "texto": "MÍRALO OTRA VEZ",
+      "resalta": "OTRA"
+    }
+  ],
+  "musica": "curiosidad",
+  "id": "2026-12-10-chinita-andes-4000-metros"
+}

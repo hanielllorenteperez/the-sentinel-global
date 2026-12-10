@@ -1,0 +1,111 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Rumanía · Mar Negro",
+  "titulo": "Una TUMBA de 2.200 años con coronas de oro… ya saqueada 👑",
+  "descripcion": "En Mangalia (Rumanía), arqueólogos excavan un túmulo griego de hace unos 2.200 años con coronas funerarias doradas y sarcófagos pintados. Los ladrones llegaron antes. ¿Quién fue enterrado ahí? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #historia #grecia #misterio",
+  "etiquetas": [
+    "túmulo",
+    "Rumanía",
+    "Mangalia",
+    "Callatis",
+    "coronas de oro",
+    "arqueología",
+    "Grecia",
+    "historia",
+    "shorts"
+  ],
+  "fuentes": [
+    "Live Science (dic 2026)",
+    "Greek City Times (7 dic 2026)",
+    "Archaeology Wiki (3 dic 2026)",
+    "Radio Rumanía Internacional",
+    "Romania Insider"
+  ],
+  "rotulos": [
+    "ARQUEOLOGÍA",
+    "HALLAZGO",
+    "TUMBA SAQUEADA",
+    "ÚLTIMA HORA"
+  ],
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Coronas de hojas hechas con oro, enterradas hace dos mil doscientos años. Y los ladrones llegaron primero.",
+      "clips": [
+        "buscar:gold laurel wreath ancient close up",
+        "buscar:ancient tomb entrance stone dark @los ladrones"
+      ],
+      "texto": "LOS LADRONES LLEGARON PRIMERO",
+      "resalta": "PRIMERO",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Está en Mangalia, en la costa rumana del mar Negro: un túmulo de doce metros de alto y setenta de ancho.",
+      "clips": [
+        "buscar:black sea coast romania aerial",
+        "buscar:large burial mound hill grass aerial @un túmulo"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "EL TÚMULO GIGANTE",
+      "lugar": "MANGALIA · RUMANÍA · 2026",
+      "fuente": "Live Science"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dentro, una tumba de piedra con sarcófagos de caliza y mármol pintados, y coronas de bronce doradas con forma de mirto y hiedra.",
+      "clips": [
+        "buscar:stone sarcophagus ancient painted",
+        "buscar:archaeologists excavating tomb brush @una tumba de piedra",
+        "buscar:ivy leaves green close up @mirto y hiedra"
+      ],
+      "texto": "CORONAS DORADAS",
+      "resalta": "DORADAS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los arqueólogos creen que perteneció a una familia griega rica e influyente de la ciudad de Calatis, de hace unos dos mil doscientos años.",
+      "clips": [
+        "buscar:ancient greek ruins columns coast",
+        "buscar:ancient greek pottery museum @familia griega"
+      ],
+      "numero": "2.200",
+      "arriba": "AÑOS DE ANTIGÜEDAD",
+      "texto": "UNA FAMILIA GRIEGA RICA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero la tumba fue saqueada poco después de construirse. Aun así, la repararon, la ampliaron y la volvieron a consagrar con ofrendas.",
+      "clips": [
+        "buscar:ancient tomb dark torchlight",
+        "buscar:clay amphora ancient offerings @ofrendas"
+      ],
+      "texto": "SAQUEADA Y CONSAGRADA",
+      "resalta": "SAQUEADA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Quién fue enterrado ahí todavía no se sabe. ¿Tú qué crees que se llevaron los ladrones? Escríbelo.",
+      "clips": [
+        "buscar:archaeologist hands brushing artifact dirt @quién fue enterrado",
+        "buscar:question mark neon dark wall"
+      ],
+      "texto": "¿QUÉ SE LLEVARON?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Coronas de oro de hace dos mil doscientos años, y los ladrones llegaron primero. Míralo otra vez.",
+      "clips": [
+        "buscar:gold laurel wreath ancient close up",
+        "buscar:ancient tomb entrance stone dark"
+      ],
+      "texto": "MÍRALO OTRA VEZ",
+      "resalta": "OTRA"
+    }
+  ],
+  "musica": "misterio",
+  "id": "2026-12-10-tumba-griega-rumania-coronas-doradas"
+}
