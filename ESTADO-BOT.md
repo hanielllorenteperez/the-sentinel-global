@@ -205,3 +205,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-09 16:09 UTC · 2026-12-09-serpiente-nueva-cajon-museo · ✅ subido a YouTube · run 48344252106
 - 2026-12-10 00:12 UTC · 2026-12-10-cota-malla-naufragio-gribshunden · ✅ subido a YouTube · run 48436292065
 - 2026-12-10 00:12 UTC · 2026-12-10-telescopio-roman-primeras-imagenes · ✅ subido a YouTube · run 48436292065
+- 2026-12-10 08:15 UTC · 2026-12-10-chinita-andes-4000-metros · ✅ subido a YouTube · run 48501070393
+- 2026-12-10 08:15 UTC · 2026-12-10-tumba-griega-rumania-coronas-doradas · ✅ subido a YouTube · run 48501070393
