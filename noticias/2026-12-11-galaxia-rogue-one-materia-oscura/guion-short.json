@@ -1,0 +1,106 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Galaxias · Materia oscura",
+  "titulo": "Una GALAXIA que rompe la regla: casi todo es materia OSCURA 🌌",
+  "descripcion": "Astrónomos con el telescopio Keck midieron LEDA 4014647, una galaxia enana al final de una estela de galaxias a las que les falta materia oscura. Ella es lo contrario: está dominada por ella. El estudio, de la Universidad Tecnológica de Swinburne, se publica en Monthly Notices of the Royal Astronomical Society y la apodan «Rogue One». ¿Tú qué crees que pasó ahí? Cuéntanoslo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #galaxias #materiaoscura #astronomia",
+  "etiquetas": ["galaxia", "materia oscura", "LEDA 4014647", "NGC 1052", "Keck", "Rogue One", "astronomía", "espacio", "shorts"],
+  "fuentes": [
+    "W. M. Keck Observatory (10 dic 2026)",
+    "«The Rogue One: A Dark Matter-Dominated Dwarf in the Trail of Dark Matter-Deficient Galaxies», MNRAS 2026 (arXiv)",
+    "Newsy Today (dic 2026)"
+  ],
+  "rotulos": ["ESPACIO", "ÚLTIMA HORA", "LO QUE NADIE ESPERABA", "MATERIA OSCURA"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Hay una fila de galaxias a las que les falta algo. Y una intrusa que lo tiene todo.",
+      "clips": [
+        "buscar:galaxy deep space stars",
+        "buscar:row of galaxies telescope image @una fila de galaxias"
+      ],
+      "texto": "UNA INTRUSA",
+      "resalta": "INTRUSA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Astrónomos del telescopio Keck, en Hawái, acaban de medir una galaxia enana llamada LEDA 4014647.",
+      "clips": [
+        "buscar:Keck observatory telescope dome Mauna Kea",
+        "buscar:astronomer telescope control room @acaban de medir"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "LEDA 4014647",
+      "lugar": "OBSERVATORIO KECK · HAWÁI · 10 DIC 2026",
+      "fuente": "Keck Observatory"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Está al final de una estela de galaxias a las que les falta materia oscura, la sustancia invisible que sostiene a casi todas.",
+      "clips": [
+        "buscar:dark matter simulation visualization",
+        "buscar:galaxy cluster space @una estela de galaxias"
+      ],
+      "texto": "LES FALTA MATERIA OSCURA",
+      "resalta": "FALTA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero esta es lo contrario. Alrededor del setenta por ciento de su interior es materia oscura.",
+      "clips": [
+        "buscar:dark galaxy glowing space",
+        "buscar:nebula purple space slow @materia oscura"
+      ],
+      "numero": "70%",
+      "arriba": "MATERIA OSCURA EN SU INTERIOR",
+      "texto": "EL SETENTA POR CIENTO",
+      "fuente": "MNRAS 2026",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por eso la llaman «Rogue One». No pudo nacer del mismo gas que las otras. Quizá sea una de las galaxias que chocaron para formar la estela.",
+      "clips": [
+        "buscar:two galaxies colliding animation",
+        "buscar:gas cloud nebula space @del mismo gas"
+      ],
+      "texto": "ROGUE ONE",
+      "resalta": "ROGUE",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero aún no está probado. Hace falta más espectroscopía para saber si la estela es real o una simple coincidencia de galaxias.",
+      "clips": [
+        "buscar:spectrograph astronomy instrument",
+        "buscar:night sky telescope stars @una simple coincidencia"
+      ],
+      "texto": "¿SIMPLE COINCIDENCIA?",
+      "resalta": "COINCIDENCIA",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: un choque antiguo entre galaxias o una simple casualidad? Escríbelo.",
+      "clips": [
+        "buscar:galaxies collision space",
+        "buscar:starry sky timelapse @una simple casualidad"
+      ],
+      "texto": "¿UNA SIMPLE CASUALIDAD?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una fila de galaxias a las que les falta algo. Y una intrusa que lo tiene todo.",
+      "clips": [
+        "buscar:galaxy spiral dark space",
+        "buscar:deep field stars universe @una intrusa"
+      ],
+      "texto": "UNA INTRUSA",
+      "resalta": "INTRUSA",
+      "efecto": "suave"
+    }
+  ],
+  "id": "2026-12-11-galaxia-rogue-one-materia-oscura"
+}

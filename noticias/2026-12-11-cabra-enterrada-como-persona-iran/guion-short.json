@@ -1,0 +1,103 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Irán · Edad del Bronce",
+  "titulo": "Una CABRA enterrada con pulseras y collar… como si fuera una persona 🐐",
+  "descripcion": "En Chalow, un cementerio de la Edad del Bronce del noreste de Irán, arqueólogos encontraron una cabra joven enterrada con dos pulseras de bronce en una pata, un collar de piedra y un objeto que podría ser la punta de un pequeño cetro. Un estudio publicado en diciembre de 2026 lo interpreta como un ritual de sustitución simbólica, pero nadie puede asegurar qué significaba. ¿Tú qué crees que representaba? Cuéntanoslo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #misterio #iran #edaddelbronce",
+  "etiquetas": ["cabra", "Irán", "Chalow", "Edad del Bronce", "arqueología", "ritual", "misterio", "hallazgo insólito", "shorts"],
+  "fuentes": [
+    "Anthropozoologica: «A kid with a scepter» (Vahdati, Biscione, Amiri y Mashkour, 4 dic 2026)",
+    "Archaeology Magazine (archaeologymag.com, dic 2026)",
+    "Beytoote (dic 2026)"
+  ],
+  "rotulos": ["ARQUEOLOGÍA", "ÚLTIMA HORA", "LO QUE NADIE ESPERABA", "IRÁN"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Lo enterraron con joyas, como a una persona. Pero era una cabra.",
+      "clips": [
+        "buscar:young goat kid close up",
+        "buscar:bronze bracelet ancient close up @joyas"
+      ],
+      "texto": "ERA UNA CABRA",
+      "resalta": "CABRA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es una tumba de hace unos cuatro mil años, en Chalow, al noreste de Irán. Arqueólogos acaban de publicarla.",
+      "clips": [
+        "buscar:archaeological excavation desert aerial",
+        "buscar:archaeologist brushing bones dig @Arqueólogos"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "CUATRO MIL AÑOS",
+      "lugar": "CHALOW · NORESTE DE IRÁN · DIC 2026",
+      "fuente": "Anthropozoologica"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Llevaba dos pulseras de bronce en una pata y un collar de piedra blanca y negra.",
+      "clips": [
+        "buscar:bronze bracelets museum artifact",
+        "buscar:stone bead necklace ancient close up @collar de piedra"
+      ],
+      "items": ["DOS PULSERAS DE BRONCE", "COLLAR DE PIEDRA", "BLANCA Y NEGRA"]
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y junto al hocico, un objeto de bronce que podría ser la punta de un pequeño cetro.",
+      "clips": [
+        "buscar:ancient bronze scepter artifact",
+        "buscar:archaeology find ancient metal object @un objeto de bronce"
+      ],
+      "texto": "UN PEQUEÑO CETRO",
+      "resalta": "CETRO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Era una cría de entre dos y doce meses. Y en esa misma necrópolis, un hombre aparece abrazando a otra cabra joven.",
+      "clips": [
+        "buscar:baby goat in grass",
+        "buscar:ancient skeleton grave excavation @un hombre"
+      ],
+      "texto": "ABRAZANDO A OTRA CABRA",
+      "resalta": "ABRAZANDO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los autores lo leen como un ritual de sustitución simbólica. Pero esa tumba no se ha datado con carbono, y qué significaba exactamente, nadie lo sabe.",
+      "clips": [
+        "buscar:ancient ritual ceremony ruins",
+        "buscar:carbon dating laboratory @carbono"
+      ],
+      "texto": "NADIE LO SABE",
+      "resalta": "NADIE",
+      "fuente": "Archaeology Magazine",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: un sacrificio, un regalo para un difunto o un animal querido? Escríbelo.",
+      "clips": [
+        "buscar:goat looking at camera",
+        "buscar:ancient burial mound sunset @un difunto"
+      ],
+      "texto": "¿UN ANIMAL QUERIDO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo enterraron con joyas, como a una persona. Pero era una cabra.",
+      "clips": [
+        "buscar:goat portrait dark background",
+        "buscar:gold jewelry ancient dark @joyas"
+      ],
+      "texto": "ERA UNA CABRA",
+      "resalta": "CABRA",
+      "efecto": "suave"
+    }
+  ],
+  "id": "2026-12-11-cabra-enterrada-como-persona-iran"
+}
