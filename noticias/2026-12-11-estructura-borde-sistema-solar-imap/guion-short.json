@@ -1,0 +1,103 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · NASA · IMAP",
+  "titulo": "Hallan una ESTRUCTURA en el borde del Sistema Solar y NASA no sabe qué es 🌌",
+  "descripcion": "La sonda IMAP de la NASA ha dibujado los primeros mapas del borde del Sistema Solar: un «filamento», una estructura nueva en la cola de la heliosfera cuyo origen aún no se conoce, y una «banda» que ya no es lo que parecía. ¿Tú qué crees que es? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #nasa #sistemasolar #misterio",
+  "etiquetas": [
+    "NASA",
+    "IMAP",
+    "heliosfera",
+    "borde del Sistema Solar",
+    "filamento",
+    "espacio",
+    "astronomía",
+    "misterio",
+    "AGU",
+    "shorts"
+  ],
+  "fuentes": [
+    "NASA (dic 2026)",
+    "Universe Today (dic 2026)",
+    "ScienceAlert (dic 2026)",
+    "Gadget Review (dic 2026)",
+    "TechEBlog (dic 2026)"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "ÚLTIMA HORA",
+    "BORDE DEL SISTEMA SOLAR",
+    "NASA"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "En el borde del Sistema Solar hay algo que nadie había visto. Y la NASA aún no sabe qué es.",
+      "clips": [
+        "buscar:solar system edge deep space dark stars",
+        "buscar:probe spacecraft deep space @la NASA"
+      ],
+      "texto": "LA NASA AÚN NO SABE QUÉ ES",
+      "resalta": "NO SABE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La sonda IMAP lleva seis meses midiendo la frontera donde acaba el viento del Sol. Ahora ha enseñado sus primeros mapas.",
+      "clips": [
+        "buscar:sun solar wind flare space",
+        "buscar:satellite orbiting space instruments @la sonda"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "PRIMEROS MAPAS DE IMAP",
+      "lugar": "SAN FRANCISCO · REUNIÓN DE LA AGU · DIC 2026",
+      "fuente": "NASA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Primero, un filamento. Una especie de hilo largo y fino justo en el límite. La NASA cree que puede ser un enorme torbellino.",
+      "clips": [
+        "buscar:glowing filament thread nebula",
+        "buscar:swirling vortex gas space @un enorme torbellino"
+      ],
+      "texto": "UN ENORME TORBELLINO",
+      "resalta": "TORBELLINO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y la sorpresa? En la cola de la burbuja del Sol hay otra estructura nueva. Su forma y su origen, de momento, no están resueltos.",
+      "clips": [
+        "buscar:comet tail glowing space",
+        "buscar:question mark neon dark wall @su origen"
+      ],
+      "texto": "¿QUÉ HAY EN LA COLA?"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Y hay más. La famosa banda que vio la sonda Cassini es mucho más estrecha de lo que se pensaba.",
+      "clips": [
+        "buscar:saturn rings cassini space probe",
+        "buscar:glowing ring band space @la sonda Cassini"
+      ],
+      "items": [
+        "EL FILAMENTO",
+        "LA BANDA, MÁS ESTRECHA",
+        "LA COLA, SIN RESOLVER"
+      ],
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Tú qué crees que hay en la cola? Escríbelo. En el borde del Sistema Solar aún hay algo que no sabemos.",
+      "clips": [
+        "buscar:deep space stars dark slow zoom",
+        "buscar:planets solar system orbit animation @el borde del Sistema Solar"
+      ],
+      "texto": "ALGO QUE NO SABEMOS",
+      "resalta": "NO SABEMOS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-11-estructura-borde-sistema-solar-imap"
+}

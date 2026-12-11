@@ -1,0 +1,105 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Etiopía · Nature",
+  "titulo": "Un ELEFANTE con 4 marcas en una costilla… de hace 2,6 millones de años 🦴",
+  "descripcion": "Un elefante de hace 2,6 millones de años, cientos de herramientas de piedra y cuatro marcas en una costilla. Un estudio de Nature (9 dic 2026) habla del despiece de elefante más antiguo conocido, pero otros expertos dudan. ¿Tú qué crees? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #prehistoria #misterio #ciencia",
+  "etiquetas": [
+    "elefante",
+    "Etiopía",
+    "Afar",
+    "Ali Toyta",
+    "Nature",
+    "prehistoria",
+    "arqueología",
+    "herramientas de piedra",
+    "homininos",
+    "shorts"
+  ],
+  "fuentes": [
+    "Nature (9 dic 2026)",
+    "National Geographic (dic 2026)",
+    "EurekAlert (dic 2026)",
+    "Gizmodo (dic 2026)",
+    "Popular Science (dic 2026)",
+    "Archaeology Magazine (dic 2026)"
+  ],
+  "rotulos": [
+    "ARQUEOLOGÍA",
+    "ÚLTIMA HORA",
+    "HUELLA DE HACE 2,6 MILLONES DE AÑOS",
+    "INVESTIGACIÓN"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este elefante murió hace dos millones seiscientos mil años. Y alguien le dejó cuatro marcas en una costilla.",
+      "clips": [
+        "buscar:elephant skeleton bones museum",
+        "buscar:close up rib bone texture @cuatro marcas en una costilla"
+      ],
+      "texto": "CUATRO MARCAS EN UNA COSTILLA",
+      "resalta": "CUATRO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Ocurrió en la región de Afar, en Etiopía. Un estudio publicado en Nature el nueve de diciembre lo llama el despiece de elefante más antiguo que se conoce.",
+      "clips": [
+        "buscar:Ethiopia desert badlands aerial",
+        "buscar:archaeologists excavating dig site @un estudio publicado en Nature"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "EL MÁS ANTIGUO QUE SE CONOCE",
+      "lugar": "AFAR · ETIOPÍA · 9 DIC 2026",
+      "fuente": "Nature"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Junto al animal, aparecieron cientos de herramientas de piedra. Pero las marcas están solo en una costilla.",
+      "clips": [
+        "buscar:stone tools prehistoric close up",
+        "buscar:hand holding sharp stone flake @herramientas de piedra"
+      ],
+      "numero": "4",
+      "arriba": "MARCAS EN UNA SOLA COSTILLA",
+      "texto": "CIENTOS DE HERRAMIENTAS DE PIEDRA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Lo despiezó un antepasado nuestro? Los autores creen que sí. Que el elefante murió de forma natural, y que alguien lo aprovechó.",
+      "clips": [
+        "buscar:elephant walking savanna dusk",
+        "buscar:early human silhouette fire cave @un antepasado nuestro"
+      ],
+      "texto": "¿LO DESPIEZÓ UN ANTEPASADO?"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Pero no todos lo ven claro. Un experto dice que el pisoteo, las raíces o los dientes de un cocodrilo pueden dejar marcas parecidas.",
+      "clips": [
+        "buscar:crocodile teeth close up river",
+        "buscar:plant roots growing through soil @las raíces"
+      ],
+      "items": [
+        "PISOTEO",
+        "RAÍCES",
+        "DIENTES DE COCODRILO"
+      ],
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Tú qué crees? ¿Cuatro marcas de piedra o de cocodrilo? Escríbelo. Porque la costilla sigue ahí, con cuatro marcas.",
+      "clips": [
+        "buscar:elephant skeleton bones museum dark",
+        "buscar:close up rib bone texture shadow @la costilla"
+      ],
+      "texto": "¿PIEDRA O COCODRILO?",
+      "resalta": "COCODRILO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-11-elefante-despiezado-2-6-millones"
+}
