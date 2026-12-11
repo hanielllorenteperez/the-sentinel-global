@@ -1,0 +1,112 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · India · Lobo gris",
+  "titulo": "Creyó que era un PERRO… y era un animal que nadie veía hace 60 años 🐺",
+  "descripcion": "Un guarda forestal grabó en la reserva de tigres de Indravati (Chhattisgarh, India) a un animal que tomó por un perro grande. Expertos lo identificaron como un lobo gris indio, y los funcionarios dicen que es el primer registro allí en casi seis décadas. ¿Un lobo solitario o una manada? Cuéntanos qué crees en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #lobo #naturaleza #india #animales",
+  "etiquetas": [
+    "lobo gris indio",
+    "Indravati",
+    "Chhattisgarh",
+    "India",
+    "reserva de tigres",
+    "fauna",
+    "animales raros",
+    "naturaleza",
+    "shorts"
+  ],
+  "fuentes": [
+    "Nature World News (8 dic 2026)",
+    "Deccan Chronicle (dic 2026)",
+    "The Hitavada (dic 2026)"
+  ],
+  "rotulos": [
+    "NATURALEZA",
+    "ÚLTIMA HORA",
+    "LO QUE NADIE VIO",
+    "INDIA"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Lo tomó por un perro grande. Pero no era un perro.",
+      "clips": [
+        "buscar:wolf walking forest path",
+        "buscar:large dog silhouette forest @un perro grande"
+      ],
+      "texto": "NO ERA UN PERRO",
+      "resalta": "PERRO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un guarda forestal patrullaba la reserva de tigres de Indravati, en Chhattisgarh, India. Grabó al animal.",
+      "clips": [
+        "buscar:tiger reserve india forest aerial",
+        "buscar:forest ranger patrol jungle @patrullaba",
+        "buscar:person filming with smartphone forest @Grabó al animal"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "GRABÓ AL ANIMAL",
+      "lugar": "INDRAVATI · CHHATTISGARH · INDIA",
+      "fuente": "Nature World News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Expertos de la Nova Nature Welfare Society lo identificaron por las imágenes: un lobo gris indio.",
+      "clips": [
+        "buscar:grey wolf close up face",
+        "buscar:scientist looking at photos computer @lo identificaron"
+      ],
+      "texto": "UN LOBO GRIS INDIO",
+      "resalta": "LOBO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los funcionarios dicen que es el primer registro allí en casi sesenta años. Es una especie en peligro.",
+      "clips": [
+        "buscar:calendar pages flipping old",
+        "buscar:endangered wolf standing grass @una especie en peligro"
+      ],
+      "numero": "60",
+      "arriba": "AÑOS SIN REGISTRO EN LA RESERVA",
+      "texto": "CASI SESENTA AÑOS",
+      "fuente": "Deccan Chronicle",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Esa zona fue durante años un bastión naxalita. Ahora quieren un censo para saber cuántos lobos quedan.",
+      "clips": [
+        "buscar:dense jungle fog aerial",
+        "buscar:wildlife researcher counting tracks mud @un censo"
+      ],
+      "texto": "CUÁNTOS LOBOS QUEDAN",
+      "resalta": "CUÁNTOS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Aún no se sabe si es uno solo o hay más. ¿Tú qué crees: un lobo solitario o una manada que nadie vio? Escríbelo.",
+      "clips": [
+        "buscar:lone wolf walking snow",
+        "buscar:wolf pack running forest @una manada"
+      ],
+      "texto": "¿UN LOBO SOLITARIO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Creyó que era un perro. Era un lobo que nadie veía allí desde hacía casi sesenta años.",
+      "clips": [
+        "buscar:wolf eyes close up dark",
+        "buscar:forest trail empty fog @desde hacía casi sesenta años"
+      ],
+      "texto": "NO ERA UN PERRO",
+      "resalta": "PERRO",
+      "efecto": "suave"
+    }
+  ],
+  "id": "2026-12-11-lobo-gris-india-reserva-tigres"
+}

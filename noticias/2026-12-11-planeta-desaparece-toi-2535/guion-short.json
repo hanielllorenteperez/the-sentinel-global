@@ -1,0 +1,115 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · TESS · UCLA",
+  "titulo": "Un PLANETA GIGANTE desapareció… y no volverá en 30 años 🪐",
+  "descripcion": "El telescopio TESS siguió al gigante TOI-2535 b entre 2019 y 2026, y de pronto dejó de pasar delante de su estrella. Astrónomos de UCLA dicen que no se esfumó: otro planeta que no vemos tira de su órbita y la inclina. No volverá a cruzar en 30 a 50 años. ¿Lo veremos algún día? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #exoplaneta #astronomia #ciencia",
+  "etiquetas": [
+    "TOI-2535 b",
+    "planeta desaparecido",
+    "exoplaneta",
+    "TESS",
+    "UCLA",
+    "astronomía",
+    "espacio",
+    "ciencia",
+    "shorts"
+  ],
+  "fuentes": [
+    "UCLA Newsroom (dic 2026)",
+    "EarthSky (dic 2026)",
+    "The Debrief (dic 2026)",
+    "IFLScience (dic 2026)",
+    "BGR (dic 2026)"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "ÚLTIMA HORA",
+    "LO QUE NO SE VE",
+    "ASTRONOMÍA"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un planeta gigante se ha esfumado. Y nadie lo ha movido.",
+      "clips": [
+        "buscar:star with dark empty orbit space",
+        "buscar:gas giant planet space animation @Un planeta gigante"
+      ],
+      "texto": "SE HA ESFUMADO",
+      "resalta": "ESFUMADO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama TOI-2535 b, un gigante ardiente a mil años luz. El telescopio TESS lo vigiló durante siete años.",
+      "clips": [
+        "buscar:hot jupiter planet orbiting star animation",
+        "buscar:space telescope satellite orbit @El telescopio TESS"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "TOI-2535 B",
+      "lugar": "A 1.000 AÑOS LUZ",
+      "fuente": "UCLA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Sus tránsitos, cuando pasa delante de su estrella, se adelantaban o se retrasaban hasta seis horas. Y cada vez más débiles.",
+      "clips": [
+        "buscar:star dimming light curve graph",
+        "buscar:clock ticking close up @hasta seis horas",
+        "buscar:small planet crossing star animation @pasa delante de su estrella"
+      ],
+      "texto": "HASTA SEIS HORAS",
+      "resalta": "SEIS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Hasta que dejó de pasar. No volverá a cruzar delante de su estrella en treinta o cincuenta años.",
+      "clips": [
+        "buscar:empty space star glowing dark",
+        "buscar:calendar pages flipping fast @cincuenta años"
+      ],
+      "numero": "50",
+      "arriba": "AÑOS SIN VOLVER A VERSE",
+      "texto": "TREINTA O CINCUENTA AÑOS",
+      "fuente": "UCLA",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿La explicación? No desapareció. Un planeta vecino que no vemos tira de su órbita y la inclina, como una peonza.",
+      "clips": [
+        "buscar:spinning top wobbling close up @como una peonza",
+        "buscar:two planets gravity orbit animation @Un planeta vecino"
+      ],
+      "texto": "UN PLANETA VECINO",
+      "resalta": "VECINO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Ese vecino aún no se ha visto. Podría asomar antes. ¿Tú crees que lo veremos? Escríbelo.",
+      "clips": [
+        "buscar:telescope observatory night sky",
+        "buscar:question mark neon dark wall"
+      ],
+      "texto": "¿LO VEREMOS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un planeta no desapareció. Se escondió, y otro mundo que no vemos lo empuja.",
+      "clips": [
+        "buscar:dark planet silhouette star glow",
+        "buscar:stars deep space slow zoom @otro mundo que no vemos"
+      ],
+      "texto": "SE ESCONDIÓ",
+      "resalta": "ESCONDIÓ",
+      "efecto": "suave"
+    }
+  ],
+  "id": "2026-12-11-planeta-desaparece-toi-2535"
+}
