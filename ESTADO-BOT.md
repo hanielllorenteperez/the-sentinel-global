@@ -220,3 +220,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-10 16:12 UTC · 2026-12-10-ondas-sonido-sol-misterio · ✅ subido a YouTube · run 48587993736
 - 2026-12-11 00:13 UTC · 2026-12-11-lobo-gris-india-reserva-tigres · ✅ subido a YouTube · run 48678239124
 - 2026-12-11 00:13 UTC · 2026-12-11-planeta-desaparece-toi-2535 · ✅ subido a YouTube · run 48678239124
+- 2026-12-11 08:15 UTC · 2026-12-11-elefante-despiezado-2-6-millones · ✅ subido a YouTube · run 48741503944
+- 2026-12-11 08:15 UTC · 2026-12-11-estructura-borde-sistema-solar-imap · ✅ subido a YouTube · run 48741503944
