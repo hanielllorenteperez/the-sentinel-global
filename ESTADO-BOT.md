@@ -239,3 +239,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-12 00:14 UTC · 2026-12-12-tres-lunas-planeta-bebe-storm-58 · ✅ subido a YouTube · run 48902963633
 - 2026-12-12 08:14 UTC · 2026-12-12-miniluna-2026-qq8 · ✅ subido a YouTube · run 48950233712
 - 2026-12-12 08:14 UTC · 2026-12-12-serpiente-marina-playa-california · ✅ subido a YouTube · run 48950233712
+- 2026-12-12 16:08 UTC · 2026-12-12-bola-fuego-iberia-cohete-chino · ✅ subido a YouTube · run 48995174881
