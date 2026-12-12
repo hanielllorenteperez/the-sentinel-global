@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-12-bola-fuego-iberia-cohete-chino",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Cielo · Bola de fuego sobre Iberia",
+  "titulo": "Una BOLA DE FUEGO cruzó el cielo… y nadie sabía qué era 🔥",
+  "descripcion": "El jueves 10 de diciembre, una bola de fuego cruzó el cielo de Galicia y Portugal. La Fuerza Aérea portuguesa cree que fue la etapa de un cohete chino que volvía a entrar en la atmósfera. ¿Tú lo habrías confundido con un meteorito? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #misterio #bolidos #cohete #espacio",
+  "etiquetas": ["bola de fuego", "cohete chino", "Larga Marcha 2F", "Portugal", "Galicia", "reentrada", "misterio", "shorts"],
+  "fuentes": [
+    "Euro Weekly News (11 dic 2026): «Chinese rocket debris lights up sky over Spain»",
+    "The Olive Press (11 dic 2026): «Chinese astronauts' rocket burns up in sky over Spain»",
+    "Briev: «Bright fireball over Iberia traced to Chinese Long March rocket re-entry»",
+    "Heyday News: «Portugal sky trail likely a Chinese rocket stage, Air Force says»"
+  ],
+  "rotulos": ["CIELO", "ÚLTIMA HORA", "BOLA DE FUEGO", "EXPLICACIÓN PROBABLE"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una bola de fuego cruzó el cielo, y nadie sabía qué era.",
+      "clips": ["buscar:fireball streaking night sky", "buscar:burning meteor trail dark sky @una bola de fuego"],
+      "texto": "NADIE SABÍA QUÉ ERA",
+      "resalta": "NADIE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue el jueves diez de diciembre, sobre Galicia y el norte de Portugal. Se vio hasta desde Lisboa.",
+      "clips": ["buscar:aerial coast Galicia Spain night", "buscar:Lisbon city night skyline @desde Lisboa"],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "BOLA DE FUEGO SOBRE IBERIA",
+      "lugar": "GALICIA Y PORTUGAL · 10 DIC 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Un meteorito? ¿Un satélite? Parecía cualquier cosa menos algo normal.",
+      "clips": ["buscar:meteor shower stars night sky", "buscar:satellite orbiting earth @un satélite"],
+      "texto": "¿UN METEORITO?",
+      "resalta": "METEORITO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La Fuerza Aérea de Portugal cree que es lo más probable: la etapa de un cohete chino Larga Marcha dos efe.",
+      "clips": ["buscar:rocket launch china night", "buscar:rocket stage falling atmosphere reentry @un cohete chino"],
+      "texto": "UN COHETE CHINO",
+      "resalta": "COHETE",
+      "fuente": "Fuerza Aérea de Portugal",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es el cohete que llevó a la tripulación de Shenzhou veinticuatro a la estación Tiangong, el veinticinco de noviembre.",
+      "clips": ["buscar:space station orbiting earth", "buscar:astronauts spacecraft launch @la estación Tiangong"],
+      "numero": "25 DE NOVIEMBRE",
+      "arriba": "LANZAMIENTO SHENZHOU 24",
+      "texto": "25 DE NOVIEMBRE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No se han informado heridos ni daños. Y por ahora no se han recuperado fragmentos.",
+      "clips": ["buscar:calm night sky stars quiet", "buscar:dark countryside night @no se han recuperado fragmentos"],
+      "texto": "HERIDOS NI DAÑOS",
+      "resalta": "NI",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Meteorito o cohete? Dímelo en comentarios. Porque una bola de fuego cruzó el cielo, y nadie sabía qué era.",
+      "clips": ["buscar:fireball night sky", "buscar:person filming sky phone night @dímelo en comentarios"],
+      "texto": "¿METEORITO O COHETE?",
+      "resalta": "COHETE",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
