@@ -235,3 +235,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-11 16:18 UTC · 2026-12-11-galaxia-rogue-one-materia-oscura · ✅ subido a YouTube · run 48820896047
 - 2026-12-12 00:14 UTC · 2026-12-12-pentagono-objeto-humo-sin-sombra · ✅ subido a YouTube · run 48902963633
 - 2026-12-12 00:14 UTC · 2026-12-12-tres-lunas-planeta-bebe-storm-58 · ✅ subido a YouTube · run 48902963633
+- 2026-12-12 08:14 UTC · 2026-12-12-miniluna-2026-qq8 · ✅ subido a YouTube · run 48950233712
+- 2026-12-12 08:14 UTC · 2026-12-12-serpiente-marina-playa-california · ✅ subido a YouTube · run 48950233712
