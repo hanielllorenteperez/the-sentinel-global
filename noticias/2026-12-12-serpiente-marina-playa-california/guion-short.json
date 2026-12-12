@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-12-serpiente-marina-playa-california",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Serpiente marina · California",
+  "titulo": "Una serpiente VENENOSA apareció viva en una playa de California 🐍",
+  "descripcion": "El 22 de noviembre, una serpiente marina de vientre amarillo, muy venenosa, apareció viva en la playa de Bolsa Chica (California), muy lejos de su hogar tropical. Los expertos señalan al fenómeno de El Niño y piden no tocarla. ¿Tú te habrías acercado? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #naturaleza #serpiente #california #animales",
+  "etiquetas": ["serpiente marina", "vientre amarillo", "Bolsa Chica", "California", "El Niño", "animales", "naturaleza", "shorts"],
+  "fuentes": [
+    "ABC7: «Rare and venomous yellow-bellied sea snake washes ashore Orange County beach»",
+    "NBC Los Angeles: «Rare El Niño reptiles on SoCal beaches»",
+    "KTLA: «Rare venomous sea snake reaches Southern California coast»",
+    "Earth.com (dic 2026)"
+  ],
+  "rotulos": ["NATURALEZA", "ÚLTIMA HORA", "NO LA TOQUES", "EFECTO EL NIÑO"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una serpiente venenosa, viva, en una playa de California. Y no debería estar ahí.",
+      "clips": ["buscar:sea snake swimming underwater", "buscar:california beach waves sand @una playa de California"],
+      "texto": "NO DEBERÍA ESTAR AHÍ",
+      "resalta": "NO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue la mañana del veintidós de noviembre, en la playa de Bolsa Chica, en el condado de Orange.",
+      "clips": ["buscar:beach morning sunrise california", "buscar:lifeguard tower beach @en la playa de Bolsa Chica"],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "SERPIENTE MARINA",
+      "lugar": "BOLSA CHICA · 22 NOV 2026",
+      "fuente": "California State Parks"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es una serpiente marina de vientre amarillo. Vive en aguas tropicales, a miles de kilómetros de allí.",
+      "clips": ["buscar:yellow bellied sea snake close up", "buscar:tropical ocean coral reef @aguas tropicales"],
+      "texto": "MILES DE KILÓMETROS",
+      "resalta": "MILES"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según el servicio de parques, solo ocho se han documentado alguna vez en California.",
+      "clips": ["buscar:map california coastline", "buscar:park ranger walking beach @el servicio de parques"],
+      "numero": "8",
+      "arriba": "REGISTRADAS EN CALIFORNIA",
+      "texto": "SOLO OCHO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué llegó hasta ahí? Los expertos señalan a El Niño: agua más cálida que la arrastra hacia corrientes que en invierno se vuelven demasiado frías para ella.",
+      "clips": ["buscar:warm ocean current satellite map", "buscar:cold ocean waves winter @demasiado frías"],
+      "texto": "¿CULPA DE EL NIÑO?",
+      "resalta": "NIÑO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es una explicación probable, no una prueba. Y las autoridades piden algo claro: no la toquen, aunque parezca muerta.",
+      "clips": ["buscar:warning sign beach danger", "buscar:hand stop gesture @no la toquen"],
+      "texto": "NO LA TOQUES",
+      "resalta": "NO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Dime la verdad: ¿te habrías acercado a mirarla? Escríbelo en comentarios. Una serpiente venenosa, viva, en una playa de California.",
+      "clips": ["buscar:people walking california beach sunset", "buscar:snake slithering sand @una serpiente venenosa"],
+      "texto": "¿TE HABRÍAS ACERCADO?",
+      "resalta": "ACERCADO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

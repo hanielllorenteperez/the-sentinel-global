@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-12-miniluna-2026-qq8",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Miniluna 2026 QQ8",
+  "titulo": "La Tierra tuvo una SEGUNDA LUNA… y nadie la vio 🌙",
+  "descripcion": "Un asteroide de unos dos metros, 2026 QQ8, estuvo atrapado por la gravedad de la Tierra durante 225 días, según un estudio aún sin revisión por pares. Los astrónomos discuten si cuenta como una miniluna de verdad. ¿Tú la habrías llamado luna? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #miniluna #asteroide #astronomia",
+  "etiquetas": ["miniluna", "2026 QQ8", "asteroide", "segunda luna", "astronomía", "espacio", "shorts"],
+  "fuentes": [
+    "Infobae (10 dic 2026): «La miniluna que llegó desde el sistema solar quedó atrapada cerca de la Tierra durante 225 días»",
+    "IFLScience: «Earth's latest minimoon stuck around for 7 months»",
+    "EarthSky: «Mini moon for Earth 2026 QQ8»",
+    "Space.com: «Earth has captured a new mini moon»"
+  ],
+  "rotulos": ["ESPACIO", "ÚLTIMA HORA", "SEGUNDA LUNA", "SIN REVISIÓN POR PARES"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "La Tierra tuvo una segunda luna. Y casi nadie se enteró.",
+      "clips": ["buscar:full moon night sky close up", "buscar:earth from space rotating @una segunda luna"],
+      "texto": "UNA SEGUNDA LUNA",
+      "resalta": "SEGUNDA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama 2026 QQ8. Un astrónomo húngaro la descubrió el veinte de agosto de este año.",
+      "clips": ["buscar:astronomer telescope observatory night", "buscar:asteroid tumbling space @un astrónomo húngaro"],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "ASTEROIDE 2026 QQ8",
+      "lugar": "ÓRBITA TERRESTRE · 2026"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Mide solo unos dos metros. Como un coche pequeño, no más.",
+      "clips": ["buscar:small car parked street", "buscar:small rock asteroid space close up @unos dos metros"],
+      "numero": "2 METROS",
+      "arriba": "DE TAMAÑO",
+      "texto": "UNOS DOS METROS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según un estudio, la gravedad de la Tierra la mantuvo atrapada doscientos veinticinco días, desde abril hasta el siete de diciembre.",
+      "clips": ["buscar:orbit animation around earth", "buscar:calendar pages turning @doscientos veinticinco días", "buscar:earth gravity space animation"],
+      "texto": "225 DÍAS ATRAPADA",
+      "resalta": "225",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero hay discusión. Según cómo se mida la órbita, es una miniluna de verdad o solo un asteroide que pasó muy despacio.",
+      "clips": ["buscar:scientists debating whiteboard", "buscar:asteroid passing earth animation @un asteroide que pasó"],
+      "texto": "¿LUNA O VISITANTE?",
+      "resalta": "VISITANTE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y ojo: el estudio aún no ha pasado la revisión por pares. Habrá que esperar a que otros expertos lo comprueben.",
+      "clips": ["buscar:researcher reading paper laptop", "buscar:night sky stars telescope @revisión por pares"],
+      "texto": "SIN REVISIÓN POR PARES",
+      "resalta": "SIN",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Entonces, ¿una luna de dos metros cuenta como luna? Dímelo en comentarios. Porque la Tierra tuvo una segunda luna, y nadie la vio.",
+      "clips": ["buscar:moon rising over horizon", "buscar:earth and moon space @una luna de dos metros"],
+      "texto": "¿CUENTA COMO LUNA?",
+      "resalta": "LUNA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
