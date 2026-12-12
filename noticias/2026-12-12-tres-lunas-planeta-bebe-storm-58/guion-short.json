@@ -1,0 +1,119 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Telescopio Webb · Posibles exolunas",
+  "titulo": "Webb ve 3 posibles LUNAS junto a un planeta recién nacido 🌑",
+  "descripcion": "El telescopio Webb observó durante unas 36 horas a STORM 58, un planeta gigante de apenas un millón de años en la nebulosa de Orión, y registró cuatro caídas de luz que podrían ser tres lunas. El estudio, en The Astrophysical Journal Letters, avisa: no está confirmado y podrían ser nubes de polvo. ¿Tú qué crees? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #webb #exolunas #astronomia",
+  "etiquetas": [
+    "Webb",
+    "exolunas",
+    "STORM 58",
+    "nebulosa de Orión",
+    "planeta joven",
+    "astronomía",
+    "espacio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Harvard-Smithsonian Center for Astrophysics: «In a star nursery close to Earth, signs of three newborn moons»",
+    "The Astrophysical Journal Letters: «Storms Are Brewing in Orion» (Vanderburg, Limbach y colegas, 9 dic 2026)",
+    "MLQ.ai (dic 2026)"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "ÚLTIMA HORA",
+    "SIN CONFIRMAR",
+    "TELESCOPIO WEBB"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un planeta que acaba de nacer. Y quizá ya tiene tres lunas.",
+      "clips": [
+        "buscar:gas giant planet moons space animation",
+        "buscar:orion nebula glowing space @un planeta que acaba de nacer"
+      ],
+      "texto": "TRES LUNAS",
+      "resalta": "LUNAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "El telescopio Webb observó unas treinta y seis horas a STORM 58, en la nebulosa de Orión.",
+      "clips": [
+        "buscar:James Webb space telescope mirror",
+        "buscar:orion nebula stars nursery @nebulosa de Orión"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "WEBB · STORM 58",
+      "lugar": "NEBULOSA DE ORIÓN · 9 DIC 2026",
+      "fuente": "Astrophysical Journal Letters"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es un planeta gigante de solo un millón de años. Casi un bebé comparado con la Tierra.",
+      "clips": [
+        "buscar:newborn planet forming disk animation",
+        "buscar:giant planet glowing red space @un planeta gigante"
+      ],
+      "numero": "1 MILLÓN",
+      "arriba": "DE AÑOS DE EDAD",
+      "texto": "UN MILLÓN DE AÑOS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "En esos datos aparecieron cuatro caídas de luz. Cada una podría ser una luna pasando por delante del planeta.",
+      "clips": [
+        "buscar:light curve graph dip transit",
+        "buscar:moon passing in front of planet animation @una luna pasando"
+      ],
+      "texto": "CUATRO CAÍDAS DE LUZ",
+      "resalta": "CUATRO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Serían tres posibles lunas. Pero los propios autores avisan: podrían ser simples nubes de polvo.",
+      "clips": [
+        "buscar:dust cloud space nebula",
+        "buscar:astronomer looking at screen data @los propios autores"
+      ],
+      "texto": "¿O SOLO POLVO?",
+      "resalta": "POLVO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Para confirmarlo hacen falta más tránsitos. Aún no está probado que sean lunas.",
+      "clips": [
+        "buscar:telescope observatory night stars",
+        "buscar:space moon crescent dark @aún no está probado"
+      ],
+      "texto": "AÚN SIN CONFIRMAR",
+      "resalta": "SIN",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: lunas recién nacidas o solo polvo? Escríbelo.",
+      "clips": [
+        "buscar:moon rising over planet space",
+        "buscar:dust swirling space dark @solo polvo"
+      ],
+      "texto": "¿LUNAS O POLVO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un planeta que acaba de nacer. Y quizá ya tiene tres lunas.",
+      "clips": [
+        "buscar:planet with moons orbiting animation",
+        "buscar:nebula pink blue space slow @un planeta que acaba de nacer"
+      ],
+      "texto": "TRES LUNAS",
+      "resalta": "LUNAS",
+      "efecto": "suave"
+    }
+  ],
+  "id": "2026-12-12-tres-lunas-planeta-bebe-storm-58"
+}

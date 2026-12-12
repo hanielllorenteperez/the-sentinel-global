@@ -1,0 +1,120 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Archivos del Pentágono · Objeto sin explicar",
+  "titulo": "Una masa de HUMO flotaba sin sombra… y el Pentágono no la explica 🛸",
+  "descripcion": "El Pentágono publicó el 11 de diciembre un nuevo lote de 81 archivos sobre fenómenos anómalos. Entre ellos, el memorando de la oficina AARO sobre dos empleados federales que vieron una masa de humo flotando a un metro del suelo, sin sombra. AARO dice que merece más investigación. ¿Tú qué crees que era? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #misterio #ovni #pentagono #uap",
+  "etiquetas": [
+    "Pentágono",
+    "archivos OVNI",
+    "UAP",
+    "AARO",
+    "objeto humo",
+    "misterio",
+    "sin explicar",
+    "shorts"
+  ],
+  "fuentes": [
+    "CBS News (11 dic 2026)",
+    "NewsNation (dic 2026)",
+    "The National Desk (dic 2026)",
+    "MLQ.ai: «Pentagon drops 81 UAP files in ninth PURSUE release» (dic 2026)"
+  ],
+  "rotulos": [
+    "MISTERIO",
+    "ÚLTIMA HORA",
+    "SIN EXPLICAR",
+    "ARCHIVOS DEL PENTÁGONO"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una masa de humo que flotaba sin tocar el suelo. Y no tenía sombra.",
+      "clips": [
+        "buscar:smoke drifting over parking lot slow motion",
+        "buscar:white gray smoke cloud floating @una masa de humo"
+      ],
+      "texto": "NO TENÍA SOMBRA",
+      "resalta": "SOMBRA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "El Pentágono acaba de publicar el noveno lote de archivos sobre fenómenos anómalos: ochenta y un documentos.",
+      "clips": [
+        "buscar:Pentagon building aerial",
+        "buscar:classified documents folder desk @documentos"
+      ],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "81 ARCHIVOS NUEVOS",
+      "lugar": "WASHINGTON · 11 DIC 2026",
+      "fuente": "CBS News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Casi todos hablan de 1952, cuando hubo avistamientos sobre Washington. Pero uno es reciente.",
+      "clips": [
+        "buscar:1950s Washington DC night sky vintage",
+        "buscar:old tape recorder audio reel @avistamientos"
+      ],
+      "texto": "UNO ES MÁS RECIENTE",
+      "resalta": "RECIENTE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dos empleados federales vieron una masa difusa, blanca y gris, cruzar un aparcamiento a un metro del suelo.",
+      "clips": [
+        "buscar:empty parking lot dusk fog",
+        "buscar:smoke mass moving low ground @a un metro del suelo"
+      ],
+      "texto": "A UN METRO DEL SUELO",
+      "resalta": "METRO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Investigadores de AARO y del FBI entrevistaron juntos a los dos testigos. Su conclusión: merece más investigación.",
+      "clips": [
+        "buscar:interview room two people table",
+        "buscar:magnifying glass report investigation @merece más investigación"
+      ],
+      "numero": "2",
+      "arriba": "TESTIGOS ENTREVISTADOS",
+      "texto": "MERECE MÁS INVESTIGACIÓN",
+      "fuente": "AARO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ojo: sin resolver no significa extraterrestre. Significa que faltan datos.",
+      "clips": [
+        "buscar:scientist examining data screen",
+        "buscar:night sky clouds mysterious @faltan datos"
+      ],
+      "texto": "FALTAN DATOS",
+      "resalta": "DATOS",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que era esa masa de humo? Escríbelo.",
+      "clips": [
+        "buscar:smoke swirl dark background",
+        "buscar:foggy field mystery @esa masa de humo"
+      ],
+      "texto": "¿QUÉ ERA ESA MASA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una masa de humo que flotaba sin tocar el suelo. Y no tenía sombra.",
+      "clips": [
+        "buscar:smoke floating dark parking lot",
+        "buscar:white smoke drifting slow @una masa de humo"
+      ],
+      "texto": "NO TENÍA SOMBRA",
+      "resalta": "SOMBRA",
+      "efecto": "suave"
+    }
+  ],
+  "id": "2026-12-12-pentagono-objeto-humo-sin-sombra"
+}
