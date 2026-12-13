@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-13-almeja-garganta-erizo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Almeja en la garganta de un erizo",
+  "titulo": "Una ALMEJA vivía dentro de la garganta de un erizo 😱",
+  "descripcion": "Científicos han descrito una almeja nueva que vive dentro de la garganta de un erizo de mar, a unos 5.000 metros de profundidad frente a Australia. Cómo sobrevive ahí, nadie lo ha probado aún. ¿Parásito o inquilino? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #misterio #naturaleza #oceano #animales",
+  "etiquetas": ["almeja", "erizo de mar", "nueva especie", "Vaticinaria gulicola", "Australia", "mar profundo", "ZooKeys", "naturaleza", "misterio", "shorts"],
+  "fuentes": [
+    "CSIRO (dic 2026): «New species of clam found in urchin throat»",
+    "EurekAlert: comunicado sobre la nueva almeja del erizo (ZooKeys, Valentich-Scott et al.)",
+    "Popular Science: «Clam discovered living inside of a sea urchin's throat»",
+    "Discover Wildlife: «Scientists discover new marine species living inside the throat of a deep-sea animal»",
+    "IFLScience: «5,000 meters under the sea, a bizarre new clam makes its home inside a sea urchin's throat»"
+  ],
+  "rotulos": ["NATURALEZA", "ÚLTIMA HORA", "A 5.000 METROS", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Había una almeja viva dentro de la garganta de un erizo de mar.",
+      "clips": ["buscar:sea urchin close up underwater", "buscar:clam shell close up @una almeja viva"],
+      "texto": "LA GARGANTA DE UN ERIZO",
+      "resalta": "GARGANTA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Ocurrió en el fondo del mar frente al sur de Australia, a unos cinco mil metros de profundidad.",
+      "clips": ["buscar:deep sea dark ocean floor", "buscar:research ship ocean Australia coast @frente al sur de Australia"],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "5.000 METROS DE PROFUNDIDAD",
+      "lugar": "GRAN BAHÍA AUSTRALIANA · DIC 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo entra una almeja ahí? ¿Y cómo sobrevive dentro de otro animal?",
+      "clips": ["buscar:clam shell open underwater", "buscar:sea urchin mouth spines close @dentro de otro animal"],
+      "texto": "¿CÓMO SOBREVIVE?",
+      "resalta": "CÓMO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Mide casi dos centímetros. Y lo más raro: es la primera de su grupo que se encuentra viviendo dentro de un erizo.",
+      "clips": ["buscar:measuring small shell with ruler", "buscar:scientist microscope marine specimen @la primera de su grupo"],
+      "numero": "19 MM",
+      "arriba": "DE LARGO",
+      "texto": "LA PRIMERA DE SU GRUPO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los científicos sospechan que se alimenta de los sedimentos que traga el erizo. Pero eso todavía no se ha comprobado.",
+      "clips": ["buscar:sea floor sediment particles underwater", "buscar:scientist writing notes laboratory @todavía no se ha comprobado"],
+      "texto": "TODAVÍA NO SE HA COMPROBADO",
+      "resalta": "NO",
+      "fuente": "ZooKeys · CSIRO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por ahora parece un inquilino: ella gana, y el erizo no parece sufrir. Aún no se sabe cómo lo hace.",
+      "clips": ["buscar:sea urchin moving seabed", "buscar:deep sea creature dark water @aún no se sabe"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Parásito o inquilino? Escríbelo en comentarios. Una almeja viva dentro de la garganta de un erizo.",
+      "clips": ["buscar:sea urchin underwater close up", "buscar:clam shell sand close @una almeja viva"],
+      "texto": "¿PARÁSITO O INQUILINO?",
+      "resalta": "INQUILINO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
