@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T05:58:35Z",
+ "leido": "2026-12-13T21:44:11Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 23,
   "suscriptores_ocultos": false,
-  "vistas": 23517,
-  "videos": 127
+  "vistas": 25257,
+  "videos": 130
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -219,7 +219,7 @@
   "mvC-RLSJ19c": {
    "titulo": "La final que ya se jugó hace 58 AÑOS… y vuelve al mismo estadio ⚽",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -867,7 +867,7 @@
   "i4_b8yTDb2o": {
    "titulo": "Una CABRA enterrada con pulseras y collar… como si fuera una persona 🐐 #shorts",
    "visible": "public",
-   "vistas": 334,
+   "vistas": 343,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -875,7 +875,7 @@
   "klBQNQ4jgWo": {
    "titulo": "Un ELEFANTE con 4 marcas en una costilla… de hace 2,6 millones de años 🦴 #shorts",
    "visible": "public",
-   "vistas": 57,
+   "vistas": 60,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -883,7 +883,7 @@
   "TmnTvt3QL_s": {
    "titulo": "Hallan una ESTRUCTURA en el borde del Sistema Solar y NASA no sabe qué es 🌌 #shorts",
    "visible": "public",
-   "vistas": 573,
+   "vistas": 597,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -891,7 +891,7 @@
   "qoNOYaI0HMQ": {
    "titulo": "Una GALAXIA que rompe la regla: casi todo es materia OSCURA 🌌 #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 10,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -899,7 +899,7 @@
   "X1AraEJHihU": {
    "titulo": "Creyó que era un PERRO… y era un animal que nadie veía hace 60 años 🐺 #shorts",
    "visible": "public",
-   "vistas": 1031,
+   "vistas": 1032,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -915,7 +915,7 @@
   "NjlLWRTKJHQ": {
    "titulo": "Una BOLA DE FUEGO cruzó el cielo… y nadie sabía qué era 🔥 #shorts",
    "visible": "public",
-   "vistas": 65,
+   "vistas": 107,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -923,15 +923,15 @@
   "RcGyywURQeQ": {
    "titulo": "La Tierra tuvo una SEGUNDA LUNA… y nadie la vio 🌙 #shorts",
    "visible": "public",
-   "vistas": 639,
-   "likes": 9,
+   "vistas": 835,
+   "likes": 11,
    "comentarios": 0,
    "ultimos": []
   },
   "7balPMg02Lk": {
    "titulo": "Una masa de HUMO flotaba sin sombra… y el Pentágono no la explica 🛸 #shorts",
    "visible": "public",
-   "vistas": 53,
+   "vistas": 54,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -939,7 +939,7 @@
   "EGV3ldnLS8s": {
    "titulo": "Una serpiente VENENOSA apareció viva en una playa de California 🐍 #shorts",
    "visible": "public",
-   "vistas": 71,
+   "vistas": 113,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -947,15 +947,31 @@
   "vhvm9g4SnsQ": {
    "titulo": "Webb ve 3 posibles LUNAS junto a un planeta recién nacido 🌑 #shorts",
    "visible": "public",
-   "vistas": 217,
-   "likes": 2,
+   "vistas": 299,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "JgaqMnp29wk": {
    "titulo": "Un AGUJERO NEGRO se enciende y se apaga… ¿qué lo hace parpadear? 🕳️ #shorts",
    "visible": "public",
-   "vistas": 147,
+   "vistas": 222,
+   "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "JOmKE25yVH0": {
+   "titulo": "Una ALMEJA vivía dentro de la garganta de un erizo 😱 #shorts",
+   "visible": "public",
+   "vistas": 55,
+   "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ozahRcn3-U8": {
+   "titulo": "Una ESPIRAL AZUL brilló sobre Hawái… ¿qué era? 🌀 #shorts",
+   "visible": "public",
+   "vistas": 31,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -963,8 +979,16 @@
   "uSpmzedY85c": {
    "titulo": "Abrieron una TUMBA sellada 3.500 años… y su silla seguía ahí 🏺 #shorts",
    "visible": "public",
-   "vistas": 80,
-   "likes": 4,
+   "vistas": 200,
+   "likes": 6,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "HMCpDpqSdbg": {
+   "titulo": "Cruzaron el MAR con canguros vivos hace 42.000 años 🦘 #shorts",
+   "visible": "public",
+   "vistas": 38,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   }
