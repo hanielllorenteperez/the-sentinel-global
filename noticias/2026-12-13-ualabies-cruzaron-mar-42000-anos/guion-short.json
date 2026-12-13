@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-13-ualabies-cruzaron-mar-42000-anos",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza e historia · Ualabíes cruzan el mar",
+  "titulo": "Cruzaron el MAR con canguros vivos hace 42.000 años 🦘",
+  "descripcion": "Un estudio publicado en Science sugiere que hace 42.000 años alguien llevó ualabíes vivos a una isla de Indonesia, a más de 100 km de mar abierto. Otros expertos dudan. ¿Barco o nado? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #misterio #arqueologia #animales #historia",
+  "etiquetas": ["ualabíes", "wallabies", "42.000 años", "Indonesia", "Tanimbar", "Science", "arqueología", "misterio", "shorts"],
+  "fuentes": [
+    "Science (3 dic 2026): Kaharudin et al., «Deliberate translocation of two wallaby species to Wallacea 42,000 years ago»",
+    "Science News: «People may have sailed the seas with wallabies in tow 42,000 years ago»",
+    "Archaeology Magazine (7 dic 2026): «Migrants Carried Wallabies to Eastern Indonesia 42,000 Years Ago»",
+    "Infobae (12 dic 2026): «El hallazgo que adelanta 20.000 años la evidencia más antigua del transporte marítimo de animales»"
+  ],
+  "rotulos": ["NATURALEZA", "ÚLTIMA HORA", "HACE 42.000 AÑOS", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Hace cuarenta y dos mil años, alguien cruzó el mar con ualabíes vivos.",
+      "clips": ["buscar:wallaby close up hopping", "buscar:ocean waves open sea wide @cruzó el mar"],
+      "texto": "CRUZÓ EL MAR",
+      "resalta": "MAR",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo cuenta un estudio publicado en Science. Los restos aparecieron en la isla de Fordata, en Indonesia.",
+      "clips": ["buscar:aerial tropical island Indonesia", "buscar:archaeologists excavating rock shelter @los restos aparecieron"],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "ISLA DE FORDATA",
+      "lugar": "FORDATA · INDONESIA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo llegaron hasta allí? Son malos nadadores, y hay más de cien kilómetros de mar abierto.",
+      "clips": ["buscar:wallaby standing grass", "buscar:open ocean horizon deep blue @más de cien kilómetros"],
+      "texto": "¿CÓMO LLEGARON?",
+      "resalta": "CÓMO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los autores creen que los llevaron vivos. Es la prueba más antigua de animales llevados por mar: veinte mil años antes que la anterior.",
+      "clips": ["buscar:ancient canoe sea ocean", "buscar:wallaby portrait @animales llevados por mar"],
+      "numero": "20.000 AÑOS",
+      "arriba": "ANTES QUE LA ANTERIOR",
+      "texto": "20.000 AÑOS",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No todos lo ven claro. Otro ecólogo cree que pudieron llegar solos, si el mar estaba más bajo y el trayecto era más corto.",
+      "clips": ["buscar:scientist looking at map", "buscar:shallow sea shoreline low tide @el mar estaba más bajo"],
+      "texto": "NO TODOS LO VEN CLARO",
+      "resalta": "CLARO",
+      "fuente": "Universidad de Flinders"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Aún no se sabe quién los llevó, ni si llegaron con los primeros pobladores de las islas.",
+      "clips": ["buscar:tropical island beach sunset", "buscar:footprints sand beach @los primeros pobladores"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Barco o nado? Escríbelo en comentarios. Hace cuarenta y dos mil años, alguien cruzó el mar con ualabíes vivos.",
+      "clips": ["buscar:wallaby looking at camera", "buscar:ocean waves sunset @cruzó el mar"],
+      "texto": "¿BARCO O NADO?",
+      "resalta": "NADO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

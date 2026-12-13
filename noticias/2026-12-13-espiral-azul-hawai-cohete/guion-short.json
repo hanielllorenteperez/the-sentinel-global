@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-13-espiral-azul-hawai-cohete",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Cielo · Espiral azul sobre Hawái",
+  "titulo": "Una ESPIRAL AZUL brilló sobre Hawái… ¿qué era? 🌀",
+  "descripcion": "El viernes 11 de diciembre, de madrugada, un resplandor azul y blanco giró sobre Oahu y Maui. Un científico del Observatorio Keck dice que fue combustible soltado por un cohete de SpaceX. ¿Tú lo habrías tomado por una nave? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #misterio #hawai #cohete #cielo",
+  "etiquetas": ["espiral azul", "Hawái", "Oahu", "Maui", "Falcon 9", "Observatorio Keck", "misterio", "cielo", "shorts"],
+  "fuentes": [
+    "KHON2: «Mysterious blue object sighted above Oahu and Maui»",
+    "Hawaii News Now (12 dic 2026): «Blue spiral lights up Hawaii sky. Here's what caused it»",
+    "Yahoo News: «Mysterious glowing object lit up skies over Oahu and Maui»",
+    "Wisevoter (12 dic 2026): «Glowing Blue-White Object Seen Over Oahu and Maui Was SpaceX Rocket Fuel Dump, Observatory Scientist Says»"
+  ],
+  "rotulos": ["CIELO", "ÚLTIMA HORA", "ESPIRAL AZUL", "EXPLICACIÓN PROBABLE"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una espiral azul brillaba sobre Hawái, y nadie sabía qué era.",
+      "clips": ["buscar:blue spiral light night sky", "buscar:glowing swirl dark sky stars @una espiral azul"],
+      "texto": "NADIE SABÍA QUÉ ERA",
+      "resalta": "NADIE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue el viernes once de diciembre, de madrugada. Se vio desde las islas de Oahu y Maui.",
+      "clips": ["buscar:aerial Hawaii islands night", "buscar:Honolulu skyline night @Oahu y Maui"],
+      "etiqueta": "ÚLTIMA HORA",
+      "texto": "SOBRE OAHU Y MAUI",
+      "lugar": "HAWÁI · 11 DIC 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Una nave? ¿Un objeto desconocido? Un resplandor azul y blanco, girando en el cielo.",
+      "clips": ["buscar:mysterious light sky night", "buscar:glowing blue white light rotating sky @un resplandor azul y blanco"],
+      "texto": "¿UNA NAVE?",
+      "resalta": "NAVE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un científico del Observatorio Keck dice que fue otra cosa: un cohete de SpaceX soltando combustible.",
+      "clips": ["buscar:telescope observatory dome night", "buscar:rocket launch night sky @un cohete de SpaceX"],
+      "texto": "UN COHETE DE SPACEX",
+      "resalta": "COHETE",
+      "fuente": "Observatorio Keck",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Ocurrió a más de ciento cincuenta millas de altura, unos doscientos cuarenta kilómetros.",
+      "clips": ["buscar:earth from space horizon", "buscar:rocket upper stage space @ciento cincuenta millas"],
+      "numero": "150 MILLAS",
+      "arriba": "DE ALTURA",
+      "texto": "150 MILLAS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El combustible se congela en cristales de hielo que reflejan el Sol, y se quema antes de llegar al suelo.",
+      "clips": ["buscar:ice crystals sparkling macro", "buscar:sun light reflecting sky sunrise @reflejan el Sol"],
+      "texto": "CRISTALES DE HIELO",
+      "resalta": "HIELO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú lo habrías tomado por una nave? Dímelo en comentarios. Porque una espiral azul brillaba sobre Hawái, y nadie sabía qué era.",
+      "clips": ["buscar:person looking at night sky", "buscar:blue glowing light night sky @una espiral azul"],
+      "texto": "¿UNA NAVE?",
+      "resalta": "NAVE",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
