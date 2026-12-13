@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-13-agujero-negro-parpadea-rayos-x",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Agujeros negros que parpadean",
+  "titulo": "Un AGUJERO NEGRO se enciende y se apaga… ¿qué lo hace parpadear? 🕳️",
+  "descripcion": "En el centro de algunas galaxias hay destellos de rayos X que se repiten una y otra vez. Dos estudios de la UNLV proponen que una estrella cruza el disco de gas del agujero negro. Es una hipótesis, no está probada. ¿Tú qué crees? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #agujeronegro #astronomia #galaxias",
+  "etiquetas": [
+    "agujero negro",
+    "rayos X",
+    "erupciones cuasiperiódicas",
+    "galaxias",
+    "astronomía",
+    "espacio",
+    "shorts"
+  ],
+  "fuentes": [
+    "EurekAlert (UNLV): «Astronomers use new numerical method to unravel galactic mystery»",
+    "Phys.org (dic 2026): «A star crossing a black hole's gas disk may trigger recurring X-ray bursts»",
+    "Nanowerk: «Stars crashing through gas disks around black holes may explain mysterious X-ray eruptions»",
+    "Associated Press vía CP24 (12 dic 2026): «Numerical methods give astronomers insight into cosmic mystery»"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "ÚLTIMA HORA",
+    "HIPÓTESIS",
+    "SIN PROBAR"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "En el centro de algunas galaxias, algo se enciende en rayos X. Se apaga. Y vuelve a encenderse.",
+      "clips": [
+        "buscar:galaxy center glowing space",
+        "buscar:black hole animation flashing @se enciende en rayos X"
+      ],
+      "texto": "SE ENCIENDE Y SE APAGA",
+      "resalta": "ENCIENDE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Los astrónomos las llaman erupciones cuasiperiódicas. Llevan años sin explicación clara.",
+      "clips": [
+        "buscar:astronomers observatory telescope night",
+        "buscar:xray telescope space satellite @sin explicación clara"
+      ],
+      "texto": "ERUPCIONES MISTERIOSAS",
+      "etiqueta": "ÚLTIMA HORA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Cada destello viene de un agujero negro supermasivo. Pero ¿por qué se repiten como un faro?",
+      "clips": [
+        "buscar:supermassive black hole accretion disk animation",
+        "buscar:lighthouse beam night sea @como un faro"
+      ],
+      "texto": "¿POR QUÉ SE REPITEN?",
+      "resalta": "REPITEN"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dos estudios nuevos de la Universidad de Nevada en Las Vegas proponen una idea: una estrella atraviesa el disco de gas del agujero negro.",
+      "clips": [
+        "buscar:star orbiting black hole animation",
+        "buscar:gas disk swirling space @el disco de gas"
+      ],
+      "texto": "UNA ESTRELLA CRUZA EL DISCO",
+      "resalta": "ESTRELLA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "En sus simulaciones, esa estrella viaja a cerca del catorce por ciento de la velocidad de la luz.",
+      "clips": [
+        "buscar:speed of light stars streaking space",
+        "buscar:computer simulation supercomputer screen @sus simulaciones"
+      ],
+      "texto": "14% DE LA LUZ",
+      "numero": "14 %",
+      "arriba": "DE LA VELOCIDAD DE LA LUZ"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero ojo: es una hipótesis. Otro estudio plantea un problema con ese modelo, así que aún no está resuelto.",
+      "clips": [
+        "buscar:scientist puzzled whiteboard equations",
+        "buscar:question mark chalkboard @aún no está resuelto"
+      ],
+      "texto": "AÚN NO ESTÁ RESUELTO",
+      "resalta": "NO",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que enciende ese agujero negro? Escríbelo en comentarios. Algo se enciende, se apaga… y vuelve a encenderse.",
+      "clips": [
+        "buscar:galaxy spiral deep space",
+        "buscar:black hole glowing ring space @vuelve a encenderse"
+      ],
+      "texto": "¿QUÉ LO ENCIENDE?",
+      "resalta": "ENCIENDE",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

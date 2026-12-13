@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-13-tumba-intacta-luxor-3500-anos",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Tumba intacta de Luxor",
+  "titulo": "Abrieron una TUMBA sellada 3.500 años… y su silla seguía ahí 🏺",
+  "descripcion": "Una misión egipcia halló en Luxor la tumba intacta de Teti Nefer, un gobernador de hace unos 3.500 años, con su momia, cuatro vasos canopos y su mobiliario. ¿Qué objeto te sorprende más? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #egipto #arqueologia #luxor #momia",
+  "etiquetas": [
+    "tumba intacta",
+    "Luxor",
+    "Egipto",
+    "momia",
+    "Teti Nefer",
+    "arqueología",
+    "shorts"
+  ],
+  "fuentes": [
+    "Infobae/EFE (12 dic 2026): «Hallan en Lúxor la tumba intacta de un alto funcionario de la Dinastía XVII con su ajuar»",
+    "Ahram Online: «Egypt uncovers 3,500-year-old tomb of 17th Dynasty governor in Luxor»",
+    "Daily News Egypt (12 dic 2026): «Egypt discovers intact 3,500-year-old tomb of 17th Dynasty official in Luxor»",
+    "La Brújula Verde (dic 2026): tumba de un gobernador con mobiliario completo"
+  ],
+  "rotulos": [
+    "ARQUEOLOGÍA",
+    "ÚLTIMA HORA",
+    "TUMBA INTACTA",
+    "EGIPTO"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una tumba sellada durante tres mil quinientos años. Y dentro, su silla seguía ahí.",
+      "clips": [
+        "buscar:egypt tomb entrance dark torch",
+        "buscar:ancient wooden chair museum @su silla"
+      ],
+      "texto": "SU SILLA SEGUÍA AHÍ",
+      "resalta": "SILLA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Una misión egipcia la ha encontrado en Luxor, cerca del templo de la reina Hatshepsut.",
+      "clips": [
+        "buscar:luxor egypt aerial desert temple",
+        "buscar:archaeologists excavating sand egypt @una misión egipcia"
+      ],
+      "texto": "TUMBA INTACTA EN LUXOR",
+      "etiqueta": "ÚLTIMA HORA",
+      "lugar": "LUXOR, EGIPTO · 12 DIC 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Era la tumba de Teti Nefer, un gobernador local de la dinastía diecisiete. ¿Cómo sobrevivió intacta tanto tiempo?",
+      "clips": [
+        "buscar:hieroglyphs carved stone wall close up",
+        "buscar:egyptian burial chamber @un gobernador local"
+      ],
+      "texto": "¿CÓMO SOBREVIVIÓ?",
+      "resalta": "SOBREVIVIÓ"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dentro, la momia, en un ataúd dañado por la humedad, y una caja con cuatro vasos canopos para guardar sus órganos.",
+      "clips": [
+        "buscar:egyptian mummy sarcophagus museum",
+        "buscar:canopic jars egypt close up @cuatro vasos canopos"
+      ],
+      "texto": "CUATRO VASOS CANOPOS",
+      "resalta": "CUATRO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Y hay más: una silla, una mesa de ofrendas y una esterilla. Todo en su sitio original, según las autoridades.",
+      "clips": [
+        "buscar:ancient offering table stone",
+        "buscar:woven reed mat close up @una esterilla"
+      ],
+      "texto": "EN SU SITIO ORIGINAL",
+      "numero": "3.500",
+      "arriba": "AÑOS DE SILENCIO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Todavía no se sabe qué más hay en la tumba. Los objetos irán al Museo Egipcio de El Cairo.",
+      "clips": [
+        "buscar:egyptian museum cairo exhibit",
+        "buscar:archaeologist brushing artifact @los objetos irán"
+      ],
+      "texto": "AÚN SE ESTUDIA",
+      "resalta": "AÚN",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué objeto te sorprende más: la silla, la mesa o la momia? Cuéntalo en comentarios. Tres mil quinientos años sellada… y su silla seguía ahí.",
+      "clips": [
+        "buscar:egypt desert sunset pyramids",
+        "buscar:ancient wooden chair museum @su silla seguía ahí"
+      ],
+      "texto": "¿SILLA, MESA O MOMIA?",
+      "resalta": "MOMIA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
