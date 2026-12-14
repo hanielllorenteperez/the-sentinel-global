@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-14-pajaros-marfil-40000-anos",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Pájaros de marfil de hace 40.000 años",
+  "titulo": "Dos PÁJAROS tallados hace 40.000 años… del tamaño de una uña 😳",
+  "descripcion": "En una cueva de Alemania hallaron dos pájaros diminutos tallados en marfil de mamut hace unos 40.000 años. Uno parece empollar; del otro, nadie sabe qué hace. ¿Vuela, aterriza o corteja? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #misterio #historia #prehistoria",
+  "etiquetas": ["Hohle Fels", "figuras de marfil", "mamut", "arte prehistórico", "Alemania", "Universidad de Tubinga", "arqueología", "misterio", "shorts"],
+  "fuentes": [
+    "Universidad de Tubinga: «Zwei Vogelfiguren sind “Fund des Jahres” aus der UNESCO-Welterbehöhle Hohle Fels»",
+    "ScienceDaily (dic 2026): «Archaeologists discover 40,000-year-old masterpieces named “find of the year”»",
+    "Phys.org: «Ice Age artists carved thumbnail-size bird figurines from mammoth ivory 40,000 years ago»",
+    "Archaeology Magazine: «Tiny Paleolithic Bird Carvings Unearthed in Germany»",
+    "Euronews: «Find in German cave: 40,000-year-old mammoth ivory bird figures discovered»"
+  ],
+  "rotulos": ["ARQUEOLOGÍA", "HALLAZGO DEL AÑO", "40.000 AÑOS", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Alguien talló este pájaro hace cuarenta mil años. Y cabe en la yema de un dedo.",
+      "clips": ["buscar:tiny carved ivory bird figurine macro", "buscar:fingertip holding small object close up @cabe en la yema de un dedo"],
+      "texto": "CUARENTA MIL AÑOS",
+      "resalta": "CUARENTA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Son dos figuras de marfil de mamut, halladas en la cueva de Hohle Fels, en Alemania. Miden unos dos centímetros.",
+      "clips": ["buscar:cave entrance Germany limestone cliffs", "buscar:mammoth tusk ivory close up @marfil de mamut", "buscar:ruler measuring tiny figurine @dos centímetros"],
+      "etiqueta": "HALLAZGO DEL AÑO",
+      "texto": "HOHLE FELS · ALEMANIA",
+      "lugar": "SCHELKLINGEN · ALEMANIA",
+      "fuente": "Univ. de Tubinga"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pesan solo uno coma tres gramos y cero coma siete gramos. Casi nada.",
+      "clips": ["buscar:digital scale tiny object grams", "buscar:feather balance light @casi nada"],
+      "numero": "0,7 G",
+      "arriba": "UNO PESA SOLO",
+      "texto": "CASI NADA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Uno parece un ave sentada, quizá empollando. ¿Y el otro? Tiene las alas abiertas y el cuello estirado. ¿Qué hace?",
+      "clips": ["buscar:bird nesting on eggs close up @empollando", "buscar:bird spreading wings landing slow motion @las alas abiertas"],
+      "texto": "¿QUÉ HACE EL OTRO?",
+      "resalta": "OTRO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los investigadores dudan: puede volar, aterrizar, amenazar o cortejar. Nadie lo sabe con certeza.",
+      "clips": ["buscar:grouse bird courtship display", "buscar:bird of prey wings spread flying @puede volar"],
+      "texto": "NADIE LO SABE CON CERTEZA",
+      "resalta": "NADIE",
+      "fuente": "Univ. de Tubinga"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Estaban en la misma capa, a metro y medio. Su investigador, Nicholas Conard, cree que pudo tallarlos la misma persona.",
+      "clips": ["buscar:archaeologists excavating cave sieve", "buscar:archaeologist brushing artifact @a metro y medio"],
+      "texto": "¿LA MISMA PERSONA?",
+      "resalta": "MISMA",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: vuela, aterriza o corteja? Escríbelo en comentarios. Dos pájaros, de hace cuarenta mil años.",
+      "clips": ["buscar:tiny carved ivory bird figurine macro", "buscar:bird wings spread close up @vuela"],
+      "texto": "¿VUELA, ATERRIZA O CORTEJA?",
+      "resalta": "CORTEJA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

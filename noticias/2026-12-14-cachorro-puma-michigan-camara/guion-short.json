@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-14-cachorro-puma-michigan-camara",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Cachorro de puma en Michigan",
+  "titulo": "Una cámara grabó un CACHORRO de puma tras 100 años 🐆",
+  "descripcion": "Una cámara trampa en Michigan captó a un cachorro de puma siguiendo a un adulto. Es el tercero confirmado en dos años y los pumas llevaban más de un siglo sin criar a la vista en la región. ¿Cuántos más se esconden? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #naturaleza #animales #puma #misterio",
+  "etiquetas": ["puma", "cachorro de puma", "Michigan", "cámara trampa", "Península Superior", "fauna salvaje", "naturaleza", "misterio", "shorts"],
+  "fuentes": [
+    "Michigan Public (10 dic 2026): «Third cougar cub in two years discovered in Michigan's Upper Peninsula, DNR confirms»",
+    "WILX (10 dic 2026): «Michigan DNR confirms third cougar cub in Upper Peninsula»",
+    "CBS Detroit: «Michigan DNR confirms another cougar cub in Upper Peninsula»",
+    "WWMT: «Cougar cub confirmed in Upper Peninsula, marking third in two years»",
+    "WXPR (11 dic 2026): «Another cougar cub spotted in Western U.P.»"
+  ],
+  "rotulos": ["NATURALEZA", "ÚLTIMA HORA", "CÁMARA TRAMPA", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una cámara escondida en el bosque grabó a un cachorro de puma siguiendo a su madre.",
+      "clips": ["buscar:cougar cub forest trail camera night", "buscar:mountain lion walking snow forest @a su madre"],
+      "texto": "UN CACHORRO DE PUMA",
+      "resalta": "CACHORRO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue en el condado de Ontonagon, en Michigan. La foto es del once de octubre y las autoridades ya la han confirmado.",
+      "clips": ["buscar:aerial forest lake Michigan autumn", "buscar:trail camera attached to tree @la foto es del once de octubre", "buscar:wildlife biologist checking camera photos @ya la han confirmado"],
+      "etiqueta": "CONFIRMADO",
+      "texto": "CONDADO DE ONTONAGON",
+      "lugar": "MICHIGAN · EE. UU. · DIC 2026",
+      "fuente": "Michigan DNR"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es el tercer cachorro en dos años. Los dos primeros fueron los primeros confirmados en Michigan en más de cien años.",
+      "clips": ["buscar:cougar cubs playing close up", "buscar:old calendar pages turning @más de cien años"],
+      "numero": "3",
+      "arriba": "CACHORROS EN 2 AÑOS",
+      "texto": "MÁS DE CIEN AÑOS",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo pueden criar pumas en un bosque donde casi nadie los ve?",
+      "clips": ["buscar:dense forest fog trees slow", "buscar:cougar eyes glowing night camera @casi nadie los ve"],
+      "texto": "¿DÓNDE SE ESCONDEN?",
+      "resalta": "ESCONDEN"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dato clave: los dos primeros cachorros y su madre pasaron nueve meses sin aparecer en las sesenta y tres cámaras cercanas.",
+      "clips": ["buscar:many trail cameras forest woods", "buscar:empty forest trail snow @nueve meses"],
+      "texto": "NUEVE MESES SIN VERLOS",
+      "resalta": "NUEVE",
+      "fuente": "Michigan Public"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los pumas son una especie en peligro en Michigan. Cazarlos o molestarlos es ilegal. Y cuántos hay en realidad, aún no se sabe.",
+      "clips": ["buscar:cougar close up eyes forest", "buscar:wildlife warning sign forest @es ilegal"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cuántos pumas crees que hay ocultos? Escríbelo en comentarios. Una cámara grabó a un cachorro de puma.",
+      "clips": ["buscar:cougar cub forest close up", "buscar:trail camera night eyes @una cámara grabó"],
+      "texto": "¿CUÁNTOS HAY OCULTOS?",
+      "resalta": "OCULTOS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
