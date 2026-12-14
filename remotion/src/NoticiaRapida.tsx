@@ -18,7 +18,7 @@ import {
 // FÁBRICA DE NOTICIAS RÁPIDAS (estilo aprobado v4, 21/11/2026)
 // Lo rellena solo el script YouTube Faceless\fabrica\fabrica.py
 // (props.json). Voz Álvaro −8 %, clips Pexels oscurecidos con zoom
-// lento, letras rojo/blanco/azul, cinta "EN DIRECTO", música al 5 %.
+// lento, letras rojo/blanco/azul, cinta roja, música al 5 %.
 // ============================================================
 
 export const NR_FPS = 30;
@@ -89,12 +89,14 @@ const tam = (t: string, grande: number, minimo: number, cabe: number) =>
   Math.max(minimo, Math.min(grande, Math.round((grande * cabe) / Math.max(cabe, t.length))));
 
 // Rótulos de la caja roja de la cinta: van cambiando cada ~9 s (idea de Haniel)
-export const ROTULOS = ["EN DIRECTO", "NOTICIA EN DESARROLLO", "DETRÁS DE LA VERDAD", "ÚLTIMA HORA", "LO QUE NO TE CUENTAN", "INVESTIGACIÓN"];
+export const ROTULOS = ["LA HISTORIA", "NOTICIA EN DESARROLLO", "DETRÁS DE LA VERDAD", "PASO A PASO", "LO QUE SE SABE", "INVESTIGACIÓN"];
+// 13/12: nada de «última hora» ni «en directo» (el vídeo no es en directo: YouTube puede verlo como engañoso)
+const sinDirecto = (t: string) => t.replace(/[ÚUúu]ltima hora/gi, "NOVEDAD").replace(/en directo/gi, "LA HISTORIA");
 const CADA_ROTULO = 9 * NR_FPS;
 
 const Cinta: React.FC<{ texto: string; rotulos?: string[] }> = ({ texto, rotulos }) => {
   const f = useCurrentFrame();
-  const lista = rotulos && rotulos.length ? rotulos : ROTULOS;
+  const lista = (rotulos && rotulos.length ? rotulos : ROTULOS).map(sinDirecto);
   const n = Math.floor(f / CADA_ROTULO);
   const rotulo = lista[n % lista.length];
   const dentro = f - n * CADA_ROTULO;
@@ -146,7 +148,7 @@ const Titular: React.FC<{ e: Escena }> = ({ e }) => {
   return (
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", textAlign: "center", padding: "0 100px 86px" }}>
       <div style={{ transform: `scale(${s})`, background: ROJO, padding: "22px 64px", fontFamily: FUENTE, fontSize: 120, color: "white", letterSpacing: 4, opacity: parpadeo, boxShadow: "0 20px 60px rgba(0,0,0,.5)" }}>
-        {e.etiqueta ?? "ÚLTIMA HORA"}
+        {sinDirecto(e.etiqueta ?? "NOVEDAD")}
       </div>
       <div style={{ marginTop: 40, fontFamily: FUENTE, fontSize: tam(t, 84, 50, 22), color: "white", textShadow: SOMBRA, lineHeight: 1.1, opacity: interpolate(f, [12, 30], [0, 1], { extrapolateRight: "clamp" }) }}>
         {t}
@@ -667,6 +669,6 @@ export const NOTICIA_EJEMPLO: NoticiaProps = {
   cinta: "Fábrica de noticias · ejemplo",
   musica: "musica/tension--interloper.mp3",
   escenas: [
-    { tipo: "titular", voz: "noticia/v1.mp3", dur: 3.12, clips: [{ src: "noticia/c1-policia.mp4", dur: 10 }], etiqueta: "ÚLTIMA HORA", texto: "EJEMPLO DE NOTICIA" },
+    { tipo: "titular", voz: "noticia/v1.mp3", dur: 3.12, clips: [{ src: "noticia/c1-policia.mp4", dur: 10 }], etiqueta: "NOVEDAD", texto: "EJEMPLO DE NOTICIA" },
   ],
 };

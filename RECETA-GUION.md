@@ -68,7 +68,7 @@ Si una frase no añade nada (ni dato, ni emoción, ni intriga), se borra.
 - Nada inventado: si algo no se sabe, dilo ("todavía no se ha aclarado…"), eso también da intriga.
 
 ## 4. Lenguaje visual (lo que sabe hacer la fábrica)
-**Tipos de escena:** `titular` (cartel ÚLTIMA HORA), `numero` (cifra gigante que cuenta), `lista` (puntos que entran),
+**Tipos de escena:** `titular` (cartel grande; NUNCA «ÚLTIMA HORA» ni «EN DIRECTO»: no es en directo y YouTube puede verlo como engañoso; usa p. ej. «HALLAZGO» o «NOVEDAD»), `numero` (cifra gigante que cuenta), `lista` (puntos que entran),
 `frase` (texto enorme, `resalta` en rojo una palabra, `chapa` opcional), **`pregunta`** (gran "?" rojo que late + la pregunta),
 **`grafico`** (gráfico de barras PRO animado: panel oscuro, rejilla, barras que crecen, la destacada en rojo brillante con el
 número gigante que cuenta). Úsalo SIEMPRE que la voz compare cifras o una evolución (valor en bolsa, años, víctimas, precios…):
@@ -91,7 +91,8 @@ Fondo: puede llevar 1 clip suave detrás. Uno cada ~8–10 escenas cuando haya c
   - ~~`"sonido"`~~: **desde el 25/11/2026 NO hay efectos de sonido** (Haniel los quitó: el del inicio sonaba raro y no quiere
     sonidos de transición). La fábrica los ignora aunque los pongas; no hace falta escribir este campo. Solo voz + música.
   - En el guion (nivel general) `"rotulos": [...]` → textos de la caja roja de la cinta, que van cambiando cada 9 s.
-    Por defecto: EN DIRECTO, NOTICIA EN DESARROLLO, DETRÁS DE LA VERDAD, ÚLTIMA HORA, LO QUE NO TE CUENTAN, INVESTIGACIÓN.
+    Por defecto: LA HISTORIA, NOTICIA EN DESARROLLO, DETRÁS DE LA VERDAD, PASO A PASO, LO QUE SE SABE, INVESTIGACIÓN.
+    Prohibido «ÚLTIMA HORA» y «EN DIRECTO» (13/12).
     Puedes poner otros que encajen con la noticia (cortos, MAYÚSCULAS, máx. 4 palabras).
   - Lo demás ya sale solo: subtítulos, barra de progreso, viñeta de cine, marca del canal y cinta.
 - **Clips (cada escena = un plano):** 2 clips por escena (3 si la voz pasa de 7 s) → la imagen cambia cada 3–4 s.
