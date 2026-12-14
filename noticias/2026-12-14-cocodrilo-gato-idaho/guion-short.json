@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-14-cocodrilo-gato-idaho",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Paleontología · Cocodrilo del tamaño de un gato",
+  "titulo": "Un COCODRILO del tamaño de un gato que corría por tierra 🐊",
+  "descripcion": "En Idaho (EE. UU.) han descrito un pariente de los cocodrilos de hace unos 100 millones de años: medía poco más de un metro, tenía patas largas y cazaba en tierra, no en el agua. Nunca se había visto un animal así en Norteamérica. ¿Lo adoptarías o saldrías corriendo? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #dinosaurios #paleontologia #misterio #ciencia",
+  "etiquetas": ["Florencechampsa", "cocodrilo", "Idaho", "Cretácico", "fósil", "paleontología", "Wayan", "curiosidades", "shorts"],
+  "fuentes": [
+    "Phys.org (dic 2026): «Rare Idaho crocodilian fossils reveal ancient links between continents»",
+    "Sci.News: «Idaho Fossils Show Two Very Different Crocodile Relatives Lived Alongside Dinosaurs»",
+    "Nautilus: «Two New Bizarre Species of Crocodilians Discovered in Idaho»",
+    "Nature World News (11 dic 2026): cat-sized land crocodile relative, first of its kind in North America",
+    "EurekAlert / Universidad de Utah: Journal of Vertebrate Paleontology, 10 dic 2026"
+  ],
+  "rotulos": ["PALEONTOLOGÍA", "HALLAZGO", "100 MILLONES DE AÑOS", "PRIMERO EN AMÉRICA"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esto era un cocodrilo. Pero no nadaba. Corría. Y era del tamaño de un gato.",
+      "clips": ["buscar:small crocodile close up eyes", "buscar:house cat running grass @del tamaño de un gato"],
+      "texto": "UN COCODRILO DEL TAMAÑO DE UN GATO",
+      "resalta": "GATO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo han descrito en Idaho, en Estados Unidos. Vivió hace unos cien millones de años, junto a los dinosaurios.",
+      "clips": ["buscar:Idaho desert canyon aerial", "buscar:dinosaur fossil excavation brush @hace unos cien millones de años"],
+      "etiqueta": "HALLAZGO",
+      "texto": "IDAHO · 100 MILLONES DE AÑOS",
+      "lugar": "IDAHO · EE. UU. · DIC 2026",
+      "fuente": "J. Vertebrate Paleontology"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Medía poco más de un metro. Tenía patas largas, de corredor, y probablemente cazaba animales pequeños.",
+      "clips": ["buscar:measuring tape one meter fossil", "buscar:lizard sprinting long legs slow motion @patas largas", "buscar:small predator hunting insects @animales pequeños"],
+      "numero": "1 METRO",
+      "arriba": "MEDÍA POCO MÁS DE",
+      "texto": "PATAS DE CORREDOR"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y por qué es tan raro? Porque su grupo, los gobiosúquidos, solo se conocía de China, Mongolia y España. Nunca de Norteamérica.",
+      "clips": ["buscar:world map highlighting China Mongolia Spain @China, Mongolia y España", "buscar:old world map zoom North America @Norteamérica"],
+      "texto": "¿POR QUÉ ES TAN RARO?",
+      "resalta": "RARO",
+      "efecto": "temblor",
+      "fuente": "Phys.org"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y en el mismo yacimiento apareció otro pariente mucho más grande, todavía sin nombre. El primero de su grupo fuera de Texas.",
+      "clips": ["buscar:giant crocodile skull fossil museum", "buscar:Texas desert landscape @Texas"],
+      "texto": "OTRO MUCHO MÁS GRANDE",
+      "resalta": "GRANDE",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su nombre científico, Florencechampsa, rinde homenaje a la banda Florence and the Machine. Sí, en serio.",
+      "clips": ["buscar:concert stage lights crowd singer silhouette", "buscar:scientist labeling fossil museum drawer @su nombre científico"],
+      "texto": "FLORENCECHAMPSA",
+      "resalta": "FLORENCE"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Un cocodrilo del tamaño de un gato, rápido y que cazaba en tierra. ¿Lo adoptarías o saldrías corriendo? Escríbelo.",
+      "clips": ["buscar:person petting cat living room @del tamaño de un gato", "buscar:person running away from camera forest @saldrías corriendo"],
+      "texto": "¿LO ADOPTARÍAS?",
+      "resalta": "ADOPTARÍAS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "curiosidad"
+    }
+  ]
+}
