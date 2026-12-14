@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-14-galaxia-muerta-gas-alma",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio y ciencia · La galaxia «muerta» con gas",
+  "titulo": "Una galaxia MUERTA que no debería estarlo: tiene gas de sobra 🌌",
+  "descripcion": "Los astrónomos hallaron una enorme reserva de gas alrededor de la galaxia «muerta» más joven conocida, vista unos 700 millones de años después del Big Bang. ¿Por qué dejó de crear estrellas? Aún no se sabe. ¿Tú qué crees? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #astronomia #misterio #ciencia",
+  "etiquetas": ["galaxia muerta", "RUBIES-UDS-QG-z7", "ALMA", "James Webb", "agujero negro", "astronomía", "universo primitivo", "misterio", "shorts"],
+  "fuentes": [
+    "Observatorio ALMA: «ALMA finds gas around the youngest known “dead” galaxy»",
+    "EurekAlert / ESO: «Gas found in youngest “dead” galaxy deepens cosmic mystery»",
+    "Phys.org (dic 2026): «Gas found in youngest ‘dead’ galaxy deepens mystery of why it stopped forming stars»",
+    "BioBioChile (11 dic 2026): «El hallazgo de gas en una rara galaxia “muerta” está desconcertando a los astrónomos»",
+    "ABC Color (10 dic 2026): «Hallan una enorme reserva de gas alrededor de la galaxia “muerta” más joven»"
+  ],
+  "rotulos": ["ESPACIO Y CIENCIA", "GALAXIA «MUERTA»", "SIN RESOLVER", "UNIVERSO PRIMITIVO"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta galaxia está muerta. Pero tiene combustible de sobra. Y nadie se explica por qué se apagó.",
+      "clips": ["buscar:dark galaxy deep space stars slow", "buscar:nebula gas cloud glowing @combustible de sobra"],
+      "texto": "MUERTA CON COMBUSTIBLE",
+      "resalta": "MUERTA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama RUBIES-UDS-QG-z7. La vemos como era unos setecientos millones de años después del Big Bang.",
+      "clips": ["buscar:big bang universe expansion animation @Big Bang", "buscar:james webb telescope space @la vemos"],
+      "etiqueta": "NOVEDAD",
+      "texto": "UNA GALAXIA MUY JOVEN",
+      "fuente": "Observatorio ALMA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "«Muerta» significa que casi no fabrica estrellas. Es la más joven de ese tipo que se conoce.",
+      "clips": ["buscar:stars forming nebula time lapse @fabrica estrellas", "buscar:dim old stars cluster dark @la más joven"],
+      "texto": "CASI NO FABRICA ESTRELLAS",
+      "resalta": "CASI"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero el radiotelescopio ALMA, en Chile, vio gas alrededor. Se extiende hasta cuarenta veces más lejos que sus estrellas.",
+      "clips": ["buscar:radio telescope dishes Atacama night @radiotelescopio ALMA", "buscar:milky way gas cloud wide @hasta cuarenta veces más lejos"],
+      "numero": "40 VECES",
+      "arriba": "EL GAS LLEGA",
+      "texto": "MÁS LEJOS QUE LAS ESTRELLAS",
+      "musica": "tension",
+      "fuente": "ALMA / ESO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Con tanto gas, ¿por qué dejó de crear estrellas? ¿Y por qué parte del gas parece alejarse?",
+      "clips": ["buscar:gas cloud dispersing space @alejarse", "buscar:empty dark space stars question"],
+      "texto": "¿POR QUÉ SE APAGÓ?",
+      "resalta": "APAGÓ"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una hipótesis: su agujero negro central lo expulsó. Pero parece poco probable que escape, así que podría volver y reactivarla.",
+      "clips": ["buscar:black hole accretion disk animation @agujero negro", "buscar:gas swirling falling back galaxy @podría volver"],
+      "texto": "¿LO EXPULSÓ UN AGUJERO NEGRO?",
+      "resalta": "AGUJERO NEGRO",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Aún no se sabe. ¿Tú qué crees: se apagó para siempre o puede revivir? Escríbelo en comentarios. Una galaxia muerta, con combustible de sobra.",
+      "clips": ["buscar:galaxy spiral rotating deep space", "buscar:stars being born nebula @puede revivir"],
+      "texto": "¿SE APAGÓ O PUEDE REVIVIR?",
+      "resalta": "REVIVIR",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

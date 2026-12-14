@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-14-candado-naufragio-1583-codigo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Candado del naufragio de 1583",
+  "titulo": "Un CANDADO de 1583 con una clave secreta… la sacaron sin abrirlo 🔒",
+  "descripcion": "Un candado de latón de un barco hundido en 1583 tiene cuatro letras de combinación. Con un escáner de rayos X, científicos leyeron la clave sin forzarlo: ANCE. Pero nadie sabe qué significa. ¿Qué crees que guardaba? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #misterio #historia #naufragio",
+  "etiquetas": ["candado", "Ann Francis", "naufragio 1583", "Gales", "Museum Wales", "Universidad de Cardiff", "micro-CT", "arqueología", "misterio", "shorts"],
+  "fuentes": [
+    "ScienceDaily (dic 2026): «Scientists finally crack the secret code of a 400-year-old shipwreck lock»",
+    "Earth.com: «Scientists used a special CT scanner to crack the secret code that opened a brass lock from a 1583 shipwreck»",
+    "VICE (8 dic 2026): «Scientists Solve Decades-Old Mystery Surrounding Padlock Recovered From 1583 Shipwreck»",
+    "The Good News Brief: «CT scans reveal 400-year-old shipwreck lock combination»"
+  ],
+  "rotulos": ["ARQUEOLOGÍA", "NAUFRAGIO", "1583", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este candado lleva cuatrocientos años cerrado. Y nadie podía abrirlo sin romperlo.",
+      "clips": ["buscar:old brass padlock close up dark", "buscar:rusty lock keyhole macro @nadie podía abrirlo"],
+      "texto": "NADIE PODÍA ABRIRLO",
+      "resalta": "NADIE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Salió de un barco mercante hundido por una tormenta en la playa de Margam, en Gales, en mil quinientos ochenta y tres.",
+      "clips": ["buscar:storm waves crashing beach Wales", "buscar:old sailing ship storm sea @barco mercante", "buscar:metal detector beach sand @playa de Margam"],
+      "etiqueta": "NAUFRAGIO",
+      "texto": "GALES · AÑO 1583",
+      "lugar": "MARGAM · GALES",
+      "fuente": "Museum Wales"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Tiene cuatro anillos con letras. Pero forzarlo podía destrozar el mecanismo por dentro. ¿Cómo leer la clave sin tocarlo?",
+      "clips": ["buscar:combination lock rotating rings close up @cuatro anillos con letras", "buscar:sand grains gears macro @destrozar el mecanismo"],
+      "texto": "¿CÓMO LEER LA CLAVE?",
+      "resalta": "CLAVE"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Con un escáner de rayos X, en la Universidad de Cardiff, hicieron una imagen en tres dimensiones de su interior.",
+      "clips": ["buscar:ct scanner machine laboratory @escáner de rayos x", "buscar:3d scan x-ray metal object rotating @tres dimensiones"],
+      "numero": "4 LETRAS",
+      "arriba": "LA CLAVE TIENE",
+      "texto": "LEÍDA SIN ABRIRLO",
+      "musica": "tension",
+      "fuente": "Univ. de Cardiff"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Vieron cómo encajaban las muescas con cada letra. La clave es A, N, C, E. Y funcionó en el candado real.",
+      "clips": ["buscar:letters spelling close up wooden blocks @la clave es", "buscar:hand turning combination lock opening @funcionó"],
+      "texto": "LA CLAVE: A N C E",
+      "resalta": "ANCE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Qué significa «ance»? El museo no lo explica. Y tampoco se sabe qué guardaba: quizá un pequeño cofre con objetos de valor.",
+      "clips": ["buscar:old wooden treasure chest dark @un pequeño cofre", "buscar:antique coins pile close up @objetos de valor"],
+      "texto": "NADIE SABE QUÉ SIGNIFICA",
+      "resalta": "NADIE",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que significa ANCE, y qué cerraba? Escríbelo en comentarios. Un candado cerrado cuatrocientos años.",
+      "clips": ["buscar:old brass padlock close up dark", "buscar:keyhole light shining dark @qué cerraba"],
+      "texto": "¿QUÉ SIGNIFICA «ANCE»?",
+      "resalta": "ANCE",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
