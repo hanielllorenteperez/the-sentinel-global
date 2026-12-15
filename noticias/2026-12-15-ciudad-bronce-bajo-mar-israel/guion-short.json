@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-15-ciudad-bronce-bajo-mar-israel",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Muros bajo el mar",
+  "titulo": "Muros de hace 3.000 años aparecen BAJO EL MAR de Israel 🌊",
+  "descripcion": "Buzos de la Universidad de Haifa han documentado en la bahía de Neve Yam los restos de una comunidad portuaria de la Edad del Bronce: muros, tumbas y anclas de piedra, hoy bajo el agua. Aún se discute si tuvo un puerto propio. ¿Qué crees que escondía? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #arqueologia #historia #misterio #israel",
+  "etiquetas": [
+    "Edad del Bronce",
+    "Tel Nami",
+    "Neve Yam",
+    "arqueología submarina",
+    "Israel",
+    "Antiquity",
+    "historia",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "IFLScience (dic 2026): A sunken Bronze Age settlement has been discovered beneath the Mediterranean",
+    "Greek Reporter (10 dic 2026): Submerged Bronze Age City off Israel's Coast",
+    "Archaeology Magazine (dic 2026): Submerged Bronze Age town off the Mediterranean coast",
+    "Antiquity (Runjajić et al.): estudio de Neve Yam Bay, DOI 10.15184/aqy.2026.10498"
+  ],
+  "rotulos": [
+    "ARQUEOLOGÍA",
+    "HALLAZGO",
+    "BAJO EL MAR",
+    "LO QUE SE SABE"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Bajo el mar de Israel hay muros de hace más de tres mil años.",
+      "clips": [
+        "buscar:underwater ancient stone wall diver",
+        "buscar:scuba diver mediterranean seabed @bajo el mar",
+        "buscar:ancient stone ruins underwater @muros"
+      ],
+      "texto": "MUROS BAJO EL MAR",
+      "resalta": "MUROS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Buzos de la Universidad de Haifa los han documentado en la bahía de Neve Yam, tras años de rastreo.",
+      "clips": [
+        "buscar:aerial coast israel mediterranean bay",
+        "buscar:divers surveying seabed archaeology @buzos"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "BAHÍA DE NEVE YAM",
+      "lugar": "NEVE YAM · ISRAEL · DIC 2026",
+      "fuente": "Antiquity"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Hay un muro de unos cuarenta y cinco metros, a solo un metro bajo el agua.",
+      "clips": [
+        "buscar:sandstone wall underwater shallow sea @un muro",
+        "buscar:sea surface waves clear water @bajo el agua"
+      ],
+      "numero": "45 METROS",
+      "arriba": "UN MURO DE",
+      "texto": "A UN METRO BAJO EL AGUA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Y hay más: edificios, tumbas y diez anclas de piedra. Una comunidad portuaria que quedó bajo las olas.",
+      "clips": [
+        "buscar:ancient stone anchor museum @anclas de piedra",
+        "buscar:ancient tomb excavation @tumbas",
+        "buscar:ancient stone building ruins coast @edificios"
+      ],
+      "items": [
+        "EDIFICIOS",
+        "TUMBAS",
+        "ANCLAS DE PIEDRA"
+      ],
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Por qué está bajo el agua? Hoy el mar está al menos dos metros más alto que al final de la Edad del Bronce.",
+      "clips": [
+        "buscar:sea level rise coast waves @el mar",
+        "buscar:bronze age artifacts ancient pottery @Edad del Bronce"
+      ],
+      "texto": "DOS METROS MÁS ALTO",
+      "resalta": "DOS METROS",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cerca se halló un naufragio con ochenta y seis lingotes de cobre. Y aún se discute si tuvo un puerto propio.",
+      "clips": [
+        "buscar:copper ingots close up @lingotes de cobre",
+        "buscar:ancient shipwreck underwater @un naufragio",
+        "buscar:old harbor ancient port ruins @un puerto"
+      ],
+      "texto": "¿UN PUERTO PROPIO?",
+      "resalta": "PUERTO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué más esconde ese fondo? Escríbelo. Muros de hace tres mil años, bajo el mar.",
+      "clips": [
+        "buscar:underwater ruins ancient dark blue sea @ese fondo",
+        "buscar:diver flashlight underwater ruins @bajo el mar"
+      ],
+      "texto": "¿QUÉ MÁS ESCONDE?",
+      "resalta": "ESCONDE",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "curiosidad"
+    }
+  ]
+}

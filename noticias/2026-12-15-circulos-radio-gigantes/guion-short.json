@@ -1,0 +1,104 @@
+{
+  "id": "2026-12-15-circulos-radio-gigantes",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Círculos de radio",
+  "titulo": "Círculos GIGANTES en el espacio que solo se ven con radio 🛰️",
+  "descripcion": "Unos anillos enormes que no emiten luz visible llevan años desconcertando a los astrónomos. Ahora el telescopio ASKAP ha visto dos burbujas de radio de más de un millón de años luz alrededor de una galaxia, y podrían explicar su origen. Aún no está confirmado. ¿Tú qué crees que los crea? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #espacio #astronomia #misterio #universo",
+  "etiquetas": [
+    "círculos de radio extraños",
+    "ORC",
+    "ASKAP",
+    "agujero negro",
+    "galaxia",
+    "astronomía",
+    "espacio",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Phys.org (dic 2026): Newly discovered giant radio bubbles shed light on origin of odd radio circles",
+    "The Astrophysical Journal Letters: ASKAP Discovery of a Pair of Large Radio Bubbles: On the Origin of Odd Radio Circles",
+    "Smithsonian Magazine: Giant, 'Odd' Circles of Radio Waves in Space May Finally Have an Explanation",
+    "The Primary (12 dic 2026): Giant radio bubbles odd radio circles"
+  ],
+  "rotulos": [
+    "ESPACIO",
+    "NOVEDAD",
+    "SOLO CON RADIO",
+    "¿QUIÉN LOS CREA?"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Hay círculos gigantes en el espacio. No brillan con luz. Solo se ven con radio.",
+      "clips": [
+        "buscar:radio telescope dish night sky",
+        "buscar:giant glowing ring space animation @círculos gigantes",
+        "buscar:radio waves visualization @con radio"
+      ],
+      "texto": "SOLO SE VEN CON RADIO",
+      "resalta": "RADIO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llaman círculos de radio extraños. Se descubrieron hace pocos años y nadie sabe bien qué los crea.",
+      "clips": [
+        "buscar:radio astronomy antenna array desert",
+        "buscar:astronomer looking at computer screen data @nadie sabe bien"
+      ],
+      "etiqueta": "NOVEDAD",
+      "texto": "CÍRCULOS DE RADIO EXTRAÑOS",
+      "lugar": "ASKAP · AUSTRALIA · DIC 2026",
+      "fuente": "Astrophysical Journal Letters"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Ahora el telescopio ASKAP ha visto dos burbujas gigantes alrededor de una galaxia. Miden más de un millón de años luz.",
+      "clips": [
+        "buscar:elliptical galaxy space telescope view @una galaxia",
+        "buscar:two overlapping circles glowing space @dos burbujas gigantes",
+        "buscar:deep space stars zoom out @un millón de años luz"
+      ],
+      "numero": "1,3 MILLONES",
+      "arriba": "AÑOS LUZ DE ANCHO",
+      "texto": "MÁS DE UN MILLÓN DE AÑOS LUZ",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los autores creen que vienen de un chorro de su agujero negro central, hace mucho tiempo.",
+      "clips": [
+        "buscar:black hole jet space animation @un chorro",
+        "buscar:supermassive black hole center galaxy animation @agujero negro central"
+      ],
+      "texto": "UN CHORRO",
+      "resalta": "CHORRO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero hay otras teorías, como vientos de galaxias. Y aún faltan observaciones para confirmarlo.",
+      "clips": [
+        "buscar:galaxy wind outflow animation @vientos de galaxias",
+        "buscar:telescope observatory dome night @observaciones"
+      ],
+      "texto": "AÚN FALTAN OBSERVACIONES",
+      "resalta": "AÚN",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que los crea? Escríbelo. Círculos gigantes que solo se ven con radio.",
+      "clips": [
+        "buscar:glowing ring nebula space dark @círculos gigantes",
+        "buscar:radio telescope dish sunset @con radio"
+      ],
+      "texto": "¿QUIÉN LOS CREA?",
+      "resalta": "CREA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "curiosidad"
+    }
+  ]
+}
