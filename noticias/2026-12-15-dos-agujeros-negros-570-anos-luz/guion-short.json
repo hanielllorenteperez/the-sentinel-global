@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-15-dos-agujeros-negros-570-anos-luz",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Dos agujeros negros gigantes",
+  "titulo": "Dos AGUJEROS NEGROS gigantes, tan cerca que podrían chocar 🕳️",
+  "descripcion": "Astrónomos han confirmado que un punto brillante a unos 12.000 millones de años luz esconde DOS agujeros negros supermasivos separados por solo 570 años luz. Es la pareja confirmada más apretada en esa época del universo. ¿Se fusionarán? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #agujeronegro #espacio #astronomia #misterio",
+  "etiquetas": ["agujero negro", "agujeros negros supermasivos", "Chandra", "MG B2016+112", "universo temprano", "astronomía", "espacio", "curiosidades", "shorts"],
+  "fuentes": [
+    "NASA: «NASA's Chandra Confirms Record-Breaking Black Hole Pair» (9 dic 2026)",
+    "Sci.News (10 dic 2026): «Astronomers Spot Tightest Supermassive Black Hole Pair Ever Seen in Early Universe»",
+    "Universe Magazine: «NASA confirms record-breaking close pair of black holes in the early Universe»",
+    "IFLScience: record-breaking black hole pair orbit closer together than any yet found in the early universe",
+    "La República (14 dic 2026): La NASA capta dos agujeros negros supermasivos en el universo joven"
+  ],
+  "rotulos": ["ESPACIO", "NOVEDAD", "570 AÑOS LUZ", "¿CHOCARÁN?"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Creían que era un solo agujero negro. Pero había dos. Y casi se tocan.",
+      "clips": ["buscar:black hole space animation glowing ring", "buscar:two black holes orbiting animation @había dos"],
+      "texto": "HABÍA DOS",
+      "resalta": "DOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Está a unos doce mil millones de años luz. Lo vemos como era cuando el universo tenía solo dos mil millones de años.",
+      "clips": ["buscar:deep space galaxies telescope view", "buscar:universe expansion timelapse stars @el universo tenía solo dos mil millones de años"],
+      "etiqueta": "NOVEDAD",
+      "texto": "12.000 MILLONES DE AÑOS LUZ",
+      "lugar": "SISTEMA MG B2016+112 · DIC 2026",
+      "fuente": "NASA Chandra"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "En 2021 solo vieron una mancha rara. Algunos pensaron que la segunda era un chorro del primero, amplificado por una lente gravitacional.",
+      "clips": ["buscar:gravitational lens space animation", "buscar:telescope observatory night sky @una lente gravitacional"],
+      "texto": "¿UNA SOLA MANCHA?",
+      "resalta": "MANCHA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Con observaciones más profundas del telescopio Chandra, de rayos X, lo descartaron. Hay un segundo agujero negro, escondido tras una nube de polvo.",
+      "clips": ["buscar:x-ray telescope satellite orbit space @telescopio Chandra", "buscar:dust cloud nebula dark @una nube de polvo"],
+      "numero": "570 AÑOS LUZ",
+      "arriba": "LOS SEPARAN SOLO",
+      "texto": "UN SEGUNDO AGUJERO NEGRO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cada uno pesa, como mínimo, diez millones de veces el Sol. Y todavía no están ligados entre sí.",
+      "clips": ["buscar:sun solar flare close up @el Sol", "buscar:two spheres approaching each other space dark"],
+      "texto": "DIEZ MILLONES DE SOLES",
+      "resalta": "DIEZ MILLONES"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Vienen de dos galaxias que se fusionan. Para fusionarse ellos, deberían acercarse a mucho menos de cien años luz.",
+      "clips": ["buscar:two galaxies colliding simulation @dos galaxias", "buscar:black holes merging gravitational waves animation @fusionarse"],
+      "texto": "DOS GALAXIAS SE FUSIONAN",
+      "resalta": "FUSIONAN",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Dos monstruos, a punto de bailar hacia el choque. ¿Se fusionarán algún día? Escríbelo. Creían que era uno solo. Pero había dos.",
+      "clips": ["buscar:black hole accretion disk animation @dos monstruos", "buscar:two black holes orbiting animation close @se fusionarán"],
+      "texto": "¿SE FUSIONARÁN?",
+      "resalta": "FUSIONARÁN",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "curiosidad"
+    }
+  ]
+}
