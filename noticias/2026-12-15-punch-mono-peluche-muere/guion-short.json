@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-15-punch-mono-peluche-muere",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Viral · Punch, el mono del peluche",
+  "titulo": "Punch, el MONO del peluche que enamoró al mundo, ha muerto 💔",
+  "descripcion": "Punch, el macaco japonés famoso por abrazarse a un peluche de orangután, murió el 11 de diciembre en el zoo de Ichikawa (Japón). La causa aún no se ha confirmado. ¿Qué te hizo quererlo tanto? Cuéntalo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #punch #mono #viral #japon",
+  "etiquetas": [
+    "Punch",
+    "mono Punch",
+    "macaco",
+    "zoo de Ichikawa",
+    "peluche",
+    "viral",
+    "Japón",
+    "shorts"
+  ],
+  "fuentes": [
+    "NBC News (dic 2026): Punch the monkey who gained global fame for cuddling a stuffed orangutan has died",
+    "The Boston Globe (11 dic 2026): Punch, the monkey, died",
+    "Dexerto (dic 2026): Punch the viral monkey dies at 1, cause of death still under investigation",
+    "Metropolis Japan (dic 2026): Punch the Monkey Dies at Japan's Ichikawa City Zoo"
+  ],
+  "tono": "sobrio",
+  "rotulos": [
+    "VIRAL",
+    "NOVEDAD",
+    "LO QUE SE SABE",
+    "JAPÓN"
+  ],
+  "musica": "triste",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Era el mono más querido de internet. Y no se separaba de su peluche.",
+      "clips": [
+        "buscar:baby macaque monkey hugging plush toy",
+        "buscar:japanese macaque close up @su peluche"
+      ],
+      "texto": "NO SE SEPARABA",
+      "resalta": "NO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Punch, el macaco del zoo de Ichikawa, en Japón, ha muerto el once de diciembre.",
+      "clips": [
+        "buscar:japan zoo entrance",
+        "buscar:macaque monkey sitting quiet @el macaco"
+      ],
+      "texto": "HA MUERTO PUNCH",
+      "etiqueta": "NOVEDAD",
+      "lugar": "ICHIKAWA, JAPÓN · 11 DIC 2026"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su madre lo rechazó al nacer. Los cuidadores le dieron un peluche de orangután, y él lo abrazó como a una madre.",
+      "clips": [
+        "buscar:orangutan stuffed toy close up",
+        "buscar:baby monkey clinging toy @un peluche de orangután"
+      ],
+      "texto": "LO ABRAZÓ COMO A UNA MADRE",
+      "resalta": "MADRE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Solo tenía dieciséis meses. Dejó de comer el nueve de diciembre.",
+      "clips": [
+        "buscar:monkey not eating food bowl",
+        "buscar:calendar december page @el nueve de diciembre"
+      ],
+      "texto": "DIECISÉIS MESES",
+      "numero": "16",
+      "arriba": "MESES DE VIDA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según el alcalde, el peluche quedó junto a él. La causa de la muerte todavía no se ha confirmado.",
+      "clips": [
+        "buscar:plush toy resting soft light",
+        "buscar:veterinarian hospital japan @la causa de la muerte"
+      ],
+      "texto": "CAUSA SIN CONFIRMAR",
+      "resalta": "SIN",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué fue lo que más te conmovió de Punch? Escríbelo. Era el mono más querido de internet, y no se separaba de su peluche.",
+      "clips": [
+        "buscar:japanese macaque family snow",
+        "buscar:baby macaque monkey hugging plush toy @no se separaba de su peluche"
+      ],
+      "texto": "¿QUÉ TE CONMOVIÓ?",
+      "resalta": "CONMOVIÓ",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-15-camara-funeraria-sahure-abusir",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Pirámide de Sahure",
+  "titulo": "La CÁMARA del faraón estuvo oculta en su pirámide 190 años 🔺",
+  "descripcion": "Un equipo egipcio-alemán ha hallado en Abusir la cámara funeraria original del faraón Sahure, de hace unos 4.500 años, y fragmentos de su sarcófago de basalto. ¿Quién crees que la vació? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #egipto #piramide #arqueologia #faraon",
+  "etiquetas": [
+    "Sahure",
+    "pirámide",
+    "Abusir",
+    "Egipto",
+    "faraón",
+    "cámara funeraria",
+    "arqueología",
+    "shorts"
+  ],
+  "fuentes": [
+    "Euronews (13 dic 2026): Egyptian-German team discovers Pharaoh Sahure's original burial chamber after nearly 190 years",
+    "Anadolu / anews (11 dic 2026): Egypt discovers King Sahure's burial chamber dating back over 4,500 years",
+    "Archaeology Magazine (dic 2026): Egyptian King Sahura hidden burial chamber",
+    "Greek Reporter (dic 2026): Hidden burial chamber of Pharaoh Sahura found beneath Egypt's Abusir pyramid"
+  ],
+  "rotulos": [
+    "ARQUEOLOGÍA",
+    "NOVEDAD",
+    "LO QUE SE SABE",
+    "EGIPTO"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un faraón escondió su tumba tan bien, que nadie la encontró en casi doscientos años.",
+      "clips": [
+        "buscar:egypt pyramid desert aerial",
+        "buscar:dark stone corridor torch light @su tumba"
+      ],
+      "texto": "NADIE LA ENCONTRÓ",
+      "resalta": "NADIE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es la pirámide de Sahure, en Abusir, junto a El Cairo. Egipto lo anunció el once de diciembre.",
+      "clips": [
+        "buscar:abusir pyramid egypt ruins",
+        "buscar:archaeologists excavating egypt sand @en Abusir"
+      ],
+      "texto": "HALLAZGO EN ABUSIR",
+      "etiqueta": "NOVEDAD",
+      "lugar": "ABUSIR, EGIPTO · 11 DIC 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Los arqueólogos creían que una sala era la tumba. Pero era solo una antecámara. ¿Dónde estaba la de verdad?",
+      "clips": [
+        "buscar:ancient egyptian burial chamber stone walls",
+        "buscar:archaeologist flashlight tunnel @una antecámara"
+      ],
+      "texto": "¿DÓNDE ESTABA?",
+      "resalta": "DÓNDE"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un equipo egipcio-alemán la halló, tras unos ciento noventa años de dudas. Tiene unos cuatro mil quinientos años.",
+      "clips": [
+        "buscar:egyptian german archaeology team pyramid",
+        "buscar:ancient stone blocks close up @cuatro mil quinientos años"
+      ],
+      "texto": "CUATRO MIL QUINIENTOS AÑOS",
+      "numero": "4.500",
+      "arriba": "AÑOS DE SECRETO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hallaron grandes trozos de su sarcófago de basalto. Y un agujero justo debajo.",
+      "clips": [
+        "buscar:black basalt sarcophagus museum",
+        "buscar:hole in stone floor dark @un agujero"
+      ],
+      "texto": "UN AGUJERO DEBAJO",
+      "resalta": "AGUJERO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Creen que lo hicieron ladrones de tumbas, pero todavía no se sabe cómo pasó exactamente.",
+      "clips": [
+        "buscar:tomb robbers silhouette dark tunnel",
+        "buscar:ancient pharaoh statue close up @ladrones de tumbas"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién crees que la vació: ladrones o el paso del tiempo? Escríbelo. Un faraón escondió su tumba tan bien, que nadie la encontró.",
+      "clips": [
+        "buscar:egypt pyramids sunset",
+        "buscar:dark stone corridor torch light @un faraón escondió su tumba"
+      ],
+      "texto": "¿LADRONES O TIEMPO?",
+      "resalta": "LADRONES",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
