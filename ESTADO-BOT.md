@@ -277,3 +277,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-15 00:10 UTC · 2026-12-15-dos-agujeros-negros-570-anos-luz · ✅ subido a YouTube · run 49425590756
 - 2026-12-15 08:13 UTC · 2026-12-15-circulos-radio-gigantes · ✅ subido a YouTube · run 49493658724
 - 2026-12-15 08:13 UTC · 2026-12-15-ciudad-bronce-bajo-mar-israel · ✅ subido a YouTube · run 49493658724
+- 2026-12-15 16:13 UTC · 2026-12-15-camara-funeraria-sahure-abusir · ✅ subido a YouTube · run 49584123727
+- 2026-12-15 16:13 UTC · 2026-12-15-punch-mono-peluche-muere · ✅ subido a YouTube · run 49584123727
