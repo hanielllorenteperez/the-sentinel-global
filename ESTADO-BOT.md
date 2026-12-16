@@ -290,3 +290,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-16 00:17 UTC · 2026-12-16-gorilas-escalera-viviente-valla-electrica · ✅ subido a YouTube · run 49679841409
 - 2026-12-16 00:17 UTC · 2026-12-16-pan-enterrado-amazonia-hongo · ✅ subido a YouTube · run 49679841409
 - 2026-12-16 08:09 UTC · 2026-12-16-dinosaurio-brazos-cortos-mongolia · ✅ subido a YouTube · run 49749606360
+- 2026-12-16 16:16 UTC · 2026-12-16-erupcion-explosiva-fosa-marianas · ✅ subido a YouTube · run 49841104151
+- 2026-12-16 16:16 UTC · 2026-12-16-momia-panchita-lima-craneo-moldeado · ✅ subido a YouTube · run 49841104151
