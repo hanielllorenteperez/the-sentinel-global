@@ -282,3 +282,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-15 08:13 UTC · 2026-12-15-ciudad-bronce-bajo-mar-israel · ✅ subido a YouTube · run 49493658724
 - 2026-12-15 16:13 UTC · 2026-12-15-camara-funeraria-sahure-abusir · ✅ subido a YouTube · run 49584123727
 - 2026-12-15 16:13 UTC · 2026-12-15-punch-mono-peluche-muere · ✅ subido a YouTube · run 49584123727
+- 2026-12-16 00:17 UTC · 2026-12-16-gorilas-escalera-viviente-valla-electrica · ✅ subido a YouTube · run 49679841409
+- 2026-12-16 00:17 UTC · 2026-12-16-pan-enterrado-amazonia-hongo · ✅ subido a YouTube · run 49679841409
