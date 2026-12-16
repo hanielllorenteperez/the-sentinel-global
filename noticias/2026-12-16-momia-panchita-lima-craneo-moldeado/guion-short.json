@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-16-momia-panchita-lima-craneo-moldeado",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Perú",
+  "titulo": "Esta MOMIA tenía el cráneo moldeado… y es 3.000 años más vieja 💀",
+  "descripcion": "Hallada junto a unos campos de fútbol de Lima, la momia «Panchita» no tiene 3.500 años: el radiocarbono la sitúa hacia el 4800 a. C. Y su cráneo fue deformado a propósito desde niña. ¿Qué crees que significaba? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #momia #peru #arqueologia #misterio",
+  "etiquetas": ["momia", "Panchita", "Lima", "Perú", "arqueología", "cráneo deformado", "misterio", "curiosidades", "shorts"],
+  "fuentes": [
+    "Euronews (9 dic 2026): Mummy Panchita dated to 4800 BC, oldest confirmed in Lima area",
+    "Extra.ec (dic 2026): Panchita, la momia más antigua descubierta en Lima",
+    "Daily Galaxy (dic 2026): 6,500-year-old mummy found beside soccer fields in Peru",
+    "Ancient Origins (dic 2026): Lima mummy dated to about 4800 BC may have been reburied as an offering",
+    "Estudio en Latin American Antiquity (nov 2026)"
+  ],
+  "rotulos": ["ARQUEOLOGÍA", "NOVEDAD", "LO QUE SE SABE", "PERÚ"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta momia tenía el cráneo moldeado desde niña. Y es mucho más antigua de lo que creían.",
+      "clips": ["buscar:ancient mummy skull museum close up", "buscar:archaeologist brushing bones excavation @más antigua"],
+      "texto": "CRÁNEO MOLDEADO DESDE NIÑA",
+      "resalta": "CRÁNEO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La hallaron en 2018 junto a unos campos de entrenamiento de fútbol, en Lima. La llamaron Panchita.",
+      "clips": ["buscar:soccer training field aerial", "buscar:archaeological dig ancient temple mound peru @en Lima"],
+      "texto": "HALLADA JUNTO A UN CAMPO DE FÚTBOL",
+      "etiqueta": "NOVEDAD",
+      "lugar": "LIMA · PERÚ"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Calculaban unos tres mil quinientos años. El radiocarbono dice otra cosa: más de seis mil quinientos años.",
+      "clips": ["buscar:radiocarbon dating laboratory sample", "buscar:ancient peru ruins desert @seis mil quinientos años"],
+      "texto": "MÁS DE SEIS MIL QUINIENTOS AÑOS",
+      "numero": "6.500",
+      "arriba": "AÑOS DE ANTIGÜEDAD",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es la momia con fecha más antigua de la zona de Lima. Y su cráneo se deformó a propósito, desde la infancia.",
+      "clips": ["buscar:skull close up museum", "buscar:wooden boards tied bundle ancient @a propósito"],
+      "texto": "DEFORMADO A PROPÓSITO",
+      "resalta": "PROPÓSITO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Los autores sugieren que la enterraron de nuevo, como ofrenda. Pero pruebas, no hay. Qué significaba, aún no se sabe.",
+      "clips": ["buscar:offering ancient burial ceremony ruins", "buscar:dark ancient tomb entrance @no hay"],
+      "texto": "¿UNA OFRENDA? AÚN NO SE SABE",
+      "resalta": "AÚN",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que significaba? Escríbelo. Una momia con el cráneo moldeado desde niña.",
+      "clips": ["buscar:mummy museum display dark", "buscar:ancient mummy skull museum close up @el cráneo moldeado"],
+      "texto": "¿QUÉ SIGNIFICABA?",
+      "resalta": "SIGNIFICABA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

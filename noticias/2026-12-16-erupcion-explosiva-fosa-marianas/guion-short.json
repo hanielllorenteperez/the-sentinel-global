@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-16-erupcion-explosiva-fosa-marianas",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Ciencia · Océano",
+  "titulo": "A 6 km bajo el mar hallaron una EXPLOSIÓN que no debería existir 🌋",
+  "descripcion": "Un robot submarino halló cerca del Abismo Challenger, en la fosa de las Marianas, rocas de una erupción explosiva a 6.148 metros: las más profundas jamás encontradas. Con esa presión, no debería ser posible. ¿Qué crees que pasó? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #oceano #volcan #misterio #ciencia",
+  "etiquetas": ["fosa de las Marianas", "Challenger Deep", "volcán", "erupción", "océano profundo", "misterio", "ciencia", "curiosidades", "shorts"],
+  "fuentes": [
+    "National Geographic: World's deepest explosive volcanic eruption just discovered in an oceanic trench",
+    "ScienceDaily (8 dic 2026): Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
+    "Live Science: Impossible volcanic eruption spotted in deepest part of the ocean",
+    "Honolulu Star-Advertiser (27 nov 2026): Evidence of deepest explosive eruption found in Pacific trench",
+    "Frontiers in Earth Science (nov 2026): ROVing in the deep, Challenger Deep forearc"
+  ],
+  "rotulos": ["CIENCIA", "NOVEDAD", "LO QUE SE SABE", "OCÉANO PROFUNDO"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "A seis kilómetros bajo el mar hay roca de una erupción explosiva. Y no debería existir.",
+      "clips": ["buscar:deep ocean dark underwater submersible lights", "buscar:volcanic rock lava close up @roca de una erupción"],
+      "texto": "UNA EXPLOSIÓN QUE NO DEBERÍA EXISTIR",
+      "resalta": "NO DEBERÍA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un robot submarino la encontró cerca del Abismo Challenger, en la fosa de las Marianas. El estudio salió en Frontiers in Earth Science.",
+      "clips": ["buscar:underwater robot rov deep sea seafloor", "buscar:scientists research ship ocean @el estudio"],
+      "texto": "FOSA DE LAS MARIANAS",
+      "etiqueta": "HALLAZGO",
+      "lugar": "FOSA DE LAS MARIANAS · PACÍFICO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Seis mil ciento cuarenta y ocho metros de profundidad. Son las rocas de explosión volcánica más profundas que se han encontrado.",
+      "clips": ["buscar:deep ocean trench dark water", "buscar:volcanic ash layers rock close up @rocas de explosión volcánica"],
+      "texto": "SEIS MIL CIENTO CUARENTA Y OCHO METROS",
+      "numero": "6.148",
+      "arriba": "METROS BAJO EL MAR",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Allí la presión supera seiscientas veces la del aire. El gas no debería poder expandirse para explotar. ¿Cómo ocurrió?",
+      "clips": ["buscar:pressure gauge close up", "buscar:volcano explosion eruption night @explotar"],
+      "texto": "¿CÓMO EXPLOTÓ?",
+      "resalta": "EXPLOTÓ",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Nadie vio la erupción, y aún no han hallado el volcán. Una idea: el agua del magma era un fluido supercrítico. Sin confirmar.",
+      "clips": ["buscar:dark underwater seafloor rocks", "buscar:magma lava flowing glowing @el magma"],
+      "texto": "AÚN NO HAN HALLADO EL VOLCÁN",
+      "resalta": "AÚN",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué crees que explotó ahí abajo? Escríbelo. Una erupción que no debería existir.",
+      "clips": ["buscar:deep sea dark water bubbles", "buscar:underwater robot rov deep sea seafloor @ahí abajo"],
+      "texto": "¿QUÉ EXPLOTÓ AHÍ ABAJO?",
+      "resalta": "EXPLOTÓ",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
