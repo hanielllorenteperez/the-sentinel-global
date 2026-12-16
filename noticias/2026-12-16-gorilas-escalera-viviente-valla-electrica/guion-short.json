@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-16-gorilas-escalera-viviente-valla-electrica",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Safari de Ramat Gan",
+  "titulo": "Dos GORILAS hicieron una ESCALERA viva… y nadie se lo enseñó 🦍",
+  "descripcion": "Dos gorilas hembra del safari de Ramat Gan (Israel) se turnaron para subirse una a la otra y alcanzar una rama protegida por una barrera eléctrica. Investigadores de la Universidad de Tel Aviv dicen que nadie se lo enseñó. ¿Tú qué crees? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #gorilas #animales #naturaleza #curiosidades",
+  "etiquetas": ["gorilas", "escalera viviente", "Ramat Gan", "Universidad de Tel Aviv", "animales", "naturaleza", "curiosidades", "shorts"],
+  "fuentes": [
+    "ScienceDaily (dic 2026): Two gorillas form an ingenious living ladder to outsmart an electric fence",
+    "EurekAlert (nov-dic 2026): estudio de la Universidad de Tel Aviv, revista Primates",
+    "IFLScience (2026): Gorillas have learnt to cooperate by using each other as living ladders",
+    "Israel Hayom (nov 2026): Gorillas living ladder at Ramat Gan Safari",
+    "JNS (2026): Gorillas at Israeli zoo form living ladder to reach inaccessible food"
+  ],
+  "rotulos": ["NATURALEZA", "NOVEDAD", "LO QUE SE SABE", "ISRAEL"],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Dos gorilas se subieron una encima de la otra. Hicieron una escalera viva. Y nadie se lo enseñó.",
+      "clips": ["buscar:gorilla climbing tree close up", "buscar:two gorillas together zoo @una escalera viva"],
+      "texto": "UNA ESCALERA VIVA",
+      "resalta": "VIVA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Pasó en el safari de Ramat Gan, en Israel. Investigadores de la Universidad de Tel Aviv lo han publicado en la revista Primates.",
+      "clips": ["buscar:safari park gorilla enclosure", "buscar:scientist watching animals notes @Universidad de Tel Aviv"],
+      "texto": "SAFARI DE RAMAT GAN",
+      "etiqueta": "NOVEDAD",
+      "lugar": "RAMAT GAN, ISRAEL"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Había una rama con hojas, fuera de su alcance, y una barrera eléctrica alrededor del tronco. ¿Cómo llegaron hasta ella?",
+      "clips": ["buscar:tree branch leaves high up", "buscar:electric fence wire close up @una barrera eléctrica"],
+      "texto": "¿CÓMO LLEGARON?",
+      "resalta": "CÓMO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una gorila se apoyó en el tronco. La otra se le subió a la espalda y alcanzó las hojas.",
+      "clips": ["buscar:gorilla standing on back of another", "buscar:gorilla reaching branch eating leaves @alcanzó las hojas"],
+      "texto": "SE LE SUBIÓ A LA ESPALDA",
+      "resalta": "ESPALDA",
+      "efecto": "temblor",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se turnaban los papeles. Y los investigadores dicen que nadie las entrenó ni las premió por hacerlo.",
+      "clips": ["buscar:two gorillas cooperating", "buscar:gorilla face close up looking @los investigadores"],
+      "texto": "NADIE LAS ENTRENÓ",
+      "resalta": "NADIE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si lo planearon o fue casualidad, aún no se sabe. Lo hicieron más de una vez.",
+      "clips": ["buscar:gorilla thinking close up eyes", "buscar:gorilla family sitting grass @hicieron más de una vez"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: inteligencia o casualidad? Escríbelo. Dos gorilas hicieron una escalera viva, y nadie se lo enseñó.",
+      "clips": ["buscar:gorilla portrait sunlight", "buscar:two gorillas together zoo @una escalera viva"],
+      "texto": "¿INTELIGENCIA O CASUALIDAD?",
+      "resalta": "INTELIGENCIA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

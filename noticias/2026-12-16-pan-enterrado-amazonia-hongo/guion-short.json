@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-16-pan-enterrado-amazonia-hongo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Amazonía",
+  "titulo": "Creyeron que era HONGO… pero llevaba 750 años enterrado 🍞",
+  "descripcion": "Durante años, unas bolas blandas halladas bajo la tierra del Amazonas se tomaron por hongos. Un estudio en Science dice que son panes indígenas de hace al menos 750 años. ¿Tú lo habrías adivinado? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #amazonas #arqueologia #misterio #curiosidades",
+  "etiquetas": ["Amazonas", "pan", "arqueología", "hongo", "Science", "misterio", "curiosidades", "shorts"],
+  "fuentes": [
+    "EurekAlert (dic 2026): estudio en Science sobre panes enterrados en la Amazonía",
+    "ScienceAlert (dic 2026): Mysterious ancient bread survived for centuries buried in the Amazon rainforest",
+    "Smithsonian Magazine (dic 2026): Archaeologists kept finding mysterious, doughy blobs in the Amazon",
+    "Archaeology Magazine (dic 2026): Amazon breads, 750-year-old food tradition",
+    "The Debrief (dic 2026): 750 years ago ancient Amazonians were using this technology"
+  ],
+  "rotulos": ["ARQUEOLOGÍA", "NOVEDAD", "LO QUE SE SABE", "AMAZONÍA"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Durante años, los arqueólogos tiraron esto pensando que era un hongo. Era comida.",
+      "clips": ["buscar:strange lumps in dark soil close up", "buscar:archaeologist hands brushing dirt @los arqueólogos"],
+      "texto": "PENSABAN QUE ERA UN HONGO",
+      "resalta": "HONGO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Aparecían bajo la tierra del Amazonas, bolas blandas y oscuras que nadie sabía explicar. Un estudio en Science, de diciembre, lo cambia.",
+      "clips": ["buscar:amazon rainforest aerial", "buscar:scientist laboratory microscope @estudio en Science"],
+      "texto": "HALLAZGO EN EL AMAZONAS",
+      "etiqueta": "NOVEDAD",
+      "lugar": "AMAZONÍA · DIC 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Son panes. Cuarenta y cuatro, analizados por el equipo de Laura Furquim. ¿Cómo llegó un pan a durar siglos bajo tierra?",
+      "clips": ["buscar:ancient bread loaf close up", "buscar:buried in soil excavation @bajo tierra"],
+      "texto": "¿UN PAN DE SIGLOS?",
+      "resalta": "PAN"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Tienen al menos setecientos cincuenta años. Mucho antes de que llegaran los europeos.",
+      "clips": ["buscar:old stone age tools close up", "buscar:river canoe amazon @los europeos"],
+      "texto": "SETECIENTOS CINCUENTA AÑOS",
+      "numero": "750",
+      "arriba": "AÑOS BAJO TIERRA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Llevaban mandioca, maíz, patata silvestre, ají y frutos de palma. Y quizá el humo y las hojas ayudaron a conservarlos.",
+      "clips": ["buscar:cassava root close up", "buscar:corn kernels macro @maíz", "buscar:smoke over fire leaves @el humo y las hojas"],
+      "texto": "MANDIOCA, MAÍZ Y PALMA",
+      "resalta": "MAÍZ",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por qué los enterraban, aún no se sabe. Quizá era una reserva de comida para después.",
+      "clips": ["buscar:dark forest floor mist", "buscar:hands burying food in ground @los enterraban"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú habrías tirado ese hongo? Escríbelo. Durante años pensaron que era un hongo. Era comida.",
+      "clips": ["buscar:amazon river sunset", "buscar:strange lumps in dark soil close up @pensaron que era un hongo"],
+      "texto": "¿HONGO O PAN?",
+      "resalta": "PAN",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
