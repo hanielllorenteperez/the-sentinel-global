@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-16-dinosaurio-brazos-cortos-mongolia",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Paleontología · Mongolia",
+  "titulo": "Brazos DIMINUTOS como un T. rex… pero NO es un T. rex 🦖",
+  "descripcion": "Un dinosaurio cazador de Mongolia, pariente de las aves, tenía los brazos casi tan cortos como un T. rex. Se llama Vividavenatrix pandonyx y acaba de describirse en la revista PNAS. ¿Para qué servían esos brazos? Escríbelo en comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada 4 horas.\n\n#shorts #dinosaurios #paleontologia #curiosidades #naturaleza",
+  "etiquetas": ["dinosaurio", "Vividavenatrix", "Mongolia", "T. rex", "paleontología", "PNAS", "curiosidades", "shorts"],
+  "fuentes": [
+    "Phys.org (dic 2026): New dinosaur discovery shows bird relatives evolved along different paths",
+    "Sci.News (dic 2026): Short-Armed, Bird-Like Dinosaur Unearthed in Mongolia",
+    "EurekAlert (dic 2026): Scientists discover a predatory dinosaur",
+    "Nature World News (15 dic 2026): New horse-sized dinosaur from Mongolia had T. rex-style short arms",
+    "The Express Gazette (dic 2026): New 'Horse-Sized' Predator Vividavenatrix Pandonyx Unearthed"
+  ],
+  "rotulos": ["PALEONTOLOGÍA", "NOVEDAD", "LO QUE SE SABE", "MONGOLIA"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Brazos diminutos, como los de un T. rex. Pero este dinosaurio no es un T. rex.",
+      "clips": ["buscar:tyrannosaurus rex skeleton museum close up", "buscar:dinosaur fossil skeleton museum hall @no es un T. rex"],
+      "texto": "BRAZOS DIMINUTOS",
+      "resalta": "DIMINUTOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama Vividavenatrix pandonyx y acaba de describirse en la revista PNAS.",
+      "clips": ["buscar:scientist examining fossil bones lab", "buscar:scientific journal pages close up @la revista PNAS"],
+      "texto": "VIVIDAVENATRIX PANDONYX",
+      "etiqueta": "NOVEDAD",
+      "fuente": "PNAS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Su esqueleto está casi completo y salió del desierto de Mongolia. ¿Qué hacía un cazador con brazos tan cortos?",
+      "clips": ["buscar:gobi desert aerial dunes", "buscar:paleontologist excavating fossil desert @desierto de Mongolia", "buscar:dinosaur claw fossil close up @brazos tan cortos"],
+      "texto": "¿BRAZOS TAN CORTOS?",
+      "resalta": "CORTOS",
+      "lugar": "MONGOLIA · FÓSIL DE 2002"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según la prensa, sus brazos medían solo un 36 por ciento de la longitud de sus patas.",
+      "clips": ["buscar:dinosaur skeleton legs close up", "buscar:measuring bone ruler lab @sus patas"],
+      "valor": "36",
+      "unidad": "% DE SUS PATAS",
+      "texto": "SOLO UN 36 POR CIENTO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Entre los dinosaurios cazadores, solo los tiranosaurios tenían brazos proporcionalmente más cortos. Y aun así, es pariente de las aves.",
+      "clips": ["buscar:bird feathers wing close up @pariente de las aves", "buscar:tyrannosaurus rex model arms museum"],
+      "texto": "PARIENTE DE LAS AVES",
+      "resalta": "AVES",
+      "musica": "curiosidad"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Conservaba hasta la funda de queratina de las garras de los pies. Para qué usaba esos brazos, aún no se sabe.",
+      "clips": ["buscar:claw fossil close up macro", "buscar:question mark chalkboard dark @aún no se sabe"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que hacía con esos brazos? Escríbelo. Brazos diminutos, como un T. rex, y no era un T. rex.",
+      "clips": ["buscar:dinosaur skeleton silhouette dramatic light", "buscar:tyrannosaurus rex skeleton museum close up @como un T. rex"],
+      "texto": "¿QUÉ HACÍA CON ESOS BRAZOS?",
+      "resalta": "BRAZOS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
