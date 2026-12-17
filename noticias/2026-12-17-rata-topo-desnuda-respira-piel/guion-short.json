@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-17-rata-topo-desnuda-respira-piel",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Rata topo desnuda · Respira por la piel",
+  "titulo": "Este mamífero respira por la PIEL y nadie lo sabía hasta ahora 😳",
+  "descripcion": "La rata topo desnuda, ese animal arrugado que vive bajo tierra, también absorbe oxígeno por la piel, algo típico de los anfibios y rarísimo en mamíferos. Para qué le sirve, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #ratatopodesnuda #naturaleza #ciencia #misterio",
+  "etiquetas": [
+    "rata topo desnuda",
+    "respira por la piel",
+    "mamífero",
+    "naturaleza",
+    "ciencia",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "Proceedings of the Royal Society B (dic 2026)",
+    "EurekAlert",
+    "ScienceAlert",
+    "Nature World News",
+    "Yahoo News"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Es un mamífero. Y respira por la piel.",
+      "clips": [
+        "buscar:naked mole rat close up face",
+        "buscar:human skin macro texture @por la piel"
+      ],
+      "texto": "RESPIRA POR LA PIEL",
+      "resalta": "PIEL",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La rata topo desnuda, ese animal arrugado que vive bajo tierra, acaba de sorprender a los científicos.",
+      "clips": [
+        "buscar:naked mole rat colony tunnel",
+        "buscar:scientist laboratory researcher @los científicos"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "RATA TOPO DESNUDA",
+      "fuente": "Proceedings of the Royal Society B"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede un mamífero absorber oxígeno por la piel? Eso lo hacen las ranas, no nosotros.",
+      "clips": [
+        "buscar:frog skin close up wet",
+        "buscar:naked mole rat newborn pups @un mamífero"
+      ],
+      "texto": "¿ABSORBER OXÍGENO?"
+    },
+    {
+      "tipo": "numero",
+      "voz": "En las crías recién nacidas, la piel aportó de media un 6,5 por ciento del oxígeno. Una llegó a casi una cuarta parte.",
+      "clips": [
+        "buscar:newborn pups huddled nest",
+        "buscar:oxygen bubbles water macro @del oxígeno"
+      ],
+      "texto": "6,5 POR CIENTO",
+      "valor": "6,5",
+      "unidad": "% DEL OXÍGENO, POR LA PIEL",
+      "efecto": "temblor",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "En jóvenes y adultos, bajó a menos del uno por ciento. La piel dejó de ser un pulmón de repuesto.",
+      "clips": [
+        "buscar:adult naked mole rat walking",
+        "buscar:wrinkled skin close up @la piel"
+      ],
+      "texto": "MENOS DEL UNO POR CIENTO",
+      "resalta": "MENOS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Probaron con aire seco y sus túneles son húmedos, así que los investigadores creen que la cifra real podría ser mayor.",
+      "clips": [
+        "buscar:dry air desert dust",
+        "buscar:underground tunnel dark soil @sus túneles"
+      ],
+      "texto": "SUS TÚNELES SON HÚMEDOS",
+      "resalta": "HÚMEDOS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Para qué le sirve, aún no se sabe. ¿Tú qué crees? Escríbelo. Y recuerda: es un mamífero.",
+      "clips": [
+        "buscar:naked mole rat close up face night",
+        "buscar:question mark light dark @tú qué crees"
+      ],
+      "texto": "¿PARA QUÉ LE SIRVE?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

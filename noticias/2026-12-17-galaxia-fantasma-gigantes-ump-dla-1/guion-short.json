@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-17-galaxia-fantasma-gigantes-ump-dla-1",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Galaxia fantasma · UMP-DLA-1",
+  "titulo": "Una GALAXIA fantasma hecha casi solo de gigantes… ¿cómo existe? 🌌",
+  "descripcion": "Astrónomos han hallado UMP-DLA-1, una galaxia de cuando el universo tenía solo mil millones de años, con un gas casi sin elementos pesados. Sus estrellas podrían ser enormes. Qué más esconde, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #galaxia #espacio #astronomia #misterio",
+  "etiquetas": [
+    "galaxia fantasma",
+    "UMP-DLA-1",
+    "universo primitivo",
+    "astronomía",
+    "espacio",
+    "ciencia",
+    "shorts"
+  ],
+  "fuentes": [
+    "Nature (16 dic 2026)",
+    "Scientific American",
+    "Instituto Max Planck de Astronomía (MPIA)",
+    "Sci.News",
+    "IFLScience",
+    "Nanowerk"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una galaxia fantasma, hecha casi solo de gigantes.",
+      "clips": [
+        "buscar:galaxy deep space dark glow",
+        "buscar:giant blue star glowing @de gigantes"
+      ],
+      "texto": "GALAXIA FANTASMA",
+      "resalta": "FANTASMA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Astrónomos la han visto tal como era cuando el universo tenía solo mil millones de años.",
+      "clips": [
+        "buscar:astronomers telescope observatory night",
+        "buscar:big bang universe expansion animation @el universo"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "MIL MILLONES DE AÑOS",
+      "fuente": "Nature"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo se ve algo tan lejano y tan apagado? Con la luz de un cuásar brillante que había justo detrás.",
+      "clips": [
+        "buscar:quasar bright light space",
+        "buscar:distant galaxy faint stars @tan apagado"
+      ],
+      "texto": "¿CÓMO SE VE?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su gas no tiene elementos pesados, o casi. Sus descubridores la llaman la galaxia más pura jamás observada.",
+      "clips": [
+        "buscar:hydrogen gas cloud nebula",
+        "buscar:periodic table elements close up @elementos pesados"
+      ],
+      "texto": "NO TIENE ELEMENTOS PESADOS",
+      "resalta": "PESADOS",
+      "musica": "epica"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Y sus estrellas serían enormes: la autora principal habla de hasta 50 veces la masa del Sol.",
+      "clips": [
+        "buscar:sun solar flare close up",
+        "buscar:massive blue star supergiant @estrellas serían enormes"
+      ],
+      "texto": "50 VECES LA MASA",
+      "valor": "50",
+      "unidad": "VECES LA MASA DEL SOL",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Algunos modelos de las primeras estrellas quedarían descartados. Si está en una nube primordial o junto a un cúmulo, aún no se sabe.",
+      "clips": [
+        "buscar:star cluster deep space",
+        "buscar:primordial gas cloud space @una nube"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué otras galaxias fantasma se esconden en la oscuridad? Escríbelo. Porque una galaxia hecha casi solo de gigantes, sigue ahí.",
+      "clips": [
+        "buscar:galaxy deep space dark glow slow",
+        "buscar:dark space stars twinkling @la oscuridad"
+      ],
+      "texto": "¿QUÉ OTRAS GALAXIAS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
