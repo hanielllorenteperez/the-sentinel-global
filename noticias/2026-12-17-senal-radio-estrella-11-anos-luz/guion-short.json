@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-17-senal-radio-estrella-11-anos-luz",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Señal de radio · GJ 725A",
+  "titulo": "Una SEÑAL de radio llegó de una estrella vecina… y no se repitió 📡",
+  "descripcion": "Astrónomos captaron una señal de radio muy intensa de la estrella GJ 725A, a 11,5 años luz. Duró una hora y no volvió a aparecer. ¿Un planeta oculto?\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #espacio #señalderadio #misterio #astronomia",
+  "etiquetas": ["señal de radio", "GJ 725A", "LOFAR", "estrella", "exoplaneta", "espacio", "misterio", "shorts"],
+  "fuentes": [
+    "arXiv: Coherent radio emission at 45 MHz from the nearby planet-hosting star GJ 725A",
+    "Biobiochile (17 dic 2026)",
+    "Zamin.uz"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una señal de radio llegó de una estrella vecina. Duró una hora. Y nunca volvió.",
+      "clips": ["buscar:radio telescope night sky stars", "buscar:radio waveform signal screen @una señal de radio"],
+      "texto": "DURÓ UNA HORA",
+      "resalta": "HORA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un equipo internacional la captó con el radiotelescopio LOFAR, desde la enana roja GJ 725A.",
+      "clips": ["buscar:radio telescope antennas field aerial @LOFAR", "buscar:red star glowing space @enana roja"],
+      "etiqueta": "NOVEDAD",
+      "texto": "SEÑAL DE GJ 725A",
+      "lugar": "A 11,5 AÑOS LUZ · DIC 2026",
+      "fuente": "arXiv"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Está a solo once coma cinco años luz de la Tierra. Muy cerca, en términos del universo.",
+      "clips": ["buscar:milky way stars time lapse", "buscar:earth from space slow @de la Tierra"],
+      "texto": "11,5",
+      "valor": "11,5",
+      "unidad": "AÑOS LUZ",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y de dónde sale? Un análisis confirmó que viene de la propia estrella, y no de su compañera.",
+      "clips": ["buscar:two stars binary system space", "buscar:telescope looking up night @de la propia estrella"],
+      "texto": "¿DE DÓNDE SALE?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es raro, porque esta estrella es tranquila. Da una vuelta sobre sí misma cada 103 días.",
+      "clips": ["buscar:calm star surface slow glow", "buscar:calendar days passing time lapse @103 días"],
+      "texto": "UNA ESTRELLA TRANQUILA",
+      "resalta": "TRANQUILA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los autores plantean dos ideas: un planeta gigante aún sin descubrir, o el planeta rocoso que ya conocemos. Aún no se sabe.",
+      "clips": ["buscar:gas giant planet aurora space @un planeta gigante", "buscar:rocky planet red star orbit @planeta rocoso"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que la envió? Escríbelo. Porque una señal que dura una hora y no vuelve, empieza otra vez con la misma pregunta.",
+      "clips": ["buscar:radio telescope night sky stars wide", "buscar:radio waveform signal screen close @una señal"],
+      "texto": "¿QUIÉN LA ENVIÓ?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

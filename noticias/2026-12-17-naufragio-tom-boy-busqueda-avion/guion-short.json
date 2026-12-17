@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-17-naufragio-tom-boy-busqueda-avion",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Naufragio Tom Boy · Lago Superior",
+  "titulo": "Buscaban un AVIÓN perdido y encontraron un barco con sus mástiles en pie 🚢",
+  "descripcion": "Un grupo de exploradores buscaba un reactor perdido en 1962 en el lago Superior. El sonar encontró otra cosa: una goleta que se hundió en 1880 con pólvora a bordo.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #naufragio #misterio #historia #lagosuperior",
+  "etiquetas": ["naufragio", "Tom Boy", "lago Superior", "goleta", "sonar", "historia", "misterio", "shorts"],
+  "fuentes": [
+    "Great Lakes Shipwreck Historical Society (16 dic 2026)",
+    "WILX",
+    "ABC News",
+    "Yahoo News",
+    "Shotline Diving (registro histórico)"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Buscaban un avión perdido. Y el sonar les mostró un barco con los mástiles todavía en pie.",
+      "clips": ["buscar:sonar screen underwater scan dark", "buscar:old sailing ship mast sunset @un barco"],
+      "texto": "LOS MÁSTILES EN PIE",
+      "resalta": "MÁSTILES",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Una sociedad de historiadores del lago Superior, en Míchigan, buscaba un reactor militar desaparecido en 1962.",
+      "clips": ["buscar:fighter jet flying low over lake", "buscar:research boat calm lake @historiadores"],
+      "etiqueta": "HALLAZGO",
+      "texto": "BUSCABAN UN REACTOR",
+      "lugar": "LAGO SUPERIOR, MARQUETTE · 16 DIC 2026",
+      "fuente": "WILX"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué era esa silueta en el fondo del lago? Era una goleta de madera que se hundió hace 146 años.",
+      "clips": ["buscar:underwater lake bottom dark murky", "buscar:wooden schooner sailing old @una goleta"],
+      "texto": "¿QUÉ ERA ESA SILUETA?"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Se llama Tom Boy y se hundió en 1880, en una tormenta de verano.",
+      "clips": ["buscar:storm waves lake dark sky", "buscar:old calendar pages vintage @en 1880"],
+      "texto": "1880",
+      "valor": "1880",
+      "unidad": "AÑO DEL NAUFRAGIO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Llevaba pólvora a bordo. Según un registro histórico, más de dos mil barriles. Pero la tripulación se salvó.",
+      "clips": ["buscar:wooden barrels stacked old warehouse @pólvora", "buscar:lifeboat rowing calm water @la tripulación"],
+      "texto": "LA TRIPULACIÓN SE SALVÓ",
+      "resalta": "SE SALVÓ",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hoy descansa en muy buen estado. Cómo se ha conservado tanto, los investigadores aún lo estudian.",
+      "clips": ["buscar:shipwreck underwater mast diver light", "buscar:cold deep lake water bubbles @muy buen estado"],
+      "texto": "MUY BUEN ESTADO",
+      "resalta": "MUY"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué otro barco duerme ahí abajo esperando? Escríbelo. Porque quien busca un avión, a veces encuentra un barco con los mástiles en pie.",
+      "clips": ["buscar:lake superior aerial dark water", "buscar:sonar screen underwater scan dark @un avión"],
+      "texto": "¿QUÉ MÁS HAY AHÍ ABAJO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
