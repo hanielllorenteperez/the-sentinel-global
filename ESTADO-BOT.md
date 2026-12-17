@@ -295,3 +295,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-16 08:09 UTC · 2026-12-16-dinosaurio-brazos-cortos-mongolia · ✅ subido a YouTube · run 49749606360
 - 2026-12-16 16:16 UTC · 2026-12-16-erupcion-explosiva-fosa-marianas · ✅ subido a YouTube · run 49841104151
 - 2026-12-16 16:16 UTC · 2026-12-16-momia-panchita-lima-craneo-moldeado · ✅ subido a YouTube · run 49841104151
+- 2026-12-17 00:11 UTC · 2026-12-17-musarana-nueva-colorado · ✅ subido a YouTube · run 49937621209
+- 2026-12-17 00:11 UTC · 2026-12-17-roman-nebulosa-orion · ✅ subido a YouTube · run 49937621209
