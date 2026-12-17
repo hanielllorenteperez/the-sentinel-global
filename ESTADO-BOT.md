@@ -300,3 +300,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-16 16:16 UTC · 2026-12-16-momia-panchita-lima-craneo-moldeado · ✅ subido a YouTube · run 49841104151
 - 2026-12-17 00:11 UTC · 2026-12-17-musarana-nueva-colorado · ✅ subido a YouTube · run 49937621209
 - 2026-12-17 00:11 UTC · 2026-12-17-roman-nebulosa-orion · ✅ subido a YouTube · run 49937621209
+- 2026-12-17 08:37 UTC · 2026-12-17-galaxia-fantasma-gigantes-ump-dla-1 · ✅ subido a YouTube · run 50006388899
+- 2026-12-17 08:37 UTC · 2026-12-17-rata-topo-desnuda-respira-piel · ✅ subido a YouTube · run 50006388899
