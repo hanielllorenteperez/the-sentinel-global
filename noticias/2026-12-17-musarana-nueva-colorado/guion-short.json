@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-17-musarana-nueva-colorado",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Musaraña nueva · Colorado",
+  "titulo": "Un bicho más ligero que una moneda, ¡y nadie lo conocía! 🐭",
+  "descripcion": "Un mamífero diminuto de las montañas de Colorado resultó ser una especie nueva para la ciencia: la primera de este tipo en EE. UU. en casi 90 años. Y apareció casi por casualidad.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #musaraña #especienueva #naturaleza #misterio",
+  "etiquetas": ["musaraña", "especie nueva", "Colorado", "mamífero", "naturaleza", "ciencia", "shorts"],
+  "fuentes": [
+    "Universidad de Colorado Boulder / Journal of Mammalogy (15 dic 2026)",
+    "New Atlas",
+    "Interesting Engineering",
+    "Yahoo News",
+    "The Daily Galaxy"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esto es tan pequeño que su cráneo pesa menos que una moneda. Y nadie sabía que existía.",
+      "clips": ["buscar:tiny shrew close up forest floor", "buscar:coin in palm of hand close up @una moneda"],
+      "texto": "NADIE SABÍA QUE EXISTÍA",
+      "resalta": "NADIE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Científicos de la Universidad de Colorado han descrito una especie nueva de musaraña en las montañas de San Juan.",
+      "clips": ["buscar:aerial mountains colorado autumn", "buscar:scientist laboratory microscope @científicos"],
+      "etiqueta": "HALLAZGO",
+      "texto": "ESPECIE NUEVA",
+      "lugar": "MONTAÑAS DE SAN JUAN, COLORADO · 15 DIC 2026",
+      "fuente": "Journal of Mammalogy"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo es posible que un mamífero viva en Estados Unidos y nadie lo haya descrito hasta ahora?",
+      "clips": ["buscar:rocky mountain landscape slow motion", "buscar:small animal grass night @un mamífero"],
+      "texto": "¿CÓMO NADIE LO VIO?"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es la primera especie nueva de mamífero terrestre de EE. UU. con ejemplares recién recogidos desde 1938.",
+      "clips": ["buscar:old museum specimens drawers", "buscar:calendar pages flipping @desde 1938"],
+      "texto": "1938",
+      "valor": "1938",
+      "unidad": "AÑO DE LA ÚLTIMA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según un medio, el animal cayó casi por casualidad en una trampa para insectos.",
+      "clips": ["buscar:insect trap pitfall ground", "buscar:beetle crawling soil @insectos"],
+      "texto": "UNA TRAMPA PARA INSECTOS",
+      "resalta": "INSECTOS",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su nombre viene de una palabra ute que significa diminuto. Cómo vive y cuántas hay, aún no se sabe.",
+      "clips": ["buscar:tiny mouse whiskers macro", "buscar:mountain meadow wind @cuántas hay"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cuántos animales así siguen sin nombre a nuestro lado? Escríbelo. Porque algo tan pequeño que nadie conocía, te mira otra vez desde la primera imagen.",
+      "clips": ["buscar:tiny shrew close up forest floor night", "buscar:forest floor leaves macro @a nuestro lado"],
+      "texto": "¿CUÁNTOS MÁS HAY?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

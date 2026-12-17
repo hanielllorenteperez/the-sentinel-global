@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-17-roman-nebulosa-orion",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Telescopio Roman · Nebulosa de Orión",
+  "titulo": "Esta foto de ORIÓN tardó 11 horas… y Hubble necesitó semanas 🔭",
+  "descripcion": "El telescopio espacial Roman de la NASA ha retratado la nebulosa de Orión entera, con estrellas naciendo por todas partes. Mira cuánto abarca de una sola vez.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #espacio #nasa #orion #telescopio",
+  "etiquetas": ["telescopio Roman", "nebulosa de Orión", "NASA", "Hubble", "espacio", "estrellas", "shorts"],
+  "fuentes": [
+    "NASA (imagen de Orión del telescopio Roman)",
+    "Sci.News",
+    "PetaPixel",
+    "Science News"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta nube gigante es una fábrica de estrellas. Y acaba de salir entera en una sola foto.",
+      "clips": ["buscar:nebula space colorful stars", "buscar:stars time lapse night sky @una fábrica de estrellas"],
+      "texto": "UNA FÁBRICA DE ESTRELLAS",
+      "resalta": "FÁBRICA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "El telescopio espacial Roman de la NASA ha retratado la nebulosa de Orión, a unos 1.500 años luz.",
+      "clips": ["buscar:space telescope orbit earth", "buscar:orion constellation night sky @la nebulosa de Orión"],
+      "etiqueta": "NOVEDAD",
+      "texto": "NEBULOSA DE ORIÓN",
+      "fuente": "NASA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Para hacerla, le bastaron unas 11 horas de observación.",
+      "clips": ["buscar:clock time lapse close up", "buscar:telescope observatory dome night @de observación"],
+      "texto": "11 HORAS",
+      "valor": "11",
+      "unidad": "HORAS DE OBSERVACIÓN",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y el telescopio Hubble? Según PetaPixel, su vista de Orión de 2006 llevó varias semanas.",
+      "clips": ["buscar:hubble telescope space", "buscar:calendar days passing @varias semanas"],
+      "texto": "¿Y HUBBLE?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Roman tiene un espejo del mismo tamaño que Hubble, pero un campo de visión unas cien veces mayor.",
+      "clips": ["buscar:telescope mirror segments close up", "buscar:wide galaxy field stars @cien veces mayor"],
+      "texto": "CIEN VECES MÁS CAMPO",
+      "resalta": "CIEN",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Aún no ha empezado su ciencia: la NASA prevé que comience a principios de 2027.",
+      "clips": ["buscar:rocket launch pad dawn", "buscar:scientists control room screens @la NASA"],
+      "texto": "LO MEJOR AÚN NO EMPIEZA",
+      "resalta": "AÚN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué crees que descubrirá primero? Escríbelo. Porque de nuevo, una nube entera de estrellas cabe en una sola foto.",
+      "clips": ["buscar:nebula space colorful stars glowing", "buscar:stars galaxy zoom @una nube entera de estrellas"],
+      "texto": "¿QUÉ DESCUBRIRÁ PRIMERO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
