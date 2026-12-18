@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-18-caracol-peludo-ambar",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Caracol en ámbar · Myanmar",
+  "titulo": "Un caracol con PELO atrapado hace 99 millones de años 🐌",
+  "descripcion": "En un trozo de ámbar de Myanmar hay un caracol terrestre con «flecos» de pelo en la concha y una tapa en forma de cono que no se parece a la de sus parientes. Para qué servía, todavía no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #ambar #fosiles #misterio #naturaleza",
+  "etiquetas": ["caracol", "ámbar", "Myanmar", "fósil", "Archaeospirostoma", "Cretácico", "misterio", "shorts"],
+  "fuentes": [
+    "Ecologica Montenegrina (Páll-Gergely et al., 2026)",
+    "Discover Wildlife",
+    "SciTechDaily",
+    "EurekAlert"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este caracol tiene pelo. Y lleva noventa y nueve millones de años atrapado.",
+      "clips": [
+        "buscar:snail shell extreme close up macro",
+        "buscar:amber stone glowing close up @atrapado"
+      ],
+      "texto": "UN CARACOL CON PELO",
+      "resalta": "PELO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo encontraron dentro de un trozo de ámbar de Myanmar, de la época de los dinosaurios.",
+      "clips": [
+        "buscar:Myanmar jungle aerial green",
+        "buscar:dinosaur cretaceous forest prehistoric @de la época de los dinosaurios"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "ÁMBAR DE MYANMAR",
+      "lugar": "MYANMAR · CRETÁCICO",
+      "fuente": "Ecologica Montenegrina"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los pelos no están sueltos. Se fundieron en flecos triangulares a lo largo de la concha.",
+      "clips": [
+        "buscar:hairy texture macro close up",
+        "buscar:spiral shell pattern macro @la concha"
+      ],
+      "texto": "FLECOS EN LA CONCHA",
+      "resalta": "FLECOS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Por eso los científicos lo bautizaron en honor a Keith Flint, el cantante de The Prodigy, famoso por su peinado.",
+      "clips": [
+        "buscar:punk hairstyle spiky hair close up",
+        "buscar:microphone stage lights concert @el cantante"
+      ],
+      "texto": "UN PEINADO FAMOSO",
+      "valor": "99",
+      "unidad": "MILLONES DE AÑOS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y hay algo más raro. Su tapa tiene forma de cono, distinta a la de sus parientes del mismo ámbar.",
+      "clips": [
+        "buscar:cone shape macro close up",
+        "buscar:snail hiding in shell close @su tapa"
+      ],
+      "texto": "UNA TAPA EN CONO",
+      "resalta": "CONO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se parece a la de unos caracoles que viven hoy en China, Corea y Japón. Para qué servía, no está claro.",
+      "clips": [
+        "buscar:snail crawling leaf forest",
+        "buscar:scientist microscope lab @no está claro"
+      ],
+      "texto": "PARA QUÉ SERVÍA, NO SE SABE",
+      "resalta": "NO SE SABE",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú para qué crees que servían esos pelos? Escríbelo. Y mira otra vez al caracol con pelo.",
+      "clips": [
+        "buscar:question mark light dark @tú para qué crees",
+        "buscar:snail shell macro dark background"
+      ],
+      "texto": "¿PARA QUÉ ERAN LOS PELOS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
