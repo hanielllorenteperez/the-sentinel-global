@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-18-carguero-varado-rio-sacramento",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Novedad · Carguero varado · Río Sacramento",
+  "titulo": "Un CARGUERO enorme se quedó sin motor en un río… y encalló 🚢",
+  "descripcion": "Un carguero con bandera de Malta, el V Uno, chocó con una boya, perdió la propulsión en baja visibilidad y encalló junto al puente de Rio Vista, en el río Sacramento (California). Sin heridos ni derrame visible. Por qué falló el motor, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #barcos #misterio #noticias #california",
+  "etiquetas": [
+    "carguero",
+    "río Sacramento",
+    "Rio Vista",
+    "barco varado",
+    "California",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "CBS Sacramento",
+    "Yahoo News",
+    "Sacramento news roundup"
+  ],
+  "musica": "tension",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un carguero gigante se quedó sin motor en pleno río.",
+      "clips": [
+        "buscar:large cargo ship river bridge aerial",
+        "buscar:ship engine room machinery @sin motor"
+      ],
+      "texto": "SIN MOTOR EN EL RÍO",
+      "resalta": "SIN MOTOR",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Pasó el martes quince de diciembre, junto al puente de Rio Vista, en el río Sacramento, en California.",
+      "clips": [
+        "buscar:Sacramento River bridge aerial",
+        "buscar:river fog morning bridge @en el río Sacramento"
+      ],
+      "etiqueta": "NOVEDAD",
+      "texto": "RÍO SACRAMENTO",
+      "lugar": "RIO VISTA · CALIFORNIA · 15 DIC 2026",
+      "fuente": "CBS Sacramento"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Había poca visibilidad. El barco, con bandera de Malta, golpeó una ayuda a la navegación y perdió la propulsión.",
+      "clips": [
+        "buscar:fog river ship low visibility",
+        "buscar:navigation buoy river @ayuda a la navegación",
+        "buscar:ship bow close up water @perdió la propulsión"
+      ],
+      "texto": "PERDIÓ LA PROPULSIÓN",
+      "resalta": "PROPULSIÓN"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Encalló durante horas. Dos remolcadores tuvieron que sacarlo de allí y devolverlo a la bahía de San Francisco.",
+      "clips": [
+        "buscar:tugboats pulling cargo ship",
+        "buscar:san francisco bay ship aerial @bahía de San Francisco"
+      ],
+      "texto": "DOS REMOLCADORES",
+      "valor": "2",
+      "unidad": "REMOLCADORES"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "No hubo heridos y los equipos no vieron ningún derrame. Pero por qué falló la propulsión, todavía no se ha explicado.",
+      "clips": [
+        "buscar:emergency response boat river",
+        "buscar:ship engine control panel @la propulsión"
+      ],
+      "texto": "¿POR QUÉ FALLÓ?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Tú qué crees que le pasó al motor? Escríbelo. Porque un carguero gigante se quedó sin motor en pleno río.",
+      "clips": [
+        "buscar:cargo ship sailing river sunset",
+        "buscar:question mark dark @tú qué crees"
+      ],
+      "texto": "¿QUÉ LE PASÓ AL MOTOR?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

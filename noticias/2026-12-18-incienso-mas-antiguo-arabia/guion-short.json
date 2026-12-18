@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-18-incienso-mas-antiguo-arabia",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Incienso más antiguo · Arabia Saudí",
+  "titulo": "Quemaron INCIENSO hace casi 7.000 años… dentro de un recinto de piedra 🔥",
+  "descripcion": "En un monumento de piedra llamado mustatil, en el norte de Arabia Saudí, un estudio de PNAS detectó restos de incienso quemado hace casi 7.000 años: el más antiguo conocido. Para qué lo usaban exactamente, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #arqueologia #misterio #historia #arabia",
+  "etiquetas": [
+    "incienso",
+    "mustatil",
+    "Arabia Saudí",
+    "arqueología",
+    "neolítico",
+    "misterio",
+    "historia",
+    "shorts"
+  ],
+  "fuentes": [
+    "PNAS (2026)",
+    "Griffith University",
+    "Max Planck",
+    "Phys.org",
+    "Discover Magazine"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Alguien quemó incienso aquí hace casi siete mil años.",
+      "clips": [
+        "buscar:incense smoke rising dark close up",
+        "buscar:burning resin embers desert @quemó incienso"
+      ],
+      "texto": "INCIENSO DE HACE 7.000 AÑOS",
+      "resalta": "7.000",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es un mustatil, un recinto ritual de piedra en el desierto del norte de Arabia Saudí.",
+      "clips": [
+        "buscar:aerial stone structure desert Saudi Arabia",
+        "buscar:desert rock formations sunset @desierto"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "MUSTATIL · ARABIA SAUDÍ",
+      "lugar": "JEBEL DHAYA · ARABIA SAUDÍ",
+      "fuente": "PNAS"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los restos se han datado entre cuatro mil novecientos y cuatro mil setecientos años antes de nuestra era.",
+      "clips": [
+        "buscar:radiocarbon dating laboratory sample",
+        "buscar:ancient stone ruins desert aerial @cuatro mil novecientos"
+      ],
+      "texto": "4.900 A. C.",
+      "valor": "4900",
+      "unidad": "AÑOS ANTES DE CRISTO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Eran resina de pistacho y restos de conífera, quemadas junto a cráneos de vaca. Hasta ahora, el incienso más antiguo era de Egipto.",
+      "clips": [
+        "buscar:pistachio tree resin close up",
+        "buscar:cow skull desert @cráneos de vaca",
+        "buscar:pyramids Egypt desert aerial @de Egipto"
+      ],
+      "texto": "EL MÁS ANTIGUO",
+      "resalta": "ANTIGUO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Los autores creen que era un ritual. Pero para qué servía exactamente, nadie lo sabe. Harán falta más análisis.",
+      "clips": [
+        "buscar:archaeologist brushing artifact excavation",
+        "buscar:laboratory analysis microscope @más análisis"
+      ],
+      "texto": "¿PARA QUÉ SERVÍA?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "¿Tú qué crees que pedían con ese humo? Escríbelo. Porque alguien encendió algo aquí hace siete mil años.",
+      "clips": [
+        "buscar:incense smoke rising dark close up slow motion",
+        "buscar:ancient desert night stars @hace siete mil años"
+      ],
+      "texto": "¿QUÉ PEDÍAN?",
+      "resalta": "PEDÍAN",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
