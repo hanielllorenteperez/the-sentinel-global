@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-18-atrociraptor-craneo-alberta",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Atrociraptor · Alberta, Canadá",
+  "titulo": "Esta CARA de dinosaurio llevaba 70 millones de años sin verse 🦖",
+  "descripcion": "De un dinosaurio cazador de Alberta solo conocíamos trozos de mandíbula. Ahora dos huesos del cráneo sugieren una cara ancha, con ojos grandes mirando al frente. Lo que no se sabe es si son de la misma especie.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #dinosaurios #paleontologia #misterio #naturaleza",
+  "etiquetas": ["Atrociraptor", "dinosaurio", "Alberta", "Canadá", "paleontología", "fósiles", "misterio", "shorts"],
+  "fuentes": [
+    "Canadian Journal of Earth Sciences (Zelenitsky et al., dic 2026)",
+    "Phys.org",
+    "Sci.News",
+    "CJWE"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este cazador solo se conocía por la mandíbula. Hasta ahora nadie sabía qué cara tenía.",
+      "clips": [
+        "buscar:raptor dinosaur skull fossil museum",
+        "buscar:dinosaur jaw fossil close up @por la mandíbula"
+      ],
+      "texto": "¿QUÉ CARA TENÍA?",
+      "resalta": "CARA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es Atrociraptor, un pequeño raptor que vivió en lo que hoy es Alberta, en Canadá, hace unos setenta millones de años.",
+      "clips": [
+        "buscar:Alberta badlands Drumheller aerial",
+        "buscar:dinosaur raptor walking prehistoric forest @un pequeño raptor"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "ATROCIRAPTOR",
+      "lugar": "ALBERTA · CANADÁ",
+      "fuente": "Canadian Journal of Earth Sciences"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Dos huesos del techo del cráneo, hallados cerca de Drumheller, en rocas de unos 70 millones de años.",
+      "clips": [
+        "buscar:paleontologist brushing fossil excavation",
+        "buscar:fossil bone rock layer close up @dos huesos"
+      ],
+      "texto": "DOS HUESOS",
+      "valor": "2",
+      "unidad": "HUESOS DEL CRÁNEO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Con ellos, los científicos creen que tenía un cráneo ancho y robusto, más que el de otros raptores.",
+      "clips": [
+        "buscar:velociraptor skull reconstruction museum",
+        "buscar:scientist measuring skull fossil @los científicos"
+      ],
+      "texto": "UN CRÁNEO ANCHO",
+      "resalta": "ANCHO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y unos ojos grandes mirando al frente. Eso daría visión en profundidad para cazar. Es una interpretación, no una medida.",
+      "clips": [
+        "buscar:eagle eyes close up hunting",
+        "buscar:predator eyes forward facing close @ojos grandes"
+      ],
+      "texto": "¿OJOS AL FRENTE?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero hay un detalle. Los dos huesos aparecieron por separado. Los autores no pueden estar seguros al cien por cien.",
+      "clips": [
+        "buscar:museum fossil drawer specimen",
+        "buscar:magnifying glass fossil examine @por separado"
+      ],
+      "texto": "NO HAY CERTEZA TOTAL",
+      "resalta": "CERTEZA",
+      "efecto": "flash",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees, era un cazador de emboscada o de persecución? Escríbelo. Y recuerda: solo conocíamos su mandíbula.",
+      "clips": [
+        "buscar:raptor dinosaur hunting forest dark",
+        "buscar:question mark light dark @tú qué crees"
+      ],
+      "texto": "¿EMBOSCADA O PERSECUCIÓN?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-18-panda-blanco-adulto-wolong",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Panda blanco · Wolong, China",
+  "titulo": "Un panda TODO BLANCO sobrevivió en la selva… y hay otro más 🐼",
+  "descripcion": "Cámaras trampa en Wolong (China) han seguido durante siete años a un panda gigante completamente blanco, el primer caso documentado de uno que llega a adulto en libertad. Y en 2024 apareció una cría blanca. Si están emparentados, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #panda #naturaleza #misterio #animales",
+  "etiquetas": ["panda blanco", "panda gigante", "Wolong", "China", "cámaras trampa", "naturaleza", "misterio", "shorts"],
+  "fuentes": [
+    "Ecology and Evolution (Dou et al., dic 2026)",
+    "Phys.org",
+    "WWF",
+    "Express Gazette"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un panda sin una sola mancha negra. Y sigue vivo.",
+      "clips": [
+        "buscar:giant panda bamboo forest close up",
+        "buscar:white fur animal snow forest @sin una sola mancha"
+      ],
+      "texto": "UN PANDA TODO BLANCO",
+      "resalta": "BLANCO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Cámaras trampa en la reserva de Wolong, en China, lo grabaron por primera vez en 2019, cuando tenía unos dos años.",
+      "clips": [
+        "buscar:camera trap infrared forest night",
+        "buscar:misty mountains China forest aerial @en China"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "WOLONG, CHINA",
+      "lugar": "WOLONG · CHINA",
+      "fuente": "Ecology and Evolution"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Siete años de vigilancia. Más de cuatrocientas fotos y vídeos. Y el panda no solo creció: ya es un adulto.",
+      "clips": [
+        "buscar:wildlife camera trap installed tree",
+        "buscar:panda walking forest slow @un adulto"
+      ],
+      "texto": "SIETE AÑOS",
+      "valor": "7",
+      "unidad": "AÑOS DE CÁMARAS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es un macho, y es el primer panda blanco documentado que llega a adulto en libertad.",
+      "clips": [
+        "buscar:adult panda eating bamboo",
+        "buscar:panda sitting forest daylight @un macho"
+      ],
+      "texto": "PRIMERO EN LLEGAR A ADULTO",
+      "resalta": "PRIMERO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Sus ojos parecen rosados, señal de albinismo. Pero sin análisis genéticos, nadie puede confirmarlo.",
+      "clips": [
+        "buscar:panda face close up eyes",
+        "buscar:dna laboratory test tubes @análisis genéticos"
+      ],
+      "texto": "¿ES ALBINISMO?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y hay más. En 2024 apareció una cría blanca siguiendo a su madre. Si están emparentados, todavía no se sabe.",
+      "clips": [
+        "buscar:panda cub following mother forest",
+        "buscar:baby panda white snow @una cría blanca"
+      ],
+      "texto": "OTRA CRÍA BLANCA",
+      "resalta": "BLANCA",
+      "efecto": "flash",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: albinismo o algo distinto? Escríbelo. Porque hay un panda sin manchas negras.",
+      "clips": [
+        "buscar:giant panda sleeping tree forest",
+        "buscar:question mark light dark @tú qué crees"
+      ],
+      "texto": "¿ALBINISMO O NO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
