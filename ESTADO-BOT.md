@@ -315,3 +315,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-17 16:20 UTC · 2026-12-17-senal-radio-estrella-11-anos-luz · ✅ subido a YouTube · run 50096788161
 - 2026-12-18 00:14 UTC · 2026-12-18-atrociraptor-craneo-alberta · ✅ subido a YouTube · run 50189029597
 - 2026-12-18 00:14 UTC · 2026-12-18-panda-blanco-adulto-wolong · ✅ subido a YouTube · run 50189029597
+- 2026-12-18 08:11 UTC · 2026-12-18-carguero-varado-rio-sacramento · ✅ subido a YouTube · run 50253268276
+- 2026-12-18 08:11 UTC · 2026-12-18-incienso-mas-antiguo-arabia · ✅ subido a YouTube · run 50253268276
