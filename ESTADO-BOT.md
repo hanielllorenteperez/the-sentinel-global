@@ -310,3 +310,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-17 08:37 UTC · 2026-12-17-rata-topo-desnuda-respira-piel · ✅ subido a YouTube · run 50006388899
 - 2026-12-17 16:20 UTC · 2026-12-17-naufragio-tom-boy-busqueda-avion · ✅ subido a YouTube · run 50096788161
 - 2026-12-17 16:20 UTC · 2026-12-17-senal-radio-estrella-11-anos-luz · ✅ subido a YouTube · run 50096788161
+- 2026-12-18 00:14 UTC · 2026-12-18-atrociraptor-craneo-alberta · ✅ subido a YouTube · run 50189029597
+- 2026-12-18 00:14 UTC · 2026-12-18-panda-blanco-adulto-wolong · ✅ subido a YouTube · run 50189029597
