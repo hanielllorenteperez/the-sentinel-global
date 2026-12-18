@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-18T09:41:43Z",
+ "leido": "2026-12-18T17:44:15Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 30594,
-  "videos": 154
+  "vistas": 30981,
+  "videos": 156
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -948,7 +948,7 @@
    "titulo": "Webb ve 3 posibles LUNAS junto a un planeta recién nacido 🌑 #shorts",
    "visible": "public",
    "vistas": 323,
-   "likes": 4,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1067,7 +1067,7 @@
   "lrCrUdE7Iws": {
    "titulo": "Punch, el MONO del peluche que enamoró al mundo, ha muerto 💔 #shorts",
    "visible": "public",
-   "vistas": 570,
+   "vistas": 571,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1075,7 +1075,7 @@
   "7nh_NEwk0zs": {
    "titulo": "Brazos DIMINUTOS como un T. rex… pero NO es un T. rex 🦖 #shorts",
    "visible": "public",
-   "vistas": 524,
+   "vistas": 525,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -1083,7 +1083,7 @@
   "nJUYF-axEuo": {
    "titulo": "A 6 km bajo el mar hallaron una EXPLOSIÓN que no debería existir 🌋 #shorts",
    "visible": "public",
-   "vistas": 444,
+   "vistas": 446,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1115,7 +1115,7 @@
   "ULfdycbWdlk": {
    "titulo": "Una GALAXIA fantasma hecha casi solo de gigantes… ¿cómo existe? 🌌 #shorts",
    "visible": "public",
-   "vistas": 148,
+   "vistas": 160,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1123,7 +1123,7 @@
   "ZjWKxx-zyD4": {
    "titulo": "Un bicho más ligero que una moneda, ¡y nadie lo conocía! 🐭 #shorts",
    "visible": "public",
-   "vistas": 58,
+   "vistas": 60,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1131,7 +1131,7 @@
   "NLzWMN8Lfys": {
    "titulo": "Buscaban un AVIÓN perdido y encontraron un barco con sus mástiles en pie 🚢 #shorts",
    "visible": "public",
-   "vistas": 215,
+   "vistas": 225,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -1147,7 +1147,7 @@
   "642vFN3-uXw": {
    "titulo": "Esta foto de ORIÓN tardó 11 horas… y Hubble necesitó semanas 🔭 #shorts",
    "visible": "public",
-   "vistas": 57,
+   "vistas": 59,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1155,7 +1155,7 @@
   "mJeT6r8acMI": {
    "titulo": "Una SEÑAL de radio llegó de una estrella vecina… y no se repitió 📡 #shorts",
    "visible": "public",
-   "vistas": 15,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1163,7 +1163,15 @@
   "L6kmGhKzbXU": {
    "titulo": "Esta CARA de dinosaurio llevaba 70 millones de años sin verse 🦖 #shorts",
    "visible": "public",
-   "vistas": 29,
+   "vistas": 30,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "yoCCFtrcoaw": {
+   "titulo": "Un caracol con PELO atrapado hace 99 millones de años 🐌 #shorts",
+   "visible": "public",
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1171,15 +1179,15 @@
   "s_UfvGR-ZMQ": {
    "titulo": "Un CARGUERO enorme se quedó sin motor en un río… y encalló 🚢 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "iktRNwfB8VM": {
    "titulo": "Quemaron INCIENSO hace casi 7.000 años… dentro de un recinto de piedra 🔥 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1187,7 +1195,7 @@
   "6P8ajCXp1f0": {
    "titulo": "Un panda TODO BLANCO sobrevivió en la selva… y hay otro más 🐼 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
