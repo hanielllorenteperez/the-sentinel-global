@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-19-luz-sonda-soho-sol",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Luz junto al Sol · Sonda SOHO",
+  "titulo": "Una LUZ gira junto al Sol y la NASA ya vio algo igual 🌞",
+  "descripcion": "La sonda SOHO, que vigila el Sol, grabó una luz brillante que entra y sale de la imagen y dibuja una curva. Internet habla de ovnis, pero en un caso casi idéntico de 2022 el equipo de SOHO explicó que era una mota de polvo. Esta vez, hasta donde hemos podido comprobar, no hay comunicado nuevo.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #sol #NASA #misterio #espacio",
+  "etiquetas": ["SOHO", "Sol", "NASA", "ESA", "luz misteriosa", "ovni", "espacio", "misterio", "shorts"],
+  "fuentes": [
+    "KTEN (Mysterious light caught zooming past sun-watching spacecraft)",
+    "The Express Gazette",
+    "Inshorts",
+    "NASA/ESA SOHO (informe de diciembre de 2022)"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una luz pasa volando junto al Sol. Y dibuja una curva.",
+      "clips": [
+        "buscar:sun corona solar eclipse black disk glowing",
+        "buscar:bright light streak dark space @dibuja una curva"
+      ],
+      "texto": "UNA LUZ JUNTO AL SOL",
+      "resalta": "LUZ",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La grabó SOHO, una sonda de la NASA y la ESA que vigila el Sol, el martes quince de diciembre.",
+      "clips": [
+        "buscar:satellite orbiting earth space telescope",
+        "buscar:sun solar flare close up @vigila el Sol"
+      ],
+      "etiqueta": "NOVEDAD",
+      "texto": "LA GRABÓ SOHO",
+      "lugar": "ESPACIO · 15 DIC 2026",
+      "fuente": "KTEN"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La luz entra y sale de la imagen. Y mucha gente en internet habla de ovnis.",
+      "clips": [
+        "buscar:ufo night sky glowing light",
+        "buscar:person watching screen dark room @en internet"
+      ],
+      "texto": "¿UN OVNI?",
+      "resalta": "OVNI",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero hay un precedente. En dos mil veintidós, SOHO grabó algo casi igual, y su equipo dijo que era polvo.",
+      "clips": [
+        "buscar:dust particles floating dark light beam",
+        "buscar:scientist looking at computer monitor space images @su equipo"
+      ],
+      "texto": "YA PASÓ EN 2022",
+      "valor": "2022",
+      "unidad": "UN CASO IGUAL"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según ellos, una mota de polvo cargada eléctricamente se alejó de la sonda, y por eso curvó su camino.",
+      "clips": [
+        "buscar:dust speck macro close up floating",
+        "buscar:static electricity sparks close up @cargada eléctricamente"
+      ],
+      "texto": "UNA MOTA DE POLVO",
+      "resalta": "POLVO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "De esta vez, hasta donde hemos podido comprobar, la NASA no ha dado una explicación nueva. Así que no es seguro.",
+      "clips": [
+        "buscar:nasa headquarters building exterior",
+        "buscar:question mark neon dark @no es seguro"
+      ],
+      "texto": "NO ES SEGURO",
+      "resalta": "SEGURO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que es: polvo o algo más? Escríbelo. Y mira otra vez esa luz junto al Sol.",
+      "clips": [
+        "buscar:question mark light dark @tú qué crees",
+        "buscar:sun glowing orange space close up"
+      ],
+      "texto": "¿POLVO O ALGO MÁS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
