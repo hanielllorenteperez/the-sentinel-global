@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-21T00:25:11Z",
+ "leido": "2026-12-21T10:41:49Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 31193,
-  "videos": 157
+  "vistas": 31245,
+  "videos": 159
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -107,7 +107,7 @@
   "AcnEHZHtJn0": {
    "titulo": "Marc Márquez: de 102 PUNTOS abajo a CAMPEÓN, la remontada imposible 🏍️",
    "visible": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -315,7 +315,7 @@
   "seLEVbFpWqQ": {
    "titulo": "Piden CANCELAR esta serie de Netflix… y arrasa en todo el mundo 📺",
    "visible": "public",
-   "vistas": 14,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1067,7 +1067,7 @@
   "lrCrUdE7Iws": {
    "titulo": "Punch, el MONO del peluche que enamoró al mundo, ha muerto 💔 #shorts",
    "visible": "public",
-   "vistas": 583,
+   "vistas": 584,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1203,8 +1203,24 @@
   "WuIfn97G-YU": {
    "titulo": "Una LUZ gira junto al Sol y la NASA ya vio algo igual 🌞 #shorts",
    "visible": "public",
-   "vistas": 160,
+   "vistas": 167,
    "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "m1fZfNdqVgY": {
+   "titulo": "34 criaturas de COLORES vivían en un puerto… y casi nadie las vio 🐚 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "IuAZ41hu0Zk": {
+   "titulo": "Estas PIEDRAS podrían ser lo único que queda de un grupo perdido 🪨 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   }
