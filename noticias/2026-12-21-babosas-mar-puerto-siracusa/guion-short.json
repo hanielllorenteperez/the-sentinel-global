@@ -1,0 +1,105 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Babosas de mar · Siracusa",
+  "titulo": "34 criaturas de COLORES vivían en un puerto… y casi nadie las vio 🐚",
+  "descripcion": "En el puerto de Siracusa (Sicilia), científicos revisaron un muro y encontraron 34 especies de babosas de mar y moluscos parecidos: una nueva para la ciencia, Phidiana viatrix, y otra que no se registraba desde 1864. De dónde vino la nueva, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #naturaleza #animales #mar #curiosidades",
+  "etiquetas": [
+    "babosas de mar",
+    "nudibranquios",
+    "Siracusa",
+    "Sicilia",
+    "nueva especie",
+    "Phidiana viatrix",
+    "ZooKeys",
+    "naturaleza",
+    "shorts"
+  ],
+  "fuentes": [
+    "ScienceAlert",
+    "Yahoo News (ScienceAlert)",
+    "Good News Brief",
+    "Phys.org",
+    "ZooKeys (Univ. de Salento y Centro Marino de Génova)"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "En un puerto lleno de barcos vivían decenas de criaturas de colores. Y casi nadie las había mirado.",
+      "clips": [
+        "buscar:colorful nudibranch sea slug close up underwater",
+        "buscar:busy harbor cargo ships port @puerto lleno de barcos"
+      ],
+      "texto": "NADIE LAS HABÍA MIRADO",
+      "resalta": "NADIE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es el puerto de Siracusa, en Sicilia. Científicos revisaron un muro y contaron treinta y cuatro especies de babosas de mar.",
+      "clips": [
+        "buscar:sicily harbor boats aerial",
+        "buscar:harbor wall underwater algae @un muro",
+        "buscar:sea slug nudibranch macro @babosas de mar"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "TREINTA Y CUATRO ESPECIES",
+      "lugar": "SIRACUSA · SICILIA",
+      "fuente": "ScienceAlert"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Una de ellas es nueva para la ciencia. Se llama Phidiana viatrix, que en latín significa viajera.",
+      "clips": [
+        "buscar:scientist microscope marine specimen",
+        "buscar:nudibranch bright orange crawling coral @Phidiana viatrix"
+      ],
+      "texto": "NUEVA PARA LA CIENCIA",
+      "valor": "1",
+      "unidad": "ESPECIE NUEVA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Otra no se había vuelto a registrar desde mil ochocientos sesenta y cuatro. Casi ciento sesenta años sin verse.",
+      "clips": [
+        "buscar:old book pages vintage natural history",
+        "buscar:blue nudibranch sea slug swimming @ciento sesenta años"
+      ],
+      "texto": "CIENTO SESENTA AÑOS",
+      "resalta": "SESENTA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿De dónde vino la nueva? Los científicos no han podido saberlo. Podría haber llegado en barco.",
+      "clips": [
+        "buscar:cargo ship bow ocean waves @en barco",
+        "buscar:question mark dark water"
+      ],
+      "texto": "¿DE DÓNDE VINO?",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y hay tres más que podrían ser nuevas. Todo, en un muro a medio metro de profundidad.",
+      "clips": [
+        "buscar:scuba diver macro shallow water wall",
+        "buscar:tiny colorful sea slug on rock close up @tres más"
+      ],
+      "texto": "TRES MÁS QUE PODRÍAN SER NUEVAS",
+      "resalta": "TRES"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cuántas más viven en un puerto lleno de barcos, sin que nadie las mire? Escribe qué lugar crees que esconde más.",
+      "clips": [
+        "buscar:harbor night boats lights",
+        "buscar:colorful sea slug glowing dark water @sin que nadie las mire"
+      ],
+      "texto": "¿CUÁNTAS MÁS HAY?",
+      "resalta": "MÁS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-21-babosas-mar-puerto-siracusa"
+}

@@ -1,0 +1,106 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Herramientas de piedra · Omán",
+  "titulo": "Estas PIEDRAS podrían ser lo único que queda de un grupo perdido 🪨",
+  "descripcion": "Un estudio de la revista Science analizó 578 herramientas de piedra de tres yacimientos de Dhofar (Omán), de hace entre 95.000 y 109.000 años, con una técnica nacida en el valle del Nilo. No hay huesos humanos y otros expertos creen que pudo ser una invención local.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #arqueologia #misterio #historia #curiosidades",
+  "etiquetas": [
+    "Omán",
+    "Dhofar",
+    "herramientas de piedra",
+    "salida de África",
+    "arqueología",
+    "Science",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "The National",
+    "Sci.News",
+    "IFLScience",
+    "Nautilus",
+    "EurekAlert",
+    "Science (Rose et al.)"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Estas piedras podrían ser lo único que queda de un grupo que salió de África hace cien mil años.",
+      "clips": [
+        "buscar:ancient stone tools close up hand",
+        "buscar:desert dunes arabia aerial @de África"
+      ],
+      "texto": "LO ÚNICO QUE QUEDA",
+      "resalta": "ÚNICO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un estudio de la revista Science analizó quinientas setenta y ocho herramientas de piedra, en tres yacimientos de Omán.",
+      "clips": [
+        "buscar:archaeologists excavating desert site",
+        "buscar:flint stone tools archaeology table @herramientas de piedra"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "HERRAMIENTAS DE PIEDRA",
+      "lugar": "DHOFAR · OMÁN",
+      "fuente": "The National"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Las dataron con luminiscencia. Tienen entre noventa y cinco mil y ciento nueve mil años.",
+      "clips": [
+        "buscar:laboratory sample analysis scientist",
+        "buscar:ancient desert landscape rocks sunrise @ciento nueve mil años"
+      ],
+      "texto": "CIENTO NUEVE MIL AÑOS",
+      "valor": "109.000",
+      "unidad": "AÑOS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es una técnica del valle del Nilo. Así que quienes las hicieron pudieron venir de África.",
+      "clips": [
+        "buscar:nile river aerial egypt",
+        "buscar:hands knapping flint stone @la técnica"
+      ],
+      "texto": "TÉCNICA DEL VALLE DEL NILO",
+      "resalta": "NILO"
+    },
+    {
+      "tipo": "titular",
+      "etiqueta": "OJO",
+      "voz": "Pero no hay huesos humanos. Solo piedras. Y cuando el clima se volvió seco, esa técnica desapareció de la zona.",
+      "clips": [
+        "buscar:dry cracked desert ground",
+        "buscar:empty desert wind sand dunes @se volvió seco"
+      ],
+      "texto": "NO HAY HUESOS",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los autores hablan de una expansión que se frenó. Pero el arqueólogo Huw Groucutt cree que pudo ser una invención local.",
+      "clips": [
+        "buscar:archaeologist examining stone artifact",
+        "buscar:question mark chalkboard @invención local"
+      ],
+      "texto": "UNA INVENCIÓN LOCAL",
+      "resalta": "LOCAL",
+      "fuente": "Sci.News"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Viajeros perdidos o invención local? Escribe tu respuesta. Quizá las piedras no lo cuentan todo.",
+      "clips": [
+        "buscar:ancient stone tool macro dark background",
+        "buscar:desert night stars @las piedras"
+      ],
+      "texto": "¿VIAJEROS PERDIDOS?",
+      "resalta": "PERDIDOS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-21-piedras-oman-salida-africa-100000"
+}
