@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-22-companero-invisible-j0008",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio del espacio · Constelación de Piscis",
+  "titulo": "Una estrella gira alrededor de ALGO invisible… ¿qué es? 🌌",
+  "descripcion": "Una estrella gigante roja da vueltas alrededor de un compañero que no se ve. Astrónomos chinos creen que es una estrella de neutrones enorme, pero otros científicos lo discuten. ¿Tú qué crees que es? Cuéntalo en los comentarios.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #misterio #espacio #astronomia #viral",
+  "etiquetas": ["espacio", "estrella de neutrones", "agujero negro", "J0008+0128", "misterio", "astronomía", "viral", "shorts"],
+  "fuentes": [
+    "https://phys.org/news/2026-11-supermassive-neutron-star-mass-gap.html",
+    "https://interestingengineering.com/science/china-spots-neutron-star-1-8x-sun",
+    "https://www.404media.co/scientists-discovered-an-invisible-object-in-space/",
+    "https://arxiv.org/pdf/2611.14998",
+    "https://arxiv.org/pdf/2612.01367"
+  ],
+  "rotulos": ["EN EL ESPACIO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una estrella gira alrededor de algo que no se ve.",
+      "clips": ["buscar:red giant star space dark", "buscar:dark void space stars @algo que no se ve"],
+      "texto": "ALGO QUE NO SE VE",
+      "resalta": "NO SE VE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Astrónomos de China la encontraron con datos de telescopios. Es una gigante roja que da una vuelta cada mil doscientos días.",
+      "clips": ["buscar:telescope observatory night China @telescopios", "buscar:glowing red star close up space @gigante roja"],
+      "etiqueta": "HALLAZGO",
+      "texto": "UNA GIGANTE ROJA",
+      "lugar": "J0008+0128 · NOVIEMBRE 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Por cómo se mueve, su compañero pesa más de dos soles. Pero no emite luz. ¿Qué es?",
+      "clips": ["buscar:two stars orbiting each other animation @compañero", "buscar:black space empty dark @no emite luz"],
+      "texto": "¿QUÉ ES?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los autores creen que es una estrella de neutrones gigante, de unas dos coma dos veces la masa del Sol.",
+      "clips": ["buscar:neutron star pulsar space @estrella de neutrones", "buscar:sun solar flare close up @masa del Sol"],
+      "numero": "2,2",
+      "texto": "VECES EL SOL",
+      "fuente": "arXiv · Phys.org",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Sería un caso raro, justo en el hueco entre las estrellas de neutrones y los agujeros negros.",
+      "clips": ["buscar:black hole space animation @agujeros negros", "buscar:galaxy nebula deep space @el hueco"],
+      "texto": "ENTRE DOS MUNDOS",
+      "resalta": "ENTRE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero otro científico dice que quizá la gigante pesa menos, y entonces no haría falta una estrella tan extrema. Aún no está resuelto.",
+      "clips": ["buscar:scientist equations whiteboard @otro científico", "buscar:question mark stars night sky @no está resuelto"],
+      "texto": "AÚN NO ESTÁ RESUELTO",
+      "resalta": "RESUELTO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y tú, ¿qué crees que es? Escríbelo. Porque una estrella girando alrededor de algo que no se ve…",
+      "clips": ["buscar:person looking at night sky stars silhouette @qué crees", "buscar:red star orbiting dark space @girando"],
+      "texto": "¿QUÉ CREES QUE ES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
