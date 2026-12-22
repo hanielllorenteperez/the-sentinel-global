@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-22-dos-bolas-fuego-maryland",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio en el cielo · Costa Este de EE. UU.",
+  "titulo": "DOS bolas de fuego cruzan el cielo juntas… ¿qué eran? 🔥",
+  "descripcion": "El sábado 19 de diciembre, cientos de personas vieron dos bolas de fuego lentas cruzar juntas el cielo de Maryland, Virginia y Washington. La explicación más probable: una etapa de cohete cayendo. ¿Tú qué habrías pensado? Cuéntalo en los comentarios.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #misterio #bolasdefuego #cielo #viral",
+  "etiquetas": ["bola de fuego", "Maryland", "cohete", "basura espacial", "misterio", "cielo", "viral", "shorts"],
+  "fuentes": [
+    "https://nottinghammd.com/2026/12/20/two-bright-fireballs-streak-across-maryland-sky-likely-from-reentering-rocket-stage/",
+    "https://patch.com/maryland/across-md/video-space-junk-lights-skies-over-maryland-east-coast",
+    "https://starlust.org/fireballs-spotted-over-maryland-virginia-and-other-u-s-states-heres-what-they-were/"
+  ],
+  "rotulos": ["EN EL CIELO", "LO QUE SE SABE", "SIN CONFIRMAR"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Dos bolas de fuego. Juntas. Y muy lentas.",
+      "clips": ["buscar:fireball streaking night sky dark", "buscar:two bright lights night sky @Juntas"],
+      "texto": "DOS BOLAS DE FUEGO",
+      "resalta": "DOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "El sábado 19 de diciembre, hacia las nueve y cuarenta de la noche, cientos de personas las vieron sobre Maryland.",
+      "clips": ["buscar:night sky city skyline Washington @Maryland", "buscar:people looking up at night sky @cientos de personas"],
+      "etiqueta": "NOVEDAD",
+      "texto": "MARYLAND, 19 DIC",
+      "lugar": "MARYLAND · 19 DIC 2026"
+    },
+    {
+      "tipo": "numero",
+      "voz": "La Sociedad Americana de Meteoros recibió más de cien avisos, de Ohio a Nueva Jersey y a Carolina del Norte.",
+      "clips": ["buscar:map of east coast united states night @Ohio", "buscar:night sky stars timelapse @avisos"],
+      "numero": "+100",
+      "texto": "AVISOS",
+      "fuente": "American Meteor Society"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Duraron más de veinte segundos. Un meteorito normal dura uno o dos. ¿Qué eran?",
+      "clips": ["buscar:long exposure night sky streak @veinte segundos", "buscar:stopwatch close up dark @dura"],
+      "texto": "¿QUÉ ERAN?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La explicación más probable es basura espacial: la etapa de un cohete Electron que se desintegró al volver a la atmósfera.",
+      "clips": ["buscar:rocket launch night @cohete", "buscar:space debris earth orbit @basura espacial", "buscar:rocket reentry atmosphere fire @volver a la atmósfera"],
+      "texto": "BASURA ESPACIAL",
+      "resalta": "ESPACIAL",
+      "fuente": "MyRadar · Patch",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero ojo: ninguna agencia lo ha confirmado todavía. No hubo heridos ni daños.",
+      "clips": ["buscar:night sky clouds dark @ninguna agencia", "buscar:empty street night quiet @No hubo heridos"],
+      "texto": "NADIE LO HA CONFIRMADO",
+      "resalta": "CONFIRMADO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y tú, si las hubieras visto, ¿qué habrías pensado? Escríbelo. Porque dos bolas de fuego, juntas y lentas…",
+      "clips": ["buscar:person watching sky night silhouette @si las hubieras visto", "buscar:fireball night sky slow @dos bolas de fuego"],
+      "texto": "¿QUÉ HABRÍAS PENSADO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
