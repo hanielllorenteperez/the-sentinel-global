@@ -1,0 +1,61 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Paleontología · Depredadores del Jurásico · China",
+  "titulo": "TRES depredadores muertos JUNTOS hace millones de años 🦖",
+  "descripcion": "Un estudio de Communications Biology describe Jiangzhousaurus huacaii, un dinosaurio depredador del Jurásico Medio hallado en Chongqing (China). Tres esqueletos —adulto, subadulto y juvenil— aparecieron juntos. ¿Cazaban en grupo? Aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #dinosaurios #paleontologia #misterio #curiosidades",
+  "etiquetas": ["dinosaurio", "Jiangzhousaurus", "China", "Chongqing", "Jurásico", "paleontología", "depredador", "misterio", "shorts"],
+  "fuentes": ["Communications Biology (Dai, Pei, Ma y colegas)", "Sci.News", "OSN Media"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Tres depredadores murieron juntos. Un adulto, un joven y una cría.",
+      "clips": ["buscar:dinosaur skeleton fossil museum close up", "buscar:three dinosaur skeletons excavation @una cría"],
+      "texto": "TRES DEPREDADORES JUNTOS",
+      "resalta": "JUNTOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Los hallaron en Chongqing, en China, en una capa del Jurásico Medio. Es una especie nueva de dinosaurio carnívoro: Jiangzhousaurus huacaii.",
+      "clips": ["buscar:paleontologists excavating fossil bones", "buscar:china mountains aerial river @en China"],
+      "etiqueta": "HALLAZGO",
+      "texto": "ESPECIE NUEVA",
+      "lugar": "CHONGQING · CHINA",
+      "fuente": "Sci.News"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cazaban en manada? Los autores creen que este depredador pudo vivir en grupo.",
+      "clips": ["buscar:predator dinosaur pack hunting walking", "buscar:fossil jaw teeth close up @en grupo"],
+      "texto": "¿CAZABAN EN MANADA?",
+      "resalta": "MANADA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los tres esqueletos estaban igual de desordenados. Eso sugiere que murieron casi a la vez, en el mismo lugar.",
+      "clips": ["buscar:scattered fossil bones in rock", "buscar:brush cleaning fossil @esqueletos"],
+      "texto": "MURIERON A LA VEZ",
+      "resalta": "A LA VEZ",
+      "fuente": "Communications Biology"
+    },
+    {
+      "tipo": "titular",
+      "etiqueta": "OJO",
+      "voz": "Pero ojo. Otros expertos recuerdan que un montón de huesos también puede salir de una riada.",
+      "clips": ["buscar:flood river muddy water flowing", "buscar:bones in mud sediment @una riada"],
+      "texto": "PUDO SER UNA RIADA",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Una familia cazando junta, o huesos arrastrados por el agua? Escribe qué crees. Tres depredadores muertos juntos.",
+      "clips": ["buscar:dinosaur skull fossil dark background", "buscar:dinosaur silhouette sunset @una familia"],
+      "texto": "¿UNA FAMILIA?",
+      "resalta": "FAMILIA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-22-tres-depredadores-juntos-jurasico-china"
+}

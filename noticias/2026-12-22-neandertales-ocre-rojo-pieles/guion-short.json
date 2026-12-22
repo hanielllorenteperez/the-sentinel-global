@@ -1,0 +1,60 @@
+{
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Neandertales · Alemania",
+  "titulo": "Los neandertales EMBADURNABAN esto de rojo hace 51.000 años 🔴",
+  "descripcion": "Un estudio de Science Advances encontró ocre rojo en tres herramientas de hueso de Salzgitter-Lebenstedt (norte de Alemania), de hace más de 51.000 años. Es la primera prueba directa de que los neandertales lo usaban para trabajar pieles. Por qué lo hacían, aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #neandertales #arqueologia #misterio #historia",
+  "etiquetas": ["neandertales", "ocre rojo", "Alemania", "Salzgitter-Lebenstedt", "arqueología", "Science Advances", "prehistoria", "misterio", "shorts"],
+  "fuentes": ["Science Advances (Gaudzinski-Windheuser y colegas)", "Universidad de Leiden", "Universidad de Maguncia", "Sci.News"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Los neandertales restregaban pintura roja en esto. Hace más de cincuenta y un mil años.",
+      "clips": ["buscar:red ochre pigment powder close up", "buscar:ancient bone tool macro @esto"],
+      "texto": "PINTURA ROJA",
+      "resalta": "ROJA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Un estudio de Science Advances analizó tres herramientas de hueso del yacimiento de Salzgitter-Lebenstedt, en el norte de Alemania.",
+      "clips": ["buscar:archaeologists excavating cave site germany", "buscar:bone tools archaeology laboratory @tres herramientas de hueso"],
+      "etiqueta": "HALLAZGO",
+      "texto": "TRES HERRAMIENTAS DE HUESO",
+      "lugar": "NORTE DE ALEMANIA",
+      "fuente": "Universidad de Maguncia"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Tienen restos de hierro metidos en el hueso. El ocre entró mientras las usaban, no después, bajo tierra.",
+      "clips": ["buscar:microscope sample analysis scientist", "buscar:red iron rich soil texture @restos de hierro"],
+      "texto": "OCRE ENTRÓ AL USARLAS",
+      "resalta": "AL USARLAS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Para qué? Los autores creen que trabajaban pieles de animales con ocre rojo.",
+      "clips": ["buscar:animal hide leather scraping hands", "buscar:fur pelt close up @pieles de animales"],
+      "texto": "¿PARA QUÉ?",
+      "resalta": "QUÉ"
+    },
+    {
+      "tipo": "titular",
+      "etiqueta": "OJO",
+      "voz": "Es la primera prueba directa de ese uso. Pero por qué lo hacían no está claro. Quizá evitaba que la piel se pudriera.",
+      "clips": ["buscar:red pigment hand rubbing leather", "buscar:cave wall dark torch light @la piel"],
+      "texto": "NO ESTÁ CLARO",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Conservar pieles o algo más simbólico? Escribe qué crees. Los neandertales no pintaban solo cuevas.",
+      "clips": ["buscar:neanderthal museum reconstruction face", "buscar:red handprint cave wall @pintaban"],
+      "texto": "¿ALGO SIMBÓLICO?",
+      "resalta": "SIMBÓLICO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-22-neandertales-ocre-rojo-pieles"
+}
