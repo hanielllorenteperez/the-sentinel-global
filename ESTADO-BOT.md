@@ -335,3 +335,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-21 08:16 UTC · 2026-12-21-piedras-oman-salida-africa-100000 · ✅ subido a YouTube · run 50756541842
 - 2026-12-22 00:13 UTC · 2026-12-22-neandertales-ocre-rojo-pieles · ✅ subido a YouTube · run 50931167714
 - 2026-12-22 00:13 UTC · 2026-12-22-tres-depredadores-juntos-jurasico-china · ✅ subido a YouTube · run 50931167714
+- 2026-12-22 08:08 UTC · 2026-12-22-dos-bolas-fuego-maryland · ✅ subido a YouTube · run 51006351513
