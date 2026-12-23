@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-23-escorpion-arbol-sri-lanka",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Naturaleza · Sri Lanka",
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "LA HISTORIA"],
+  "titulo": "Un ESCORPIÓN que vive en los ÁRBOLES acaba de ser descubierto 🦂",
+  "descripcion": "Científicos de Sri Lanka describen Isometrus nigropatellatus, un escorpión arborícola de la selva del suroeste del país. ¿Cuántos quedan?\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #escorpion #srilanka #naturaleza #nuevaespecie #misterio",
+  "etiquetas": ["escorpión", "Sri Lanka", "nueva especie", "Isometrus nigropatellatus", "selva", "naturaleza", "misterio", "shorts"],
+  "fuentes": [
+    "ZooKeys, 2026 (artículo original)",
+    "Ada Derana, 23 dic 2026",
+    "Sri Lanka Mirror, 23 dic 2026",
+    "Newswire.lk, 23 dic 2026"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "efecto": "flash",
+      "voz": "Este escorpión no vive en el suelo. Vive en los árboles. Y acaban de descubrirlo.",
+      "clips": [
+        "buscar:scorpion on tree branch close up @vive en los árboles",
+        "buscar:scorpion macro dark @acaban de descubrirlo"
+      ],
+      "texto": "VIVE EN LOS ÁRBOLES",
+      "resalta": "ÁRBOLES"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo han encontrado en las selvas del suroeste de Sri Lanka. Su nombre científico alude a una pieza negra de la pata.",
+      "clips": [
+        "buscar:sri lanka rainforest aerial @selvas del suroeste de Sri Lanka",
+        "buscar:scorpion leg claws macro @pieza negra de la pata"
+      ],
+      "etiqueta": "NUEVA ESPECIE",
+      "texto": "SRI LANKA",
+      "lugar": "SRI LANKA · DIC 2026",
+      "fuente": "ZooKeys"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según los medios locales, es la primera especie nueva de su género en el país en ciento veintiocho años.",
+      "clips": [
+        "buscar:scientist microscope scorpion specimen @primera especie nueva",
+        "buscar:old museum specimen jars @ciento veintiocho años"
+      ],
+      "texto": "128 AÑOS",
+      "numero": "128",
+      "unidad": "AÑOS SIN UNA NUEVA",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo llaman el escorpión arborícola elegante. Vive en el sotobosque de la selva y se ha visto en diez lugares.",
+      "clips": [
+        "buscar:rainforest understory green leaves @el sotobosque",
+        "buscar:scorpion climbing plant stem @arborícola elegante"
+      ],
+      "texto": "ARBORÍCOLA ELEGANTE",
+      "resalta": "ELEGANTE"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Los autores lo consideran en peligro. Vive en muy pocos sitios, y nadie sabe cuántos quedan.",
+      "clips": [
+        "buscar:rainforest deforestation aerial @en peligro",
+        "buscar:dense jungle canopy mist @cuántos quedan"
+      ],
+      "texto": "¿CUÁNTOS QUEDAN?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "De su vida diaria sabemos poco: se acaba de describir. La selva aún guarda sorpresas.",
+      "clips": [
+        "buscar:night jungle flashlight scorpion @su vida diaria",
+        "buscar:rainforest night insects glowing @la selva"
+      ],
+      "texto": "SABEMOS POCO",
+      "resalta": "POCO",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú te atreverías a buscarlo de noche? Escríbelo. Porque este escorpión no vive en el suelo. Vive en los árboles.",
+      "clips": [
+        "buscar:scorpion tree bark night @tú te atreverías",
+        "buscar:scorpion branch close up @vive en los árboles"
+      ],
+      "texto": "¿TE ATREVERÍAS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

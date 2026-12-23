@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-23-mosaico-jardin-escuela-aristoteles",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Arqueología · Mieza, Grecia",
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "LA HISTORIA"],
+  "titulo": "Bajo tierra dormía un JARDÍN de piedras: ¿la escuela de Alejandro Magno? 🏛️",
+  "descripcion": "En Mieza (norte de Grecia) han sacado a la luz un mosaico de 150 m² hecho con miles de piedrecitas, de mediados del siglo IV a. C., junto al lugar donde la tradición dice que Aristóteles enseñó a Alejandro Magno. ¿Qué se celebraba en esta sala?\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #arqueologia #grecia #alejandromagno #misterio #historia",
+  "etiquetas": ["mosaico", "Mieza", "Grecia", "Alejandro Magno", "Aristóteles", "arqueología", "Filipo II", "misterio", "shorts"],
+  "fuentes": [
+    "Ministerio de Cultura de Grecia, 21 dic 2026",
+    "Greek Reporter, 21 dic 2026",
+    "Greek City Times, 21 dic 2026",
+    "The Times of Israel / AP, 22 dic 2026",
+    "La Brújula Verde, dic 2026"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "efecto": "flash",
+      "voz": "Bajo tierra dormía un jardín entero hecho de piedras. Tiene más de dos mil trescientos años.",
+      "clips": [
+        "buscar:ancient mosaic floor archaeology close up @un jardín entero",
+        "buscar:small colorful pebbles texture macro @de piedras"
+      ],
+      "texto": "UN JARDÍN ENTERO",
+      "resalta": "JARDÍN"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Está en Mieza, en el norte de Grecia, donde la tradición dice que Aristóteles enseñó a Alejandro Magno.",
+      "clips": [
+        "buscar:greece archaeological site ruins aerial @en Mieza",
+        "buscar:ancient greek statue marble philosopher @Aristóteles",
+        "buscar:ancient greek ruins columns sunset @Alejandro Magno"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "ALEJANDRO MAGNO",
+      "lugar": "MIEZA, GRECIA · DIC 2026",
+      "fuente": "Ministerio de Cultura de Grecia"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Mide ciento cincuenta metros cuadrados: tres veces más que el mosaico del palacio de Filipo II, en Vergina.",
+      "clips": [
+        "buscar:archaeologists excavating floor brush @ciento cincuenta metros cuadrados",
+        "buscar:ancient palace ruins greece @palacio de Filipo II"
+      ],
+      "texto": "150 M²",
+      "numero": "150",
+      "unidad": "METROS CUADRADOS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Son miles de piedrecitas que forman flores, un gran círculo y cuatro figuras en las esquinas.",
+      "clips": [
+        "buscar:mosaic pebbles flowers pattern close up @miles de piedrecitas",
+        "buscar:ancient mosaic circle pattern floor @un gran círculo"
+      ],
+      "texto": "MILES DE PIEDRECITAS",
+      "resalta": "MILES"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién se sentaba sobre este suelo? Era un comedor de hombres que se cree que mandó construir Filipo II.",
+      "clips": [
+        "buscar:ancient greek banquet hall reconstruction @un comedor",
+        "buscar:ancient greek pottery wine cup @quién se sentaba"
+      ],
+      "texto": "¿QUIÉN SE SENTABA?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ojo: que Aristóteles enseñara aquí es una tradición, no una prueba.",
+      "clips": [
+        "buscar:old manuscript scroll ancient greek @una tradición",
+        "buscar:archaeologist examining stone ruins @no una prueba"
+      ],
+      "texto": "TRADICIÓN, NO PRUEBA",
+      "resalta": "NO PRUEBA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que se celebraba en esta sala? Escríbelo. Porque bajo tierra dormía un jardín entero hecho de piedras.",
+      "clips": [
+        "buscar:ancient mosaic floor garden flowers @tú qué crees",
+        "buscar:pebbles mosaic archaeology dig @un jardín entero hecho de piedras"
+      ],
+      "texto": "¿TÚ QUÉ CREES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
