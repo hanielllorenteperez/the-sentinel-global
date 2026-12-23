@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-23T01:26:30Z",
+ "leido": "2026-12-23T10:11:12Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 31459,
-  "videos": 164
+  "vistas": 31504,
+  "videos": 167
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -315,7 +315,7 @@
   "seLEVbFpWqQ": {
    "titulo": "Piden CANCELAR esta serie de Netflix… y arrasa en todo el mundo 📺",
    "visible": "public",
-   "vistas": 15,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1067,7 +1067,7 @@
   "lrCrUdE7Iws": {
    "titulo": "Punch, el MONO del peluche que enamoró al mundo, ha muerto 💔 #shorts",
    "visible": "public",
-   "vistas": 589,
+   "vistas": 590,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1091,7 +1091,7 @@
   "uXiMBftp56c": {
    "titulo": "Dos GORILAS hicieron una ESCALERA viva… y nadie se lo enseñó 🦍 #shorts",
    "visible": "public",
-   "vistas": 247,
+   "vistas": 248,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1227,7 +1227,7 @@
   "mj8IWPvWRsU": {
    "titulo": "Una estrella gira alrededor de ALGO invisible… ¿qué es? 🌌 #shorts",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 23,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1235,7 +1235,7 @@
   "DQXZOvSSps8": {
    "titulo": "DOS bolas de fuego cruzan el cielo juntas… ¿qué eran? 🔥 #shorts",
    "visible": "public",
-   "vistas": 20,
+   "vistas": 26,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1243,7 +1243,7 @@
   "uxR4pZlol1A": {
    "titulo": "Los neandertales EMBADURNABAN esto de rojo hace 51.000 años 🔴 #shorts",
    "visible": "public",
-   "vistas": 56,
+   "vistas": 57,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1251,7 +1251,23 @@
   "1awgyTR7zug": {
    "titulo": "TRES depredadores muertos JUNTOS hace millones de años 🦖 #shorts",
    "visible": "public",
-   "vistas": 141,
+   "vistas": 146,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "waOL_ah4LVo": {
+   "titulo": "Un ESCORPIÓN que vive en los ÁRBOLES acaba de ser descubierto 🦂 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "rPyX5hpPSFI": {
+   "titulo": "Bajo tierra dormía un JARDÍN de piedras: ¿la escuela de Alejandro Magno? 🏛️ #shorts",
+   "visible": "public",
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1259,15 +1275,15 @@
   "ZqXMqY_GWMA": {
    "titulo": "Bajaron 11 metros en Egipto y hallaron SARCÓFAGOS de un hijo de Ramsés II 😮 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "HSWTmqIcXqE": {
    "titulo": "Un PULPO de las profundidades con DOS brazos que no deberían existir 🐙 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
