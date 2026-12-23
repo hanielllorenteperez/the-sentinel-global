@@ -42,6 +42,19 @@ economía, empresas y tecnología se quedaron casi todos por debajo de 50.
 - Sin gore; nada de política muy partidista.
 - Al apuntar el tema en `ESTADO-BOT.md` ("Temas ya publicados"), añade su categoría al final: `· [categoría]`.
 
+## 0c. AJUSTE DEL 23/12/2026 (aprobado por Haniel): MUY VISUAL Y ARRANQUE FUERTE
+Las vistas cayeron el 18/12 y cada vez se veía menos parte del vídeo. MANDA sobre §0b y §5 si se contradicen.
+- **Los 2 Shorts de cada ejecución deben ser misterio que se VE**: animales raros, barcos, máquinas o
+  construcciones que parecen imposibles, fenómenos de la naturaleza grabados, hallazgos con un objeto llamativo.
+- **Prueba de los clips:** antes de elegir, comprueba que la cosa rara (o algo casi igual) se puede enseñar en el
+  primer plano con los clips o fotos disponibles. Si solo se puede ilustrar con estrellas, ondas o mapas, descártalo.
+- **Temas poco visuales** (galaxias, señales de radio, estrellas invisibles, estudios, fechas antiguas sin objeto
+  claro): como mucho **1 de cada 10**.
+- **Primera escena (0–2 s):** el clip o foto más claro de la cosa rara + una frase de **máximo 10 palabras** que dice
+  qué se ve y qué tiene de imposible («Este barco flota boca abajo y nadie lo hunde»). Sin fecha, lugar, nombres de
+  científicos ni «un estudio revela» en esa frase. Texto en pantalla de 2–4 palabras y `"efecto": "flash"`.
+- **Segunda escena:** una pregunta o un giro, no contexto. El dónde y cuándo van después.
+
 ## 1. La regla de oro: información nueva sin parar
 Lo que retiene no es cortar rápido, sino **dar un dato nuevo, un giro o una pregunta cada pocos segundos**.
 Si una frase no añade nada (ni dato, ni emoción, ni intriga), se borra.
@@ -152,6 +165,7 @@ Si hay muertos, heridos graves, víctimas, abusos, enfermedades graves o catást
 - [ ] Leí `ESTADO-BOT.md` y no repito errores ni temas.
 - [ ] Tema según §0b: 2 de cada 3 de misterio visual, grupo distinto al anterior; dinero/empresas/tecnología máx. 1 de cada 10.
 - [ ] El título empieza por lo que se ve y el Short hace una pregunta concreta para comentar.
+- [ ] §0c: la cosa rara se VE en el primer plano y la primera frase tiene 10 palabras o menos.
 - [ ] Gancho en el primer segundo, sin saludos.
 - [ ] Ninguna escena con más de ~25 palabras. Nunca 3 tipos iguales seguidos.
 - [ ] 2–4 clips por escena, cada uno = lo que nombra la voz, con `@palabras` de la voz; máx. 1 `wiki:` por cada 6 clips.

@@ -16,6 +16,8 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 
 - 2026-12-02 · Haniel (cambia la regla de variedad del 22/11): lo que más vistas da es el MISTERIO QUE SE VE. 2 de cada 3 vídeos de misterio visual (rotando grupos); dinero/empresas/tecnología máx. 1 de cada 10 (ver RECETA-GUION.md §0b).
 
+- 2026-12-23 · Cayeron las vistas y la retención: elegir solo misterios que se VEN y abrir con la cosa rara en pantalla y frase de ≤10 palabras (RECETA-GUION.md §0c).
+
 ## Temas ya publicados (no repetir)
 - 2026-11-21 · Fiona, la hipopótama (prueba, no se sube) · [naturaleza]
 - 2026-11-21 · ¿Un pterodáctilo en México? · [naturaleza]
