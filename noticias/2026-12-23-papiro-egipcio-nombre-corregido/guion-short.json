@@ -1,0 +1,106 @@
+{
+  "cinta": "The Sentinel Global · Misterio del pasado · Papiro de Zenón",
+  "titulo": "Alguien CAMBIÓ este nombre hace 2.260 años… y los rayos X lo vieron 📜",
+  "descripcion": "En un papiro egipcio del año 236 a. C., unos rayos X revelaron que el nombre de una testigo fue reescrito con otra tinta. ¿Cambio o simple corrección? Los investigadores no lo saben. ¿Tú qué crees? Cuéntalo en los comentarios.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #egipto #papiro #misterio #historia",
+  "etiquetas": [
+    "papiro",
+    "Egipto",
+    "rayos X",
+    "Demetria",
+    "archivo de Zenón",
+    "arqueología",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "https://www.infobae.com/america/ciencia-america/2026/12/23/un-analisis-con-rayos-x-descubrio-alteraciones-en-un-antiguo-testimonio-egipcio-que-decia-originalmente/",
+    "https://archaeologymag.com/2026/12/egyptian-papyrus-name-correction-hidden-in-ink/",
+    "https://www.zmescience.com/science/history-articles/egyptian-papyrus-evolution-ink/",
+    "https://ca.news.yahoo.com/policing-past-x-rays-reveal-080757408.html"
+  ],
+  "rotulos": [
+    "EL PASADO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Alguien cambió este nombre hace más de dos mil años. Y nadie lo notó.",
+      "clips": [
+        "buscar:ancient papyrus scroll close up",
+        "buscar:hand writing ancient ink papyrus @nombre"
+      ],
+      "texto": "ALGUIEN CAMBIÓ ESTE NOMBRE",
+      "resalta": "CAMBIÓ",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es un papiro del año doscientos treinta y seis antes de Cristo, hallado en Egipto: el testimonio de una mujer llamada Demetria.",
+      "clips": [
+        "buscar:egypt desert pyramids aerial @Egipto",
+        "buscar:ancient greek writing manuscript @testimonio"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "236 A. C. · EGIPTO",
+      "lugar": "FAYUM, EGIPTO · 236 A. C."
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Se lo contó a la policía local. Pero algo raro pasaba con la primera línea. ¿Qué era?",
+      "clips": [
+        "buscar:ancient papyrus fragment light @primera línea",
+        "buscar:magnifying glass old document @raro"
+      ],
+      "texto": "¿QUÉ ERA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Investigadores de la Universidad de Hamburgo usaron rayos X. Y el nombre de Demetria apareció escrito con otra tinta, con más cobre.",
+      "clips": [
+        "buscar:x-ray scanner laboratory scientist @rayos X",
+        "buscar:copper metal close up @cobre"
+      ],
+      "texto": "OTRA TINTA",
+      "resalta": "OTRA",
+      "fuente": "Heritage Science",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Alguien reescribió el nombre. Por detrás aparece sin cambios. ¿Lo corrigieron o lo cambiaron a propósito?",
+      "clips": [
+        "buscar:hand writing ink pen close up @reescribió",
+        "buscar:old document back side @detrás"
+      ],
+      "texto": "¿CORREGIDO O CAMBIADO?",
+      "resalta": "CAMBIADO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los propios investigadores dicen que no pueden saberlo. Quizá fue solo una falta de ortografía.",
+      "clips": [
+        "buscar:scientist thinking looking at screen @no pueden saberlo",
+        "buscar:ancient scroll dust dark @ortografía"
+      ],
+      "texto": "NO PUEDEN SABERLO",
+      "resalta": "NO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: error o engaño? Escríbelo. Porque alguien cambió este nombre, y no sabemos por qué.",
+      "clips": [
+        "buscar:ancient papyrus scroll close up @engaño",
+        "buscar:hieroglyphs wall close up @nombre"
+      ],
+      "texto": "¿ERROR O ENGAÑO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-23-papiro-egipcio-nombre-corregido",
+  "formato": "short"
+}

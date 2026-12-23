@@ -1,0 +1,105 @@
+{
+  "cinta": "The Sentinel Global · Misterio del espacio · Estrella DESI 1917",
+  "titulo": "Esta estrella tiene ALGO que no debería existir ⭐",
+  "descripcion": "Una estrella de unos 13.000 millones de años casi no tiene hierro, pero está llena de estroncio y bario. Ningún modelo actual lo explica del todo. ¿Tú qué crees que pasó? Cuéntalo en los comentarios.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #espacio #estrella #misterio #ciencia",
+  "etiquetas": [
+    "estrella antigua",
+    "DESI 1917",
+    "estroncio",
+    "bario",
+    "primeras estrellas",
+    "espacio",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "https://www.eurekalert.org/news-releases/1156230",
+    "https://phys.org/news/2026-12-star-billion-years-reveals-unexpected.html",
+    "https://www.earth.com/space/an-ancient-star-with-almost-no-iron-carries-heavy-elements-that-shouldnt-be-there/",
+    "https://universemagazine.com/en/discovery-of-an-ancient-star-with-a-never-before-seen-chemical-composition"
+  ],
+  "rotulos": [
+    "EN EL ESPACIO",
+    "LO QUE SE SABE",
+    "SIN EXPLICAR"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta estrella tiene algo que no debería existir.",
+      "clips": [
+        "buscar:star field deep space dark close up",
+        "buscar:glowing star nebula @estrella"
+      ],
+      "texto": "NO DEBERÍA EXISTIR",
+      "resalta": "NO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama DESI 1917 y tiene unos trece mil millones de años: de las más antiguas que se conocen.",
+      "clips": [
+        "buscar:galaxy milky way night sky timelapse @trece mil millones de años",
+        "buscar:telescope observatory dome night @DESI"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "DESI 1917",
+      "lugar": "EN LA VÍA LÁCTEA · DIC 2026"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Casi no tiene hierro: menos de una millonésima parte del que tiene el Sol.",
+      "clips": [
+        "buscar:iron metal close up dark @hierro",
+        "buscar:sun solar flare closeup @el Sol"
+      ],
+      "numero": "<1/1.000.000",
+      "texto": "UNA MILLONÉSIMA",
+      "fuente": "ESO · EurekAlert"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pero está cargada de estroncio y bario, elementos pesados que, con tan poco hierro, no deberían estar. ¿De dónde salieron?",
+      "clips": [
+        "buscar:periodic table elements close up @estroncio y bario",
+        "buscar:supernova explosion space @¿De dónde salieron?"
+      ],
+      "texto": "¿DE DÓNDE SALIERON?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los modelos de supernovas actuales no lo explican. Una pista: quizá una estrella compañera le pasó material.",
+      "clips": [
+        "buscar:two stars orbiting binary system space @estrella compañera",
+        "buscar:computer simulation scientists screen @modelos"
+      ],
+      "texto": "NO LO EXPLICAN",
+      "resalta": "NO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo más probable es que naciera de los restos de una de las primeras estrellas del universo. Aún no se sabe cómo.",
+      "clips": [
+        "buscar:early universe first stars artwork @primeras estrellas",
+        "buscar:dark space stars slow @universo"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "AÚN"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué crees que le pasó a esta estrella? Escríbelo. Porque tiene algo que no debería existir.",
+      "clips": [
+        "buscar:star glowing dark space close up @estrella",
+        "buscar:night sky stars wonder @Escríbelo"
+      ],
+      "texto": "¿QUÉ LE PASÓ?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-23-estrella-antigua-elementos-imposibles",
+  "formato": "short"
+}
