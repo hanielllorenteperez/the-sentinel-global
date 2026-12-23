@@ -347,3 +347,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-22 16:08 UTC · 2026-12-22-companero-invisible-j0008 · ✅ subido a YouTube · run 51103912286
 - 2026-12-23 00:14 UTC · 2026-12-23-pozo-saqqara-hijo-ramses · ✅ subido a YouTube · run 51204072682
 - 2026-12-23 00:14 UTC · 2026-12-23-pulpo-dos-brazos-abisal · ✅ subido a YouTube · run 51204072682
+- 2026-12-23 08:16 UTC · 2026-12-23-escorpion-arbol-sri-lanka · ✅ subido a YouTube · run 51282316854
+- 2026-12-23 08:16 UTC · 2026-12-23-mosaico-jardin-escuela-aristoteles · ✅ subido a YouTube · run 51282316854
