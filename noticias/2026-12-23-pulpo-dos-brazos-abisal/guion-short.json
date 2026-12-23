@@ -1,0 +1,106 @@
+{
+  "cinta": "The Sentinel Global · Ciencia · Atlántico Norte",
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "LA HISTORIA"
+  ],
+  "titulo": "Un PULPO de las profundidades con DOS brazos que no deberían existir 🐙",
+  "descripcion": "Biólogos de la Universidad de Vigo describen un pulpo de aguas profundas capturado a 653 metros con dos brazos reproductores, algo nunca visto en su especie. ¿Por qué le pasó? Nadie lo sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #pulpo #oceano #ciencia #misterio #animales",
+  "etiquetas": [
+    "pulpo",
+    "aguas profundas",
+    "hectocótilo",
+    "Universidad de Vigo",
+    "Bathypolypus bairdii",
+    "ciencia",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Marine Biodiversity (Springer), dic 2026",
+    "Particle News, dic 2026",
+    "El Cronista, 22 dic 2026",
+    "Time News, dic 2026"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "efecto": "flash",
+      "voz": "Este pulpo tenía algo que no debería tener: dos brazos reproductores.",
+      "clips": [
+        "buscar:octopus swimming deep sea dark @pulpo",
+        "buscar:octopus arm tentacles close up @dos brazos"
+      ],
+      "texto": "DOS BRAZOS REPRODUCTORES",
+      "resalta": "DOS"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo sacó una red a 653 metros de profundidad, en el Atlántico noroeste, cerca de Terranova.",
+      "clips": [
+        "buscar:fishing trawler net deep sea @una red",
+        "buscar:dark ocean deep underwater @653 metros"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "653 METROS DE PROFUNDIDAD",
+      "lugar": "ATLÁNTICO NOROESTE · CAPTURADO EN 2019"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los machos de pulpo usan un solo brazo especial para reproducirse. Este tenía uno en cada lado.",
+      "clips": [
+        "buscar:octopus male tentacle underwater close up @un solo brazo",
+        "buscar:octopus eight arms swimming @uno en cada lado"
+      ],
+      "texto": "UNO EN CADA LADO",
+      "resalta": "CADA LADO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los biólogos de la Universidad de Vigo solo conocen unos dieciocho casos parecidos en todo el mundo.",
+      "clips": [
+        "buscar:marine biologist laboratory specimen @biólogos",
+        "buscar:scientist microscope lab marine @dieciocho casos"
+      ],
+      "texto": "18 CASOS",
+      "unidad": "CASOS EN EL MUNDO",
+      "efecto": "temblor",
+      "numero": "18"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Y en esta especie, es el primero. ¿Por qué le creció un brazo de más?",
+      "clips": [
+        "buscar:deep sea octopus rare creature @esta especie",
+        "buscar:octopus tentacles dark water mystery @un brazo de más"
+      ],
+      "texto": "¿POR QUÉ LE CRECIÓ?"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Aún no se sabe. Puede ser un fallo del desarrollo, una regeneración, una mutación o el ambiente. El segundo brazo es más pequeño y probablemente no funciona.",
+      "clips": [
+        "buscar:octopus arm regeneration close up @una regeneración",
+        "buscar:ocean floor deep dark creature @el ambiente"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que le pasó? Escríbelo. Porque este pulpo tenía algo que no debería tener: dos brazos reproductores.",
+      "clips": [
+        "buscar:octopus eye close up @tú qué crees",
+        "buscar:octopus swimming deep sea @dos brazos reproductores"
+      ],
+      "texto": "¿TÚ QUÉ CREES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-23-pulpo-dos-brazos-abisal",
+  "formato": "short"
+}

@@ -1,0 +1,108 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Saqqara, Egipto",
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "PASO A PASO"
+  ],
+  "titulo": "Bajaron 11 metros en Egipto y hallaron SARCÓFAGOS de un hijo de Ramsés II 😮",
+  "descripcion": "Egipto anunció el 21 de diciembre un pozo de 11 metros en Saqqara con sarcófagos ligados al príncipe Jaemuaset, hijo de Ramsés II, y a una reina. ¿De quién son los restos? Aún no se sabe.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #Egipto #Saqqara #Ramsés #arqueología #misterio",
+  "etiquetas": [
+    "Egipto",
+    "Saqqara",
+    "Ramsés II",
+    "Jaemuaset",
+    "sarcófagos",
+    "arqueología",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Reuters (vía US News), 21 dic 2026",
+    "Página 12 / La República, 21 dic 2026",
+    "HeritageDaily, dic 2026",
+    "AP (vía Express Gazette), dic 2026"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "efecto": "flash",
+      "voz": "Once metros bajo la arena de Egipto, esperaban tres sarcófagos de granito.",
+      "clips": [
+        "buscar:egypt desert sand dunes pyramid aerial",
+        "buscar:dark shaft descending stone tunnel @bajo la arena",
+        "buscar:pink granite sarcophagus @sarcófagos de granito"
+      ],
+      "texto": "TRES SARCÓFAGOS DE GRANITO",
+      "resalta": "SARCÓFAGOS"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Egipto lo anunció el 21 de diciembre: un pozo en Saqqara, al sur de El Cairo.",
+      "clips": [
+        "buscar:saqqara step pyramid egypt @Saqqara",
+        "buscar:cairo egypt aerial city @El Cairo"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "POZO DE SAQQARA",
+      "lugar": "SAQQARA · 21 DIC 2026",
+      "fuente": "Reuters"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Tiene unos tres mil doscientos años. Y los nombres grabados son los de un príncipe y su madre.",
+      "clips": [
+        "buscar:egyptian hieroglyphs carved wall close up @nombres grabados",
+        "buscar:ancient egyptian relief statue @un príncipe"
+      ],
+      "texto": "3.200 AÑOS",
+      "unidad": "AÑOS",
+      "numero": "3.200"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "El príncipe es Jaemuaset, hijo de Ramsés II, al que llaman el primer egiptólogo. ¿Está él aquí dentro?",
+      "clips": [
+        "buscar:pharaoh statue egypt museum @hijo de Ramsés",
+        "buscar:archaeologist brushing artifact excavation @egiptólogo"
+      ],
+      "texto": "¿ESTÁ ÉL AQUÍ DENTRO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Aún no se sabe. Los funcionarios no han dicho si los sarcófagos guardan momias. Y bajo una rampa hay restos humanos sin identificar.",
+      "clips": [
+        "buscar:archaeologists excavation tomb flashlight @restos humanos",
+        "buscar:ancient egyptian tomb chamber dark @sin identificar"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Primero tendrán que estudiarlos para confirmar de quién son. La excavación llevaba casi cinco años.",
+      "clips": [
+        "buscar:archaeology lab study artifact close up @estudiarlos",
+        "buscar:excavation team desert digging @cinco años"
+      ],
+      "texto": "CASI CINCO AÑOS",
+      "resalta": "CINCO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Crees que dentro hay un príncipe, o ya estaba vacío? Escríbelo. Porque once metros bajo la arena esperaban tres sarcófagos.",
+      "clips": [
+        "buscar:sealed tomb door ancient stone @once metros",
+        "buscar:egypt pyramids sunset @bajo la arena"
+      ],
+      "texto": "¿PRÍNCIPE O VACÍO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-23-pozo-saqqara-hijo-ramses",
+  "formato": "short"
+}
