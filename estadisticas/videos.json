@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-24T01:30:30Z",
+ "leido": "2026-12-24T10:28:14Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 31558,
-  "videos": 170
+  "vistas": 31627,
+  "videos": 172
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -379,7 +379,7 @@
   "bATC_ikYR_Q": {
    "titulo": "Le preguntó a la IA cómo robar una camioneta… y DELATÓ a toda su banda 📱🚨",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -955,7 +955,7 @@
   "JgaqMnp29wk": {
    "titulo": "Un AGUJERO NEGRO se enciende y se apaga… ¿qué lo hace parpadear? 🕳️ #shorts",
    "visible": "public",
-   "vistas": 279,
+   "vistas": 281,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1099,7 +1099,7 @@
   "UwmjLSy-n3c": {
    "titulo": "Esta MOMIA tenía el cráneo moldeado… y es 3.000 años más vieja 💀 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1227,7 +1227,7 @@
   "mj8IWPvWRsU": {
    "titulo": "Una estrella gira alrededor de ALGO invisible… ¿qué es? 🌌 #shorts",
    "visible": "public",
-   "vistas": 28,
+   "vistas": 35,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1235,10 +1235,18 @@
   "DQXZOvSSps8": {
    "titulo": "DOS bolas de fuego cruzan el cielo juntas… ¿qué eran? 🔥 #shorts",
    "visible": "public",
-   "vistas": 28,
+   "vistas": 32,
    "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@ArmandoVelazco-n3o",
+     "texto": "Jajajajajajajajaja",
+     "likes": 0,
+     "fecha": "2026-12-24T03:38:12Z",
+     "nuestro": false
+    }
+   ]
   },
   "uxR4pZlol1A": {
    "titulo": "Los neandertales EMBADURNABAN esto de rojo hace 51.000 años 🔴 #shorts",
@@ -1259,7 +1267,7 @@
   "waOL_ah4LVo": {
    "titulo": "Un ESCORPIÓN que vive en los ÁRBOLES acaba de ser descubierto 🦂 #shorts",
    "visible": "public",
-   "vistas": 28,
+   "vistas": 31,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1267,7 +1275,7 @@
   "7MVqQgh1PNM": {
    "titulo": "Esta estrella tiene ALGO que no debería existir ⭐ #shorts",
    "visible": "public",
-   "vistas": 16,
+   "vistas": 27,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1291,7 +1299,7 @@
   "ZqXMqY_GWMA": {
    "titulo": "Bajaron 11 metros en Egipto y hallaron SARCÓFAGOS de un hijo de Ramsés II 😮 #shorts",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 21,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1299,7 +1307,15 @@
   "HSWTmqIcXqE": {
    "titulo": "Un PULPO de las profundidades con DOS brazos que no deberían existir 🐙 #shorts",
    "visible": "public",
-   "vistas": 19,
+   "vistas": 21,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "vBqhWvuNqgU": {
+   "titulo": "¿Un barco VIKINGO enterrado bajo una playa de Cuba? 👀 #shorts",
+   "visible": "public",
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1307,15 +1323,15 @@
   "PK-TP0rm0uU": {
    "titulo": "Casi TIRA AL MAR este objeto… era un diente de mamut 🦣 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 12,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "P8jcV834OI0": {
    "titulo": "Bajo esta casa de Pompeya había 220 LITROS de basura romana 🏺 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 8,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
