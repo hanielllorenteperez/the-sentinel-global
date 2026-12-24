@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-24-pompeya-220-litros-basura-romana",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio del pasado · Pompeya",
+  "titulo": "Bajo esta casa de Pompeya había 220 LITROS de basura romana 🏺",
+  "descripcion": "Arqueólogos de la Universidad de Bolonia abrieron una letrina y dos pozos sellados en una casa de Pompeya y sacaron unos 220 litros de sedimento con semillas de higo y espinas de pescado. ¿Qué comían los romanos de verdad? Aún no hay resultados. Cuéntanos tu teoría.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #pompeya #roma #arqueologia #misterio",
+  "etiquetas": ["Pompeya", "antigua Roma", "arqueología", "letrina", "Universidad de Bolonia", "romanos", "misterio", "shorts"],
+  "fuentes": [
+    "https://historycollection.com/archaeologists-in-pompeii-open-pits-sealed-2-000-years-ago-recover-220-liters-of-sediment/",
+    "https://www.newsminimalist.com/articles/pompeii-sewer-excavation-reveals-ancient-roman-diet-and-health-2cce4e64",
+    "https://www.world-today-news.com/bologna-archaeologists-extract-220-liters-of-roman-waste-from-pompeii-house/",
+    "https://www.ambito.com/mundo/un-grupo-arqueologos-encontro-italia-un-pozo-negro-que-les-permitira-reconstruir-la-vida-la-antigua-roma-n6357481"
+  ],
+  "rotulos": ["EL PASADO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Bajo esta casa de Pompeya había doscientos veinte litros de basura romana.",
+      "clips": ["buscar:Pompeii ruins house excavation", "buscar:archaeologist digging soil trench @basura"],
+      "texto": "220 LITROS DE BASURA",
+      "resalta": "220",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Arqueólogos de la Universidad de Bolonia abrieron una letrina conectada a dos pozos, en la Casa de la Reina Carolina.",
+      "clips": ["buscar:Pompeii street ancient ruins aerial @Pompeya", "buscar:archaeologists excavating pit stone @pozos"],
+      "etiqueta": "HALLAZGO",
+      "texto": "CASA DE LA REINA CAROLINA",
+      "lugar": "POMPEYA, ITALIA · DICIEMBRE 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Estaban sellados desde la erupción. ¿Qué había dentro?",
+      "clips": ["buscar:Mount Vesuvius volcano @erupción", "buscar:sealed stone pit dark opening"],
+      "texto": "¿QUÉ HABÍA DENTRO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Sedimento lleno de semillas de higo y espinas de pescado. Restos de comida mezclados con desechos humanos.",
+      "clips": ["buscar:fig seeds close up @semillas de higo", "buscar:fish bones close up @espinas de pescado", "buscar:archaeologist sieving sediment @sedimento"],
+      "texto": "SEMILLAS Y ESPINAS",
+      "resalta": "ESPINAS",
+      "fuente": "Universidad de Bolonia",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El equipo buscará ADN antiguo de parásitos y microbios. Podría decir qué comían los romanos y de qué enfermaban.",
+      "clips": ["buscar:microscope laboratory scientist @ADN", "buscar:roman food market ancient dish @comían"],
+      "texto": "ADN ANTIGUO",
+      "resalta": "ADN",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero todavía no hay resultados. Lo que comía cada persona es difícil de separar en una mezcla así.",
+      "clips": ["buscar:scientist writing notes lab @resultados", "buscar:ancient roman pottery amphora @persona"],
+      "texto": "AÚN NO HAY RESULTADOS",
+      "resalta": "NO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que comían? Escríbelo. Porque bajo esta casa había doscientos veinte litros de basura romana.",
+      "clips": ["buscar:Pompeii ruins sunset", "buscar:archaeologist digging soil trench @basura"],
+      "texto": "¿QUÉ COMÍAN?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

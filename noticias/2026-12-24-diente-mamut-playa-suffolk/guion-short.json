@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-24-diente-mamut-playa-suffolk",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Diente de mamut · Suffolk",
+  "titulo": "Casi TIRA AL MAR este objeto… era un diente de mamut 🦣",
+  "descripcion": "Una niña de 12 años encontró en una playa de Inglaterra una piedra con dibujos raros. Estuvo a punto de lanzarla al mar. Científicos de la Universidad de East Anglia dicen que es un diente de mamut estepario. ¿Tú la habrías tirado? Cuéntalo en los comentarios.\n\nSuscríbete para ver un misterio cada 4 horas.\n\n#shorts #mamut #fosil #misterio #naturaleza",
+  "etiquetas": ["mamut", "diente de mamut", "fósil", "Suffolk", "playa", "Universidad de East Anglia", "hallazgo", "misterio", "shorts"],
+  "fuentes": [
+    "https://www.uea.ac.uk/about/news/article/schoolgirls-mammoth-discovery-confirmed-by-uea-scientists",
+    "https://phys.org/news/2026-12-schoolgirl-fossil-tooth-steppe-mammoth.html",
+    "https://thedailybeast.com/schoolgirl-12-admits-she-nearly-threw-ancient-fossil-treasure-into-sea",
+    "https://www.gbnews.com/news/suffolk-news-girl-finds-700000-year-old-mammoth-tooth"
+  ],
+  "rotulos": ["EL HALLAZGO", "LO QUE SE SABE", "SIN FECHAR"],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una niña casi tira esto al mar. Era un diente de mamut.",
+      "clips": ["buscar:fossil tooth close up hand", "buscar:waves beach pebbles @mar"],
+      "texto": "CASI LO TIRA AL MAR",
+      "resalta": "TIRA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Tenía doce años y paseaba con su madre por una playa de Suffolk, en Inglaterra. Vio una piedra con dibujos raros.",
+      "clips": ["buscar:Suffolk england beach cliffs aerial @Suffolk", "buscar:girl walking beach pebbles @piedra"],
+      "etiqueta": "HALLAZGO",
+      "texto": "PLAYA DE SUFFOLK",
+      "lugar": "COVEHITHE, SUFFOLK · FEBRERO 2026"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Casi la lanza al agua. ¿Qué la detuvo?",
+      "clips": ["buscar:hand holding stone sea waves @agua", "buscar:fossil ridges texture close up"],
+      "texto": "¿QUÉ LA DETUVO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los dibujos eran láminas de esmalte. Se lo enseñó a científicos de la Universidad de East Anglia.",
+      "clips": ["buscar:scientist examining fossil laboratory @científicos", "buscar:university building england @Universidad"],
+      "texto": "LÁMINAS DE ESMALTE",
+      "resalta": "ESMALTE",
+      "fuente": "UEA",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Su veredicto: probablemente un diente de mamut estepario. Esa especie vivió en la zona hace unos setecientos mil años.",
+      "clips": ["buscar:woolly mammoth illustration walking snow @mamut", "buscar:ancient elephant tusk skeleton museum @especie"],
+      "texto": "MAMUT ESTEPARIO",
+      "resalta": "ESTEPARIO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ojo: el diente en sí no se ha fechado. Los setecientos mil años son los de otros fósiles parecidos de la costa.",
+      "clips": ["buscar:cliff erosion coast england @costa", "buscar:fossil in sand close up @fósiles"],
+      "texto": "NO SE HA FECHADO",
+      "resalta": "NO",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú la habrías tirado? Escríbelo. Porque una niña casi lanza al mar un diente de mamut.",
+      "clips": ["buscar:girl holding fossil smiling", "buscar:beach pebbles waves close up @mar"],
+      "texto": "¿LA HABRÍAS TIRADO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
