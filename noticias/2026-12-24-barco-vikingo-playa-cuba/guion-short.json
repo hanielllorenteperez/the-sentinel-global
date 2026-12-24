@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-24-barco-vikingo-playa-cuba",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Barco vikingo en Cuba",
+  "titulo": "¿Un barco VIKINGO enterrado bajo una playa de Cuba? 👀",
+  "descripcion": "En los años 50 desenterraron los restos de un barco cerca de La Habana y lo volvieron a enterrar. Hoy nadie sabe dónde está, y una muestra de madera apunta a la Edad Vikinga. ¿Qué crees que es? Cuéntamelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #vikingos #cuba #arqueologia #curiosidades",
+  "etiquetas": [
+    "vikingos",
+    "barco vikingo",
+    "Cuba",
+    "La Habana",
+    "naufragio",
+    "arqueología",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Live Science",
+    "Smithsonian Magazine",
+    "Greek Reporter",
+    "Baird Maritime",
+    "Ancient Pages"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "SIN CONFIRMAR",
+    "LO QUE SE SABE"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un barco vikingo, enterrado bajo una playa de Cuba.",
+      "clips": [
+        "buscar:viking longship sailing sea dramatic",
+        "buscar:sandy tropical beach waves aerial @playa de Cuba"
+      ],
+      "texto": "BARCO VIKINGO",
+      "resalta": "VIKINGO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo llegó hasta allí, cinco siglos antes que Colón? Y por qué nadie sabe dónde está.",
+      "clips": [
+        "buscar:old wooden ship hull planks close up",
+        "buscar:old map compass antique @cinco siglos antes que Colón"
+      ],
+      "texto": "ANTES QUE COLÓN",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "A principios de los años cincuenta, unos obreros cerca de La Habana toparon con los restos de una nave de madera.",
+      "clips": [
+        "buscar:vintage workers digging marsh black and white",
+        "buscar:wooden ship wreck ribs sand @restos de una nave de madera"
+      ],
+      "texto": "LOS AÑOS CINCUENTA",
+      "resalta": "CINCUENTA",
+      "lugar": "LA HABANA · CUBA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un historiador la llamó «embarcación vikinga». La volvieron a enterrar y se perdió su ubicación.",
+      "clips": [
+        "buscar:shovel burying sand beach",
+        "buscar:old documents archive papers @se perdió su ubicación"
+      ],
+      "texto": "SE PERDIÓ SU UBICACIÓN",
+      "resalta": "PERDIÓ",
+      "fuente": "Smithsonian Magazine"
+    },
+    {
+      "tipo": "numero",
+      "voz": "En 2002, una muestra de madera con un clavo de hierro dio una fecha de la Edad Vikinga.",
+      "clips": [
+        "buscar:laboratory sample wood analysis close up",
+        "buscar:rusty iron nail close up @un clavo de hierro"
+      ],
+      "texto": "EDAD VIKINGA",
+      "resalta": "VIKINGA",
+      "fuente": "Live Science"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Pero eso no prueba que fuera nórdico: expertos dicen que aún no hay objetos que confirmen vikingos en el Caribe.",
+      "clips": [
+        "buscar:archaeologist drilling sand beach",
+        "buscar:museum viking artifacts display @objetos que confirmen"
+      ],
+      "texto": "NO HAY OBJETOS",
+      "resalta": "NO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un equipo danés hizo 47 perforaciones, pero la falta de combustible frenó la búsqueda. Sigue bajo la playa.",
+      "clips": [
+        "buscar:empty fuel gas station night",
+        "buscar:beach sunset sand footprints @bajo la playa"
+      ],
+      "texto": "SIGUE BAJO LA PLAYA",
+      "resalta": "BAJO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: vikingos o un barco de otra época? Escríbelo. Un barco vikingo, bajo una playa de Cuba.",
+      "clips": [
+        "buscar:viking ship fog sea mystery",
+        "buscar:tropical beach palm trees waves @playa de Cuba"
+      ],
+      "texto": "BAJO UNA PLAYA DE CUBA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
