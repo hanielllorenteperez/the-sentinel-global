@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-24",
+ "responder": [],
+ "avisar": [],
+ "ignorar": [
+  {
+   "id": "UgwZ0zX9xCvIy8SOfLp4AaABAg",
+   "motivo": "solo emojis o texto sin sentido"
+  }
+ ]
+}
