@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-24-pez-luna-gigante-playa-essex",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Pez luna en Essex",
+  "titulo": "Un PEZ GIGANTE apareció en una playa de Inglaterra… ¿cómo llegó? 🐟",
+  "descripcion": "Un pez luna joven, de 56 kilos y lleno de parásitos, apareció en una playa de Clacton-on-Sea, en Inglaterra, muy lejos de las aguas cálidas donde suele vivir. Científicos de la Universidad de Essex investigan cómo llegó y de qué murió. ¿Qué crees que pasó? Cuéntamelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #animales #curiosidades #inglaterra #pezluna",
+  "etiquetas": [
+    "pez luna",
+    "Mola mola",
+    "Essex",
+    "Clacton-on-Sea",
+    "pez gigante",
+    "playa",
+    "misterio",
+    "animales",
+    "shorts"
+  ],
+  "fuentes": [
+    "ITV News",
+    "Irish News (PA)",
+    "Hits Radio Essex",
+    "La República",
+    "University of Essex"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este pez gigante apareció muerto en una playa inglesa.",
+      "clips": [
+        "buscar:giant fish on beach close up",
+        "buscar:ocean waves beach winter England @playa inglesa"
+      ],
+      "texto": "PEZ GIGANTE",
+      "resalta": "GIGANTE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo llegó un pez de aguas cálidas hasta Essex, en pleno invierno?",
+      "clips": [
+        "buscar:cold grey sea winter coast waves",
+        "buscar:tropical warm sea fish underwater @aguas cálidas"
+      ],
+      "texto": "EN PLENO INVIERNO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo encontró alguien que paseaba a su perro en Clacton-on-Sea, Inglaterra. Es un pez luna joven, una hembra.",
+      "clips": [
+        "buscar:person walking dog on beach winter",
+        "buscar:ocean sunfish mola mola swimming @pez luna joven"
+      ],
+      "texto": "PEZ LUNA JOVEN",
+      "resalta": "LUNA",
+      "lugar": "CLACTON-ON-SEA · INGLATERRA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pesaba 56 kilos y medía 1,3 metros de punta a punta de aleta.",
+      "clips": [
+        "buscar:ocean sunfish large fin close up",
+        "buscar:measuring tape large fish @1,3 metros"
+      ],
+      "texto": "56 KILOS",
+      "fuente": "ITV News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Estaba llena de parásitos. Biólogos de la Universidad de Essex analizarán sus tejidos para saber de qué murió.",
+      "clips": [
+        "buscar:scientists laboratory fish dissection gloves",
+        "buscar:parasite microscope close up @parásitos"
+      ],
+      "texto": "LLENA DE PARÁSITOS",
+      "resalta": "PARÁSITOS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "También revisarán su estómago, para ver qué comió y si había plástico. La causa de la muerte aún no se sabe.",
+      "clips": [
+        "buscar:plastic waste beach close up @si había plástico",
+        "buscar:marine biologist examining sample"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que pasó? Escríbelo. Un pez gigante, muerto en una playa inglesa.",
+      "clips": [
+        "buscar:giant fish shape shadow sea mystery",
+        "buscar:empty beach grey sky England @una playa inglesa"
+      ],
+      "texto": "UNA PLAYA INGLESA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

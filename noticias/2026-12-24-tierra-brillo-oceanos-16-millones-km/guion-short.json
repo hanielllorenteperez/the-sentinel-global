@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-24-tierra-brillo-oceanos-16-millones-km",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Espacio · Tierra desde lejos",
+  "titulo": "Así se ve la TIERRA desde 16 millones de km… y ese BRILLO 🌍",
+  "descripcion": "La sonda OSIRIS-APEX de la NASA fotografió la Tierra desde 16 millones de kilómetros y vio el brillo del Sol rebotando en los océanos. Es un ensayo para buscar mares en planetas lejanos. ¿Crees que algún día veremos uno? Cuéntamelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #espacio #nasa #tierra #curiosidades #oceanos",
+  "etiquetas": [
+    "NASA",
+    "OSIRIS-APEX",
+    "Tierra",
+    "océanos",
+    "espacio",
+    "planetas habitables",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Science News",
+    "Universe Today",
+    "NASA",
+    "Nature World News",
+    "Daily Galaxy"
+  ],
+  "rotulos": [
+    "DESDE EL ESPACIO",
+    "LO QUE SE SABE",
+    "UN ENSAYO"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Así se ve la Tierra desde 16 millones de kilómetros.",
+      "clips": [
+        "buscar:earth from space crescent dark",
+        "buscar:planet earth glowing space @la Tierra"
+      ],
+      "texto": "16 MILLONES DE KILÓMETROS",
+      "resalta": "16",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué es ese brillo? Es la luz del Sol rebotando en los océanos.",
+      "clips": [
+        "buscar:sun reflection ocean surface glitter aerial",
+        "buscar:earth ocean from orbit sunlight @luz del Sol"
+      ],
+      "texto": "¿QUÉ ES ESE BRILLO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La sonda OSIRIS-APEX, de la NASA, pasó cerca de la Tierra en 2025 y la fotografió.",
+      "clips": [
+        "buscar:spacecraft in space solar panels",
+        "buscar:telescope camera lens close up @la fotografió"
+      ],
+      "texto": "OSIRIS-APEX",
+      "resalta": "OSIRIS-APEX",
+      "lugar": "ESPACIO · AGOSTO–SEPTIEMBRE 2025",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Primero estaba a 16 millones de kilómetros. A finales de septiembre, a unos 3 millones de kilómetros.",
+      "clips": [
+        "buscar:earth getting closer space animation",
+        "buscar:crescent earth black space @unos 3 millones"
+      ],
+      "texto": "3 MILLONES DE KILÓMETROS",
+      "fuente": "Science News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La Tierra era solo una fina media luna, y eso ayudó a ver el reflejo.",
+      "clips": [
+        "buscar:thin crescent moon black sky",
+        "buscar:sunlight shining on ocean horizon @el reflejo"
+      ],
+      "texto": "UNA FINA MEDIA LUNA",
+      "resalta": "FINA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "No es un océano alienígena: es un ensayo para buscar mares en planetas lejanos. Los autores hablan de indicios de brillo.",
+      "clips": [
+        "buscar:distant exoplanet space illustration",
+        "buscar:astronomer telescope observatory night @planetas lejanos"
+      ],
+      "texto": "UN ENSAYO",
+      "resalta": "ENSAYO",
+      "fuente": "Nature"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Crees que algún día veremos el brillo de un mar extraterrestre? Escríbelo. La Tierra, a 16 millones de kilómetros.",
+      "clips": [
+        "buscar:alien planet ocean sunrise space",
+        "buscar:earth small dot space dark @la Tierra"
+      ],
+      "texto": "A 16 MILLONES DE KILÓMETROS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
