@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-25-canal-agua-jerusalen-flechas-hollin",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Canal bajo Jerusalén",
+  "titulo": "FLECHAS de hollín de 1867 resuelven un misterio bajo Jerusalén 🔦",
+  "descripcion": "Bajo el aparcamiento Giv'ati, en la Ciudad de David (Jerusalén), arqueólogos identificaron un canal de agua de hace unos 2.800 años. Lo reconocieron por unas flechas de hollín que dejó un explorador británico en 1867. ¿Qué otros secretos esconde el subsuelo de Jerusalén? Cuéntamelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #arqueologia #jerusalen #historia #curiosidades",
+  "etiquetas": [
+    "Jerusalén",
+    "Ciudad de David",
+    "canal de agua",
+    "arqueología",
+    "Charles Warren",
+    "misterio",
+    "historia",
+    "shorts"
+  ],
+  "fuentes": [
+    "Fox News",
+    "Yahoo News",
+    "i24NEWS",
+    "VINnews",
+    "City of David Foundation"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Estas flechas negras llevan más de 150 años escondidas bajo Jerusalén.",
+      "clips": [
+        "buscar:ancient stone tunnel torch light dark",
+        "buscar:black arrow marking on stone wall close up @flechas negras"
+      ],
+      "texto": "FLECHAS NEGRAS",
+      "resalta": "NEGRAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién las dibujó y qué señalan? Quién las dibujó, lo cuento ya.",
+      "clips": [
+        "buscar:narrow underground stone passage flashlight",
+        "buscar:archaeologist pointing wall markings @Quién las dibujó"
+      ],
+      "texto": "QUIÉN LAS DIBUJÓ",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "En 1867, el explorador británico Charles Warren se arrastró casi doscientos metros por un canal de piedra y marcó las losas con hollín.",
+      "clips": [
+        "buscar:man crawling tunnel lantern vintage",
+        "buscar:soot black smoke stone close up @marcó las losas con hollín"
+      ],
+      "texto": "LAS LOSAS CON HOLLÍN",
+      "resalta": "HOLLÍN",
+      "lugar": "JERUSALÉN · 1867",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pero Warren nunca supo cuándo se construyó. Ahora arqueólogos lo han datado: unos 2.800 años.",
+      "clips": [
+        "buscar:ancient stone channel excavation Jerusalem",
+        "buscar:archaeologists excavating site aerial @unos 2.800 años"
+      ],
+      "texto": "2.800 AÑOS",
+      "fuente": "Fox News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es del tiempo del Primer Templo. Recogía agua de lluvia, y sería la primera prueba de una red municipal en la ciudad.",
+      "clips": [
+        "buscar:rain falling on old stone city rooftops",
+        "buscar:water flowing through stone channel @agua de lluvia"
+      ],
+      "texto": "AGUA DE LLUVIA",
+      "resalta": "LLUVIA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo reconocieron por esas mismas flechas de hollín, que al parecer dejaron Warren y sus hombres.",
+      "clips": [
+        "buscar:archaeologist brushing stone wall close up @esas mismas flechas de hollín",
+        "buscar:stone tunnel arrows markings dark"
+      ],
+      "texto": "FLECHAS DE HOLLÍN",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué otros secretos guardará el subsuelo de Jerusalén? Escríbelo. Unas flechas negras, más de 150 años después.",
+      "clips": [
+        "buscar:Jerusalem old city night aerial",
+        "buscar:dark stone tunnel arrows glow @flechas negras"
+      ],
+      "texto": "FLECHAS NEGRAS",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

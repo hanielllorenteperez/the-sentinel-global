@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-25-tiburon-raro-encontrado-youtube",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Tiburón raro en YouTube",
+  "titulo": "Este TIBURÓN llevaba un siglo sin verse vivo… y estaba en YouTube 🦈",
+  "descripcion": "Un científico buscó en YouTube y encontró vivo a uno de los tiburones más raros del mundo: el tiburón puntanegra de dientes lisos, conocido hasta ahora solo por ejemplares muertos desde 1902. Aparecía en el vídeo de un pescador en Omán. ¿Qué otras criaturas rarísimas estarán escondidas en vídeos de móvil? Cuéntamelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #tiburon #animales #curiosidades #YouTube",
+  "etiquetas": [
+    "tiburón",
+    "tiburón raro",
+    "Carcharhinus leiodon",
+    "Omán",
+    "YouTube",
+    "animales",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Phys.org",
+    "Vice",
+    "Yahoo News UK",
+    "Fstoppers",
+    "The Cool Down"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este tiburón estaba en YouTube y nadie lo veía.",
+      "clips": [
+        "buscar:shark swimming shallow water beach close up",
+        "buscar:shark fin cutting through water @tiburón"
+      ],
+      "texto": "ESTABA EN YOUTUBE",
+      "resalta": "YOUTUBE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede un tiburón pasar más de cien años sin que nadie lo vea vivo?",
+      "clips": [
+        "buscar:dark deep ocean mystery shark silhouette",
+        "buscar:old museum jar specimen fish @cien años"
+      ],
+      "texto": "CIEN AÑOS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se llama tiburón puntanegra de dientes lisos. Solo se conocía por ejemplares muertos, el primero de 1902, frente a Yemen.",
+      "clips": [
+        "buscar:blacktip shark underwater black fin tips",
+        "buscar:vintage map Arabian Sea old paper @frente a Yemen"
+      ],
+      "texto": "EJEMPLARES MUERTOS",
+      "resalta": "MUERTOS",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Hasta que un científico de la Universidad de Bangor buscó en YouTube y vio a un pescador en una playa de Omán.",
+      "clips": [
+        "buscar:man searching laptop watching videos dark room",
+        "buscar:angler fishing sandy beach sunset @pescador"
+      ],
+      "texto": "UN PESCADOR",
+      "lugar": "OMÁN",
+      "fuente": "Phys.org"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Pescó uno, lo grabó y lo soltó vivo. Después, más vídeos mostraron grupos de hasta veinte tiburones.",
+      "clips": [
+        "buscar:fisherman releasing shark into sea",
+        "buscar:group of sharks swimming shallow water @grupos de hasta veinte"
+      ],
+      "texto": "HASTA VEINTE"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo confirmaron por la banda oscura de la cola y las puntas negras de las aletas. Cuántos quedan, aún no se sabe.",
+      "clips": [
+        "buscar:shark tail fin close up underwater @banda oscura de la cola",
+        "buscar:shark pectoral fin black tip underwater"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué otra criatura rara estará escondida en un vídeo de móvil? Escríbelo. Un tiburón, ya viral, en YouTube.",
+      "clips": [
+        "buscar:phone filming sea fishing beach",
+        "buscar:shark silhouette underwater blue @en YouTube"
+      ],
+      "texto": "EN YOUTUBE",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
