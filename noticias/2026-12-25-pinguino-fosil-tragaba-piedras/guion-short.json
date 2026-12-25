@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-25-pinguino-fosil-tragaba-piedras",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Pingüino fósil",
+  "titulo": "Un PINGÜINO de hace 37 millones de años murió con PIEDRAS en la barriga 🐧",
+  "descripcion": "Científicos argentinos hallaron en la Antártida el esqueleto de un pingüino gigante del Eoceno, de 1,2 metros, con pequeñas piedras entre las patas traseras. Creen que las tragaba a propósito, como hacen algunos pingüinos de hoy. ¿Tú qué crees? Cuéntamelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #pinguino #antartida #curiosidades #fosiles",
+  "etiquetas": ["pingüino fósil", "Antártida", "Girotapperdyptes ati", "gastrolitos", "CONICET", "UNLP", "isla Marambio", "misterio", "shorts"],
+  "fuentes": ["CONICET La Plata", "UNLP", "Infobae", "Gizmodo en Español", "El Destape"],
+  "rotulos": ["EL MISTERIO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este pingüino murió con piedras en la barriga.",
+      "clips": ["buscar:king penguin close up snow", "buscar:small pebbles stones close up @piedras"],
+      "texto": "CON PIEDRAS EN LA BARRIGA",
+      "resalta": "PIEDRAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué tragaría piedras un pingüino que vivió hace millones de años?",
+      "clips": ["buscar:penguin swallowing fish beach", "buscar:antarctica ice landscape aerial @millones de años"],
+      "texto": "¿POR QUÉ TRAGAR PIEDRAS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Científicos argentinos hallaron su esqueleto en la isla Marambio, en la Antártida. Medía unos 1,2 metros.",
+      "clips": ["buscar:antarctica research station scientists snow", "buscar:fossil skeleton excavation brush close up @su esqueleto"],
+      "etiqueta": "HALLAZGO",
+      "texto": "ESQUELETO EN LA ANTÁRTIDA",
+      "lugar": "ISLA MARAMBIO · ANTÁRTIDA",
+      "fuente": "CONICET La Plata",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Vivió hace unos 37 millones de años, según la universidad, y pesaba unos 12 kilos.",
+      "clips": ["buscar:emperor penguins group walking ice", "buscar:old fossil bones museum close up @37 millones de años"],
+      "texto": "37 MILLONES DE AÑOS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las piedritas estaban entre sus patas traseras, junto a la pelvis. El equipo cree que las tragaba a propósito.",
+      "clips": ["buscar:penguin feet close up ice", "buscar:pile of small round stones macro @piedritas"],
+      "texto": "LAS TRAGABA A PROPÓSITO",
+      "resalta": "PROPÓSITO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es lo más probable: algunos pingüinos actuales también lo hacen, quizá para triturar la comida. Aún no está comprobado.",
+      "clips": ["buscar:penguins colony swimming underwater @pingüinos actuales", "buscar:fish school underwater close up @la comida"],
+      "texto": "AÚN NO ESTÁ COMPROBADO",
+      "resalta": "COMPROBADO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: comida o algo más? Escríbelo. Y piensa: ¿por qué murió con piedras en la barriga?",
+      "clips": ["buscar:penguin standing alone snow wind", "buscar:small pebbles stones close up @piedras en la barriga"],
+      "texto": "¿COMIDA O ALGO MÁS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
