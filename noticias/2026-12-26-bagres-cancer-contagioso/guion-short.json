@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-26-bagres-cancer-contagioso",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Peces con cáncer contagioso",
+  "titulo": "Estos PECES tienen bultos negros… y es un cáncer que se contagia 🐟",
+  "descripcion": "En un lago entre Vermont y Canadá, uno de cada tres bagres tiene manchas y bultos negros. Un estudio publicado en Nature dice que es un cáncer que salta de un pez a otro: solo el cuarto de este tipo que se conoce en animales. Los científicos aseguran que no hay riesgo para las personas. ¿Cómo se contagia exactamente? Aún se investiga. Cuéntame qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #animales #ciencia #curiosidades #peces",
+  "etiquetas": [
+    "cáncer contagioso",
+    "bagre",
+    "peces",
+    "lago Memphremagog",
+    "Nature",
+    "animales",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Nature",
+    "Universidad de Vermont (UVM)",
+    "CBC",
+    "EurekAlert",
+    "ScienceDaily"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Estos peces tienen bultos negros, y es un cáncer contagioso.",
+      "clips": [
+        "buscar:catfish underwater close up dark water",
+        "buscar:fish skin black spots close up @bultos negros"
+      ],
+      "texto": "CÁNCER CONTAGIOSO",
+      "resalta": "CONTAGIOSO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede un cáncer saltar de un pez a otro, como si fuera un parásito?",
+      "clips": [
+        "buscar:fish swimming together lake murky",
+        "buscar:microscope cells laboratory @un parásito"
+      ],
+      "texto": "DE UN PEZ A OTRO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ocurre en el lago Memphremagog, entre Vermont y Canadá. Allí, uno de cada tres bagres tiene manchas y bultos negros.",
+      "clips": [
+        "buscar:aerial lake forest north america autumn",
+        "buscar:fisherman holding catfish lake @uno de cada tres bagres"
+      ],
+      "texto": "UNO DE CADA TRES",
+      "lugar": "LAGO MEMPHREMAGOG · VERMONT / CANADÁ",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los pescadores empezaron a verlos en 2012. Nadie sabía qué eran.",
+      "clips": [
+        "buscar:angler fishing lake boat dawn",
+        "buscar:fish net lake close up @Nadie sabía qué eran"
+      ],
+      "texto": "2012"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Un estudio publicado en Nature comparó el ADN de los tumores. Eran casi idénticos entre peces, y distintos al del pez que los llevaba.",
+      "clips": [
+        "buscar:dna sequence laboratory screen",
+        "buscar:scientist lab pipette close up @casi idénticos"
+      ],
+      "texto": "CASI IDÉNTICOS",
+      "resalta": "IDÉNTICOS",
+      "fuente": "Nature",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es solo el cuarto cáncer contagioso conocido en animales. Los científicos dicen que no hay riesgo para las personas.",
+      "clips": [
+        "buscar:tasmanian devil close up",
+        "buscar:people walking lake shore calm @las personas"
+      ],
+      "texto": "SOLO EL CUARTO"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Cómo pasa de un pez a otro, aún se investiga. ¿Tú qué crees? Escríbelo. Peces con bultos negros, y un cáncer que salta.",
+      "clips": [
+        "buscar:catfish swimming lake bottom dark",
+        "buscar:dark lake water surface ripples night @un cáncer que salta"
+      ],
+      "texto": "AÚN SE INVESTIGA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

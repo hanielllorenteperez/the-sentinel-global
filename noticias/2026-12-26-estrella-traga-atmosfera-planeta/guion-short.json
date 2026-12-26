@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-26-estrella-traga-atmosfera-planeta",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Estrella que se traga la atmósfera de su planeta",
+  "titulo": "Esta ESTRELLA se está tragando el aire de su propio planeta 🌟",
+  "descripcion": "El telescopio Hubble vio algo raro a 140 años luz: el gas que escapa de un planeta del tamaño de Neptuno no se pierde en el espacio, sino que cae hacia su estrella. Los astrónomos creen que el campo magnético de la estrella lo atrapa: un «sifón magnético». Se publicó el 24 de diciembre en Nature Astronomy. ¿Qué crees que le pasará a ese planeta? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #espacio #hubble #ciencia #curiosidades",
+  "etiquetas": [
+    "Hubble",
+    "DS Tuc A",
+    "estrella",
+    "exoplaneta",
+    "atmósfera",
+    "sifón magnético",
+    "espacio",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Interesting Engineering",
+    "MLQ.ai",
+    "Orbital Wire",
+    "Techhelp",
+    "Around Prague"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta estrella se está tragando la atmósfera de su planeta.",
+      "clips": [
+        "buscar:bright star glowing space close up",
+        "buscar:planet atmosphere glowing space @su planeta"
+      ],
+      "texto": "SE ESTÁ TRAGANDO",
+      "resalta": "TRAGANDO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede una estrella aspirar el gas de su propio planeta?",
+      "clips": [
+        "buscar:solar flare sun surface close up",
+        "buscar:gas cloud nebula swirling space @aspirar el gas"
+      ],
+      "texto": "¿CÓMO PUEDE?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Está a unos 140 años luz. Se llama DS Tuc A, y su planeta es del tamaño de Neptuno.",
+      "clips": [
+        "buscar:starfield milky way night sky",
+        "buscar:blue planet neptune space @del tamaño de Neptuno"
+      ],
+      "texto": "140 AÑOS LUZ",
+      "lugar": "A 140 AÑOS LUZ DE LA TIERRA",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Lo normal es que el gas escape. Pero el telescopio Hubble lo vio caer hacia la estrella, a hasta 250 millas por segundo.",
+      "clips": [
+        "buscar:space telescope orbiting earth",
+        "buscar:fast gas stream space particles @250 millas por segundo"
+      ],
+      "texto": "250 MILLAS POR SEGUNDO",
+      "fuente": "Interesting Engineering",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Creen que el campo magnético de la estrella atrapa ese gas y lo arrastra. Lo llaman sifón magnético.",
+      "clips": [
+        "buscar:magnetic field lines iron filings magnet",
+        "buscar:sun plasma loops magnetic close up @sifón magnético"
+      ],
+      "texto": "SIFÓN MAGNÉTICO",
+      "resalta": "MAGNÉTICO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Un modelo calcula que el planeta pierde más de cuatro veces la masa de la Tierra en gas cada mil millones de años.",
+      "clips": [
+        "buscar:planet earth from space rotating",
+        "buscar:planet atmosphere fading space @cada mil millones de años"
+      ],
+      "texto": "MÁS DE CUATRO VECES"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Se quedará sin atmósfera? Es un cálculo, no una certeza. ¿Tú qué crees? Escríbelo. Una estrella que se está tragando su planeta.",
+      "clips": [
+        "buscar:star glowing dark space slow",
+        "buscar:planet silhouette in front of star @se está tragando su planeta"
+      ],
+      "texto": "SE ESTÁ TRAGANDO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
