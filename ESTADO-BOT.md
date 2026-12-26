@@ -385,3 +385,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-25 16:13 UTC · 2026-12-25-tiburon-raro-encontrado-youtube · ✅ subido a YouTube · run 51811538148
 - 2026-12-26 08:15 UTC · 2026-12-26-bagres-cancer-contagioso · ✅ subido a YouTube · run 51919263628
 - 2026-12-26 08:15 UTC · 2026-12-26-estrella-traga-atmosfera-planeta · ✅ subido a YouTube · run 51919263628
+- 2026-12-26 16:13 UTC · 2026-12-26-leopardo-persa-camara-kazajistan · ✅ subido a YouTube · run 51972424435
+- 2026-12-26 16:13 UTC · 2026-12-26-poblado-6000-anos-bajo-barrio-suiza · ✅ subido a YouTube · run 51972424435
