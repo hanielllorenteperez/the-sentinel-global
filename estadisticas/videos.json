@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T01:14:06Z",
+ "leido": "2026-12-26T10:07:02Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 31775,
-  "videos": 177
+  "vistas": 31827,
+  "videos": 179
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -715,7 +715,7 @@
   "1Rg7K4D-PPQ": {
    "titulo": "Un PEZ que NADIE había visto vivo… salió del estómago de otro 😱",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -883,7 +883,7 @@
   "TmnTvt3QL_s": {
    "titulo": "Hallan una ESTRUCTURA en el borde del Sistema Solar y NASA no sabe qué es 🌌 #shorts",
    "visible": "public",
-   "vistas": 604,
+   "vistas": 605,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -1227,7 +1227,7 @@
   "mj8IWPvWRsU": {
    "titulo": "Una estrella gira alrededor de ALGO invisible… ¿qué es? 🌌 #shorts",
    "visible": "public",
-   "vistas": 37,
+   "vistas": 38,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1307,7 +1307,7 @@
   "HSWTmqIcXqE": {
    "titulo": "Un PULPO de las profundidades con DOS brazos que no deberían existir 🐙 #shorts",
    "visible": "public",
-   "vistas": 23,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1315,7 +1315,7 @@
   "vBqhWvuNqgU": {
    "titulo": "¿Un barco VIKINGO enterrado bajo una playa de Cuba? 👀 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1323,7 +1323,7 @@
   "PK-TP0rm0uU": {
    "titulo": "Casi TIRA AL MAR este objeto… era un diente de mamut 🦣 #shorts",
    "visible": "public",
-   "vistas": 33,
+   "vistas": 34,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1347,15 +1347,15 @@
   "loLd5kPq5wo": {
    "titulo": "Así se ve la TIERRA desde 16 millones de km… y ese BRILLO 🌍 #shorts",
    "visible": "public",
-   "vistas": 33,
-   "likes": 1,
+   "vistas": 81,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "vqa62orQ8sg": {
    "titulo": "FLECHAS de hollín de 1867 resuelven un misterio bajo Jerusalén 🔦 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1363,7 +1363,7 @@
   "SP2izCr-Glw": {
    "titulo": "Un PINGÜINO de hace 37 millones de años murió con PIEDRAS en la barriga 🐧 #shorts",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1371,8 +1371,24 @@
   "4OoonatjcCo": {
    "titulo": "Este TIBURÓN llevaba un siglo sin verse vivo… y estaba en YouTube 🦈 #shorts",
    "visible": "public",
-   "vistas": 74,
+   "vistas": 185,
    "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "bJ4kWXPWlvw": {
+   "titulo": "Estos PECES tienen bultos negros… y es un cáncer que se contagia 🐟 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "NQoEs4jodqg": {
+   "titulo": "Esta ESTRELLA se está tragando el aire de su propio planeta 🌟 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   }
