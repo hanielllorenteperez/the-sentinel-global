@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-26-poblado-6000-anos-bajo-barrio-suiza",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Poblado en Pomy",
+  "titulo": "Iban a construir casas… y apareció un POBLADO de hace 6.000 años 🏚️",
+  "descripcion": "En Pomy, en Suiza, iban a construir un barrio nuevo. Antes, los arqueólogos excavaron y hallaron un poblado de más de 6.000 años, con agujeros de postes de casas y hogares de piedras calentadas. Lo raro: la región es famosa por aldeas sobre pilotes junto a lagos, y este estaba en tierra firme. ¿Por qué vivían allí? Aún no hay respuesta. Cuéntame qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #arqueologia #historia #suiza #curiosidades",
+  "etiquetas": ["Pomy", "Suiza", "neolítico", "arqueología", "poblado", "6000 años", "misterio", "shorts"],
+  "fuentes": ["Estado de Vaud (comunicado oficial)", "RTS", "Swissinfo", "Blick", "Archaeology Magazine"],
+  "rotulos": ["EL HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Iban a construir casas. Bajo la tierra había un pueblo.",
+      "clips": [
+        "buscar:archaeologists excavating field aerial drone",
+        "buscar:construction site excavator digging soil @Iban a construir casas"
+      ],
+      "texto": "BAJO LA TIERRA",
+      "resalta": "BAJO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién vivía aquí hace más de 6.000 años?",
+      "clips": [
+        "buscar:archaeologist brushing soil trench close up",
+        "buscar:ancient pottery shards in soil @más de 6.000 años"
+      ],
+      "texto": "¿QUIÉN VIVÍA AQUÍ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue en Pomy, en Suiza. Los arqueólogos excavan desde junio de 2026, antes de levantar un barrio nuevo.",
+      "clips": [
+        "buscar:swiss countryside village aerial green fields",
+        "buscar:archaeological excavation grid stakes field @Los arqueólogos excavan"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "POBLADO EN SUIZA",
+      "lugar": "POMY · SUIZA · DIC 2026",
+      "fuente": "Estado de Vaud",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El carbono catorce lo sitúa entre 4360 y 4240 antes de Cristo. Más de seis mil años.",
+      "clips": [
+        "buscar:radiocarbon dating laboratory sample",
+        "buscar:ancient stone tools close up museum @antes de Cristo"
+      ],
+      "texto": "MÁS DE SEIS MIL AÑOS",
+      "resalta": "SEIS MIL",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Al sureste, agujeros de postes dibujan casas. Al noroeste, hogares de piedras calentadas para cocinar y guardar comida.",
+      "clips": [
+        "buscar:post holes in soil archaeology excavation",
+        "buscar:heated stones fire pit cooking primitive @hogares de piedras calentadas"
+      ],
+      "texto": "AGUJEROS DE POSTES",
+      "resalta": "POSTES"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y lo raro: esta región es famosa por aldeas sobre pilotes junto a los lagos. Este pueblo estaba en tierra firme.",
+      "clips": [
+        "buscar:stilt houses lake reconstruction",
+        "buscar:swiss lake mountains calm water @junto a los lagos",
+        "buscar:dry farmland field flat landscape @en tierra firme"
+      ],
+      "texto": "EN TIERRA FIRME",
+      "resalta": "FIRME",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué vivían aquí? Aún no hay respuesta. ¿Tú qué crees? Escríbelo. Bajo un barrio futuro, un pueblo olvidado.",
+      "clips": [
+        "buscar:archaeologist looking at excavated site dusk",
+        "buscar:foggy field sunrise empty landscape @un pueblo olvidado"
+      ],
+      "texto": "AÚN NO HAY RESPUESTA",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

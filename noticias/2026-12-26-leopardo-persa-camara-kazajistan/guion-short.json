@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-26-leopardo-persa-camara-kazajistan",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Leopardo en Kazajistán",
+  "titulo": "Una cámara escondida grabó un LEOPARDO que casi nadie ve 🐆",
+  "descripcion": "Una cámara trampa grabó a un leopardo persa en la reserva de Ustiurt, en Kazajistán, en otoño de 2026. Es una especie rarísima en el país y está en su Libro Rojo desde 2021. Las imágenes servirán para estudiar por dónde se mueve y en qué épocas del año. ¿Será el mismo que ya apareció en primavera? Aún no se ha dicho. Cuéntame qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #animales #leopardo #naturaleza #curiosidades",
+  "etiquetas": ["leopardo persa", "Kazajistán", "cámara trampa", "Ustiurt", "animales raros", "naturaleza", "misterio", "shorts"],
+  "fuentes": ["Qazinform", "Comité de Bosques y Fauna de Kazajistán", "BRCC", "Orda.kz"],
+  "rotulos": ["EL MISTERIO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una cámara escondida grabó a un leopardo.",
+      "clips": [
+        "buscar:leopard walking night camera trap infrared",
+        "buscar:leopard close up eyes dark @a un leopardo"
+      ],
+      "texto": "UN LEOPARDO",
+      "resalta": "LEOPARDO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué hace un leopardo en un desierto de Kazajistán?",
+      "clips": [
+        "buscar:desert steppe landscape aerial dry",
+        "buscar:leopard in rocky desert @un desierto"
+      ],
+      "texto": "¿UN LEOPARDO EN EL DESIERTO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue en la reserva de Ustiurt, en otoño de 2026. Es un leopardo persa, una especie rarísima en el país.",
+      "clips": [
+        "buscar:rocky plateau canyon desert wide shot",
+        "buscar:persian leopard rocks stalking @un leopardo persa"
+      ],
+      "etiqueta": "HALLAZGO",
+      "texto": "LEOPARDO PERSA",
+      "lugar": "RESERVA DE USTIURT · KAZAJISTÁN",
+      "fuente": "Qazinform",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Está en el Libro Rojo de Kazajistán desde 2021. Verlo es casi un golpe de suerte.",
+      "clips": [
+        "buscar:wildlife camera trap mounted on rock desert",
+        "buscar:big cat walking slowly dusk @Verlo es casi un golpe de suerte"
+      ],
+      "texto": "LIBRO ROJO",
+      "resalta": "ROJO"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las imágenes ayudarán a estudiar por dónde se mueve y en qué épocas del año. Pero cuántos hay, no se ha dicho.",
+      "clips": [
+        "buscar:scientist looking at map tracking animal",
+        "buscar:leopard tracks footprints dust @por dónde se mueve",
+        "buscar:leopard resting on rock desert @cuántos hay"
+      ],
+      "texto": "¿CUÁNTOS HAY?",
+      "resalta": "CUÁNTOS",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "En primavera ya apareció otro leopardo en esas cámaras. ¿Será el mismo? Aún no se sabe. ¿Tú qué crees? Escríbelo.",
+      "clips": [
+        "buscar:two leopards silhouettes dusk",
+        "buscar:leopard face close up staring @¿Será el mismo?"
+      ],
+      "texto": "¿SERÁ EL MISMO?",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Una cámara escondida. Un leopardo. ¿Lo habrías visto tú?",
+      "clips": [
+        "buscar:leopard camera trap night eyes glowing",
+        "buscar:leopard walking away darkness @Un leopardo"
+      ],
+      "texto": "UN LEOPARDO",
+      "resalta": "LEOPARDO",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
