@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-27-ballena-fosil-gigante-peru",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Ballena fósil de Perú",
+  "titulo": "Este HUESO de ballena gigante tiene marcas de mordiscos 🦈",
+  "descripcion": "Perucetus, una ballena primitiva hallada en el desierto de Ica (Perú), tiene marcas paralelas en un hueso que podrían ser de un diente de tiburón. Un estudio de 2026 en la revista Palaeontology analiza cómo se descompuso su cuerpo y qué pasó después de morir. ¿Fue un tiburón? Es solo una interpretación. Cuéntame qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #fosiles #ballenas #curiosidades #ciencia",
+  "etiquetas": [
+    "Perucetus",
+    "ballena fósil",
+    "desierto de Ica",
+    "Perú",
+    "tiburón",
+    "paleontología",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Palaeontology (Wiley)",
+    "ScienceAlert",
+    "Metrópoles",
+    "Nature (descripción de 2023)"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este hueso gigante tiene marcas de mordiscos.",
+      "clips": [
+        "buscar:whale skeleton museum bones close up",
+        "buscar:shark teeth jaw close up @mordiscos"
+      ],
+      "texto": "MARCAS DE MORDISCOS",
+      "resalta": "MORDISCOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién mordió una ballena de decenas de toneladas, hace millones de años?",
+      "clips": [
+        "buscar:great white shark swimming deep blue",
+        "buscar:huge whale underwater silhouette @una ballena"
+      ],
+      "texto": "¿QUIÉN MORDIÓ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es Perucetus, una ballena primitiva y enorme del desierto de Ica, en Perú. Sus huesos eran extremadamente densos.",
+      "clips": [
+        "buscar:peru desert dunes aerial ica",
+        "buscar:fossil bone excavation desert @Sus huesos",
+        "buscar:dense bone fossil close up @extremadamente densos"
+      ],
+      "texto": "EXTREMADAMENTE DENSOS",
+      "resalta": "DENSOS",
+      "lugar": "DESIERTO DE ICA · PERÚ",
+      "musica": "tension"
+    },
+    {
+      "tipo": "lista",
+      "voz": "Un estudio de 2026 da tres pistas. Marcas paralelas en un hueso. Quizá flotó tras morir. Y aguas cálidas que aceleraron su descomposición.",
+      "clips": [
+        "buscar:scientist examining fossil bone museum",
+        "buscar:dead whale floating ocean surface @flotó tras morir",
+        "buscar:warm tropical sea water sunlight @aguas cálidas"
+      ],
+      "items": [
+        "MARCAS PARALELAS",
+        "FLOTÓ TRAS MORIR",
+        "AGUAS CÁLIDAS"
+      ],
+      "fuente": "Palaeontology"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las marcas son rectas y parecen de un diente de tiburón. Pero es solo una interpretación, no una prueba.",
+      "clips": [
+        "buscar:shark tooth fossil close up @un diente de tiburón",
+        "buscar:shark swimming open ocean dark"
+      ],
+      "texto": "DIENTE DE TIBURÓN",
+      "resalta": "TIBURÓN",
+      "efecto": "flash",
+      "musica": "epica"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Fue un tiburón? Escríbelo. Y vuelve a mirar ese hueso con mordiscos.",
+      "clips": [
+        "buscar:whale bone fossil museum display",
+        "buscar:shark teeth close up @mordiscos"
+      ],
+      "texto": "¿FUE UN TIBURÓN?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
