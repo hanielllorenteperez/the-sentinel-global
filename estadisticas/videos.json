@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-26T21:54:39Z",
+ "leido": "2026-12-27T05:51:28Z",
  "canal": {
   "nombre": "The Sentinel Global",
-  "suscriptores": 30,
+  "suscriptores": 29,
   "suscriptores_ocultos": false,
-  "vistas": 32091,
-  "videos": 181
+  "vistas": 32972,
+  "videos": 182
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -107,7 +107,7 @@
   "AcnEHZHtJn0": {
    "titulo": "Marc Márquez: de 102 PUNTOS abajo a CAMPEÓN, la remontada imposible 🏍️",
    "visible": "public",
-   "vistas": 8,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -619,7 +619,7 @@
   "BQdLj-21UoQ": {
    "titulo": "El CRÁNEO que durmió 150 años en un cajón… y cambió la historia 🦖",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1091,7 +1091,7 @@
   "uXiMBftp56c": {
    "titulo": "Dos GORILAS hicieron una ESCALERA viva… y nadie se lo enseñó 🦍 #shorts",
    "visible": "public",
-   "vistas": 249,
+   "vistas": 250,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1267,7 +1267,7 @@
   "waOL_ah4LVo": {
    "titulo": "Un ESCORPIÓN que vive en los ÁRBOLES acaba de ser descubierto 🦂 #shorts",
    "visible": "public",
-   "vistas": 35,
+   "vistas": 36,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1307,7 +1307,7 @@
   "HSWTmqIcXqE": {
    "titulo": "Un PULPO de las profundidades con DOS brazos que no deberían existir 🐙 #shorts",
    "visible": "public",
-   "vistas": 24,
+   "vistas": 25,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1347,7 +1347,7 @@
   "loLd5kPq5wo": {
    "titulo": "Así se ve la TIERRA desde 16 millones de km… y ese BRILLO 🌍 #shorts",
    "visible": "public",
-   "vistas": 135,
+   "vistas": 136,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1355,7 +1355,7 @@
   "vqa62orQ8sg": {
    "titulo": "FLECHAS de hollín de 1867 resuelven un misterio bajo Jerusalén 🔦 #shorts",
    "visible": "public",
-   "vistas": 20,
+   "vistas": 21,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1363,7 +1363,7 @@
   "SP2izCr-Glw": {
    "titulo": "Un PINGÜINO de hace 37 millones de años murió con PIEDRAS en la barriga 🐧 #shorts",
    "visible": "public",
-   "vistas": 25,
+   "vistas": 27,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1371,7 +1371,7 @@
   "4OoonatjcCo": {
    "titulo": "Este TIBURÓN llevaba un siglo sin verse vivo… y estaba en YouTube 🦈 #shorts",
    "visible": "public",
-   "vistas": 237,
+   "vistas": 289,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1379,7 +1379,7 @@
   "bJ4kWXPWlvw": {
    "titulo": "Estos PECES tienen bultos negros… y es un cáncer que se contagia 🐟 #shorts",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1395,16 +1395,24 @@
   "E2ftbySvLXg": {
    "titulo": "Una cámara escondida grabó un LEOPARDO que casi nadie ve 🐆 #shorts",
    "visible": "public",
-   "vistas": 512,
-   "likes": 2,
+   "vistas": 698,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "PA2L_oozRfU": {
    "titulo": "Iban a construir casas… y apareció un POBLADO de hace 6.000 años 🏚️ #shorts",
    "visible": "public",
-   "vistas": 104,
-   "likes": 1,
+   "vistas": 190,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "USPvjPPlGnc": {
+   "titulo": "Este HUESO de ballena gigante tiene marcas de mordiscos 🦈 #shorts",
+   "visible": "public",
+   "vistas": 586,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   }
