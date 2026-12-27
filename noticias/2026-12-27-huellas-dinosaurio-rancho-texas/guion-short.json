@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-27-huellas-dinosaurio-rancho-texas",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Huellas de dinosaurio en un rancho de Texas",
+  "titulo": "Compró un rancho y encontró HUELLAS de dinosaurio 🦖",
+  "descripcion": "Shane Baker compró un rancho cerca de Abbott, en Texas, y mientras buscaba puntas de flecha en el arroyo vio una marca enorme en la roca. Los paleontólogos han mapeado más de 50 marcas; la mayor mide unas 28 pulgadas y la roca tiene entre 95 y 98 millones de años. ¿Tú lo comprarías? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #dinosaurios #misterio #curiosidades #paleontologia #texas",
+  "etiquetas": [
+    "huellas de dinosaurio",
+    "rancho",
+    "Texas",
+    "Abbott",
+    "paleontología",
+    "dinosaurios",
+    "hallazgo",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "KCRG",
+    "Yahoo",
+    "Chron",
+    "Newsminimalist",
+    "KWTX"
+  ],
+  "rotulos": [
+    "EL HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Compró un rancho y encontró huellas de dinosaurio.",
+      "clips": [
+        "buscar:dinosaur footprint fossil rock close up",
+        "buscar:ranch fence field texas @un rancho"
+      ],
+      "texto": "HUELLAS DE DINOSAURIO",
+      "resalta": "HUELLAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo acabaron a la vista, en un simple arroyo?",
+      "clips": [
+        "buscar:creek water flowing over rocks",
+        "buscar:rock bedrock fossil texture close up @a la vista"
+      ],
+      "texto": "¿A LA VISTA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Fue cerca de Abbott, en Texas. Shane Baker buscaba puntas de flecha cuando vio una marca enorme en la roca.",
+      "clips": [
+        "buscar:man walking creek bed searching ground",
+        "buscar:arrowhead stone artifact hand @puntas de flecha"
+      ],
+      "texto": "PUNTAS DE FLECHA",
+      "lugar": "ABBOTT · TEXAS",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los paleontólogos han mapeado más de 50 marcas. La mayor mide unas 28 pulgadas.",
+      "clips": [
+        "buscar:scientist measuring fossil footprint",
+        "buscar:giant dinosaur footprint hand for scale @28 pulgadas"
+      ],
+      "texto": "28 PULGADAS",
+      "fuente": "Yahoo",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La roca tiene entre 95 y 98 millones de años. También han salido dientes de tiburón y un caparazón de tortuga.",
+      "clips": [
+        "buscar:ancient rock layers canyon",
+        "buscar:shark tooth fossil close up @dientes de tiburón",
+        "buscar:turtle shell fossil @caparazón de tortuga"
+      ],
+      "texto": "DIENTES DE TIBURÓN",
+      "resalta": "TIBURÓN",
+      "musica": "epica"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "De qué dinosaurio son, no lo he visto aclarado. Y el rancho está a la venta por unos 2,99 millones de dólares. ¿Lo comprarías? Escríbelo. Un rancho con huellas de dinosaurio.",
+      "clips": [
+        "buscar:ranch landscape sunset texas",
+        "buscar:dinosaur footprint in stone slow @huellas de dinosaurio"
+      ],
+      "texto": "¿LO COMPRARÍAS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

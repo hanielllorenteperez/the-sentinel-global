@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-27-galaxia-centro-gira-de-lado",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · Galaxia con el centro girando de lado",
+  "titulo": "El CENTRO de esta galaxia gira de lado, a 90 grados 🌀",
+  "descripcion": "Hubble ha mostrado la galaxia espiral NGC 4698, en el cúmulo de Virgo, donde las estrellas y el gas del centro giran en un plano casi perpendicular al del disco. La explicación más probable es un choque antiguo con otra galaxia, pero no está confirmado. El hallazgo se señaló en 1999; lo nuevo es la imagen. ¿Qué crees que pasó? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #espacio #hubble #galaxia #misterio #ciencia",
+  "etiquetas": [
+    "NGC 4698",
+    "galaxia",
+    "Hubble",
+    "espiral",
+    "cúmulo de Virgo",
+    "espacio",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Sci.News",
+    "SciTechDaily",
+    "HotHardware",
+    "DIY Photography",
+    "ScienceDaily"
+  ],
+  "rotulos": [
+    "EL MISTERIO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "El centro de esta galaxia gira de lado.",
+      "clips": [
+        "buscar:spiral galaxy rotating space close up",
+        "buscar:galaxy core glowing stars @centro de esta galaxia"
+      ],
+      "texto": "GIRA DE LADO",
+      "resalta": "LADO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede el corazón de una galaxia girar contra el resto?",
+      "clips": [
+        "buscar:spinning galaxy time lapse space",
+        "buscar:stars swirling cosmos @girar contra el resto"
+      ],
+      "texto": "¿CONTRA EL RESTO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se llama NGC 4698 y está a decenas de millones de años luz, en el cúmulo de Virgo. Hubble acaba de mostrarla.",
+      "clips": [
+        "buscar:starfield milky way night sky",
+        "buscar:space telescope orbiting earth @Hubble acaba de mostrarla"
+      ],
+      "texto": "NGC 4698",
+      "lugar": "CÚMULO DE VIRGO",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Sus estrellas y su gas del centro giran en un plano casi perpendicular al del disco: unos 90 grados.",
+      "clips": [
+        "buscar:galaxy disk edge on space",
+        "buscar:spiral galaxy rotating slowly @90 grados"
+      ],
+      "texto": "90 GRADOS",
+      "fuente": "Sci.News",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo más probable es un choque antiguo: pudo tragarse a una galaxia pequeña o captar gas que giraba al revés.",
+      "clips": [
+        "buscar:two galaxies colliding space animation",
+        "buscar:gas cloud nebula swirling space @gas que giraba al revés"
+      ],
+      "texto": "UN CHOQUE ANTIGUO",
+      "resalta": "ANTIGUO",
+      "musica": "epica"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Ojo: no es un hallazgo nuevo, se señaló en 1999. Lo nuevo es la imagen de Hubble. ¿Qué crees que pasó? Escríbelo. El centro que gira de lado.",
+      "clips": [
+        "buscar:galaxy glowing dark space slow",
+        "buscar:spiral galaxy center bright @gira de lado"
+      ],
+      "texto": "¿QUÉ CREES QUE PASÓ?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
