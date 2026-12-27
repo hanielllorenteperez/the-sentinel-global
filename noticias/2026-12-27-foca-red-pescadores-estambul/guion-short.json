@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-27-foca-red-pescadores-estambul",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Viral · Una foca en la red frente a Estambul",
+  "titulo": "Sacaron la red llena de peces… y apareció una FOCA 🦭",
+  "descripcion": "Unos pescadores que buscaban anchoas frente a Estambul sacaron la red y entre los peces apareció una foca. La grabaron con el móvil, la saludaron como a un amigo y, según los medios turcos, la devolvieron al mar sin daños. ¿Qué le habrías dicho tú? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #foca #viral #curiosidades #animales #turquia",
+  "etiquetas": [
+    "foca",
+    "pescadores",
+    "Estambul",
+    "Turquía",
+    "vídeo viral",
+    "animales",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "Habertürk",
+    "Sözcü",
+    "Onedio",
+    "Ensonhaber",
+    "RT"
+  ],
+  "rotulos": [
+    "VÍDEO VIRAL",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Sacaron la red y apareció esto entre los peces.",
+      "clips": [
+        "buscar:seal head above water close up",
+        "buscar:fishermen pulling fishing net boat @la red"
+      ],
+      "texto": "APARECIÓ ESTO",
+      "resalta": "ESTO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién se había colado en la red? Nadie lo esperaba.",
+      "clips": [
+        "buscar:fishing net full of fish on boat deck",
+        "buscar:seal eyes looking at camera close up @en la red"
+      ],
+      "texto": "¿QUIÉN SE HABÍA COLADO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Una foca. Frente a Estambul, mientras los pescadores buscaban anchoas en pleno invierno.",
+      "clips": [
+        "buscar:istanbul bosphorus fishing boat sea",
+        "buscar:anchovy fish silver close up @anchoas",
+        "buscar:seal swimming near boat"
+      ],
+      "texto": "UNA FOCA",
+      "etiqueta": "VÍDEO VIRAL",
+      "lugar": "ESTAMBUL · TURQUÍA",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La tripulación lo grabó con el móvil y la saludó como a un viejo amigo: bienvenido, gordito. La frase se volvió tendencia en redes.",
+      "clips": [
+        "buscar:fisherman holding smartphone filming on boat",
+        "buscar:seal on boat deck funny @bienvenido, gordito"
+      ],
+      "texto": "BIENVENIDO, GORDITO",
+      "resalta": "GORDITO",
+      "fuente": "Sözcü"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según los medios turcos, la devolvieron al mar sin daños. Un medio dice que antes se comió algunos peces en cubierta, y otro, que trepó al borde del barco antes de lanzarse al agua.",
+      "clips": [
+        "buscar:seal eating fish on boat deck @se comió algunos peces",
+        "buscar:seal jumping into sea water slow motion @al mar",
+        "buscar:seal swimming underwater clear water"
+      ],
+      "texto": "SIN DAÑOS",
+      "resalta": "SIN",
+      "musica": "reflexion",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Qué especie de foca era, no lo he visto aclarado. ¿Qué le habrías dicho tú? Escríbelo. Sacaron la red, y apareció esto.",
+      "clips": [
+        "buscar:seal portrait whiskers close up",
+        "buscar:fishing net sea sunset boat @la red"
+      ],
+      "texto": "¿QUÉ LE HABRÍAS DICHO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
