@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-28T01:12:47Z",
+ "leido": "2026-12-28T11:38:57Z",
  "canal": {
   "nombre": "The Sentinel Global",
-  "suscriptores": 29,
+  "suscriptores": 30,
   "suscriptores_ocultos": false,
-  "vistas": 33213,
-  "videos": 184
+  "vistas": 34010,
+  "videos": 186
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -715,7 +715,7 @@
   "1Rg7K4D-PPQ": {
    "titulo": "Un PEZ que NADIE había visto vivo… salió del estómago de otro 😱",
    "visible": "public",
-   "vistas": 7,
+   "vistas": 8,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1019,7 +1019,7 @@
   "0ZQDy21_k7g": {
    "titulo": "Una galaxia MUERTA que no debería estarlo: tiene gas de sobra 🌌 #shorts",
    "visible": "public",
-   "vistas": 114,
+   "vistas": 115,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -1203,7 +1203,7 @@
   "WuIfn97G-YU": {
    "titulo": "Una LUZ gira junto al Sol y la NASA ya vio algo igual 🌞 #shorts",
    "visible": "public",
-   "vistas": 167,
+   "vistas": 168,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1371,7 +1371,7 @@
   "4OoonatjcCo": {
    "titulo": "Este TIBURÓN llevaba un siglo sin verse vivo… y estaba en YouTube 🦈 #shorts",
    "visible": "public",
-   "vistas": 303,
+   "vistas": 307,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1379,7 +1379,7 @@
   "bJ4kWXPWlvw": {
    "titulo": "Estos PECES tienen bultos negros… y es un cáncer que se contagia 🐟 #shorts",
    "visible": "public",
-   "vistas": 8,
+   "vistas": 9,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1395,7 +1395,7 @@
   "E2ftbySvLXg": {
    "titulo": "Una cámara escondida grabó un LEOPARDO que casi nadie ve 🐆 #shorts",
    "visible": "public",
-   "vistas": 792,
+   "vistas": 805,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -1411,8 +1411,16 @@
   "USPvjPPlGnc": {
    "titulo": "Este HUESO de ballena gigante tiene marcas de mordiscos 🦈 #shorts",
    "visible": "public",
-   "vistas": 727,
+   "vistas": 755,
    "likes": 7,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "K6kYczfSGx8": {
+   "titulo": "Sacaron la red llena de peces… y apareció una FOCA 🦭 #shorts",
+   "visible": "public",
+   "vistas": 2,
+   "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1427,7 +1435,23 @@
   "z8bLrGBfonk": {
    "titulo": "Compró un rancho y encontró HUELLAS de dinosaurio 🦖 #shorts",
    "visible": "public",
-   "vistas": 16,
+   "vistas": 18,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "8SEbwWfa09Y": {
+   "titulo": "Una cámara oculta grabó a un LINCE salvaje jugando con una pelota 🐾 #shorts",
+   "visible": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "qOGNJHFFxlM": {
+   "titulo": "Columnas de LUZ subían al cielo de noche… y tienen explicación 😮 #shorts",
+   "visible": "private",
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
