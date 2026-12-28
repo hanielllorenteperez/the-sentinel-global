@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-28-lince-juega-pelota-finlandia",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Viral · Un lince y una pelota en Finlandia",
+  "titulo": "Una cámara oculta grabó a un LINCE salvaje jugando con una pelota 🐾",
+  "descripcion": "Una cámara trampa en el norte de Finlandia grabó a un lince salvaje empujando y persiguiendo una pelota como lo haría un gato de casa. Lo publicó el canal de YouTube Villit Naapurit (Vecinos Salvajes) y se hizo viral. ¿Juego o simple curiosidad? Cuéntanos qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #lince #viral #animales #curiosidades #naturaleza",
+  "etiquetas": [
+    "lince",
+    "Finlandia",
+    "cámara trampa",
+    "animales",
+    "vídeo viral",
+    "naturaleza",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "PetaPixel",
+    "RT",
+    "Canal de YouTube Villit Naapurit (Wild Neighbors Trail Cam Finland)"
+  ],
+  "rotulos": [
+    "VÍDEO VIRAL",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este lince salvaje juega con una pelota como un gatito.",
+      "clips": [
+        "buscar:lynx in snowy forest close up",
+        "buscar:cat playing with ball close up @una pelota"
+      ],
+      "texto": "JUEGA COMO UN GATITO",
+      "resalta": "GATITO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué hace un depredador del bosque empujando una pelota en plena noche?",
+      "clips": [
+        "buscar:night forest trail camera infrared",
+        "buscar:lynx eyes glowing night @en plena noche"
+      ],
+      "texto": "¿QUÉ HACE AHÍ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo grabó una cámara trampa en el norte de Finlandia, del canal de YouTube Vecinos Salvajes.",
+      "clips": [
+        "buscar:finland northern forest winter aerial",
+        "buscar:trail camera on tree in forest @una cámara trampa",
+        "buscar:lynx walking in snow"
+      ],
+      "texto": "CÁMARA TRAMPA",
+      "etiqueta": "VÍDEO VIRAL",
+      "lugar": "NORTE DE FINLANDIA · DIC 2026",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "En el primer vídeo, de noche, lo toca con la pata y corre detrás, igual que un gato de casa.",
+      "clips": [
+        "buscar:lynx paw close up snow",
+        "buscar:domestic cat chasing ball @un gato de casa"
+      ],
+      "texto": "COMO UN GATO DE CASA",
+      "resalta": "GATO",
+      "fuente": "PetaPixel"
+    },
+    {
+      "tipo": "frase",
+      "voz": "En otro, a plena luz del día y en color, la lleva delante de sus patas como si regateara.",
+      "clips": [
+        "buscar:lynx running in snow daylight",
+        "buscar:ball rolling on snow @la lleva delante"
+      ],
+      "texto": "COMO SI REGATEARA",
+      "resalta": "REGATEARA",
+      "musica": "reflexion",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Por qué lo hace, nadie lo ha explicado. Puede ser juego o pura curiosidad. ¿Tú qué crees? Escríbelo. Un lince salvaje, jugando como un gatito.",
+      "clips": [
+        "buscar:lynx face portrait wild",
+        "buscar:kitten playing with ball @como un gatito"
+      ],
+      "texto": "¿JUEGO O CURIOSIDAD?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

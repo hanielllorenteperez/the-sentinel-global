@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-28-pilares-luz-cielo-alaska",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Cielo · Columnas de luz sobre Alaska",
+  "titulo": "Columnas de LUZ subían al cielo de noche… y tienen explicación 😮",
+  "descripcion": "Sobre Fairbanks, en Alaska, aparecieron columnas de luz que suben de las luces de la ciudad hasta el cielo. No son ovnis ni auroras: según los meteorólogos, son cristales de hielo flotando en el aire que reflejan la luz de la ciudad. ¿Las habías visto alguna vez? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #alaska #cielo #fenomeno #curiosidades #misterio",
+  "etiquetas": [
+    "pilares de luz",
+    "Alaska",
+    "Fairbanks",
+    "fenómeno natural",
+    "cristales de hielo",
+    "cielo",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "KTVU / Fox Weather",
+    "Servicio Meteorológico Nacional de EE. UU. (Fairbanks)",
+    "Instituto Geofísico de la Universidad de Alaska Fairbanks"
+  ],
+  "rotulos": [
+    "FENÓMENO EN EL CIELO",
+    "LO QUE SE SABE",
+    "EXPLICADO"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Columnas de luz suben desde la ciudad hasta el cielo.",
+      "clips": [
+        "buscar:light pillars night sky snow city",
+        "buscar:vertical beams of light winter night @columnas de luz"
+      ],
+      "texto": "COLUMNAS DE LUZ",
+      "resalta": "LUZ",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Son focos? ¿Auroras? ¿Algo que no deberíamos ver?",
+      "clips": [
+        "buscar:aurora borealis sky green @auroras",
+        "buscar:night sky mysterious lights over town"
+      ],
+      "texto": "¿QUÉ SON?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se vieron esta semana sobre Fairbanks, en Alaska, con un frío de esos que pelan.",
+      "clips": [
+        "buscar:alaska winter town night street lights",
+        "buscar:frozen snowy street at night cold @un frío",
+        "buscar:thermometer freezing cold"
+      ],
+      "texto": "FAIRBANKS, ALASKA",
+      "etiqueta": "FENÓMENO",
+      "lugar": "FAIRBANKS · ALASKA · DIC 2026",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El Servicio Meteorológico dice que llevaban apareciendo desde principios de diciembre, pero hasta esta semana ni ellos habían logrado verlas.",
+      "clips": [
+        "buscar:weather service meteorologist screen forecast",
+        "buscar:calendar december pages @diciembre"
+      ],
+      "texto": "DESDE PRINCIPIOS DE DICIEMBRE",
+      "resalta": "DICIEMBRE",
+      "fuente": "NWS Fairbanks"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La explicación: cristales de hielo finos y planos flotando en el aire reflejan hacia arriba la luz de las farolas y de las casas. Cada columna depende de la altura y la forma de esos cristales.",
+      "clips": [
+        "buscar:ice crystals snowflakes close up macro @cristales de hielo",
+        "buscar:street lamp glowing in snowy night @las farolas",
+        "buscar:light beam rising from street lamp fog"
+      ],
+      "texto": "CRISTALES DE HIELO",
+      "resalta": "HIELO",
+      "musica": "reflexion",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Solo salen cuando hace mucho, mucho frío. ¿Las habías visto alguna vez? Escríbelo. Columnas de luz que suben al cielo.",
+      "clips": [
+        "buscar:light pillars aurora night sky winter",
+        "buscar:person watching night sky snow @las habías visto"
+      ],
+      "texto": "¿LAS HABÍAS VISTO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
