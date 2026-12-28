@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-28-triceratops-willard-gigante",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Willard, el tricerátops gigante",
+  "titulo": "Este TRICERÁTOPS pesaba como dos elefantes y tenía HERIDAS 🦖",
+  "descripcion": "Willard, un esqueleto de tricerátops hallado en un rancho de Dakota del Norte, es uno de los más grandes documentados: unos 8,5 metros y entre 10,6 y 13,3 toneladas según el estudio. Y su esqueleto muestra una lesión y una vértebra deforme. ¿Qué le pasó? Cuéntanos qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #dinosaurios #triceratops #paleontologia #curiosidades",
+  "etiquetas": [
+    "tricerátops",
+    "Willard",
+    "dinosaurio",
+    "Dakota del Norte",
+    "paleontología",
+    "fósil",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "Sci.News",
+    "Pensoft",
+    "Mirage News",
+    "Swiss Journal of Palaeontology"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este tricerátops pesaba como dos elefantes.",
+      "clips": [
+        "buscar:triceratops skeleton museum close up",
+        "buscar:elephant walking savanna @dos elefantes"
+      ],
+      "texto": "COMO DOS ELEFANTES",
+      "resalta": "ELEFANTES",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo era de grande un dinosaurio capaz de plantarle cara a un tiranosaurio?",
+      "clips": [
+        "buscar:dinosaur skull fossil museum",
+        "buscar:tyrannosaurus skeleton museum @un tiranosaurio"
+      ],
+      "texto": "¿CUÁNTO MEDÍA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama Willard. Apareció en un rancho de Dakota del Norte y hoy se exhibe en un museo de Suiza.",
+      "clips": [
+        "buscar:north dakota badlands landscape aerial",
+        "buscar:ranch prairie fence sunset @un rancho",
+        "buscar:museum dinosaur skeleton hall @un museo"
+      ],
+      "texto": "SE LLAMA WILLARD",
+      "etiqueta": "HALLAZGO",
+      "lugar": "DAKOTA DEL NORTE · EE. UU."
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según el estudio, medía unos ocho metros y medio y pesaba entre diez y trece toneladas.",
+      "clips": [
+        "buscar:triceratops skeleton full body museum",
+        "buscar:scientist measuring fossil bone @medía unos ocho metros"
+      ],
+      "texto": "8,5 METROS",
+      "fuente": "Swiss Journal of Palaeontology",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y había algo más. Su esqueleto muestra una lesión en la cadera y una vértebra deforme.",
+      "clips": [
+        "buscar:fossil vertebra bone close up",
+        "buscar:paleontologist examining fossil @una vértebra deforme"
+      ],
+      "texto": "UNA VÉRTEBRA DEFORME",
+      "resalta": "DEFORME",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Qué le pasó, aún no se sabe. Los científicos lo seguirán estudiando en los próximos meses.",
+      "clips": [
+        "buscar:paleontologist brushing fossil bone",
+        "buscar:3d scanning fossil laboratory @Los científicos"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO",
+      "musica": "reflexion",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Una pelea, una caída o una enfermedad? Tú qué crees, escríbelo. Un tricerátops que pesaba como dos elefantes.",
+      "clips": [
+        "buscar:triceratops model horns close up",
+        "buscar:two elephants walking together @dos elefantes"
+      ],
+      "texto": "¿PELEA O ENFERMEDAD?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
