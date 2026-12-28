@@ -402,3 +402,6 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-27 08:12 UTC · 2026-12-27-galaxia-centro-gira-de-lado · ✅ subido a YouTube · run 52078796249
 - 2026-12-27 08:12 UTC · 2026-12-27-huellas-dinosaurio-rancho-texas · ✅ subido a YouTube · run 52078796249
 - 2026-12-27 16:04 UTC · 2026-12-27-foca-red-pescadores-estambul · ❌ falló el montaje (mirar el run) · run 52134630540
+- 2026-12-28 08:19 UTC · 2026-12-27-foca-red-pescadores-estambul · ✅ subido a YouTube · run 52253235831
+- 2026-12-28 08:19 UTC · 2026-12-28-lince-juega-pelota-finlandia · ✅ subido a YouTube · run 52253235831
+- 2026-12-28 08:19 UTC · 2026-12-28-pilares-luz-cielo-alaska · ✅ subido a YouTube · run 52253235831
