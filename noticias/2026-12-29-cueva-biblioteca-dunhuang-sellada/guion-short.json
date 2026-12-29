@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-29-cueva-biblioteca-dunhuang-sellada",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Misterio · La cueva sellada de Dunhuang",
+  "titulo": "Sellaron una CUEVA con 60.000 manuscritos y no dijeron por qué 📜",
+  "descripcion": "En China, un monje abrió en 1900 una cueva tapiada llena de manuscritos: unos 60.000. Nadie sabía cuándo ni por qué la cerraron. Un nuevo estudio con carbono 14, publicado en PNAS, la fecha entre los años 1002 y 1022. El motivo exacto sigue sin saberse. ¿Tú qué crees? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #misterio #historia #china #arqueologia #curiosidades",
+  "etiquetas": [
+    "Dunhuang",
+    "cueva de la biblioteca",
+    "manuscritos",
+    "China",
+    "arqueología",
+    "misterio",
+    "carbono 14",
+    "shorts"
+  ],
+  "fuentes": [
+    "Xinhua",
+    "EFE / El Espectador",
+    "Infobae",
+    "PNAS (Guo, Pollard et al.)"
+  ],
+  "rotulos": [
+    "MISTERIO RESUELTO A MEDIAS",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Taparon esta cueva con 60.000 manuscritos dentro.",
+      "clips": [
+        "buscar:ancient cave sealed wall dark",
+        "buscar:old manuscripts stacked scrolls @manuscritos"
+      ],
+      "texto": "60.000 MANUSCRITOS",
+      "resalta": "60.000",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién la selló y por qué nadie volvió a abrirla durante 900 años?",
+      "clips": [
+        "buscar:brick wall cave entrance desert",
+        "buscar:ancient chinese scroll unrolling @nadie volvió a abrirla"
+      ],
+      "texto": "¿POR QUÉ LA SELLARON?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Está en Dunhuang, en China. Un monje la abrió por casualidad en el año 1900.",
+      "clips": [
+        "buscar:dunhuang mogao caves desert china aerial",
+        "buscar:chinese monk old temple @un monje",
+        "buscar:buddhist cave murals painted wall"
+      ],
+      "texto": "DUNHUANG, CHINA",
+      "etiqueta": "HALLAZGO",
+      "lugar": "DUNHUANG · CHINA · AÑO 1900",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Dentro había textos, pinturas y telas de hace mil años. Y nadie sabía cuándo la habían cerrado.",
+      "clips": [
+        "buscar:ancient silk painting close up",
+        "buscar:old handwritten chinese text close up @textos",
+        "buscar:dusty ancient books archive"
+      ],
+      "texto": "NADIE SABÍA CUÁNDO",
+      "resalta": "CUÁNDO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Ahora un estudio con carbono 14 lo fecha entre los años 1002 y 1022.",
+      "clips": [
+        "buscar:radiocarbon dating laboratory sample",
+        "buscar:scientist microscope laboratory @carbono 14"
+      ],
+      "texto": "AÑO 1002–1022",
+      "fuente": "PNAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Coincide con la caída de un reino budista cercano. Pero por qué la cerraron, nadie lo sabe.",
+      "clips": [
+        "buscar:silk road desert caravan ancient",
+        "buscar:buddhist statue cave dark @un reino budista",
+        "buscar:sealed door ancient stone"
+      ],
+      "texto": "NADIE LO SABE",
+      "resalta": "NADIE",
+      "musica": "reflexion",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: miedo a una invasión o un secreto? Escríbelo. Una cueva tapiada con 60.000 manuscritos.",
+      "clips": [
+        "buscar:ancient cave sealed wall dark night",
+        "buscar:old manuscripts stacked scrolls candle @60.000 manuscritos"
+      ],
+      "texto": "¿MIEDO O SECRETO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
