@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-30-dinosaurio-armadura-utah",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Crosspelta, el dinosaurio acorazado",
+  "titulo": "Un DINOSAURIO con armadura de placas que nadie conocía 🦖",
+  "descripcion": "Paleontólogos de Utah acaban de dar nombre a Crosspelta deblieuxi, un dinosaurio acorazado de hace unos 142 millones de años. Sus fósiles son de al menos tres individuos, adultos y un juvenil. ¿Por qué aparecieron juntos? Aún no se sabe. Cuéntanos qué crees en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #dinosaurios #paleontologia #utah #curiosidades",
+  "etiquetas": ["dinosaurio", "Crosspelta", "Utah", "anquilosaurio", "paleontología", "fósil", "curiosidades", "shorts"],
+  "fuentes": ["Sci.News", "ABC4 Utah", "Geology of the Intermountain West", "The Intelligent"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este dinosaurio iba cubierto de placas como una armadura.",
+      "clips": ["buscar:ankylosaurus armored dinosaur model close up", "buscar:fossil armor plates bone close up @de placas"],
+      "texto": "CUBIERTO DE PLACAS",
+      "resalta": "PLACAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Y si te digo que ni siquiera tenía nombre hasta ahora?",
+      "clips": ["buscar:paleontologist brushing fossil bone", "buscar:museum dinosaur skeleton hall @tenía nombre"],
+      "texto": "¿NI SIQUIERA TENÍA NOMBRE?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama Crosspelta. Sus fósiles salieron del desierto del este de Utah y tienen unos ciento cuarenta y dos millones de años.",
+      "clips": ["buscar:utah desert canyon aerial", "buscar:desert rock layers fossil dig @fósiles", "buscar:dinosaur fossil excavation @ciento cuarenta y dos millones de años"],
+      "texto": "SE LLAMA CROSSPELTA",
+      "etiqueta": "HALLAZGO",
+      "lugar": "ESTE DE UTAH · EE. UU."
+    },
+    {
+      "tipo": "numero",
+      "voz": "No es un solo esqueleto. Los restos son de al menos tres individuos, adultos y un juvenil.",
+      "clips": ["buscar:dinosaur bones fossil quarry close up", "buscar:scientist examining fossil bone @un juvenil"],
+      "texto": "AL MENOS TRES INDIVIDUOS",
+      "fuente": "Sci.News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según los autores, es el anquilosaurio más antiguo bien identificado del Cretácico de Norteamérica.",
+      "clips": ["buscar:armored dinosaur illustration cretaceous", "buscar:paleontologist laboratory fossil @más antiguo"],
+      "texto": "MÁS ANTIGUO",
+      "resalta": "ANTIGUO",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Por qué aparecieron tres juntos, aún no se sabe. Es una pista, no una prueba de que vivieran en grupo.",
+      "clips": ["buscar:fossil bones in rock close up", "buscar:dinosaur herd walking animation @vivieran en grupo"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Una manada o una trampa del terreno? Escríbelo. Y recuerda: iba cubierto de placas como una armadura.",
+      "clips": ["buscar:dinosaur skeleton museum close up", "buscar:armor plates bone texture close up @cubierto de placas"],
+      "texto": "¿UNA MANADA O UNA TRAMPA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
