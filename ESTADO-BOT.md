@@ -419,3 +419,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-28 16:10 UTC · 2026-12-28-triceratops-willard-gigante · ✅ subido a YouTube · run 52332399982
 - 2026-12-29 08:09 UTC · 2026-12-29-cueva-biblioteca-dunhuang-sellada · ✅ subido a YouTube · run 52478116399
 - 2026-12-30 00:08 UTC · 2026-12-30-dinosaurio-armadura-utah · ✅ subido a YouTube · run 52642207708
+- 2026-12-30 08:13 UTC · 2026-12-30-hormigas-zombi-diez-meses · ✅ subido a YouTube · run 52708236118
+- 2026-12-30 08:13 UTC · 2026-12-30-templo-dos-puertas-grecia · ✅ subido a YouTube · run 52708236118
