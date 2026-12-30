@@ -1,0 +1,109 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Hormigas zombi de Borneo",
+  "titulo": "Esta HORMIGA lleva 10 meses muerta… y sigue agarrada 🐜",
+  "descripcion": "Un estudio en la selva de Borneo (Malasia) siguió durante diez meses a las hormigas «zombi» matadas por el hongo que inspiró The Last of Us: muchas seguían aferradas a las plantas al final. Aún no se sabe si el hongo sigue vivo todo ese tiempo. ¿Qué te parece? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #hormigazombi #naturaleza #curiosidades #misterio",
+  "etiquetas": [
+    "hormiga zombi",
+    "hongo",
+    "Borneo",
+    "Malasia",
+    "naturaleza",
+    "curiosidades",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Phys.org",
+    "ScienceDaily",
+    "PeerJ",
+    "The Brighter Side of News"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta hormiga lleva diez meses muerta. Y sigue agarrada.",
+      "clips": [
+        "buscar:ant on green leaf macro",
+        "buscar:dead insect on leaf close up @sigue agarrada"
+      ],
+      "texto": "DIEZ MESES MUERTA",
+      "resalta": "MUERTA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede un cadáver aguantar casi un año colgado de una hoja?",
+      "clips": [
+        "buscar:ant climbing plant stem macro",
+        "buscar:leaf hanging in rainforest close up @colgado de una hoja"
+      ],
+      "texto": "¿CÓMO PUEDE UN CADÁVER?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es una hormiga zombi, víctima del hongo que inspiró The Last of Us. Un equipo la estudió en la selva de Borneo, en Malasia.",
+      "clips": [
+        "buscar:fungus growing on insect macro",
+        "buscar:tropical rainforest canopy aerial @la selva de Borneo",
+        "buscar:jungle forest floor leaves close up @Malasia"
+      ],
+      "texto": "HORMIGA ZOMBI",
+      "etiqueta": "HALLAZGO",
+      "lugar": "BORNEO · MALASIA"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los científicos volvieron siete veces a contar cadáveres en tres parcelas del bosque. Y las hormigas seguían allí al menos diez meses.",
+      "clips": [
+        "buscar:scientist walking in rainforest",
+        "buscar:researcher counting insects on plants @tres parcelas del bosque",
+        "buscar:ants on leaf macro @las hormigas seguían allí"
+      ],
+      "texto": "AL MENOS DIEZ MESES",
+      "fuente": "PeerJ"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y duraban más que otros bichos infectados por hongos.",
+      "clips": [
+        "buscar:insect covered in fungus macro",
+        "buscar:mushroom fungus growing on wood close up @por hongos"
+      ],
+      "texto": "DURABAN MÁS",
+      "resalta": "MÁS",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo que aún no se sabe es si el hongo sigue vivo y soltando esporas todos esos meses.",
+      "clips": [
+        "buscar:fungus spores cloud macro",
+        "buscar:microscope fungus @soltando esporas"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Un cadáver que sigue trabajando para el hongo? Escríbelo. Y recuerda: lleva diez meses muerta y sigue agarrada.",
+      "clips": [
+        "buscar:ant close up dark forest",
+        "buscar:dead ant on leaf macro @sigue agarrada"
+      ],
+      "texto": "¿SIGUE TRABAJANDO PARA EL HONGO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-30-hormigas-zombi-diez-meses",
+  "formato": "short"
+}

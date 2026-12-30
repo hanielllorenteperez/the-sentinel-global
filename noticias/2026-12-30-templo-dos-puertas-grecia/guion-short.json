@@ -1,0 +1,109 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Templo arcaico de Tenea",
+  "titulo": "Un TEMPLO griego con DOS puertas: nadie sabe por qué 🏛️",
+  "descripcion": "Arqueólogos han sacado a la luz en Tenea (Corintia, Grecia) un templo arcaico con una doble puerta en la fachada, algo poco habitual. Aún no se sabe a qué dios estaba dedicado ni por qué tenía dos entradas. ¿Tú qué crees? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #grecia #arqueologia #templo #misterio",
+  "etiquetas": [
+    "templo griego",
+    "Tenea",
+    "Grecia",
+    "arqueología",
+    "hallazgo",
+    "misterio",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "Archaeology Magazine",
+    "Greek City Times",
+    "HeritageDaily",
+    "Archaeology Mag (archaeologymag.com)"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este templo griego tenía dos puertas. Casi todos tenían una sola.",
+      "clips": [
+        "buscar:ancient greek temple ruins columns",
+        "buscar:ancient stone doorway ruins close up @dos puertas"
+      ],
+      "texto": "DOS PUERTAS",
+      "resalta": "DOS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué dos entradas en un templo arcaico?",
+      "clips": [
+        "buscar:ancient greek ruins archaeological site",
+        "buscar:archaeologist excavating stone wall @dos entradas"
+      ],
+      "texto": "¿POR QUÉ DOS ENTRADAS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Han sacado a la luz un templo arcaico en Tenea, en la región griega de Corintia. El Ministerio de Cultura lo anunció el 28 de diciembre.",
+      "clips": [
+        "buscar:greece archaeological excavation aerial",
+        "buscar:ancient greek temple foundations stones @un templo arcaico",
+        "buscar:greece countryside olive hills @Corintia"
+      ],
+      "texto": "TEMPLO ARCAICO",
+      "etiqueta": "HALLAZGO",
+      "lugar": "TENEA · CORINTIA · GRECIA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Es el primer templo arcaico excavado en esa zona.",
+      "clips": [
+        "buscar:archaeologists brushing ancient stones",
+        "buscar:ancient temple wall stones close up @primer templo arcaico"
+      ],
+      "texto": "PRIMER TEMPLO ARCAICO",
+      "resalta": "PRIMER",
+      "fuente": "Ministerio de Cultura de Grecia"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Junto a él apareció un edificio romano y un cementerio romano con ciento dieciséis tumbas.",
+      "clips": [
+        "buscar:roman ruins marble wall archaeology",
+        "buscar:ancient grave excavation archaeologists @un cementerio romano",
+        "buscar:ancient tombs stones close up @ciento dieciséis tumbas"
+      ],
+      "texto": "CIENTO DIECISÉIS TUMBAS",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "A qué dios estaba dedicado, aún no se sabe. Y por qué tenía dos puertas, tampoco.",
+      "clips": [
+        "buscar:ancient greek statue god marble close up",
+        "buscar:old stone doorway shadows @dos puertas"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Una puerta para entrar y otra para salir? Escríbelo. Y recuerda: este templo tenía dos puertas.",
+      "clips": [
+        "buscar:ancient greek temple sunset ruins",
+        "buscar:ancient doorway ruins stone @dos puertas"
+      ],
+      "texto": "¿UNA PUERTA PARA ENTRAR?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-30-templo-dos-puertas-grecia",
+  "formato": "short"
+}
