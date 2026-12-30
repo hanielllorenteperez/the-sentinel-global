@@ -1,0 +1,69 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Palacio nazarí junto a la Alhambra",
+  "titulo": "Un PLANO de 1924 señalaba un palacio oculto junto a la Alhambra 🏰",
+  "descripcion": "Un viejo plano de 1924 intrigaba a los arqueólogos desde hace décadas. Ahora las excavaciones del Patronato de la Alhambra han sacado a la luz los restos de un posible palacio nazarí en el Cerro del Sol. Aún falta confirmar a quién pertenecía. ¿Qué crees tú? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #alhambra #granada #arqueologia #misterio",
+  "etiquetas": ["Alhambra", "Granada", "palacio nazarí", "arqueología", "Cerro del Sol", "historia", "misterio", "shorts"],
+  "fuentes": ["Infobae", "El Debate", "Moncloa", "Türkiye Today"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un palacio llevaba siglos escondido junto a la Alhambra.",
+      "clips": ["buscar:Alhambra Granada palace aerial", "buscar:ancient stone ruins excavation close up @escondido"],
+      "texto": "UN PALACIO ESCONDIDO",
+      "resalta": "ESCONDIDO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo pudo pasar inadvertido tanto tiempo, a pocos pasos de uno de los monumentos más visitados de España?",
+      "clips": ["buscar:Alhambra tourists courtyard", "buscar:Granada Spain hill view @de España"],
+      "texto": "¿CÓMO PASÓ INADVERTIDO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Las excavaciones del Patronato de la Alhambra, en el Cerro del Sol, han sacado a la luz los restos de un posible palacio nazarí.",
+      "clips": ["buscar:archaeologists excavating walls brushing", "buscar:old stone foundation archaeology site @en el Cerro del Sol", "buscar:Alhambra red walls sunset @palacio nazarí"],
+      "texto": "POSIBLE PALACIO NAZARÍ",
+      "etiqueta": "HALLAZGO",
+      "lugar": "GRANADA · DIC 2026",
+      "fuente": "Infobae"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La pista era un plano de 1924, con unas líneas a lápiz que intrigaban a los expertos desde hace décadas.",
+      "clips": ["buscar:old map pencil lines close up @un plano de 1924", "buscar:vintage blueprint paper desk @líneas a lápiz"],
+      "texto": "UN PLANO DE 1924",
+      "resalta": "1924",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Según los medios, pudo levantarse en tiempos de Muhamad V, hacia el siglo catorce, y sería parte de una almunia, una finca real de recreo.",
+      "clips": ["buscar:Nasrid palace courtyard water pool @una finca real", "buscar:Alhambra Court of the Lions detail", "buscar:medieval garden fountain Spain"],
+      "texto": "SIGLO CATORCE",
+      "fuente": "Moncloa"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo que aún no se sabe es si perteneció a la familia real. Eso se investigará durante tres años.",
+      "clips": ["buscar:archaeologist notebook excavation site", "buscar:ancient wall ruins evening light @durante tres años"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿De quién era este palacio? Escríbelo. Y recuerda: llevaba siglos escondido junto a la Alhambra.",
+      "clips": ["buscar:Alhambra night illuminated", "buscar:ruins stone arch dusk @escondido junto a la Alhambra"],
+      "texto": "¿DE QUIÉN ERA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-30-palacio-nazari-plano-1924",
+  "formato": "short"
+}

@@ -1,0 +1,69 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Jaguar «Seis» en Arizona",
+  "titulo": "Un JAGUAR nuevo apareció en Arizona… y nadie sabe de dónde 🐆",
+  "descripcion": "Una cámara escondida en el sur de Arizona fotografió el 21 de diciembre a un jaguar joven que nunca se había visto allí. Lo llamaron «Seis». Es el tercero en menos de 18 meses y aún no se sabe de dónde viene. ¿Qué crees tú? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #jaguar #arizona #naturaleza #misterio",
+  "etiquetas": ["jaguar", "Arizona", "cámara trampa", "felino", "naturaleza", "curiosidades", "misterio", "shorts"],
+  "fuentes": ["Tucson.com", "CBS News", "AP (vía Local 10)", "Latin Times"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un jaguar acaba de aparecer donde no debería.",
+      "clips": ["buscar:jaguar walking forest close up", "buscar:jaguar eyes night camera @donde no debería"],
+      "texto": "UN JAGUAR NUEVO",
+      "resalta": "NUEVO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿De dónde salió este gran felino que nadie había visto nunca en Arizona?",
+      "clips": ["buscar:jaguar stalking jungle", "buscar:desert mountains Arizona landscape @en Arizona"],
+      "texto": "¿DE DÓNDE SALIÓ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Una cámara escondida lo fotografió el 21 de diciembre en el sur de Arizona. Es un macho joven y el lugar exacto se mantiene en secreto.",
+      "clips": ["buscar:trail camera on tree in desert", "buscar:wildlife camera trap night footage @Una cámara escondida", "buscar:southern Arizona canyon aerial @el sur de Arizona"],
+      "texto": "MACHO JOVEN",
+      "etiqueta": "HALLAZGO",
+      "lugar": "SUR DE ARIZONA · 21 DIC 2026",
+      "fuente": "Tucson.com"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los investigadores de la Universidad de Arizona lo llamaron «Seis». Es el tercer jaguar en menos de dieciocho meses.",
+      "clips": ["buscar:scientist looking at camera photos laptop", "buscar:jaguar rosettes fur close up @«Seis»", "buscar:jaguar portrait slow motion @tercer jaguar"],
+      "texto": "TERCERO EN 18 MESES",
+      "fuente": "CBS News"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Al principio creyeron que era Cinco, otro jaguar de la zona. Pero las manchas de su piel lo delataron: era distinto.",
+      "clips": ["buscar:jaguar spots fur macro @las manchas de su piel", "buscar:big cat resting branch"],
+      "texto": "LAS MANCHAS LO DELATARON",
+      "resalta": "DELATARON",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo que aún no se sabe es de dónde llegó. Y sin hembras, no habrá jaguares viviendo allí de forma permanente.",
+      "clips": ["buscar:jaguar walking river jungle", "buscar:two jaguars forest @sin hembras"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Crees que se quedará en Arizona? Escríbelo. Y recuerda: un jaguar acaba de aparecer donde no debería.",
+      "clips": ["buscar:jaguar face close up dark", "buscar:jaguar eyes glowing night @un jaguar acaba de aparecer"],
+      "texto": "¿SE QUEDARÁ EN ARIZONA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-30-jaguar-seis-arizona",
+  "formato": "short"
+}
