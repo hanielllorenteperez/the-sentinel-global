@@ -413,3 +413,4 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-28 08:19 UTC · 2026-12-28-pilares-luz-cielo-alaska · ✅ subido a YouTube · run 52253235831
 - 2026-12-28 16:10 UTC · 2026-12-28-triceratops-willard-gigante · ✅ subido a YouTube · run 52332399982
 - 2026-12-29 08:09 UTC · 2026-12-29-cueva-biblioteca-dunhuang-sellada · ✅ subido a YouTube · run 52478116399
+- 2026-12-30 00:08 UTC · 2026-12-30-dinosaurio-armadura-utah · ✅ subido a YouTube · run 52642207708
