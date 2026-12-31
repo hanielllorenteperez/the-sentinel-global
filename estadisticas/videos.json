@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-31T06:30:30Z",
+ "leido": "2026-12-31T17:15:25Z",
  "canal": {
   "nombre": "The Sentinel Global",
   "suscriptores": 30,
   "suscriptores_ocultos": false,
-  "vistas": 34221,
-  "videos": 196
+  "vistas": 34290,
+  "videos": 199
  },
  "videos": {
   "UHxUkpv53qo": {
@@ -1459,7 +1459,7 @@
   "KQsj014v7oQ": {
    "titulo": "Este TRICERÁTOPS pesaba como dos elefantes y tenía HERIDAS 🦖 #shorts",
    "visible": "public",
-   "vistas": 11,
+   "vistas": 12,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1483,7 +1483,7 @@
   "F730VYlYhS4": {
    "titulo": "Esta HORMIGA lleva 10 meses muerta… y sigue agarrada 🐜 #shorts",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1491,7 +1491,7 @@
   "pYz6tn4ZI-o": {
    "titulo": "Un JAGUAR nuevo apareció en Arizona… y nadie sabe de dónde 🐆 #shorts",
    "visible": "public",
-   "vistas": 22,
+   "vistas": 32,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1507,7 +1507,15 @@
   "J8gyCLrmNy4": {
    "titulo": "Un TEMPLO griego con DOS puertas: nadie sabe por qué 🏛️ #shorts",
    "visible": "public",
-   "vistas": 10,
+   "vistas": 9,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "E8v8ulYfMdA": {
+   "titulo": "Este BARCO de madera sale de la arena… ¿cuántos siglos tiene? ⚓ #shorts",
+   "visible": "public",
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1515,7 +1523,7 @@
   "LNBVjSAAHJk": {
    "titulo": "Un ANIMAL que nunca se vio en Tailandia salió en una cámara 🦝 #shorts",
    "visible": "public",
-   "vistas": 27,
+   "vistas": 32,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1523,6 +1531,30 @@
   "ZdkKmZZ8jeo": {
    "titulo": "Le borraron la CARA a este dios… y lo usaron de tapa de tumba 🌙 #shorts",
    "visible": "public",
+   "vistas": 3,
+   "likes": 1,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "cUSeIAlJIE8": {
+   "titulo": "Un LEOPARDO DE LAS NIEVES con collar se acerca a la cámara 🐆 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "vu7fJhWTYVQ": {
+   "titulo": "Hundido en 1953, este BARCO aún suelta petróleo… y +500 aves lo pagan 🛢️ #shorts",
+   "visible": "public",
+   "vistas": 2,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "mZI1dBMKqw4": {
+   "titulo": "Una SERPIENTE de piedra de 1.000 años apareció bajo unas obras 🐍 #shorts",
+   "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
