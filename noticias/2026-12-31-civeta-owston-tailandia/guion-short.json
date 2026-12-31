@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-31-civeta-owston-tailandia",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Civeta de Owston en Tailandia",
+  "titulo": "Un ANIMAL que nunca se vio en Tailandia salió en una cámara 🦝",
+  "descripcion": "Una cámara trampa fotografió en el norte de Tailandia a la civeta de Owston, un animal en peligro que nunca se había registrado en ese país. Se anunció el 23 de diciembre y aún no se sabe cuántas hay. ¿Qué crees que más se esconde en ese bosque? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #civeta #tailandia #naturaleza #misterio",
+  "etiquetas": ["civeta de Owston", "Tailandia", "cámara trampa", "animal en peligro", "naturaleza", "curiosidades", "misterio", "shorts"],
+  "fuentes": ["Khaosod English", "Thai PBS World", "Greek Reporter", "Thai Post"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este animal nunca había aparecido en Tailandia. Hasta ahora.",
+      "clips": ["buscar:civet walking forest night close up", "buscar:wildlife camera trap night animal eyes @nunca había aparecido"],
+      "texto": "NUNCA HABÍA APARECIDO",
+      "resalta": "NUNCA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué animal es este, que nadie había fotografiado en el país?",
+      "clips": ["buscar:civet climbing tree night", "buscar:thailand jungle mountains aerial @en el país"],
+      "texto": "¿QUÉ ANIMAL ES?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es la civeta de Owston. Una cámara trampa la grabó en el bosque de Doi Phu Kha, en la provincia de Nan, al norte de Tailandia.",
+      "clips": ["buscar:trail camera on tree in tropical forest", "buscar:camera trap footage mammal night forest @Una cámara trampa", "buscar:northern thailand forest hills mist @Doi Phu Kha"],
+      "texto": "CIVETA DE OWSTON",
+      "etiqueta": "HALLAZGO",
+      "lugar": "NAN, TAILANDIA · DIC 2026",
+      "fuente": "Khaosod English"
+    },
+    {
+      "tipo": "numero",
+      "voz": "WWF Tailandia y el departamento de parques nacionales lo anunciaron el 23 de diciembre, tras tres años de vigilancia con cámaras.",
+      "clips": ["buscar:biologist checking camera trap forest", "buscar:wildlife researchers jungle tropical @tras tres años", "buscar:camera trap installed tree close up @vigilancia con cámaras"],
+      "texto": "TRES AÑOS DE VIGILANCIA",
+      "fuente": "Thai PBS World"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según los reportes, hasta ahora solo se conocía en Vietnam, Laos y el sur de China. Y está en peligro de extinción.",
+      "clips": ["buscar:civet portrait forest slow motion", "buscar:endangered animal jungle night @en peligro de extinción"],
+      "texto": "EN PELIGRO DE EXTINCIÓN",
+      "resalta": "PELIGRO",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo que aún no se sabe es cuántas hay. Los equipos seguirán estudiando dónde vive.",
+      "clips": ["buscar:dense rainforest canopy fog", "buscar:animal footprints mud forest @dónde vive"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué más crees que se esconde en ese bosque? Escríbelo. Porque este animal nunca había aparecido en Tailandia.",
+      "clips": ["buscar:forest night eyes glowing dark", "buscar:civet face close up night @nunca había aparecido"],
+      "texto": "¿QUÉ MÁS SE ESCONDE?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

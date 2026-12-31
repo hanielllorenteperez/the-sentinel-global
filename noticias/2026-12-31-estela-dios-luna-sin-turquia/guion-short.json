@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-31-estela-dios-luna-sin-turquia",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Estela del dios lunar Sin",
+  "titulo": "Le borraron la CARA a este dios… y lo usaron de tapa de tumba 🌙",
+  "descripcion": "Una estela de piedra de unos 1.800 años, hallada en Diyarbakır (Turquía), muestra al dios lunar Sin con la cara cincelada. Se usó como tapa de una tumba. Quién la borró y por qué, aún no se sabe. ¿Tú qué crees que pasó? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #arqueologia #turquia #historia #misterio",
+  "etiquetas": ["dios lunar Sin", "estela", "Diyarbakır", "Turquía", "arqueología", "historia", "misterio", "shorts"],
+  "fuentes": ["HeritageDaily", "Greek Reporter", "Türkiye Today", "revista Adalya"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Alguien le borró la cara a este dios.",
+      "clips": ["buscar:ancient stone relief carved face close up", "buscar:weathered stone sculpture museum @a este dios"],
+      "texto": "LE BORRÓ LA CARA",
+      "resalta": "CARA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Quién era este dios, y por qué acabó tapando una tumba?",
+      "clips": ["buscar:crescent moon night sky", "buscar:ancient stone tomb cover excavation @una tumba"],
+      "texto": "¿QUIÉN ERA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es una estela de piedra de unos 1.800 años, hallada en el túmulo de Gre Fılla, en Diyarbakır, Turquía. Mide casi noventa centímetros.",
+      "clips": ["buscar:limestone stele ancient carving close up", "buscar:archaeological mound excavation turkey @en el túmulo", "buscar:archaeology museum display ancient artifact @Mide casi noventa centímetros"],
+      "texto": "UNOS 1.800 AÑOS",
+      "etiqueta": "HALLAZGO",
+      "lugar": "DIYARBAKIR, TURQUÍA · DIC 2026",
+      "fuente": "HeritageDaily"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Los investigadores la identificaron como Sin, el dios lunar de Mesopotamia. No tiene inscripción: lo delatan dos medias lunas.",
+      "clips": ["buscar:archaeologist examining stone relief", "buscar:crescent moon close up night @dos medias lunas", "buscar:ancient mesopotamia relief carving @Mesopotamia"],
+      "texto": "DOS MEDIAS LUNAS",
+      "fuente": "Greek Reporter"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según el estudio, es solo la segunda imagen de Sin con forma humana de la época romana. Y la usaron como tapa de una tumba.",
+      "clips": ["buscar:ancient grave stone cover excavation", "buscar:old stone tomb dark cemetery @tapa de una tumba"],
+      "texto": "TAPA DE UNA TUMBA",
+      "resalta": "TUMBA",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Tenía la cara cincelada, al parecer a propósito. Quién lo hizo, y por qué, aún no se sabe.",
+      "clips": ["buscar:chisel carving stone hammer close up @cincelada", "buscar:worn ancient statue face damaged"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que pasó? Escríbelo. Y recuerda: alguien le borró la cara a este dios.",
+      "clips": ["buscar:full moon dark sky clouds", "buscar:ancient carved face stone dark @le borró la cara"],
+      "texto": "¿QUÉ PASÓ?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
