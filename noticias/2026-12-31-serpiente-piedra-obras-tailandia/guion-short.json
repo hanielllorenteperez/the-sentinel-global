@@ -1,0 +1,121 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Dintel jemer de Krishna",
+  "titulo": "Una SERPIENTE de piedra de 1.000 años apareció bajo unas obras 🐍",
+  "descripcion": "Una constructora que limpiaba un terreno en Nakhon Ratchasima (Tailandia) tocó los cimientos de un templo jemer. Dentro había un dintel de unos mil años con Krishna sometiendo al rey serpiente Kaliya. ¿Debería pararse una obra por un hallazgo así? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #arqueologia #tailandia #jemer #misterio",
+  "etiquetas": [
+    "dintel jemer",
+    "Krishna",
+    "Kaliya",
+    "Tailandia",
+    "arqueología",
+    "Nakhon Ratchasima",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "Khaosod English",
+    "Archaeology Magazine",
+    "HeritageDaily",
+    "The Archaeologist"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Debajo de unas obras apareció una serpiente de piedra.",
+      "clips": [
+        "buscar:stone carving serpent ancient temple close up",
+        "buscar:excavator digging construction site @unas obras"
+      ],
+      "texto": "SERPIENTE DE PIEDRA",
+      "resalta": "SERPIENTE",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué escena esconde esta piedra tallada hace unos mil años?",
+      "clips": [
+        "buscar:ancient stone relief carving close up",
+        "buscar:khmer temple ruins stone @esta piedra tallada"
+      ],
+      "texto": "¿QUÉ ESCENA ESCONDE?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Una constructora limpiaba un terreno para viviendas en Nakhon Ratchasima, Tailandia, y tocó los cimientos de un templo jemer.",
+      "clips": [
+        "buscar:construction site bulldozer land clearing",
+        "buscar:archaeologists excavating temple foundations @los cimientos",
+        "buscar:Thailand countryside aerial @Tailandia"
+      ],
+      "texto": "TEMPLO JEMER",
+      "etiqueta": "HALLAZGO",
+      "lugar": "NAKHON RATCHASIMA · TAILANDIA",
+      "fuente": "Khaosod English"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La piedra es un dintel, la viga que corona una puerta. Muestra a Krishna sometiendo a Kaliya, el rey de las serpientes.",
+      "clips": [
+        "buscar:ancient stone lintel temple door",
+        "buscar:cobra snake hood close up @Kaliya",
+        "buscar:hindu deity stone sculpture @Krishna"
+      ],
+      "texto": "SOMETIENDO A KALIYA",
+      "resalta": "KALIYA",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es de estilo Baphuon, del siglo once. Unos mil años.",
+      "clips": [
+        "buscar:angkor ancient stone temple old",
+        "buscar:archaeologist brushing stone artifact @siglo once"
+      ],
+      "texto": "UNOS MIL AÑOS",
+      "fuente": "Archaeology Magazine"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Según el Bhagavata Purana, Krishna bailó sobre sus cabezas hasta que la serpiente se rindió.",
+      "clips": [
+        "buscar:king cobra rearing close up",
+        "buscar:hindu dance statue stone @bailó sobre sus cabezas"
+      ],
+      "texto": "BAILÓ SOBRE SUS CABEZAS",
+      "resalta": "CABEZAS",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Ya está en el museo nacional Maha Viravong. Quién lo encargó, aún no se sabe.",
+      "clips": [
+        "buscar:museum display ancient stone artifact",
+        "buscar:museum curator examining artifact @Quién lo encargó"
+      ],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Debería pararse una obra por un hallazgo así? Escríbelo. Porque debajo de unas obras apareció una serpiente de piedra.",
+      "clips": [
+        "buscar:stone serpent carving dark close up",
+        "buscar:construction site sunset machinery @unas obras"
+      ],
+      "texto": "¿PARAR UNA OBRA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2026-12-31-serpiente-piedra-obras-tailandia",
+  "formato": "short"
+}

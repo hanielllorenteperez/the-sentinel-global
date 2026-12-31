@@ -1,0 +1,110 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Leopardo Altai con collar",
+  "titulo": "Un LEOPARDO DE LAS NIEVES con collar se acerca a la cámara 🐆",
+  "descripcion": "Altai, el primer leopardo de las nieves con collar de satélite en el sur del Altái (Kazajistán), apareció en una cámara trampa a finales de octubre y principios de noviembre y se interesó por ella. ¿Curiosidad o desconfianza? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #leopardodelasnieves #kazajistan #naturaleza #misterio",
+  "etiquetas": [
+    "leopardo de las nieves",
+    "Kazajistán",
+    "cámara trampa",
+    "collar de satélite",
+    "Altái",
+    "naturaleza",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "The Astana Times",
+    "Tengrinews",
+    "Qazinform",
+    "PNUD Kazajistán"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este leopardo lleva un collar y se acerca a la cámara.",
+      "clips": [
+        "buscar:snow leopard walking snow close up",
+        "buscar:snow leopard looking at camera @se acerca a la cámara"
+      ],
+      "texto": "LLEVA UN COLLAR",
+      "resalta": "COLLAR",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Por qué se acerca tanto un leopardo de las nieves a la cámara que lo vigila?",
+      "clips": [
+        "buscar:snow leopard curious face close up",
+        "buscar:camera trap on rock mountain @a la cámara que lo vigila"
+      ],
+      "texto": "¿POR QUÉ SE ACERCA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama Altai. Le pusieron un collar de satélite el 19 de octubre en el parque Katon-Karagai, en Kazajistán. Era la primera vez en el sur del Altái.",
+      "clips": [
+        "buscar:snow leopard mountains Kazakhstan landscape",
+        "buscar:satellite collar wildlife tracking @un collar de satélite",
+        "buscar:snowy mountain national park aerial @en Kazajistán"
+      ],
+      "texto": "COLLAR DE SATÉLITE",
+      "etiqueta": "HALLAZGO",
+      "lugar": "KAZAJISTÁN · OCT 2026",
+      "fuente": "The Astana Times"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es el leopardo número dieciséis con collar de satélite en Kazajistán desde dos mil veintiuno.",
+      "clips": [
+        "buscar:researchers tracking animal gps map",
+        "buscar:snow leopard resting rocks @dieciséis"
+      ],
+      "texto": "LEOPARDO CON COLLAR",
+      "fuente": "Qazinform"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Y su población pasó de unos ochenta o noventa en los años noventa a entre ciento noventa y doscientos.",
+      "clips": [
+        "buscar:snow leopard cubs snow",
+        "buscar:two snow leopards mountain @entre ciento noventa y doscientos"
+      ],
+      "texto": "CIENTO NOVENTA Y DOSCIENTOS",
+      "resalta": "DOSCIENTOS",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "El collar dice dónde está. La cámara confirma que está sano. Pero por qué se acerca a ella, nadie lo sabe.",
+      "clips": [
+        "buscar:snow leopard collar close up",
+        "buscar:snow leopard staring lens @La cámara confirma",
+        "buscar:snow leopard fur eyes slow motion @nadie lo sabe"
+      ],
+      "texto": "NADIE LO SABE",
+      "resalta": "NADIE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees: curiosidad o desconfianza? Escríbelo. Porque este leopardo lleva un collar y se acerca a la cámara.",
+      "clips": [
+        "buscar:snow leopard face close up dark",
+        "buscar:snow leopard walking toward camera @se acerca a la cámara"
+      ],
+      "texto": "¿CURIOSIDAD O DESCONFIANZA?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ],
+  "id": "2026-12-31-leopardo-nieves-collar-camara",
+  "formato": "short"
+}
