@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-31-barco-medieval-hoi-an-arena",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Barco de madera de Hoi An",
+  "titulo": "Este BARCO de madera sale de la arena… ¿cuántos siglos tiene? ⚓",
+  "descripcion": "Un casco de madera de más de 17 metros ha vuelto a salir de la arena en la playa de Tan Thanh, en Hoi An (Vietnam), tras unas olas fuertes. Los primeros análisis apuntan a los siglos XIV–XVI, pero su edad, su dueño y su carga siguen sin aclararse. ¿Tú qué crees que llevaba? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #barco #vietnam #arqueologia #misterio",
+  "etiquetas": ["barco antiguo", "Hoi An", "Vietnam", "naufragio", "arqueología", "misterio", "historia", "shorts"],
+  "fuentes": ["Dan Tri International", "VietnamNet", "Wood Central", "VietnamPlus"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este barco de madera pudo pasar siglos bajo la arena.",
+      "clips": ["buscar:old wooden shipwreck on beach close up", "buscar:wooden ship hull buried in sand @bajo la arena"],
+      "texto": "BAJO LA ARENA",
+      "resalta": "ARENA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cuántos años tiene, y qué llevaba dentro?",
+      "clips": ["buscar:ancient wooden planks texture close up", "buscar:old cargo ship hold dark wood @qué llevaba dentro"],
+      "texto": "¿QUÉ LLEVABA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Está en la playa de Tan Thanh, en Hoi An, Vietnam. Unas olas fuertes de finales de diciembre le quitaron la arena de encima.",
+      "clips": ["buscar:vietnam beach aerial waves", "buscar:big waves crashing sandy beach @olas fuertes", "buscar:sand removed erosion beach @le quitaron la arena"],
+      "texto": "QUITARON LA ARENA",
+      "etiqueta": "HALLAZGO",
+      "lugar": "HOI AN, VIETNAM · DIC 2026",
+      "fuente": "Dan Tri"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Ya se han medido más de diecisiete metros de casco. Los primeros análisis apuntan a los siglos catorce al dieciséis.",
+      "clips": ["buscar:measuring tape wooden hull archaeology", "buscar:archaeologists measuring old wood ship @diecisiete metros", "buscar:medieval ship model museum @siglos catorce"],
+      "texto": "DIECISIETE METROS",
+      "fuente": "VietnamNet"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Salió en dos mil veintitrés. Volvió a salir en dos mil veinticinco. Y el mar la enterró otra vez.",
+      "clips": ["buscar:waves covering sand beach timelapse", "buscar:ocean tide beach sand dramatic @el mar", "buscar:wooden wreck beach sunset"],
+      "texto": "EL MAR LA ENTERRÓ",
+      "resalta": "ENTERRÓ",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Vietnam quiere levantarlo entero en dos mil veintisiete. Quién lo construyó y qué transportaba, aún no se sabe.",
+      "clips": ["buscar:crane lifting heavy object beach", "buscar:old ship wooden ribs close up @quién lo construyó"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees que llevaba? Escríbelo. Y recuerda: este barco pudo pasar siglos bajo la arena.",
+      "clips": ["buscar:wooden shipwreck beach dusk", "buscar:sand dune wave close up @bajo la arena"],
+      "texto": "¿QUÉ CREES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}

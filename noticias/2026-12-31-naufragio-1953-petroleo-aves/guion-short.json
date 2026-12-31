@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-31-naufragio-1953-petroleo-aves",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Novedad · Naufragio de 1953 en California",
+  "titulo": "Hundido en 1953, este BARCO aún suelta petróleo… y +500 aves lo pagan 🛢️",
+  "descripcion": "Más de 500 aves cubiertas de aceite han sido rescatadas en California desde noviembre. Las pruebas apuntan al combustible del Jacob Luckenbach, un barco hundido frente a San Francisco en 1953. Se cree que las tormentas del fuerte El Niño lo movieron. Cuántas aves han muerto, aún no se sabe. ¿Se puede limpiar un naufragio así? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #naufragio #california #naturaleza #misterio",
+  "etiquetas": ["naufragio", "Jacob Luckenbach", "California", "petróleo", "aves", "El Niño", "misterio", "shorts"],
+  "fuentes": ["Smithsonian Magazine", "San Francisco Chronicle", "SFist", "California Department of Fish and Wildlife"],
+  "rotulos": ["NOVEDAD", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Hundido hace setenta y tres años, este barco aún suelta petróleo.",
+      "clips": ["buscar:oil covered seabird close up", "buscar:oil slick ocean surface @suelta petróleo"],
+      "texto": "AÚN SUELTA PETRÓLEO",
+      "resalta": "PETRÓLEO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede un naufragio de mil novecientos cincuenta y tres seguir contaminando?",
+      "clips": ["buscar:old shipwreck underwater dark", "buscar:rusty ship hull underwater @un naufragio"],
+      "texto": "¿SIGUE CONTAMINANDO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Es el Jacob Luckenbach, que chocó en la niebla frente a San Francisco. Desde noviembre, más de quinientas aves han sido rescatadas cubiertas de aceite.",
+      "clips": ["buscar:san francisco coast fog ocean", "buscar:foggy sea cargo ship silhouette @chocó en la niebla", "buscar:wildlife rescue volunteers washing seabird @quinientas aves"],
+      "texto": "MÁS DE QUINIENTAS AVES",
+      "etiqueta": "NOVEDAD",
+      "lugar": "SAN FRANCISCO, EE. UU. · DIC 2026",
+      "fuente": "Smithsonian Magazine"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las pruebas químicas del aceite apuntan al combustible de ese barco.",
+      "clips": ["buscar:scientist laboratory sample test tube", "buscar:oil sample dark liquid close up @combustible de ese barco"],
+      "texto": "APUNTAN AL COMBUSTIBLE",
+      "resalta": "COMBUSTIBLE",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Cuando se hundió llevaba más de cuatrocientos mil galones de fuel.",
+      "clips": ["buscar:fuel oil tanker ship deck", "buscar:barrels of oil storage @galones de fuel"],
+      "texto": "CUATROCIENTOS MIL GALONES",
+      "fuente": "Fish and Wildlife de California"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se cree que las tormentas del fuerte El Niño movieron el casco y soltaron más aceite. Cuántas aves han muerto, aún no se sabe.",
+      "clips": ["buscar:stormy ocean huge waves coast", "buscar:rough sea waves crashing @El Niño", "buscar:dead calm sea gloomy sky seabirds @aún no se sabe"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Se puede limpiar un naufragio así? Escríbelo. Y recuerda: hundido hace setenta y tres años, aún suelta petróleo.",
+      "clips": ["buscar:oil spill cleanup workers beach", "buscar:oil on water rainbow sheen close up @suelta petróleo"],
+      "texto": "¿SE PUEDE LIMPIAR?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
