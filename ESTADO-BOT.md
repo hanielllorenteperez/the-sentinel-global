@@ -429,3 +429,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-30 08:13 UTC · 2026-12-30-templo-dos-puertas-grecia · ✅ subido a YouTube · run 52708236118
 - 2026-12-30 16:15 UTC · 2026-12-30-jaguar-seis-arizona · ✅ subido a YouTube · run 52787302376
 - 2026-12-30 16:15 UTC · 2026-12-30-palacio-nazari-plano-1924 · ✅ subido a YouTube · run 52787302376
+- 2026-12-31 00:15 UTC · 2026-12-31-civeta-owston-tailandia · ✅ subido a YouTube · run 52867174728
+- 2026-12-31 00:15 UTC · 2026-12-31-estela-dios-luna-sin-turquia · ✅ subido a YouTube · run 52867174728
