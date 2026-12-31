@@ -439,3 +439,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-31 00:15 UTC · 2026-12-31-estela-dios-luna-sin-turquia · ✅ subido a YouTube · run 52867174728
 - 2026-12-31 08:13 UTC · 2026-12-31-barco-medieval-hoi-an-arena · ✅ subido a YouTube · run 52928193622
 - 2026-12-31 08:13 UTC · 2026-12-31-naufragio-1953-petroleo-aves · ✅ subido a YouTube · run 52928193622
+- 2026-12-31 16:14 UTC · 2026-12-31-leopardo-nieves-collar-camara · ✅ subido a YouTube · run 52996062388
+- 2026-12-31 16:14 UTC · 2026-12-31-serpiente-piedra-obras-tailandia · ✅ subido a YouTube · run 52996062388
