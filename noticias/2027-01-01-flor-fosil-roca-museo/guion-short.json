@@ -1,0 +1,101 @@
+{
+  "id": "2027-01-01-flor-fosil-roca-museo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Flor fósil en una roca de museo",
+  "titulo": "Una FLOR de la era de los dinosaurios llevaba 130 años en una roca 🌸",
+  "descripcion": "Una flor diminuta de hace unos 100 millones de años estaba escondida dentro de una roca de Kansas guardada en un museo desde hace más de 130 años. Nadie la vio hasta que un escáner de rayos X la reveló por casualidad. Se cree que es una monocotiledónea, quizá una palmera extinta, pero no está confirmado. ¿Qué más crees que hay escondido dentro de las rocas de los museos? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #fosil #flor #dinosaurios #ciencia #misterio",
+  "etiquetas": [
+    "flor fósil",
+    "Tomlinsoniella pedicellata",
+    "Cretácico",
+    "micro-CT",
+    "rayos X",
+    "museo",
+    "Kansas",
+    "paleobotánica",
+    "curiosidades",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "American Journal of Botany",
+    "Phys.org",
+    "EurekAlert",
+    "Meteored",
+    "Muy Interesante"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN CONFIRMAR"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Esta flor llevaba 130 años escondida dentro de una roca.",
+      "clips": [
+        "buscar:tiny flower petals macro close up dark background",
+        "buscar:grey rock stone surface close up @una roca"
+      ],
+      "texto": "DENTRO DE UNA ROCA",
+      "resalta": "ROCA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo pasó inadvertida tanto tiempo? Porque nadie miró dentro. Hasta que un escáner de rayos X lo hizo.",
+      "clips": [
+        "buscar:scientist examining rock sample museum lab",
+        "buscar:ct scanner machine lab @un escáner de rayos X",
+        "buscar:x-ray scan screen 3d image close up"
+      ],
+      "texto": "¿NADIE MIRÓ DENTRO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "La roca viene de Kansas y lleva en un museo más de 130 años. Un paleobotánico la escaneó buscando otra flor, y esta apareció por casualidad.",
+      "clips": [
+        "buscar:kansas prairie aerial landscape",
+        "buscar:museum storage shelves rock fossil specimens @en un museo",
+        "buscar:researcher looking at computer scan screen @por casualidad"
+      ],
+      "texto": "POR CASUALIDAD",
+      "etiqueta": "HALLAZGO",
+      "lugar": "KANSAS, EE. UU.",
+      "fuente": "American Journal of Botany"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Tiene unos 100 millones de años. Es de la época de los dinosaurios, y cabe en un grano de arroz.",
+      "clips": [
+        "buscar:dinosaur skeleton museum hall @de los dinosaurios",
+        "buscar:grain of rice in palm hand close up @un grano de arroz"
+      ],
+      "texto": "100 MILLONES DE AÑOS",
+      "fuente": "Phys.org"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los autores creen que es una monocotiledónea, y quizá una palmera extinta. Pero no está confirmado.",
+      "clips": [
+        "buscar:palm tree leaves tropical close up @una palmera",
+        "buscar:fossil leaf imprint rock close up @no está confirmado"
+      ],
+      "texto": "¿UNA PALMERA?",
+      "resalta": "PALMERA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Si una roca guardaba esto sin que nadie lo supiera, ¿qué más hay escondido dentro de una roca? Escríbelo.",
+      "clips": [
+        "buscar:museum drawer fossils rocks scientist opening @qué más hay escondido",
+        "buscar:cracked rock split open close up @dentro de una roca"
+      ],
+      "texto": "¿QUÉ MÁS HAY?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
