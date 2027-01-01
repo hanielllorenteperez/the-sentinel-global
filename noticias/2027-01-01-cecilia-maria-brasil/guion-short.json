@@ -1,0 +1,98 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Anfibio sin patas de Brasil",
+  "titulo": "Un ANIMAL sin patas llevaba un siglo con el nombre equivocado 🐍",
+  "descripcion": "Parece una serpiente o una lombriz, pero es un anfibio sin patas: la cecilia Siphonops maria, de Río de Janeiro. Algunos ejemplares llevaban guardados en museos desde 1902 con la etiqueta de otra especie. Cuántas hay, aún no se sabe. ¿Qué otro animal crees que sigue en un cajón con el nombre equivocado? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #cecilia #anfibio #brasil #naturaleza #misterio",
+  "etiquetas": [
+    "cecilia",
+    "Siphonops maria",
+    "anfibio sin patas",
+    "Brasil",
+    "Río de Janeiro",
+    "especie nueva",
+    "naturaleza",
+    "curiosidades",
+    "misterio",
+    "shorts"
+  ],
+  "fuentes": [
+    "Agência FAPESP",
+    "EurekAlert",
+    "Amphibian Species of the World",
+    "Nature World News"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un anfibio sin patas, confundido durante un siglo.",
+      "clips": [
+        "buscar:worm like legless animal crawling soil close up",
+        "buscar:earthworm in wet soil macro @sin patas"
+      ],
+      "texto": "SIN PATAS",
+      "resalta": "SIN",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Una serpiente? ¿Una lombriz? No. Es una cecilia, y acaba de recibir nombre propio.",
+      "clips": [
+        "buscar:snake slithering ground close up @Una serpiente",
+        "buscar:earthworm crawling dirt macro @Una lombriz",
+        "buscar:scientist writing label specimen jar @nombre propio"
+      ],
+      "texto": "¿QUÉ ES ESTO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Vive bajo tierra, en el estado de Río de Janeiro, en Brasil. Los científicos la compararon con ejemplares de museo, con genética y con tomografías.",
+      "clips": [
+        "buscar:atlantic rainforest brazil aerial mountains",
+        "buscar:museum specimens jars shelf @ejemplares de museo",
+        "buscar:ct scan medical computer screen @tomografías"
+      ],
+      "texto": "RÍO DE JANEIRO",
+      "etiqueta": "HALLAZGO",
+      "lugar": "RÍO DE JANEIRO, BRASIL",
+      "fuente": "Agência FAPESP"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Y el giro: algunos ejemplares llevaban guardados desde 1902, con la etiqueta de otra especie.",
+      "clips": [
+        "buscar:old dusty museum archive drawers",
+        "buscar:vintage handwritten label old paper close up @la etiqueta"
+      ],
+      "texto": "DESDE 1902",
+      "fuente": "Amphibian Species of the World"
+    },
+    {
+      "tipo": "frase",
+      "voz": "La llamaron Siphonops maria, en honor a Maria, una de las once personas esclavizadas que replantaron el bosque de Tijuca.",
+      "clips": [
+        "buscar:tijuca forest rio de janeiro trees green",
+        "buscar:tropical rainforest canopy sunlight brazil @el bosque de Tijuca"
+      ],
+      "texto": "EN HONOR A MARIA",
+      "resalta": "MARIA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Cuántas hay, no consta. Y si esta se escondía en un cajón, ¿qué otro animal sigue con el nombre equivocado? Escríbelo.",
+      "clips": [
+        "buscar:museum drawer specimens scientist opening @en un cajón",
+        "buscar:rainforest floor leaf litter close up @qué otro animal"
+      ],
+      "texto": "¿QUÉ OTRO ANIMAL?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2027-01-01-cecilia-maria-brasil",
+  "formato": "short"
+}

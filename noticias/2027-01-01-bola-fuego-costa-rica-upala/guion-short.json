@@ -1,0 +1,98 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Bola de fuego sobre Costa Rica",
+  "titulo": "Una BOLA DE FUEGO cruzó el cielo a medianoche… ¿qué era? ☄️",
+  "descripcion": "Una cámara de un hotel de Upala grabó una bola de fuego sobre Costa Rica a las 12:25 de la madrugada del 24 de diciembre. Un astrofísico cree que fue un meteoro natural, pero el origen no está confirmado. ¿Tú qué crees que fue? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #bolidodefuego #meteoro #costarica #cielo #misterio",
+  "etiquetas": [
+    "bola de fuego",
+    "meteoro",
+    "Costa Rica",
+    "Upala",
+    "cielo",
+    "vídeo viral",
+    "misterio",
+    "curiosidades",
+    "shorts"
+  ],
+  "fuentes": [
+    "CRHoy",
+    "Teletica",
+    "Diario Extra",
+    "La Nación"
+  ],
+  "rotulos": [
+    "HALLAZGO",
+    "LO QUE SE SABE",
+    "SIN RESOLVER"
+  ],
+  "musica": "tension",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Una bola de fuego cruzó el cielo en plena madrugada.",
+      "clips": [
+        "buscar:fireball meteor streaking night sky",
+        "buscar:bright meteor green trail night sky @bola de fuego"
+      ],
+      "texto": "BOLA DE FUEGO",
+      "resalta": "FUEGO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Un meteoro? ¿Basura espacial? Nadie lo ha confirmado.",
+      "clips": [
+        "buscar:meteor shower shooting star night @Un meteoro",
+        "buscar:rocket stage reentry night sky debris @Basura espacial"
+      ],
+      "texto": "¿QUÉ ERA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue en Costa Rica, a las 12:25 de la madrugada del 24 de diciembre. La cámara de un hotel de Upala la grabó.",
+      "clips": [
+        "buscar:costa rica night sky hotel security camera",
+        "buscar:security camera night footage sky @La cámara de un hotel",
+        "buscar:costa rica mountains night lights aerial @Costa Rica"
+      ],
+      "texto": "UPALA, COSTA RICA",
+      "etiqueta": "HALLAZGO",
+      "lugar": "UPALA, COSTA RICA · 24 DIC 2026",
+      "fuente": "CRHoy"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Mucha gente la vio desde distintos puntos del país, y un nuevo vídeo apareció el 29 de diciembre.",
+      "clips": [
+        "buscar:people looking up night sky phone recording",
+        "buscar:person filming sky smartphone night @nuevo vídeo"
+      ],
+      "texto": "NUEVO VÍDEO",
+      "resalta": "NUEVO"
+    },
+    {
+      "tipo": "numero",
+      "voz": "El astrofísico Homer Dávila estimó una velocidad de entre ocho y dieciséis kilómetros por segundo. Eso ayudaría a distinguirla de un resto de cohete.",
+      "clips": [
+        "buscar:astronomer telescope night observatory",
+        "buscar:meteor fast streak long exposure sky @kilómetros por segundo",
+        "buscar:rocket launch night trail @resto de cohete"
+      ],
+      "texto": "KILÓMETROS POR SEGUNDO",
+      "fuente": "Teletica",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Lo más probable es un meteoro natural, pero el origen no está confirmado. ¿Tú qué crees que fue? Escríbelo.",
+      "clips": [
+        "buscar:night sky stars meteor flash @un meteoro natural",
+        "buscar:fireball night sky bright light trail @qué crees que fue"
+      ],
+      "texto": "¿TÚ QUÉ CREES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2027-01-01-bola-fuego-costa-rica-upala",
+  "formato": "short"
+}
