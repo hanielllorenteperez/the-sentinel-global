@@ -447,3 +447,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2026-12-31 16:14 UTC · 2026-12-31-leopardo-nieves-collar-camara · ✅ subido a YouTube · run 52996062388
 - 2026-12-31 16:14 UTC · 2026-12-31-serpiente-piedra-obras-tailandia · ✅ subido a YouTube · run 52996062388
 - 2027-01-01 00:09 UTC · 2027-01-01-albatros-wisdom-75-anos · ✅ subido a YouTube · run 53059428614
+- 2027-01-01 08:14 UTC · 2027-01-01-bola-fuego-costa-rica-upala · ✅ subido a YouTube · run 53110614803
+- 2027-01-01 08:14 UTC · 2027-01-01-cecilia-maria-brasil · ✅ subido a YouTube · run 53110614803
