@@ -1,0 +1,69 @@
+{
+  "id": "2027-01-01-albatros-wisdom-75-anos",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Novedad · Wisdom, el ave más longeva",
+  "titulo": "Esta ave de 75 AÑOS sigue buscando pareja y nadie sabe hasta cuándo 🐦",
+  "descripcion": "Wisdom, una albatros de Laysan anillada en 1956, volvió a la isla de Midway este diciembre y, según los reportes, fue vista cortejando a una posible pareja nueva. Aún no se ha anunciado ningún huevo. ¿Crees que pondrá uno a los 75 años? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #albatros #wisdom #naturaleza #curiosidades",
+  "etiquetas": ["Wisdom", "albatros de Laysan", "Midway", "ave más longeva", "naturaleza", "curiosidades", "animales", "shorts"],
+  "fuentes": ["EarthSky", "Earth.com", "Wisevoter", "The Primary", "Fish and Wildlife Service (EE. UU.)"],
+  "rotulos": ["NOVEDAD", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Tiene 75 años y sigue buscando pareja.",
+      "clips": ["buscar:albatross portrait close up", "buscar:two albatross courtship dance @sigue buscando pareja"],
+      "texto": "SIGUE BUSCANDO PAREJA",
+      "resalta": "PAREJA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Cómo puede un ave seguir cortejando a los 75 años?",
+      "clips": ["buscar:albatross courtship dance pair", "buscar:old bird eye close up @a los 75 años"],
+      "texto": "¿75 AÑOS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Se llama Wisdom. Es una albatros de Laysan, marcada con una anilla en 1956 en el atolón de Midway, en el Pacífico.",
+      "clips": ["buscar:albatross colony island", "buscar:bird leg band ring close up @con una anilla", "buscar:remote atoll pacific ocean aerial @atolón de Midway"],
+      "texto": "WISDOM",
+      "etiqueta": "NOVEDAD",
+      "lugar": "ATOLÓN DE MIDWAY · DIC 2026",
+      "fuente": "Fish and Wildlife Service"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Es el ave silvestre anillada más longeva que se conoce. Y se calcula que ha volado más de tres millones de millas.",
+      "clips": ["buscar:albatross gliding over waves", "buscar:albatross flying open ocean aerial @tres millones de millas"],
+      "texto": "TRES MILLONES DE MILLAS",
+      "fuente": "USGS"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Este diciembre volvió a Midway. Según los reportes, los biólogos la vieron cortejar a una posible pareja nueva.",
+      "clips": ["buscar:albatross landing on beach island", "buscar:two albatrosses preening each other @cortejar", "buscar:albatross pair bonding dance @pareja nueva"],
+      "texto": "PAREJA NUEVA",
+      "resalta": "NUEVA",
+      "efecto": "suave",
+      "musica": "misterio"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo que aún no se sabe es si pondrá un huevo esta temporada. De momento, no se ha anunciado ninguno.",
+      "clips": ["buscar:albatross nest egg sand", "buscar:empty nest sand beach bird @no se ha anunciado ninguno"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Crees que pondrá un huevo a los 75? Escríbelo. Porque a los 75 años, sigue buscando pareja.",
+      "clips": ["buscar:albatross chick fluffy nest", "buscar:albatross pair dancing sunset @sigue buscando pareja"],
+      "texto": "¿PONDRÁ UN HUEVO?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS",
+      "musica": "reflexion"
+    }
+  ]
+}
