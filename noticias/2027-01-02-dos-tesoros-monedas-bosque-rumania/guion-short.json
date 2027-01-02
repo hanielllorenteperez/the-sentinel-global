@@ -1,0 +1,79 @@
+{
+  "id": "2027-01-02-dos-tesoros-monedas-bosque-rumania",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Tesoros de Rumanía",
+  "titulo": "Probó su detector… y la tierra le escupió DOS tesoros 🪙",
+  "descripcion": "Un detectorista de Alba, en Rumanía, solo quería comprobar si su detector reparado funcionaba. A unos 10 cm bajo tierra encontró dos depósitos de monedas antiguas a unos 20 metros uno del otro, uno con más de 260 monedas romanas. ¿Por qué alguien enterró dos tesoros tan cerca? Aún no se sabe. ¿Tú qué crees? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #tesoro #monedasromanas #rumania #arqueologia #misterio",
+  "etiquetas": ["tesoro", "monedas romanas", "Rumanía", "Alba", "detectorista", "arqueología", "hallazgo", "curiosidades", "misterio", "shorts"],
+  "fuentes": ["Știrile ProTV", "Antena 3 (Rumanía)", "informat.ro", "The Archaeologist"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Monedas romanas saltando de la tierra.",
+      "clips": [
+        "buscar:ancient silver coins in dirt close up",
+        "buscar:hand holding old roman coins macro @Monedas romanas"
+      ],
+      "texto": "MONEDAS ROMANAS",
+      "resalta": "ROMANAS",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Salió solo a probar su detector recién arreglado. ¿Y si la tierra guardaba dos tesoros en el mismo bosque?",
+      "clips": [
+        "buscar:man walking forest metal detector sweeping @su detector",
+        "buscar:metal detector coil over leaves ground @recién arreglado",
+        "buscar:dark forest trees autumn @el mismo bosque"
+      ],
+      "texto": "¿DOS TESOROS?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Ocurrió en el condado de Alba, en Rumanía. A unos diez centímetros bajo tierra, y a unos veinte metros uno del otro.",
+      "clips": [
+        "buscar:romania transylvania forest aerial green hills",
+        "buscar:digging soil shovel small hole close up @diez centímetros",
+        "buscar:measuring tape ground archaeology @veinte metros"
+      ],
+      "texto": "CONDADO DE ALBA",
+      "etiqueta": "HALLAZGO",
+      "lugar": "ALBA, RUMANÍA",
+      "fuente": "Știrile ProTV"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Uno de los depósitos tenía más de doscientas sesenta monedas romanas, de la República y del Imperio.",
+      "clips": [
+        "buscar:pile of old silver coins table close up @doscientas sesenta monedas",
+        "buscar:roman emperor coin profile macro @del Imperio"
+      ],
+      "texto": "+260 MONEDAS",
+      "fuente": "Antena 3"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Los especialistas creen que no están relacionados: quizá los enterraron con siglos de diferencia. Y arqueólogos del museo de Alba Iulia recuperaron más piezas en diciembre.",
+      "clips": [
+        "buscar:archaeologists excavating trench brushing soil @arqueólogos",
+        "buscar:museum display ancient coins glass case @del museo",
+        "buscar:archaeologist hands cleaning artifact brush @más piezas"
+      ],
+      "texto": "SIGLOS DE DIFERENCIA",
+      "resalta": "SIGLOS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Por qué alguien escondió dos tesoros tan cerca, aún no se sabe. ¿Tú qué crees? Escríbelo.",
+      "clips": [
+        "buscar:hand burying treasure in ground night @escondió",
+        "buscar:ancient silver coins in dirt close up night @tesoros"
+      ],
+      "texto": "¿POR QUÉ DOS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

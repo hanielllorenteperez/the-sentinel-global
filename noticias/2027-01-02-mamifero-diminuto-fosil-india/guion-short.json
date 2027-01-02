@@ -1,0 +1,79 @@
+{
+  "id": "2027-01-02-mamifero-diminuto-fosil-india",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Hallazgo · Mamífero diminuto",
+  "titulo": "Pesaba como un HÁMSTER y era pariente de los ciervos 🦌",
+  "descripcion": "Unas mandíbulas fósiles halladas en Jammu y Cachemira (India) revelan a Lilliputia gujjarorum, un artiodáctilo de entre 300 y 500 gramos que vivió hace unos 44-47 millones de años. Sus dientes lo acercan a parientes de Europa y Norteamérica. Por qué se parecía a ellos, solo hay hipótesis. ¿Qué animal diminuto te gustaría ver vivo? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #fosil #prehistoria #india #naturaleza #misterio",
+  "etiquetas": ["Lilliputia gujjarorum", "fósil", "artiodáctilo", "India", "Cachemira", "mamífero diminuto", "prehistoria", "naturaleza", "curiosidades", "shorts"],
+  "fuentes": ["Proceedings of the Royal Society B", "Infobae", "GKToday", "Science News Today"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "curiosidad",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Un pariente de los ciervos que cabía en tu mano.",
+      "clips": [
+        "buscar:tiny mouse deer small animal forest close up",
+        "buscar:small animal sitting on human hand @cabía en tu mano"
+      ],
+      "texto": "CABÍA EN TU MANO",
+      "resalta": "MANO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Pesaba entre trescientos y quinientos gramos. ¿Cómo era un antepasado de vacas y ciervos tan pequeño?",
+      "clips": [
+        "buscar:kitchen scale weighing small object @quinientos gramos",
+        "buscar:cow grazing field @vacas",
+        "buscar:deer standing forest @ciervos"
+      ],
+      "texto": "¿TAN PEQUEÑO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo llamaron Lilliputia gujjarorum. Sus mandíbulas fósiles aparecieron en Jammu y Cachemira, en la India.",
+      "clips": [
+        "buscar:himalaya mountains kashmir aerial valley",
+        "buscar:fossil jaw bone teeth close up @mandíbulas fósiles",
+        "buscar:paleontologist examining fossil microscope @Lilliputia"
+      ],
+      "texto": "LILLIPUTIA",
+      "etiqueta": "HALLAZGO",
+      "lugar": "JAMMU Y CACHEMIRA, INDIA",
+      "fuente": "Proc. Royal Society B"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Vivió hace unos cuarenta y cuatro a cuarenta y siete millones de años, en el Eoceno.",
+      "clips": [
+        "buscar:prehistoric forest eocene tropical jungle mist",
+        "buscar:fossil rock layers cliff geology @millones de años"
+      ],
+      "texto": "44-47 MILLONES",
+      "fuente": "GKToday"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Lo raro: sus dientes se parecen a los de animales primitivos de Europa y Norteamérica. Quizá hubo conexiones entre regiones antes de que la India chocara con Asia.",
+      "clips": [
+        "buscar:teeth fossil skull close up museum @sus dientes",
+        "buscar:world map globe rotating @Europa y Norteamérica",
+        "buscar:india continent map tectonic plates @la India chocara con Asia"
+      ],
+      "texto": "DIENTES PARECIDOS",
+      "resalta": "PARECIDOS"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Es una hipótesis, no una prueba. Y si esto cabía en una mano, ¿qué otros diminutos siguen enterrados? Escríbelo.",
+      "clips": [
+        "buscar:fossil excavation dig site brush @enterrados",
+        "buscar:tiny mouse deer small animal forest close up night @diminutos"
+      ],
+      "texto": "¿QUÉ MÁS HAY?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
