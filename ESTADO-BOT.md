@@ -459,3 +459,5 @@ Este archivo es la memoria de The Sentinel Global entre una ejecución y otra.
 - 2027-01-01 16:10 UTC · 2027-01-01-flor-fosil-roca-museo · ✅ subido a YouTube · run 53163096032
 - 2027-01-02 00:11 UTC · 2027-01-02-dos-tesoros-monedas-bosque-rumania · ✅ subido a YouTube · run 53220246185
 - 2027-01-02 00:11 UTC · 2027-01-02-mamifero-diminuto-fosil-india · ✅ subido a YouTube · run 53220246185
+- 2027-01-02 08:15 UTC · 2027-01-02-nao-plata-troia-1589 · ✅ subido a YouTube · run 53269868522
+- 2027-01-02 08:15 UTC · 2027-01-02-pajaro-calvo-camara-congo · ✅ subido a YouTube · run 53269868522
