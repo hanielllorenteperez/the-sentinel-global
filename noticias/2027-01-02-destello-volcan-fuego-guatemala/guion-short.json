@@ -1,0 +1,89 @@
+{
+  "cinta": "The Sentinel Global · Hallazgo · Destello sobre el volcán de Fuego",
+  "titulo": "Un DESTELLO cayó sobre un volcán en plena erupción… ¿qué era? 🌋",
+  "descripcion": "Una cámara en directo grabó un destello que cruzaba el cielo hacia el volcán de Fuego, en Guatemala, mientras entraba en erupción. Se habla de un meteoro, pero nadie lo ha confirmado ni hay prueba de que cayera en el cráter. ¿Tú qué crees que fue? Escríbelo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #volcandefuego #guatemala #meteoro #misterio #viral",
+  "etiquetas": ["volcán de Fuego", "Guatemala", "meteoro", "destello", "erupción", "vídeo viral", "misterio", "curiosidades", "shorts"],
+  "fuentes": ["Infobae Guatemala", "Emisoras Unidas", "Swisher Post", "Ukrmedia"],
+  "rotulos": ["HALLAZGO", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "tension",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Algo cayó del cielo sobre un volcán en erupción.",
+      "clips": [
+        "buscar:volcano erupting night lava glowing",
+        "buscar:bright meteor streak night sky over volcano @un volcán en erupción"
+      ],
+      "texto": "CAYÓ DEL CIELO",
+      "resalta": "CIELO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Un meteoro? ¿Una ilusión? Nadie lo ha confirmado.",
+      "clips": [
+        "buscar:shooting star night sky long exposure @Un meteoro",
+        "buscar:camera lens optical illusion perspective sky @Una ilusión"
+      ],
+      "texto": "¿QUÉ ERA?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Fue en Guatemala, a las 3:06 de la madrugada del 30 de diciembre. Una cámara en directo apuntaba al volcán de Fuego.",
+      "clips": [
+        "buscar:guatemala volcano fuego eruption night ash column",
+        "buscar:live stream camera volcano night @Una cámara en directo",
+        "buscar:antigua guatemala volcano aerial @Guatemala"
+      ],
+      "texto": "VOLCÁN DE FUEGO",
+      "etiqueta": "HALLAZGO",
+      "lugar": "VOLCÁN DE FUEGO, GUATEMALA · 30 DIC 2026",
+      "fuente": "Infobae"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se ve el cono brillando, una columna de humo y una estela luminosa que cae rápido hacia el cráter.",
+      "clips": [
+        "buscar:volcano crater glowing incandescent night @el cono brillando",
+        "buscar:smoke column volcano night eruption @una columna de humo",
+        "buscar:luminous trail falling night sky fast @una estela luminosa"
+      ],
+      "texto": "UNA ESTELA LUMINOSA",
+      "resalta": "ESTELA"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Las autoridades científicas no confirmaron que fuera un meteorito ni que chocara con el volcán.",
+      "clips": [
+        "buscar:scientist volcano observatory monitoring screens",
+        "buscar:meteorite rock close up @un meteorito"
+      ],
+      "texto": "NO CONFIRMADO",
+      "resalta": "NO",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Algunos medios hablan de un efecto de perspectiva: el meteoro ardería muy arriba, alineado con el humo.",
+      "clips": [
+        "buscar:meteor burning high in atmosphere night @un meteoro",
+        "buscar:volcanic ash plume night sky stars @el humo"
+      ],
+      "texto": "EFECTO DE PERSPECTIVA",
+      "resalta": "PERSPECTIVA"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "Si fue un meteoro, cayó sobre un volcán. ¿Tú qué crees que fue? Escríbelo.",
+      "clips": [
+        "buscar:volcano erupting night lava glowing sky @un volcán",
+        "buscar:bright meteor streak night sky @qué crees que fue"
+      ],
+      "texto": "¿TÚ QUÉ CREES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ],
+  "id": "2027-01-02-destello-volcan-fuego-guatemala",
+  "formato": "short"
+}
