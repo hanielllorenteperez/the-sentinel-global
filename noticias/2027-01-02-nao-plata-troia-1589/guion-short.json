@@ -1,0 +1,69 @@
+{
+  "id": "2027-01-02-nao-plata-troia-1589",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Novedad · Nao de plata hundida en Portugal",
+  "titulo": "Un barco con toneladas de PLATA se hundió en 1589… ¿y qué queda? ⚓",
+  "descripcion": "En diciembre de 1589, una tormenta lanzó la nao Nuestra Señora del Rosario contra el banco de Tróia, en Portugal. Algunos medios hablan de más de 20 toneladas de oro y plata, una cifra sin confirmar. Se cree que el pecio fue muy saqueado. Cuánto queda, aún no se sabe. ¿Tú qué crees? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #naufragio #tesoro #portugal #misterio",
+  "etiquetas": ["naufragio", "tesoro", "Tróia", "Portugal", "1589", "plata", "misterio", "shorts"],
+  "fuentes": ["GreekReporter", "The Jerusalem Post", "Estudio «O naufrágio da nau da prata Nuestra Señora del Rosario (Tróia, 1589)»"],
+  "rotulos": ["NOVEDAD", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este barco se hundió con toneladas de plata.",
+      "clips": ["buscar:old sailing ship storm waves painting style", "buscar:silver coins pile close up @toneladas de plata"],
+      "texto": "TONELADAS DE PLATA",
+      "resalta": "PLATA",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Queda algo de ese tesoro, o ya se lo llevaron?",
+      "clips": ["buscar:scuba diver shipwreck murky water", "buscar:treasure chest underwater sand @ese tesoro"],
+      "texto": "¿QUEDA ALGO?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Era la nao Nuestra Señora del Rosario. En diciembre de mil quinientos ochenta y nueve, una tormenta la lanzó contra el banco de Tróia, en Portugal.",
+      "clips": ["buscar:sailing galleon rough sea storm", "buscar:portugal coast sandbar aerial @banco de Tróia", "buscar:huge waves crashing dark sky @una tormenta"],
+      "texto": "UNA TORMENTA",
+      "etiqueta": "NOVEDAD",
+      "lugar": "TRÓIA, PORTUGAL · 1589",
+      "fuente": "GreekReporter"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Iban doscientas cuarenta personas a bordo, y según un estudio se ahogó un tercio.",
+      "clips": ["buscar:old wooden ship deck sailors", "buscar:shipwreck sinking ocean night @se ahogó un tercio"],
+      "texto": "DOSCIENTAS CUARENTA PERSONAS",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Algunos medios hablan de más de veinte toneladas de oro y plata. Esa cifra no está confirmada.",
+      "clips": ["buscar:gold bars and silver coins treasure", "buscar:old treasure map parchment close up @no está confirmada"],
+      "texto": "NO ESTÁ CONFIRMADA",
+      "resalta": "CONFIRMADA",
+      "efecto": "temblor",
+      "musica": "tension"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Se hundió en aguas poco profundas y se cree que fue muy saqueado. Cuánto queda, aún no se sabe.",
+      "clips": ["buscar:shallow sea sand underwater light rays", "buscar:rusty anchor seabed @muy saqueado", "buscar:empty ocean horizon gloomy @aún no se sabe"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Tú qué crees? Escríbelo. Y recuerda: este barco se hundió con toneladas de plata.",
+      "clips": ["buscar:silver coins pile close up", "buscar:old sailing ship sunset sea @este barco"],
+      "texto": "¿TÚ QUÉ CREES?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "2027-01-02-pajaro-calvo-camara-congo",
+  "formato": "short",
+  "cinta": "The Sentinel Global · Novedad · Pájaro calvo en el Congo",
+  "titulo": "Un pájaro de cabeza CALVA azul y roja apareció a 390 km de su casa 🐦",
+  "descripcion": "Unas cámaras trampa para mamíferos grabaron en la reserva de Luki (República Democrática del Congo) a un picatartes de cuello gris, un ave de cabeza calva con manchas azules y rojas. Es el primer registro confirmado allí, a más de 390 km al sur de donde se conocía. Si vive allí o solo pasa, aún no se sabe. ¿Crees que hay más escondidos? Cuéntalo en los comentarios.\n\nSuscríbete a The Sentinel Global: un misterio cada pocas horas.\n\n#shorts #aves #naturaleza #misterio #congo",
+  "etiquetas": ["picatartes", "ave rara", "cámara trampa", "Congo", "Luki", "naturaleza", "misterio", "shorts"],
+  "fuentes": ["Mongabay", "Ostrich (Dethier et al., 2026, resumen en ORBi, Univ. de Lieja)", "Travelbinger"],
+  "rotulos": ["NOVEDAD", "LO QUE SE SABE", "SIN RESOLVER"],
+  "musica": "misterio",
+  "escenas": [
+    {
+      "tipo": "frase",
+      "voz": "Este pájaro calvo apareció donde no debía estar.",
+      "clips": ["buscar:bald headed bird blue red head close up rainforest", "buscar:rainforest bird camera trap night @pájaro calvo"],
+      "texto": "PÁJARO CALVO",
+      "resalta": "CALVO",
+      "efecto": "flash"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Qué hace un picatartes de cuello gris a casi cuatrocientos kilómetros de su casa?",
+      "clips": ["buscar:african rainforest canopy mist", "buscar:map africa congo zoom @cuatrocientos kilómetros"],
+      "texto": "¿QUÉ HACE AQUÍ?",
+      "efecto": "temblor"
+    },
+    {
+      "tipo": "titular",
+      "voz": "Lo grabaron cámaras trampa en la reserva de Luki, en el Congo. Estaban puestas para buscar mamíferos, no aves.",
+      "clips": ["buscar:camera trap strapped to tree forest", "buscar:rainforest trail dense jungle @reserva de Luki", "buscar:wildlife camera trap footage night @buscar mamíferos"],
+      "texto": "CÁMARAS TRAMPA",
+      "etiqueta": "NOVEDAD",
+      "lugar": "LUKI, R. D. DEL CONGO · 2020-2021",
+      "fuente": "Mongabay"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Cinco registros entre diciembre de dos mil veinte y febrero de dos mil veintiuno. Es el primero confirmado en ese país.",
+      "clips": ["buscar:bird standing forest floor rocks", "buscar:bird head close up blue skin @primero confirmado"],
+      "texto": "PRIMER REGISTRO",
+      "resalta": "PRIMER",
+      "efecto": "suave"
+    },
+    {
+      "tipo": "numero",
+      "voz": "Más de trescientos noventa kilómetros al sur de donde se conocía.",
+      "clips": ["buscar:aerial tropical forest river africa", "buscar:compass map travel route close up @kilómetros al sur"],
+      "texto": "390 KILÓMETROS",
+      "fuente": "Revista Ostrich"
+    },
+    {
+      "tipo": "frase",
+      "voz": "Si vive allí o solo pasa de visita, aún no se sabe. El mismo equipo lo grabó después en otro parque, en la República del Congo.",
+      "clips": ["buscar:scientists looking at camera trap images laptop", "buscar:national park rainforest aerial @otro parque", "buscar:bird in dark forest mist @no se sabe"],
+      "texto": "AÚN NO SE SABE",
+      "resalta": "NO SE SABE",
+      "efecto": "suave",
+      "musica": "reflexion"
+    },
+    {
+      "tipo": "pregunta",
+      "voz": "¿Crees que hay más escondidos? Escríbelo. Y recuerda: este pájaro calvo apareció donde no debía estar.",
+      "clips": ["buscar:bald headed bird blue red head close up rainforest", "buscar:forest canopy sunlight birds @escondidos"],
+      "texto": "¿HAY MÁS ESCONDIDOS?",
+      "chapa": "SÍGUENOS 👆 UN MISTERIO CADA 4 HORAS"
+    }
+  ]
+}
